@@ -1,7 +1,40 @@
 {
- "generated": "2026-11-28T14:01:34+00:00",
- "generatedLocal": "2026-11-28 06:01",
+ "generated": "2026-11-28T21:39:03+00:00",
+ "generatedLocal": "2026-11-28 13:39",
  "top": [
+  {
+   "id": "macy-s-thanksgiving-day-parade-returns-for-100th-year-after",
+   "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+   "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+   "published": "2026-11-28T19:54:16+00:00",
+   "outlets": 2,
+   "score": 1.498
+  },
+  {
+   "id": "dwp-confirms-cyber-attack-forced-it-to-take-pension-and-bene",
+   "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "Tech",
+   "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+   "published": "2026-11-28T21:22:56+00:00",
+   "outlets": 1,
+   "score": 1.283
+  },
+  {
+   "id": "los-angeles-hit-by-5-0-magnitude-earthquake",
+   "title": "Los Angeles hit by 5.0 magnitude earthquake",
+   "link": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "The initial quake was reported at 9:30 a.m. The LAFD said no significant damage or injuries were reported.",
+   "published": "2026-11-28T21:38:40+00:00",
+   "outlets": 1,
+   "score": 1.2
+  },
   {
    "id": "argentina-s-bid-to-stop-falklands-oil-drilling-rejected",
    "title": "Argentina's bid to stop Falklands oil drilling rejected",
@@ -9,75 +42,119 @@
    "source": "BBC World",
    "topic": "World",
    "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-   "published": "2026-11-28T13:36:36+00:00",
-   "outlets": 3,
-   "score": 2.402
-  },
-  {
-   "id": "perspective-a-hero-s-name-lives-on",
-   "title": "Perspective: A hero's name lives on",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-   "source": "NPR",
-   "topic": "U.S.",
-   "summary": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller…",
-   "published": "2026-11-28T13:00:00+00:00",
+   "published": "2026-11-28T18:01:05+00:00",
    "outlets": 1,
-   "score": 1.235
+   "score": 1.084
   },
   {
-   "id": "macy-s-thanksgiving-day-parade-kicks-off-after-being-postpon",
-   "title": "Macy's Thanksgiving Day Parade kicks off after being postponed",
-   "link": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "The Macy's Thanksgiving Day Parade is kicking off in New York City Saturday morning after it was postponed for the first time in its 100-year history.",
-   "published": "2026-11-28T13:53:44+00:00",
-   "outlets": 1,
-   "score": 1.192
-  },
-  {
-   "id": "pensions-and-benefits-services-still-down-after-cyber-incide",
-   "title": "Pensions and benefits services still down after 'cyber incident'",
-   "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "Tech",
-   "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-   "published": "2026-11-28T13:02:10+00:00",
-   "outlets": 1,
-   "score": 1.109
-  },
-  {
-   "id": "planning-a-holiday-trip-to-new-york-city-these-hilton-hotels",
-   "title": "Planning a Holiday Trip to New York City? These Hilton Hotels Put You Steps From the City’s Most Festive Attractions",
-   "link": "https://variety.com/2026/shopping/news/best-new-york-city-hotels-holiday-travel-hilton-1236959533/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "There’s New York, and then there’s New York at Christmas. Few cities have played a more memorable role in holiday movies, from Kevin McCallister’s extravagant Manhattan adventure in “Home…",
-   "published": "2026-11-28T14:00:00+00:00",
-   "outlets": 1,
-   "score": 0.999
-  },
-  {
-   "id": "big-ten-championship-game-scenarios-iowa-s-win-over-nebraska",
-   "title": "Big Ten Championship Game scenarios: Iowa's win over Nebraska eliminates Ohio State, USC; Indiana path narrows",
-   "link": "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
+   "id": "wwe-survivor-series-2026-predictions-match-card-breakdown-wi",
+   "title": "WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston",
+   "link": "https://www.cbssports.com/wwe/news/wwe-survivor-series-2026-predictions-card-matches/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "The Hawkeyes remained in position for a berth in the Big Ten title game with Friday's win over Nebraska",
-   "published": "2026-11-28T13:26:28+00:00",
+   "summary": "Two WarGames matches and one traditional Survivor Series match are set for Saturday night, plus a legendary return",
+   "published": "2026-11-28T21:30:35+00:00",
    "outlets": 1,
-   "score": 0.971
+   "score": 0.993
   },
   {
-   "id": "iowa-farmer-sue-dyer-on-life-after-a-chemical-explosion-left",
-   "title": "Iowa farmer Sue Dyer on life after a chemical explosion left safety in question",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6054072/iowa-farmer-sue-dyer-on-life-after-a-chemical-explosion-left-safety-in-question",
+   "id": "epa-says-initial-tests-show-no-toxic-lead-contamination-in-i",
+   "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
    "source": "NPR National",
    "topic": "U.S.",
-   "summary": "An explosion of degraded chemicals has left people in Iowa wondering how safe their air, land, and water is now. NPR's Scott Simon talks with farmer Sue Dyer.",
-   "published": "2026-11-28T12:39:30+00:00",
+   "summary": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
+   "published": "2026-11-28T17:32:26+00:00",
    "outlets": 1,
-   "score": 0.934
+   "score": 1.058
+  },
+  {
+   "id": "marrakech-awards-cameroonian-drama-house-of-the-wind-takes-t",
+   "title": "Marrakech Awards: Cameroonian Drama ‘House of the Wind’ Takes the Festival’s Top Prize, Winning the Etoile d’Or",
+   "link": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Auguste Bernard Kouemo Yanghu’s “House of the Wind,” a moving portrait of aging, solitude and solidarity across generations, won the top prize Saturday at the Marrakech Film Festival…",
+   "published": "2026-11-28T20:45:04+00:00",
+   "outlets": 1,
+   "score": 0.956
+  },
+  {
+   "id": "a-tech-girlie-s-black-friday-guide-to-fabulous-nails",
+   "title": "A tech girlie’s Black Friday guide to fabulous nails",
+   "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these…",
+   "published": "2026-11-28T20:31:53+00:00",
+   "outlets": 1,
+   "score": 0.946
+  },
+  {
+   "id": "a-defence-fit-for-relegation-no-man-utd-honeymoon-for-pochet",
+   "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+   "published": "2026-11-28T19:36:59+00:00",
+   "outlets": 1,
+   "score": 0.903
+  },
+  {
+   "id": "what-it-took-for-5-californians-to-pull-themselves-out-of-ho",
+   "title": "What It Took for 5 Californians to Pull Themselves Out of Homelessness",
+   "link": "https://ww2.kqed.org/news/2026/11/28/what-it-took-for-5-californians-to-pull-themselves-out-of-homelessness/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "CalMatters interviewed five Californians who left homelessness behind. Each provides clues into what types of interventions can work for others.",
+   "published": "2026-11-28T19:00:00+00:00",
+   "outlets": 1,
+   "score": 0.876
+  },
+  {
+   "id": "netanyahu-proposes-israeli-unity-government-where-rival-eise",
+   "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+   "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+   "published": "2026-11-28T21:06:28+00:00",
+   "outlets": 1,
+   "score": 0.873
+  },
+  {
+   "id": "college-board-says-it-hit-by-cyberattack-during-college-appl",
+   "title": "College Board says it hit by cyberattack during college applications season",
+   "link": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+   "source": "CBS News",
+   "topic": "Tech",
+   "summary": "The College Board said they believe the breach involved sophisticated AI tools.",
+   "published": "2026-11-28T21:19:06+00:00",
+   "outlets": 1,
+   "score": 0.814
+  },
+  {
+   "id": "week-12-nfl-odds-picks-predictions-computer-model-backs-viki",
+   "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
+   "link": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-today-for-week-12-2026/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "SportsLine's advanced model has simulated every game on the Week 12 NFL schedule 10,000 times and locked in its NFL best bets today",
+   "published": "2026-11-28T21:27:23+00:00",
+   "outlets": 1,
+   "score": 0.683
+  },
+  {
+   "id": "kelly-osbourne-reflects-on-body-shaming-after-father-ozzy-s",
+   "title": "Kelly Osbourne Reflects on Body-Shaming After Father Ozzy’s Death: ‘I’ve Never Been Treated So Cruelly in My Life’",
+   "link": "https://variety.com/2026/music/news/kelly-osbourne-weight-loss-ozzy-osbourne-death-1236960075/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Kelly Osbourne spoke candidly about her struggles with her weight following the death of her father, Ozzy, and the “fucking cruel” body-shaming that ensued in the months following in a new…",
+   "published": "2026-11-28T20:34:52+00:00",
+   "outlets": 1,
+   "score": 0.654
   },
   {
    "id": "week-in-politics-trump-s-thanksgiving-messaging-congress-pre",
@@ -88,7 +165,40 @@
    "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
    "published": "2026-11-28T12:39:24+00:00",
    "outlets": 1,
-   "score": 0.934
+   "score": 0.638
+  },
+  {
+   "id": "people-are-pissed-about-shrek-5-s-new-look",
+   "title": "People are pissed about Shrek 5’s new look",
+   "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern…",
+   "published": "2026-11-28T20:04:57+00:00",
+   "outlets": 1,
+   "score": 0.638
+  },
+  {
+   "id": "pochettino-s-man-utd-in-crisis-after-brentford-battering",
+   "title": "Pochettino's Man Utd in crisis after Brentford battering",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+   "published": "2026-11-28T20:00:15+00:00",
+   "outlets": 1,
+   "score": 0.635
+  },
+  {
+   "id": "cop31-climate-talks-fail-to-reach-an-agreement-on-fossil-fue",
+   "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+   "source": "NPR",
+   "topic": "Science",
+   "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
+   "published": "2026-11-28T14:28:45+00:00",
+   "outlets": 1,
+   "score": 0.626
   },
   {
    "id": "2026-kindle-paperwhite-review-page-turn-buttons-are-back-for",
@@ -99,117 +209,62 @@
    "summary": "Kindles are getting costlier faster than they're getting better.",
    "published": "2026-11-28T12:00:20+00:00",
    "outlets": 1,
-   "score": 0.904
+   "score": 0.617
   },
   {
-   "id": "will-2024-version-of-palmer-ever-re-emerge-for-chelsea",
-   "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?",
-   "published": "2026-11-28T11:53:00+00:00",
+   "id": "gaza-strike-kills-2-msf-guards-whom-israel-says-were-hamas-f",
+   "title": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
+   "link": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "The IDF accused the two men killed of being terrorists posing as humanitarian workers.",
+   "published": "2026-11-28T20:57:30+00:00",
    "outlets": 1,
-   "score": 0.898
+   "score": 0.61
   },
   {
-   "id": "explosion-at-a-school-in-eastern-afghanistan-kills-7-wounds",
-   "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+   "id": "an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wou",
+   "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
    "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
    "source": "NPR World",
    "topic": "World",
    "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
    "published": "2026-11-28T11:32:37+00:00",
    "outlets": 1,
-   "score": 0.883
-  },
-  {
-   "id": "the-absolute-best-black-friday-deals-you-can-still-get",
-   "title": "The absolute best Black Friday deals you can still get",
-   "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless…",
-   "published": "2026-11-28T05:01:05+00:00",
-   "outlets": 2,
-   "score": 0.751
-  },
-  {
-   "id": "tennessee-vs-vanderbilt-prediction-odds-time-2026-college-fo",
-   "title": "Tennessee vs. Vanderbilt prediction, odds, time: 2026 college football Rivalry Week picks from proven model",
-   "link": "https://www.cbssports.com/betting/news/tennessee-vanderbilt-prediction-odds-time-2026-college-football-rivalry-week-picks/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "SportsLine's model revealed its best bets for Saturday's Rivalry Week SEC college football contest between the Tennessee Volunteers vs. Vanderbilt Commodores",
-   "published": "2026-11-28T13:20:25+00:00",
-   "outlets": 1,
-   "score": 0.666
-  },
-  {
-   "id": "as-energy-prices-climb-chimney-sweep-mike-farnham-sees-risin",
-   "title": "As energy prices climb, chimney sweep Mike Farnham sees rising demand",
-   "link": "https://www.npr.org/2026/11/28/nx-s1-6054036/as-energy-prices-climb-chimney-sweep-mike-farnham-sees-rising-demand",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "NPR's Scott Simon speaks with Mike Farnham, a chimney sweep in Poland, Maine, about the rising demand for his work as energy prices climb.",
-   "published": "2026-11-28T12:39:29+00:00",
-   "outlets": 1,
-   "score": 0.644
-  },
-  {
-   "id": "a-demon-baby-and-a-contract-killing-company-anchor-indonesia",
-   "title": "A Demon Baby and a Contract-Killing Company Anchor Indonesian Dark Comedy ‘Gokill’ at JAFF Market",
-   "link": "https://variety.com/2026/film/markets-festivals/demon-baby-contract-killers-indonesian-dark-comedy-gokill-1236959976/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Selected for the 2026 JAFF Future Project, supernatural dark comedy “Gokill” follows Sugeng and Ratna, a married couple who finally conceive a child after years of trying. Their joy turns…",
-   "published": "2026-11-28T12:19:48+00:00",
-   "outlets": 1,
-   "score": 0.634
-  },
-  {
-   "id": "charity-honoring-veteran-who-raised-millions-with-walks-to-b",
-   "title": "Charity honoring veteran who raised millions with walks to be disbanded",
-   "link": "https://www.cbsnews.com/news/tom-moore-charity-disbanded-coronavirus-fundraiser/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Capt. Tom Moore raised almost $49 million with daily walks in his yard during the early days of the coronavirus pandemic.",
-   "published": "2026-11-28T13:06:30+00:00",
-   "outlets": 1,
    "score": 0.603
   },
   {
-   "id": "two-staff-killed-in-israeli-strike-on-gaza-medical-clinic-ms",
-   "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-   "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+   "id": "perspective-a-hero-s-name-lives-on",
+   "title": "Perspective: A hero's name lives on",
+   "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
+   "source": "NPR",
+   "topic": "U.S.",
+   "summary": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller…",
+   "published": "2026-11-28T13:00:00+00:00",
+   "outlets": 1,
+   "score": 0.577
+  },
+  {
+   "id": "dozens-killed-in-myanmar-military-strikes-on-wedding-venue-a",
+   "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+   "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "topic": "World",
-   "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-   "published": "2026-11-28T10:34:58+00:00",
+   "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+   "published": "2026-11-28T16:53:20+00:00",
    "outlets": 1,
-   "score": 0.581
+   "score": 0.544
   },
   {
-   "id": "carly-rae-jepsen-s-viral-hit-proves-what-fans-knew-all-along",
-   "title": "Carly Rae Jepsen's viral hit proves what fans knew all along",
-   "link": "https://www.bbc.co.uk/news/articles/cq3dgp88p744o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
-   "published": "2026-11-28T03:03:36+00:00",
+   "id": "burnham-s-no-10-influencer-row-shows-reach-matters-but-so-do",
+   "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+   "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+   "published": "2026-11-28T16:18:15+00:00",
    "outlets": 1,
-   "score": 0.578
-  },
-  {
-   "id": "new-wave-of-democratic-attorneys-general-may-reshape-the-jus",
-   "title": "New wave of Democratic attorneys general may reshape the justice system",
-   "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S.",
-   "published": "2026-11-28T10:00:00+00:00",
-   "outlets": 1,
-   "score": 0.564
+   "score": 0.524
   },
   {
    "id": "hundreds-of-thousands-still-without-power-a-day-after-us-sla",
@@ -218,67 +273,148 @@
    "source": "BBC US & Canada",
    "topic": "U.S.",
    "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-   "published": "2026-11-28T01:55:33+00:00",
-   "outlets": 1,
-   "score": 0.546
-  },
-  {
-   "id": "power-being-slowly-restored-as-heavy-thanksgiving-storm-ease",
-   "title": "Power being slowly restored as heavy Thanksgiving storm eases",
-   "link": "https://www.cbsnews.com/news/east-coast-thanksgiving-storm-power-outages-cleanup/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Heavy rain over flooded East Coast communities began easing Friday, and power was slowly restored to hundreds of thousands of customers.",
-   "published": "2026-11-28T12:38:51+00:00",
-   "outlets": 1,
-   "score": 0.52
-  },
-  {
-   "id": "actor-and-comedian-pj-gallagher-dies-aged-51",
-   "title": "Actor and comedian PJ Gallagher dies aged 51",
-   "link": "https://www.bbc.co.uk/news/articles/cwp83j2k31g3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
-   "published": "2026-11-28T13:34:39+00:00",
-   "outlets": 1,
-   "score": 0.515
-  },
-  {
-   "id": "nfl-dfs-week-12-top-daily-fantasy-picks-lineups-for-the-sund",
-   "title": "NFL DFS, Week 12: Top daily Fantasy picks, lineups for the Sunday main slate",
-   "link": "https://www.cbssports.com/betting/news/nfl-dfs-week-12-top-daily-fantasy-picks-lineups-fanduel-draftkings-sunday-afternoon-main-slate/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the Week 12 Sunday main slate",
-   "published": "2026-11-28T13:11:24+00:00",
-   "outlets": 1,
-   "score": 0.505
-  },
-  {
-   "id": "woman-21-dies-in-staffordshire-crash-following-police-pursui",
-   "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
-   "link": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "The crash happened on Friday just after 23:00 GMT on Rugeley Road in Hednesford.",
-   "published": "2026-11-28T12:09:09+00:00",
-   "outlets": 1,
-   "score": 0.504
-  },
-  {
-   "id": "jake-bugg-reflects-on-vulnerable-new-album-he-almost-didn-t",
-   "title": "Jake Bugg reflects on 'vulnerable' new album he almost didn't release",
-   "link": "https://www.bbc.co.uk/news/articles/cqlymzvgvzyro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "The singer, who had a number one with his first album, says his latest reflects tough years since.",
-   "published": "2026-11-28T07:44:01+00:00",
-   "outlets": 1,
-   "score": 0.503
+   "published": "2026-11-28T17:43:25+00:00",
+   "outlets": 2,
+   "score": 0.524
   }
  ],
  "topics": {
+  "U.S.": [
+   {
+    "id": "macy-s-thanksgiving-day-parade-returns-for-100th-year-after",
+    "title": "Macy's Thanksgiving Day Parade returns for 100th year after historic postponement",
+    "link": "https://www.bbc.co.uk/news/articles/cm62pnnv5q4po?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "After being delayed because of the weather, the parade made its way through New York City with giant balloons, marching bands and celebrity performers.",
+    "published": "2026-11-28T19:54:16+00:00",
+    "outlets": 2,
+    "score": 1.498
+   },
+   {
+    "id": "los-angeles-hit-by-5-0-magnitude-earthquake",
+    "title": "Los Angeles hit by 5.0 magnitude earthquake",
+    "link": "https://www.cbsnews.com/news/4-7-earthquake-manhattan-beach/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "The initial quake was reported at 9:30 a.m. The LAFD said no significant damage or injuries were reported.",
+    "published": "2026-11-28T21:38:40+00:00",
+    "outlets": 1,
+    "score": 1.2
+   },
+   {
+    "id": "epa-says-initial-tests-show-no-toxic-lead-contamination-in-i",
+    "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "U.S. Army officials called the controlled detonation of roughly five tons of explosive lead azide on Wednesday a success. But some have criticized the Army for a lack of transparency.",
+    "published": "2026-11-28T17:32:26+00:00",
+    "outlets": 1,
+    "score": 1.058
+   },
+   {
+    "id": "gaza-strike-kills-2-msf-guards-whom-israel-says-were-hamas-f",
+    "title": "Gaza strike kills 2 MSF guards whom Israel says were Hamas fighters",
+    "link": "https://www.cbsnews.com/news/israel-gaza-msf-doctors-without-borders-strike/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "The IDF accused the two men killed of being terrorists posing as humanitarian workers.",
+    "published": "2026-11-28T20:57:30+00:00",
+    "outlets": 1,
+    "score": 0.61
+   },
+   {
+    "id": "perspective-a-hero-s-name-lives-on",
+    "title": "Perspective: A hero's name lives on",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
+    "source": "NPR",
+    "topic": "U.S.",
+    "summary": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller…",
+    "published": "2026-11-28T13:00:00+00:00",
+    "outlets": 1,
+    "score": 0.577
+   },
+   {
+    "id": "hundreds-of-thousands-still-without-power-a-day-after-us-sla",
+    "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
+    "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
+    "published": "2026-11-28T17:43:25+00:00",
+    "outlets": 2,
+    "score": 0.524
+   }
+  ],
+  "Tech": [
+   {
+    "id": "dwp-confirms-cyber-attack-forced-it-to-take-pension-and-bene",
+    "title": "DWP confirms cyber attack forced it to take pension and benefits systems offline",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyeqd14d7qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Tech",
+    "summary": "Work and Pensions Secretary Pat McFadden says services would be restored as soon as possible but could not confirm when that may be.",
+    "published": "2026-11-28T21:22:56+00:00",
+    "outlets": 1,
+    "score": 1.283
+   },
+   {
+    "id": "a-tech-girlie-s-black-friday-guide-to-fabulous-nails",
+    "title": "A tech girlie’s Black Friday guide to fabulous nails",
+    "link": "https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "You may have noticed some chic press-on nails in The Verge’s product photography over the last few years. I say this because some of you have commented on posts asking where I get these…",
+    "published": "2026-11-28T20:31:53+00:00",
+    "outlets": 1,
+    "score": 0.946
+   },
+   {
+    "id": "college-board-says-it-hit-by-cyberattack-during-college-appl",
+    "title": "College Board says it hit by cyberattack during college applications season",
+    "link": "https://www.cbsnews.com/news/college-board-cyberattack-financial-aid-accounts/",
+    "source": "CBS News",
+    "topic": "Tech",
+    "summary": "The College Board said they believe the breach involved sophisticated AI tools.",
+    "published": "2026-11-28T21:19:06+00:00",
+    "outlets": 1,
+    "score": 0.814
+   },
+   {
+    "id": "people-are-pissed-about-shrek-5-s-new-look",
+    "title": "People are pissed about Shrek 5’s new look",
+    "link": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "A new Shrek 5 teaser was posted to X this morning, and many fans are not thrilled with the tweaks to the characters' classic looks. People had already been grumbling about the more modern…",
+    "published": "2026-11-28T20:04:57+00:00",
+    "outlets": 1,
+    "score": 0.638
+   },
+   {
+    "id": "2026-kindle-paperwhite-review-page-turn-buttons-are-back-for",
+    "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
+    "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Kindles are getting costlier faster than they're getting better.",
+    "published": "2026-11-28T12:00:20+00:00",
+    "outlets": 1,
+    "score": 0.617
+   },
+   {
+    "id": "birdbuddy-s-latest-smart-feeders-are-still-at-their-low-blac",
+    "title": "Birdbuddy’s latest smart feeders are still at their low Black Friday prices",
+    "link": "https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "If you’ve been wondering which winged visitors have been frequenting your backyard, wonder no more as Birdbuddy’s entire lineup of smart feeders is discounted for Black Friday — including…",
+    "published": "2026-11-28T16:51:20+00:00",
+    "outlets": 1,
+    "score": 0.414
+   }
+  ],
   "World": [
    {
     "id": "argentina-s-bid-to-stop-falklands-oil-drilling-rejected",
@@ -287,53 +423,53 @@
     "source": "BBC World",
     "topic": "World",
     "summary": "A joint venture between UK-Israeli companies is set to start exploring for oil and gas, but Argentina sought to block it as part of its claim to sovereignty.",
-    "published": "2026-11-28T13:36:36+00:00",
-    "outlets": 3,
-    "score": 2.402
+    "published": "2026-11-28T18:01:05+00:00",
+    "outlets": 1,
+    "score": 1.084
    },
    {
-    "id": "explosion-at-a-school-in-eastern-afghanistan-kills-7-wounds",
-    "title": "Explosion at a school in eastern Afghanistan kills 7, wounds more than 90",
+    "id": "netanyahu-proposes-israeli-unity-government-where-rival-eise",
+    "title": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+    "link": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Eisenkot has responded by inviting Netanyahu to \"genuine and accelerated negotiations\" at his hotel.",
+    "published": "2026-11-28T21:06:28+00:00",
+    "outlets": 1,
+    "score": 0.873
+   },
+   {
+    "id": "an-explosion-at-a-school-in-eastern-afghanistan-kills-10-wou",
+    "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
     "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan",
     "source": "NPR World",
     "topic": "World",
     "summary": "Local officials said the blast appeared to have originated in a neighboring depot for mining explosives.",
     "published": "2026-11-28T11:32:37+00:00",
     "outlets": 1,
-    "score": 0.883
+    "score": 0.603
    },
    {
-    "id": "two-staff-killed-in-israeli-strike-on-gaza-medical-clinic-ms",
-    "title": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
-    "link": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+    "id": "dozens-killed-in-myanmar-military-strikes-on-wedding-venue-a",
+    "title": "Dozens killed in Myanmar military strikes on wedding venue and school",
+    "link": "https://www.bbc.co.uk/news/articles/cm752q30q5leo?at_medium=RSS&at_campaign=rss",
     "source": "BBC World",
     "topic": "World",
-    "summary": "The Israeli military says it targeted \"Hamas terrorists\" in the strike which has been condemned by the World Health Organization.",
-    "published": "2026-11-28T10:34:58+00:00",
+    "summary": "Air strikes by Myanmar's military government have killed dozens of civilians across the South East Asian nation in recent days.",
+    "published": "2026-11-28T16:53:20+00:00",
     "outlets": 1,
-    "score": 0.581
+    "score": 0.544
    },
    {
-    "id": "woman-21-dies-in-staffordshire-crash-following-police-pursui",
-    "title": "Woman, 21, dies in Staffordshire crash following police pursuit",
-    "link": "https://www.bbc.co.uk/news/articles/ckwy9rde8gyqo?at_medium=RSS&at_campaign=rss",
+    "id": "burnham-s-no-10-influencer-row-shows-reach-matters-but-so-do",
+    "title": "Burnham's No 10 influencer row shows reach matters - but so does scrutiny",
+    "link": "https://www.bbc.co.uk/news/articles/c6074pyreg2eo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "topic": "World",
-    "summary": "The crash happened on Friday just after 23:00 GMT on Rugeley Road in Hednesford.",
-    "published": "2026-11-28T12:09:09+00:00",
+    "summary": "Prime ministers have always chased audiences - but does the backlash over Max Balegde’s video show Burnham’s strategy has gone too far?",
+    "published": "2026-11-28T16:18:15+00:00",
     "outlets": 1,
-    "score": 0.504
-   },
-   {
-    "id": "afghanistan-explosion-kills-10-students-and-injures-more-tha",
-    "title": "Afghanistan explosion kills 10 students and injures more than 100, official says",
-    "link": "https://www.bbc.co.uk/news/articles/ckp80jyz6dl8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "A spokesman for Afghanistan's interior ministry says the blast was caused by carelessness at an explosives depot nearby.",
-    "published": "2026-11-28T12:49:44+00:00",
-    "outlets": 1,
-    "score": 0.496
+    "score": 0.524
    },
    {
     "id": "mad-about-mara-the-diy-dance-movement-helping-young-nigerian",
@@ -347,164 +483,107 @@
     "score": 0.385
    }
   ],
-  "U.S.": [
+  "Sports": [
    {
-    "id": "perspective-a-hero-s-name-lives-on",
-    "title": "Perspective: A hero's name lives on",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6045586/perspective-a-heros-name-lives-on",
-    "source": "NPR",
-    "topic": "U.S.",
-    "summary": "During Pearl Harbor, sailor Doris Miller carried the wounded to safety and fired a machine gun at Japanese planes. Next week, construction of a new aircraft carrier, the USS Doris Miller…",
-    "published": "2026-11-28T13:00:00+00:00",
+    "id": "wwe-survivor-series-2026-predictions-match-card-breakdown-wi",
+    "title": "WWE Survivor Series 2026 predictions: Match card breakdown with expert picks in Houston",
+    "link": "https://www.cbssports.com/wwe/news/wwe-survivor-series-2026-predictions-card-matches/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Two WarGames matches and one traditional Survivor Series match are set for Saturday night, plus a legendary return",
+    "published": "2026-11-28T21:30:35+00:00",
     "outlets": 1,
-    "score": 1.235
+    "score": 0.993
    },
    {
-    "id": "macy-s-thanksgiving-day-parade-kicks-off-after-being-postpon",
-    "title": "Macy's Thanksgiving Day Parade kicks off after being postponed",
-    "link": "https://www.cbsnews.com/news/macys-thanksgiving-day-parade-2026-nyc/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The Macy's Thanksgiving Day Parade is kicking off in New York City Saturday morning after it was postponed for the first time in its 100-year history.",
-    "published": "2026-11-28T13:53:44+00:00",
+    "id": "a-defence-fit-for-relegation-no-man-utd-honeymoon-for-pochet",
+    "title": "A defence fit for relegation - no Man Utd honeymoon for Pochettino",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq62pz0ew2kno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Mauricio Pochettino has suffered a nightmare start as Manchester United manager, conceding 10 goals in three matches. Is there a way out of this mess for the club?",
+    "published": "2026-11-28T19:36:59+00:00",
     "outlets": 1,
-    "score": 1.192
+    "score": 0.903
    },
    {
-    "id": "iowa-farmer-sue-dyer-on-life-after-a-chemical-explosion-left",
-    "title": "Iowa farmer Sue Dyer on life after a chemical explosion left safety in question",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6054072/iowa-farmer-sue-dyer-on-life-after-a-chemical-explosion-left-safety-in-question",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "An explosion of degraded chemicals has left people in Iowa wondering how safe their air, land, and water is now. NPR's Scott Simon talks with farmer Sue Dyer.",
-    "published": "2026-11-28T12:39:30+00:00",
+    "id": "week-12-nfl-odds-picks-predictions-computer-model-backs-viki",
+    "title": "Week 12 NFL odds, picks, predictions: Computer model backs Vikings and Dolphins",
+    "link": "https://www.cbssports.com/betting/news/nfl-odds-lines-spreads-game-picks-predictions-today-for-week-12-2026/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "SportsLine's advanced model has simulated every game on the Week 12 NFL schedule 10,000 times and locked in its NFL best bets today",
+    "published": "2026-11-28T21:27:23+00:00",
     "outlets": 1,
-    "score": 0.934
+    "score": 0.683
    },
    {
-    "id": "as-energy-prices-climb-chimney-sweep-mike-farnham-sees-risin",
-    "title": "As energy prices climb, chimney sweep Mike Farnham sees rising demand",
-    "link": "https://www.npr.org/2026/11/28/nx-s1-6054036/as-energy-prices-climb-chimney-sweep-mike-farnham-sees-rising-demand",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "NPR's Scott Simon speaks with Mike Farnham, a chimney sweep in Poland, Maine, about the rising demand for his work as energy prices climb.",
-    "published": "2026-11-28T12:39:29+00:00",
+    "id": "pochettino-s-man-utd-in-crisis-after-brentford-battering",
+    "title": "Pochettino's Man Utd in crisis after Brentford battering",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ckj05yl2lzgmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Manchester United lose back-to-back league games by four goals after being thumped by Brentford in Mauricio Pochettino's first Premier League game in charge at Old Trafford.",
+    "published": "2026-11-28T20:00:15+00:00",
     "outlets": 1,
-    "score": 0.644
+    "score": 0.635
    },
    {
-    "id": "charity-honoring-veteran-who-raised-millions-with-walks-to-b",
-    "title": "Charity honoring veteran who raised millions with walks to be disbanded",
-    "link": "https://www.cbsnews.com/news/tom-moore-charity-disbanded-coronavirus-fundraiser/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Capt. Tom Moore raised almost $49 million with daily walks in his yard during the early days of the coronavirus pandemic.",
-    "published": "2026-11-28T13:06:30+00:00",
+    "id": "tracking-fbs-conference-championship-scenarios-big-ten-still",
+    "title": "Tracking FBS conference championship scenarios: Big Ten still unsettled entering Week 13",
+    "link": "https://www.cbssports.com/college-football/news/conference-championship-scenarios-2026-big-ten-sec-acc-big-12/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "It should be a chaotic weekend as conference title races come down to the wire",
+    "published": "2026-11-28T21:24:38+00:00",
     "outlets": 1,
-    "score": 0.603
+    "score": 0.52
    },
    {
-    "id": "hundreds-of-thousands-still-without-power-a-day-after-us-sla",
-    "title": "Hundreds of thousands still without power a day after US slammed with Thanksgiving storms",
-    "link": "https://www.bbc.co.uk/news/articles/cre3dj5n7dpwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Pennsylvania and neighbouring states remained badly affected on Friday after both coasts were lashed with wind and rain.",
-    "published": "2026-11-28T01:55:33+00:00",
+    "id": "mlb-rumors-yankees-prioritizing-adrian-morejon-plus-latest-o",
+    "title": "MLB rumors: Yankees prioritizing Adrian Morejon, plus latest on White Sox, Cardinals, D-backs, Orioles",
+    "link": "https://www.cbssports.com/mlb/news/mlb-rumors-yankees-adrian-morejon-cardinals-diamondbacks-orioles-kona-takahashi/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Here are your hot stove rumors for Saturday, Nov. 28",
+    "published": "2026-11-28T21:20:31+00:00",
     "outlets": 1,
-    "score": 0.546
-   }
-  ],
-  "Tech": [
-   {
-    "id": "pensions-and-benefits-services-still-down-after-cyber-incide",
-    "title": "Pensions and benefits services still down after 'cyber incident'",
-    "link": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Tech",
-    "summary": "The UK's former chief technology officer says the Department for Work and Pensions may have been hit by hackers, but the government has not confirmed that.",
-    "published": "2026-11-28T13:02:10+00:00",
-    "outlets": 1,
-    "score": 1.109
-   },
-   {
-    "id": "2026-kindle-paperwhite-review-page-turn-buttons-are-back-for",
-    "title": "2026 Kindle Paperwhite review: Page-turn buttons are back, for a price",
-    "link": "https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Kindles are getting costlier faster than they're getting better.",
-    "published": "2026-11-28T12:00:20+00:00",
-    "outlets": 1,
-    "score": 0.904
-   },
-   {
-    "id": "the-absolute-best-black-friday-deals-you-can-still-get",
-    "title": "The absolute best Black Friday deals you can still get",
-    "link": "https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Black Friday is nearly over, but many of this year’s best deals are still available. You can still find some of the lowest prices we’ve seen in-store and online for video games, wireless…",
-    "published": "2026-11-28T05:01:05+00:00",
-    "outlets": 2,
-    "score": 0.751
-   },
-   {
-    "id": "the-m5-macbook-air-just-got-its-biggest-discount-since-apple",
-    "title": "The M5 MacBook Air just got its biggest discount since Apple raised the price",
-    "link": "https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "If you’ve been holding off on buying a new MacBook Air since Apple raised prices by $200 in June, you’re in luck. The 13-inch M5 MacBook Air is on sale at Amazon and Best Buy with 16GB of…",
-    "published": "2026-11-28T02:16:43+00:00",
-    "outlets": 1,
-    "score": 0.383
-   },
-   {
-    "id": "we-found-60-odd-black-friday-deals-we-love-for-100-or-less",
-    "title": "We found 60-odd Black Friday deals we love for $100 or less",
-    "link": "https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Between holiday travel, gifts, and the rising cost of just about everything, expenses can quickly add up during this time of year. Thankfully, you don’t have to dip too far into your…",
-    "published": "2026-11-28T00:42:02+00:00",
-    "outlets": 1,
-    "score": 0.219
-   },
-   {
-    "id": "intel-faced-a-choice-give-trump-10-or-face-the-consequences",
-    "title": "Intel faced a choice: Give Trump 10% or face the consequences",
-    "link": "https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Intel faced pressure to surrender a 10% stake to unlock billions in promised grants.",
-    "published": "2026-11-27T12:05:01+00:00",
-    "outlets": 1,
-    "score": 0.184
+    "score": 0.419
    }
   ],
   "Entertainment": [
    {
-    "id": "planning-a-holiday-trip-to-new-york-city-these-hilton-hotels",
-    "title": "Planning a Holiday Trip to New York City? These Hilton Hotels Put You Steps From the City’s Most Festive Attractions",
-    "link": "https://variety.com/2026/shopping/news/best-new-york-city-hotels-holiday-travel-hilton-1236959533/",
+    "id": "marrakech-awards-cameroonian-drama-house-of-the-wind-takes-t",
+    "title": "Marrakech Awards: Cameroonian Drama ‘House of the Wind’ Takes the Festival’s Top Prize, Winning the Etoile d’Or",
+    "link": "https://variety.com/2026/film/global/marrakech-awards-house-of-the-wind-top-prize-1236959988/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "There’s New York, and then there’s New York at Christmas. Few cities have played a more memorable role in holiday movies, from Kevin McCallister’s extravagant Manhattan adventure in “Home…",
-    "published": "2026-11-28T14:00:00+00:00",
+    "summary": "Auguste Bernard Kouemo Yanghu’s “House of the Wind,” a moving portrait of aging, solitude and solidarity across generations, won the top prize Saturday at the Marrakech Film Festival…",
+    "published": "2026-11-28T20:45:04+00:00",
     "outlets": 1,
-    "score": 0.999
+    "score": 0.956
    },
    {
-    "id": "a-demon-baby-and-a-contract-killing-company-anchor-indonesia",
-    "title": "A Demon Baby and a Contract-Killing Company Anchor Indonesian Dark Comedy ‘Gokill’ at JAFF Market",
-    "link": "https://variety.com/2026/film/markets-festivals/demon-baby-contract-killers-indonesian-dark-comedy-gokill-1236959976/",
+    "id": "kelly-osbourne-reflects-on-body-shaming-after-father-ozzy-s",
+    "title": "Kelly Osbourne Reflects on Body-Shaming After Father Ozzy’s Death: ‘I’ve Never Been Treated So Cruelly in My Life’",
+    "link": "https://variety.com/2026/music/news/kelly-osbourne-weight-loss-ozzy-osbourne-death-1236960075/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Selected for the 2026 JAFF Future Project, supernatural dark comedy “Gokill” follows Sugeng and Ratna, a married couple who finally conceive a child after years of trying. Their joy turns…",
-    "published": "2026-11-28T12:19:48+00:00",
+    "summary": "Kelly Osbourne spoke candidly about her struggles with her weight following the death of her father, Ozzy, and the “fucking cruel” body-shaming that ensued in the months following in a new…",
+    "published": "2026-11-28T20:34:52+00:00",
     "outlets": 1,
-    "score": 0.634
+    "score": 0.654
+   },
+   {
+    "id": "marrakech-film-festival-s-melita-toscan-du-plantier-on-defyi",
+    "title": "Marrakech Film Festival’s Melita Toscan du Plantier on Defying Geopolitical Turmoil and Embracing a New Generation of Filmmakers and Audiences",
+    "link": "https://variety.com/2026/film/global/marrakech-film-festivals-melita-toscan-du-plantier-1236960048/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "While geopolitical tensions have rattled the film festival circuit in the Middle East, prompting the cancellation of Saudi Arabia’s Red Sea Film Festival, Marrakech has managed to bring…",
+    "published": "2026-11-28T19:49:29+00:00",
+    "outlets": 1,
+    "score": 0.48
    },
    {
     "id": "carly-rae-jepsen-s-viral-hit-proves-what-fans-knew-all-along",
@@ -515,7 +594,18 @@
     "summary": "The Call Me Maybe star returns to the UK Top 40 as her single Run Away With Me gets a GTA VI boost.",
     "published": "2026-11-28T03:03:36+00:00",
     "outlets": 1,
-    "score": 0.578
+    "score": 0.395
+   },
+   {
+    "id": "rob-lowe-claims-the-hotel-new-hampshire-director-tony-richar",
+    "title": "Rob Lowe Claims ‘The Hotel New Hampshire’ Director Tony Richardson Encouraged the Cast to ‘Have Sex With Each Other’: ‘It Was a Different World’",
+    "link": "https://variety.com/2026/film/news/rob-lowe-hotel-new-hampshire-cast-sex-1236960054/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Rob Lowe recently revealed he and his “Hotel New Hampshire” co-stars, which included Nastassja Kinski, Jodie Foster and others, were encouraged to have sex with one another by director…",
+    "published": "2026-11-28T19:44:28+00:00",
+    "outlets": 1,
+    "score": 0.387
    },
    {
     "id": "actor-and-comedian-pj-gallagher-dies-aged-51",
@@ -526,97 +616,75 @@
     "summary": "PJ Gallagher appeared on Irish television for more than two decades with shows including Naked Camera and The Young Offenders.",
     "published": "2026-11-28T13:34:39+00:00",
     "outlets": 1,
-    "score": 0.515
-   },
-   {
-    "id": "jake-bugg-reflects-on-vulnerable-new-album-he-almost-didn-t",
-    "title": "Jake Bugg reflects on 'vulnerable' new album he almost didn't release",
-    "link": "https://www.bbc.co.uk/news/articles/cqlymzvgvzyro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "The singer, who had a number one with his first album, says his latest reflects tough years since.",
-    "published": "2026-11-28T07:44:01+00:00",
-    "outlets": 1,
-    "score": 0.503
-   },
-   {
-    "id": "beauty-and-the-beast-becomes-a-tale-of-coercive-control-in",
-    "title": "‘Beauty and the Beast’ Becomes a Tale of Coercive Control in Romantic Thriller ‘Wreck and Ruin’ at JAFF Market",
-    "link": "https://variety.com/2026/film/markets-festivals/beauty-and-the-beast-flipped-thriller-wreck-and-ruin-jaff-1236959968/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Australian director Rosie Lourde’s debut project “Wreck and Ruin” is being presented at the 2026 JAFF Future Project at JAFF Market. Set in 1893 on a tropical volcanic island with…",
-    "published": "2026-11-28T12:02:39+00:00",
-    "outlets": 1,
-    "score": 0.477
+    "score": 0.352
    }
   ],
-  "Sports": [
+  "Local": [
    {
-    "id": "big-ten-championship-game-scenarios-iowa-s-win-over-nebraska",
-    "title": "Big Ten Championship Game scenarios: Iowa's win over Nebraska eliminates Ohio State, USC; Indiana path narrows",
-    "link": "https://www.cbssports.com/college-football/news/big-ten-championship-game-2026-scenarios-tiebreakers-rivalry-week/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "The Hawkeyes remained in position for a berth in the Big Ten title game with Friday's win over Nebraska",
-    "published": "2026-11-28T13:26:28+00:00",
+    "id": "what-it-took-for-5-californians-to-pull-themselves-out-of-ho",
+    "title": "What It Took for 5 Californians to Pull Themselves Out of Homelessness",
+    "link": "https://ww2.kqed.org/news/2026/11/28/what-it-took-for-5-californians-to-pull-themselves-out-of-homelessness/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "CalMatters interviewed five Californians who left homelessness behind. Each provides clues into what types of interventions can work for others.",
+    "published": "2026-11-28T19:00:00+00:00",
     "outlets": 1,
-    "score": 0.971
+    "score": 0.876
    },
    {
-    "id": "will-2024-version-of-palmer-ever-re-emerge-for-chelsea",
-    "title": "Will 2024 version of Palmer ever re-emerge for Chelsea?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwzd9yj44190o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Cole Palmer's dip in form mirrors Chelsea's recent slump and his frustration was evident after his side's recent defeat against Leeds - but will he ever get back to his best?",
-    "published": "2026-11-28T11:53:00+00:00",
+    "id": "the-research-center-that-stands-to-gain-4-billion-from-a-bal",
+    "title": "The Research Center That Stands to Gain $4 Billion From a Ballot Initiative Doesn’t Have a CEO",
+    "link": "https://ww2.kqed.org/news/2026/11/28/the-research-center-that-stands-to-gain-4-billion-from-a-ballot-initiative-doesnt-have-a-ceo/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "One research institute will very likely receive $4.2 billion in bond money after voters approved Proposition 38 in November. Currently only one institute in the state meets the criteria to…",
+    "published": "2026-11-28T15:00:45+00:00",
     "outlets": 1,
-    "score": 0.898
+    "score": 0.495
    },
    {
-    "id": "tennessee-vs-vanderbilt-prediction-odds-time-2026-college-fo",
-    "title": "Tennessee vs. Vanderbilt prediction, odds, time: 2026 college football Rivalry Week picks from proven model",
-    "link": "https://www.cbssports.com/betting/news/tennessee-vanderbilt-prediction-odds-time-2026-college-football-rivalry-week-picks/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "SportsLine's model revealed its best bets for Saturday's Rivalry Week SEC college football contest between the Tennessee Volunteers vs. Vanderbilt Commodores",
-    "published": "2026-11-28T13:20:25+00:00",
+    "id": "the-family-legacy-behind-chef-chu-s-visiting-d-l-bliss-state",
+    "title": "The Family Legacy Behind Chef Chu’s; Visiting D.L. Bliss State Park",
+    "link": "https://ww2.kqed.org/news/2026/11/27/the-family-legacy-behind-chef-chus-visiting-d-l-bliss-state-park/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Listen to this and more in-depth storytelling by subscribing to The California Report Magazine podcast. Chef Chu’s, the Family-Owned Chinese Restaurant that Grew Up With Silicon Valley…",
+    "published": "2026-11-27T19:00:00+00:00",
     "outlets": 1,
-    "score": 0.666
+    "score": 0.184
    },
    {
-    "id": "nfl-dfs-week-12-top-daily-fantasy-picks-lineups-for-the-sund",
-    "title": "NFL DFS, Week 12: Top daily Fantasy picks, lineups for the Sunday main slate",
-    "link": "https://www.cbssports.com/betting/news/nfl-dfs-week-12-top-daily-fantasy-picks-lineups-fanduel-draftkings-sunday-afternoon-main-slate/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the Week 12 Sunday main slate",
-    "published": "2026-11-28T13:11:24+00:00",
+    "id": "in-a-time-of-rising-costs-one-thanksgiving-commodity-is-chea",
+    "title": "In a Time of Rising Costs, One Thanksgiving Commodity is Cheaper: Cannabis",
+    "link": "https://ww2.kqed.org/news/2026/11/27/in-a-time-of-rising-costs-one-thanksgiving-commodity-is-cheaper-cannabis/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Steep discounts for \"Green Wednesday,\" one of the highest-selling days for cannabis, help customers keep costs down. But experts say retailers are feeling the pinch.",
+    "published": "2026-11-27T19:00:00+00:00",
     "outlets": 1,
-    "score": 0.505
+    "score": 0.149
    },
    {
-    "id": "how-a-football-team-rebuilt-after-19-players-died-in-plane-c",
-    "title": "How a football team rebuilt after 19 players died in plane crash",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ck0ev91zlwgpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "How a Brazilian football team rose again after a plane crash that killed most of their players and staff on the way to what should have been the biggest match of their lives.",
-    "published": "2026-11-28T06:30:34+00:00",
+    "id": "berkeley-s-school-reparations-coalition-sets-its-sights-on-2",
+    "title": "Berkeley’s School Reparations Coalition Sets Its Sights on 2028 Election",
+    "link": "https://ww2.kqed.org/news/2026/11/27/berkeleys-school-reparations-coalition-sets-its-sights-on-2028-election/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The district would be the first in the state to put cash payments for descendants of enslaved people to a public vote.",
+    "published": "2026-11-27T18:00:00+00:00",
     "outlets": 1,
-    "score": 0.474
+    "score": 0.125
    },
    {
-    "id": "are-these-three-brothers-british-skiing-s-next-family-dynast",
-    "title": "Are these three brothers British skiing's next family dynasty?",
-    "link": "https://www.bbc.co.uk/sport/articles/c61wrqxgyd2no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "With their Olympian mum and ski instructor dad as their coaches, Freddy, Zak and Luca Carrick-Smith are tipped as British skiing's next big things.",
-    "published": "2026-11-28T06:17:50+00:00",
+    "id": "where-to-find-the-bay-s-most-festive-light-displays-includin",
+    "title": "Where to Find the Bay’s Most Festive Light Displays (Including These Free Events)",
+    "link": "https://ww2.kqed.org/news/2026/11/27/holiday-light-displays-near-me-christmas-hanukkah-filoli-lets-glow-glowfari/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Lasers, lanterns and millions of lights will transform several Bay Area sites, from Oakland to San Francisco and San José, into winter wonderlands.",
+    "published": "2026-11-27T15:00:00+00:00",
     "outlets": 1,
-    "score": 0.358
+    "score": 0.108
    }
   ],
   "Politics": [
@@ -629,7 +697,7 @@
     "summary": "We look at President Trump's messaging over Thanksgiving, as well as what Congress can get done before the holidays.",
     "published": "2026-11-28T12:39:24+00:00",
     "outlets": 1,
-    "score": 0.934
+    "score": 0.638
    },
    {
     "id": "new-wave-of-democratic-attorneys-general-may-reshape-the-jus",
@@ -640,18 +708,18 @@
     "summary": "The Democratic victories could have major effects for what alleged crimes are investigated, lawsuits filed and court cases heard across the U.S.",
     "published": "2026-11-28T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.564
+    "score": 0.385
    },
    {
-    "id": "spain-s-election-could-bring-the-far-right-to-power-for-1st",
-    "title": "Spain's election could bring the far-right to power for 1st time in decades",
-    "link": "https://www.cbsnews.com/news/spain-elections-pedro-sanchez-peoples-party-vox/",
-    "source": "CBS News",
+    "id": "trump-crackdown-shatters-us-hopes-for-guatemalans-displaced",
+    "title": "Trump crackdown shatters US hopes for Guatemalans displaced by climate crisis",
+    "link": "https://www.theguardian.com/world/2026/nov/28/guatemala-climate-crisis-trump-deportation-crackdown",
+    "source": "The Guardian",
     "topic": "Politics",
-    "summary": "For decades, Spain was relatively resistant to the rise of far-right populism seen elsewhere in Europe.",
-    "published": "2026-11-28T12:00:20+00:00",
+    "summary": "As drought worsens, more climate migrants are trekking north – but as US deportations ramp up, rural Guatemalans are running out of options The small plots of farmland in Caparrosa, an…",
+    "published": "2026-11-28T16:00:44+00:00",
     "outlets": 1,
-    "score": 0.293
+    "score": 0.224
    },
    {
     "id": "with-abbott-out-what-does-the-future-look-like-for-data-cent",
@@ -662,7 +730,7 @@
     "summary": "Texas has been one of the most welcoming states for data centers, but that might change with a new governor coming in.",
     "published": "2026-11-27T22:20:33+00:00",
     "outlets": 1,
-    "score": 0.24
+    "score": 0.184
    },
    {
     "id": "postmortem-of-ai-ads",
@@ -673,86 +741,53 @@
     "summary": "The data AI companies have been accumulating in this cycle will help serve future ads to hyper-specific audiences.",
     "published": "2026-11-27T21:58:19+00:00",
     "outlets": 1,
-    "score": 0.191
-   },
-   {
-    "id": "abusive-and-insulting-to-canadians-campaign-to-oust-us-amba",
-    "title": "‘Abusive and insulting to Canadians’: campaign to oust US ambassador presented to parliament",
-    "link": "https://www.theguardian.com/world/2026/nov/27/pete-hoekstra-canada-us-ambassador-petition",
-    "source": "The Guardian",
-    "topic": "Politics",
-    "summary": "Hundreds of thousands of Canadians call for Pete Hoekstra to be declared ‘persona non grata’ A petition signed by nearly 290,000 Canadians calling on Mark Carney’s government to oust Pete…",
-    "published": "2026-11-27T21:24:10+00:00",
-    "outlets": 1,
-    "score": 0.129
-   }
-  ],
-  "Local": [
-   {
-    "id": "the-family-legacy-behind-chef-chu-s-visiting-d-l-bliss-state",
-    "title": "The Family Legacy Behind Chef Chu’s; Visiting D.L. Bliss State Park",
-    "link": "https://ww2.kqed.org/news/2026/11/27/the-family-legacy-behind-chef-chus-visiting-d-l-bliss-state-park/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Listen to this and more in-depth storytelling by subscribing to The California Report Magazine podcast. Chef Chu’s, the Family-Owned Chinese Restaurant that Grew Up With Silicon Valley…",
-    "published": "2026-11-27T19:00:00+00:00",
-    "outlets": 1,
-    "score": 0.386
-   },
-   {
-    "id": "in-a-time-of-rising-costs-one-thanksgiving-commodity-is-chea",
-    "title": "In a Time of Rising Costs, One Thanksgiving Commodity is Cheaper: Cannabis",
-    "link": "https://ww2.kqed.org/news/2026/11/27/in-a-time-of-rising-costs-one-thanksgiving-commodity-is-cheaper-cannabis/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Steep discounts for \"Green Wednesday,\" one of the highest-selling days for cannabis, help customers keep costs down. But experts say retailers are feeling the pinch.",
-    "published": "2026-11-27T19:00:00+00:00",
-    "outlets": 1,
-    "score": 0.266
-   },
-   {
-    "id": "berkeley-s-school-reparations-coalition-sets-its-sights-on-2",
-    "title": "Berkeley’s School Reparations Coalition Sets Its Sights on 2028 Election",
-    "link": "https://ww2.kqed.org/news/2026/11/27/berkeleys-school-reparations-coalition-sets-its-sights-on-2028-election/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The district would be the first in the state to put cash payments for descendants of enslaved people to a public vote.",
-    "published": "2026-11-27T18:00:00+00:00",
-    "outlets": 1,
-    "score": 0.193
-   },
-   {
-    "id": "where-to-find-the-bay-s-most-festive-light-displays-includin",
-    "title": "Where to Find the Bay’s Most Festive Light Displays (Including These Free Events)",
-    "link": "https://ww2.kqed.org/news/2026/11/27/holiday-light-displays-near-me-christmas-hanukkah-filoli-lets-glow-glowfari/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Lasers, lanterns and millions of lights will transform several Bay Area sites, from Oakland to San Francisco and San José, into winter wonderlands.",
-    "published": "2026-11-27T15:00:00+00:00",
-    "outlets": 1,
     "score": 0.149
    },
    {
-    "id": "consumer-safety-groups-issue-warning-about-some-learning-toy",
-    "title": "Consumer Safety Groups Issue Warning About Some Learning Toys",
-    "link": "https://ww2.kqed.org/news/2026/11/27/consumer-safety-groups-issue-warning-about-some-learning-toys/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Early childhood experts are urging parents to avoid giving these toys to the youngest children.",
-    "published": "2026-11-27T15:00:00+00:00",
+    "id": "trump-effectively-ended-asylum-advocates-look-to-the-supreme",
+    "title": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
+    "link": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people…",
+    "published": "2026-11-27T10:00:00+00:00",
     "outlets": 1,
     "score": 0.125
+   }
+  ],
+  "Science": [
+   {
+    "id": "cop31-climate-talks-fail-to-reach-an-agreement-on-fossil-fue",
+    "title": "COP31 climate talks fail to reach an agreement on fossil fuel language",
+    "link": "https://www.npr.org/2026/11/28/nx-s1-6050187/cop31-talks-fall-apart",
+    "source": "NPR",
+    "topic": "Science",
+    "summary": "U.N. climate talks collapsed over whether to mention fossil fuels that cause global warning. Several countries and the E.U. would not accept a final proposal without this.",
+    "published": "2026-11-28T14:28:45+00:00",
+    "outlets": 1,
+    "score": 0.626
    },
    {
-    "id": "how-many-native-people-are-missing-or-murdered-in-california",
-    "title": "How Many Native People Are Missing or Murdered in California? The State Still Can’t Say",
-    "link": "https://ww2.kqed.org/news/2026/11/27/how-many-native-people-are-missing-or-murdered-in-california-the-state-still-cant-say/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Newsom vetoed a statewide program, calling it duplicative of existing efforts. Advocates say families turn to social media and grassroots groups instead of police.",
-    "published": "2026-11-27T12:00:00+00:00",
+    "id": "california-voters-pass-billionaire-s-measure-to-bankroll-his",
+    "title": "California voters pass billionaire's measure to bankroll his own medical lab",
+    "link": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab",
+    "source": "NPR Science",
+    "topic": "Science",
+    "summary": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research group funded by the same billionaire.",
+    "published": "2026-11-27T09:45:53+00:00",
     "outlets": 1,
-    "score": 0.108
+    "score": 0.35
+   },
+   {
+    "id": "this-week-in-science-anxiety-in-college-students-potatoes-on",
+    "title": "This week in science: anxiety in college students, potatoes on the moon and whale snot",
+    "link": "https://www.npr.org/2026/11/26/nx-s1-6044622/this-week-in-science-anxiety-in-college-students-potatoes-on-the-moon-and-whale-snot",
+    "source": "NPR Science",
+    "topic": "Science",
+    "summary": "Science reporters Nate Rott and Sanden Totten talk about the growing risk of anxiety among college students, a simulation of growing potatoes on the Moon, and the genetic secrets in whale…",
+    "published": "2026-11-26T22:55:53+00:00",
+    "outlets": 1,
+    "score": 0.241
    }
   ],
   "Economy": [
@@ -764,17 +799,6 @@
     "topic": "Economy",
     "summary": "This week's celebration of Macy's 100th Thanksgiving parade finds the department store at a turning point. After years of losing sales, the retailer is reimagining itself — as a higher-end…",
     "published": "2026-11-27T10:01:00+00:00",
-    "outlets": 1,
-    "score": 0.35
-   },
-   {
-    "id": "faisal-islam-why-trump-s-new-tariffs-are-less-of-a-threat",
-    "title": "Faisal Islam: Why Trump's new tariffs are less of a threat",
-    "link": "https://www.bbc.co.uk/news/articles/c6r7g4e3yep1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Other countries have rerouted trade in response to his first tariff salvo, now they are looking beyond Trump's tenure.",
-    "published": "2026-11-26T19:55:58+00:00",
     "outlets": 1,
     "score": 0.35
    },
@@ -821,6 +845,17 @@
     "published": "2026-11-26T23:17:12+00:00",
     "outlets": 1,
     "score": 0.184
+   },
+   {
+    "id": "argentina-fails-to-block-oil-drilling-off-falkland-islands",
+    "title": "Argentina fails to block oil drilling off Falkland Islands",
+    "link": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+    "source": "The Guardian",
+    "topic": "Economy",
+    "summary": "UK government calls on Buenos Aires to end ‘economic pressure’ on islands after international tribunal’s ruling The UK has called on Argentina to stop its economic warfare on the Falkland…",
+    "published": "2026-11-28T13:22:10+00:00",
+    "outlets": 1,
+    "score": 0.175
    }
   ],
   "Finance": [
@@ -834,28 +869,6 @@
     "published": "2026-11-27T13:21:56+00:00",
     "outlets": 1,
     "score": 0.35
-   },
-   {
-    "id": "semiconductor-chips-are-the-new-oil-here-s-why",
-    "title": "Semiconductor chips are the new oil. Here's why",
-    "link": "https://www.cnbc.com/2026/11/26/semiconductor-chips-are-the-new-oil-heres-why.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "Semiconductor exports overtook oil and gas for the first time in 2026, as the AI boom fueled chip demand.",
-    "published": "2026-11-26T17:52:15+00:00",
-    "outlets": 1,
-    "score": 0.35
-   },
-   {
-    "id": "buyer-beware-nvidia-s-volatile-swings-expose-risks-of-single",
-    "title": "Buyer beware? Nvidia's volatile swings expose risks of single-stock ETFs",
-    "link": "https://www.cnbc.com/2026/11/26/nvidias-volatile-swings-expose-risks-of-single-stock-etfs.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "ETF Action founding partner Mike Akins and GraniteShares CEO Will Rhind react to Nvidia's sharp losses and latest comeback.",
-    "published": "2026-11-26T16:00:01+00:00",
-    "outlets": 1,
-    "score": 0.241
    },
    {
     "id": "nvidia-s-billion-dollar-board-bet-who-s-protected-as-lawsuit",
@@ -880,30 +893,6 @@
     "score": 0.095
    }
   ],
-  "Science": [
-   {
-    "id": "california-voters-pass-billionaire-s-measure-to-bankroll-his",
-    "title": "California voters pass billionaire's measure to bankroll his own medical lab",
-    "link": "https://www.npr.org/2026/11/27/nx-s1-6052399/california-voters-pass-billionaires-measure-to-bankroll-his-own-medical-lab",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "California voters passed a ballot measure backed by a billionaire to fund $8.4 billion in immunology research. Half the funding will go to the research group funded by the same billionaire.",
-    "published": "2026-11-27T09:45:53+00:00",
-    "outlets": 1,
-    "score": 0.35
-   },
-   {
-    "id": "this-week-in-science-anxiety-in-college-students-potatoes-on",
-    "title": "This week in science: anxiety in college students, potatoes on the moon and whale snot",
-    "link": "https://www.npr.org/2026/11/26/nx-s1-6044622/this-week-in-science-anxiety-in-college-students-potatoes-on-the-moon-and-whale-snot",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "Science reporters Nate Rott and Sanden Totten talk about the growing risk of anxiety among college students, a simulation of growing potatoes on the Moon, and the genetic secrets in whale…",
-    "published": "2026-11-26T22:55:53+00:00",
-    "outlets": 1,
-    "score": 0.241
-   }
-  ],
   "Health": [
    {
     "id": "12-strategies-to-cut-your-risk-of-dementia-take-this-quiz-to",
@@ -917,48 +906,15 @@
     "score": 0.35
    },
    {
-    "id": "catherine-s-emotional-cancer-documentary-strips-away-the-sti",
-    "title": "Catherine's emotional cancer documentary strips away the stiff upper lip",
-    "link": "https://www.bbc.co.uk/news/articles/c6zxvy9j0wpjo?at_medium=RSS&at_campaign=rss",
+    "id": "swinney-insists-scotland-s-nhs-is-safe-despite-hospital-scan",
+    "title": "Swinney insists Scotland's NHS is safe despite hospital scandal",
+    "link": "https://www.bbc.co.uk/news/articles/c6p3ev43lkk3o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "topic": "Health",
-    "summary": "The Princess of Wales has made a documentary, Heal, describing her cancer experience in her own words.",
-    "published": "2026-11-27T22:03:22+00:00",
+    "summary": "The first minister urged people to attend medical appointments after a leaked report highlighted avoidable deaths at NHS Grampian.",
+    "published": "2026-11-28T18:02:35+00:00",
     "outlets": 1,
-    "score": 0.158
-   },
-   {
-    "id": "woman-surprises-hospital-valet-who-supported-her-through-can",
-    "title": "Woman surprises hospital valet who supported her through cancer treatment with Bills tickets",
-    "link": "https://www.cbsnews.com/video/woman-surprises-hospital-valet-who-supported-her-through-cancer-treatment-with-bills-tickets/",
-    "source": "CBS News",
-    "topic": "Health",
-    "summary": "Breast cancer survivor Kate Fink credits hospital valet Jon Avery with helping her fight the disease. She surprised the Buffalo Bills fan with tickets and field passes. Steve Hartman goes…",
-    "published": "2026-11-28T01:14:25+00:00",
-    "outlets": 1,
-    "score": 0.115
-   },
-   {
-    "id": "flu-cases-are-rising-should-you-get-a-vaccine-now",
-    "title": "Flu cases are rising - should you get a vaccine now?",
-    "link": "https://www.bbc.co.uk/news/articles/cq8e018jyjngo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Health",
-    "summary": "Amid a surge in influenza, health officials are urging people to get a vaccine - but what if you're young and healthy?",
-    "published": "2026-11-28T01:03:11+00:00",
-    "outlets": 1,
-    "score": 0.114
-   },
-   {
-    "id": "documentary-clip-reveals-new-details-on-princess-kate-s-canc",
-    "title": "Documentary clip reveals new details on Princess Kate's cancer journey",
-    "link": "https://www.cbsnews.com/video/documentary-clip-reveals-new-details-on-princess-kates-cancer-journey/",
-    "source": "CBS News",
-    "topic": "Health",
-    "summary": "A clip from the upcoming documentary \"Heal\" reveals new details about Princess Kate's cancer journey, which she has long kept private. Jericka Duncan has more.",
-    "published": "2026-11-28T01:10:00+00:00",
-    "outlets": 1,
-    "score": 0.106
+    "score": 0.334
    }
   ]
  }
