@@ -1,295 +1,339 @@
 {
- "generated": "2026-12-03T18:43:39+00:00",
- "generatedLocal": "2026-12-03 10:43",
+ "generated": "2026-12-04T09:53:35+00:00",
+ "generatedLocal": "2026-12-04 01:53",
  "top": [
   {
-   "id": "watch-key-moments-from-jensen-huang-s-first-public-us-senate",
-   "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-   "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
-   "published": "2026-12-03T17:17:29+00:00",
-   "outlets": 2,
-   "score": 1.393
-  },
-  {
-   "id": "chiefs-vs-rams-prediction-odds-time-nfl-thursday-night-footb",
-   "title": "Chiefs vs. Rams prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-   "link": "https://www.cbssports.com/betting/news/chiefs-rams-prediction-odds-time-2026-nfl-thursday-night-football-picks-tnf-best-bets/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "SportsLine's model reveals its Chiefs vs. Rams picks for 'Thursday Night Football'",
-   "published": "2026-12-03T18:24:21+00:00",
-   "outlets": 1,
-   "score": 1.279
-  },
-  {
-   "id": "under-scrutiny-smithsonian-announces-new-director-of-african",
-   "title": "Under scrutiny, Smithsonian announces new director of African American museum",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6063558/smithsonian-african-american-museum",
+   "id": "morning-news-brief",
+   "title": "Morning news brief",
+   "link": "https://www.npr.org/2026/12/03/nx-s1-6060039/morning-news-brief",
    "source": "NPR National",
    "topic": "U.S.",
-   "summary": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture's third director.",
-   "published": "2026-12-03T17:48:17+00:00",
+   "summary": "SCOTUS weighs whether states can ban AR-15-style weapons, Sean Duffy admits gaps in FAA oversight, lawmakers express concerns about testimony from Nvidia's CEO and general council.",
+   "published": "2026-12-04T09:42:53+00:00",
    "outlets": 1,
-   "score": 1.241
+   "score": 1.288
   },
   {
-   "id": "senate-banking-committee-authorizes-subpoena-to-howard-lutni",
-   "title": "Senate Banking Committee authorizes subpoena to Howard Lutnick",
-   "link": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/",
-   "source": "CBS News",
-   "topic": "Politics",
-   "summary": "Howard Lutnick is expected to appear before the committee on Dec. 17 to answer questions about Nvidia.",
-   "published": "2026-12-03T18:38:36+00:00",
+   "id": "jensen-huang-says-ai-chips-were-smuggled-into-china-in-bruis",
+   "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+   "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+   "published": "2026-12-04T07:16:32+00:00",
    "outlets": 1,
-   "score": 1.195
+   "score": 1.141
   },
   {
-   "id": "amazon-and-best-buy-are-running-buy-two-get-one-free-video-g",
-   "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-   "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony…",
-   "published": "2026-12-03T18:42:42+00:00",
-   "outlets": 1,
-   "score": 0.999
-  },
-  {
-   "id": "roseanne-barr-documentary-in-the-works-at-netflix",
-   "title": "Roseanne Barr Documentary in the Works at Netflix",
-   "link": "https://variety.com/2026/film/news/roseanne-barr-documentary-netflix-1236964679/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Netflix and EverWonder Studios are in the works on another documentary feature, this time about the rise and fall of comedian and former sitcom star Roseanne Barr. An official description…",
-   "published": "2026-12-03T18:42:15+00:00",
-   "outlets": 1,
-   "score": 0.999
-  },
-  {
-   "id": "microsoft-sued-by-families-sick-of-data-center-s-24-7-noise",
-   "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-   "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-   "published": "2026-12-03T18:39:06+00:00",
-   "outlets": 1,
-   "score": 0.996
-  },
-  {
-   "id": "5-things-to-know-about-nvidia-s-relationship-with-santa-clar",
-   "title": "5 Things to Know About Nvidia’s Relationship With Santa Clara",
-   "link": "https://ww2.kqed.org/news/2026/12/03/5-things-to-know-about-nvidias-relationship-with-santa-clara/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "The company headed by Jensen Huang has been based in Santa Clara for nearly 20 years, and is revered locally for its iconic buildings and tax revenue.",
-   "published": "2026-12-03T18:29:31+00:00",
-   "outlets": 1,
-   "score": 0.988
-  },
-  {
-   "id": "gold-jumps-almost-3-as-bitcoin-slides-on-latest-encryption-p",
-   "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-   "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
-   "source": "CNBC Finance",
-   "topic": "Finance",
-   "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
-   "published": "2026-12-03T18:15:25+00:00",
-   "outlets": 1,
-   "score": 0.977
-  },
-  {
-   "id": "detention-of-nigerian-journalists-under-cyberstalking-law-pr",
-   "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-   "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-   "source": "The Guardian",
-   "topic": "World",
-   "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law…",
-   "published": "2026-12-03T16:13:15+00:00",
-   "outlets": 1,
-   "score": 0.97
-  },
-  {
-   "id": "david-jason-says-online-allegations-of-being-a-sexual-predat",
-   "title": "David Jason says online allegations of being a 'sexual predator' are 'nasty and false'",
-   "link": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+   "id": "us-concerned-by-reported-plans-to-extend-bbc-licence-fee-to",
+   "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+   "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Entertainment",
    "topic": "Entertainment",
-   "summary": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
-   "published": "2026-12-03T18:02:18+00:00",
+   "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+   "published": "2026-12-04T07:12:22+00:00",
    "outlets": 1,
-   "score": 0.966
+   "score": 1.137
   },
   {
-   "id": "electricity-grid-operator-boss-resigns-as-government-backs-f",
-   "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-   "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-   "published": "2026-12-03T17:49:22+00:00",
+   "id": "judge-extends-block-on-arch-siding-with-veterans-and-kennedy",
+   "title": "Judge extends block on arch, siding with veterans and Kennedy family",
+   "link": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "A federal judge extended her block on a 250-foot triumphal arch backed by President Trump, siding with city and state governments, Vietnam War veterans and Kennedy family members.",
+   "published": "2026-12-04T07:38:32+00:00",
    "outlets": 1,
-   "score": 0.956
+   "score": 1.072
   },
   {
-   "id": "greetings-from-bahrain-whose-ancient-fort-stands-as-empires",
-   "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-   "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
+   "id": "russell-brand-appeals-rape-and-sexual-assault-convictions",
+   "title": "Russell Brand Appeals Rape and Sexual Assault Convictions",
+   "link": "https://variety.com/2026/film/global/russell-brand-appeal-rape-sexual-assault-convictions-1236965491/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Russell Brand has submitted an appeal against his convictions for rape and sexual assault. The comedian and actor was sentenced to 10-and-a-half years in prison last month, after he was…",
+   "published": "2026-12-04T09:21:28+00:00",
+   "outlets": 2,
+   "score": 1.055
+  },
+  {
+   "id": "trump-administration-concerned-by-netflix-tax-proposals-in-u",
+   "title": "Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.",
+   "link": "https://variety.com/2026/tv/global/netflix-tax-uk-bbc-concerning-state-department-1236965501/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "The State Department has said it is concerned about a proposed “Netflix tax” in the U.K. to fund the BBC. Currently U.K. viewers must pay a £180 ($240) annual charge called a “license fee”…",
+   "published": "2026-12-04T09:47:59+00:00",
+   "outlets": 1,
+   "score": 0.995
+  },
+  {
+   "id": "number-of-new-unemployment-applications-falls-to-lowest-leve",
+   "title": "Number of new unemployment applications falls to lowest level since the 1960s",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "New applications for unemployment benefits have fallen to their lowest level in decades. The Labor Department will report on hiring for the month of November on Friday.",
+   "published": "2026-12-04T09:43:48+00:00",
+   "outlets": 1,
+   "score": 0.992
+  },
+  {
+   "id": "internal-army-report-raises-questions-about-u-s-preparedness",
+   "title": "Internal Army report raises questions about U.S. preparedness at Iran war's start",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064017/internal-army-report-raises-questions-about-u-s-preparedness-at-iran-wars-start",
    "source": "NPR World",
    "topic": "World",
-   "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-   "published": "2026-12-03T17:34:54+00:00",
+   "summary": "An internal U.S. Army report has raised questions about U.S. preparedness in the first days of the war with Iran, when a drone attack killed six Americans on a base in Kuwait.",
+   "published": "2026-12-04T09:42:42+00:00",
    "outlets": 1,
-   "score": 0.944
+   "score": 0.991
   },
   {
-   "id": "there-s-a-better-way-to-facetime-with-your-grandkids",
-   "title": "There's a better way to FaceTime with your grandkids",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
-   "published": "2026-12-03T15:28:16+00:00",
+   "id": "fema-denies-new-mexico-s-request-for-recovery-help-after-his",
+   "title": "FEMA denies New Mexico's request for recovery help after historic flash floods",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6047507/fema-denies-new-mexicos-request-for-recovery-help-after-historic-flash-floods",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "Remote, often ignored communities in Northern New Mexico were hit hard by two rounds of flooding in October and November. The scale of the recovery challenge is only now becoming clear.",
+   "published": "2026-12-04T09:42:17+00:00",
    "outlets": 1,
+   "score": 0.991
+  },
+  {
+   "id": "wildlife-traffic-can-roam-freely-across-this-unique-californ",
+   "title": "Wildlife traffic can roam freely across this unique California highway crossing",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064071/wildlife-traffic-can-roam-freely-across-this-unique-california-highway-crossing",
+   "source": "NPR Science",
+   "topic": "Science",
+   "summary": "The Wallis Annenberg Wildlife Crossing opened Dec. 2, becoming the largest overpass in the world. It stretches across US 101, west of Los Angeles, allowing deer, foxes and mountain lions…",
+   "published": "2026-12-04T09:41:53+00:00",
+   "outlets": 1,
+   "score": 0.99
+  },
+  {
+   "id": "five-dead-in-serious-incident-at-russian-nuclear-centre-offi",
+   "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+   "published": "2026-12-04T09:21:24+00:00",
+   "outlets": 1,
+   "score": 0.974
+  },
+  {
+   "id": "arrest-of-wildlife-reserve-head-sparks-debate-over-conservat",
+   "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+   "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+   "source": "The Guardian",
+   "topic": "World",
+   "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the…",
+   "published": "2026-12-04T07:00:39+00:00",
+   "outlets": 1,
+   "score": 0.952
+  },
+  {
+   "id": "olympic-cycling-gold-medallist-barker-retires-after-crash",
+   "title": "Olympic cycling gold medallist Barker retires after crash",
+   "link": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Elinor Barker says she was left with no choice but to step away from cycling as she continues to recover from a crash while training in the summer.",
+   "published": "2026-12-04T08:00:56+00:00",
+   "outlets": 1,
+   "score": 0.91
+  },
+  {
+   "id": "edmundo-gonz-lez-venezuela-s-election-winner-returns-from-ex",
+   "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to…",
+   "published": "2026-12-04T06:32:22+00:00",
+   "outlets": 2,
    "score": 0.85
   },
   {
-   "id": "tech-companies-issue-urgent-call-for-advanced-security-over",
-   "title": "Tech companies issue urgent call for advanced security over AI threat",
-   "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-   "published": "2026-12-03T14:55:41+00:00",
-   "outlets": 1,
-   "score": 0.827
-  },
-  {
-   "id": "gamestop-auction-of-14-000-gaming-collectibles-hits-100-mill",
-   "title": "GameStop auction of $14,000 gaming collectibles hits $100 million",
-   "link": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "According to GameStop, the collection includes vintage video games, consoles, life-size character statues, memorabilia and more.",
-   "published": "2026-12-03T18:23:43+00:00",
-   "outlets": 1,
-   "score": 0.814
-  },
-  {
-   "id": "buffett-s-best-advice-for-most-individual-investors",
-   "title": "Buffett's best advice for most individual investors",
-   "link": "https://www.cnbc.com/2026/12/03/buffetts-best-advice-for-most-individual-investors.html",
-   "source": "CNBC Investing",
-   "topic": "Finance",
-   "summary": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
-   "published": "2026-12-03T13:46:23+00:00",
-   "outlets": 1,
-   "score": 0.781
-  },
-  {
-   "id": "scotus-skeptical-in-gun-case-and-nolan-wells-parents-discuss",
-   "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-   "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an…",
-   "published": "2026-12-03T12:24:02+00:00",
-   "outlets": 1,
-   "score": 0.729
-  },
-  {
-   "id": "pro-ref-admits-var-error-over-gyokeres-handball",
-   "title": "Pro Ref admits VAR error over Gyokeres handball",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-   "published": "2026-12-03T11:08:51+00:00",
-   "outlets": 1,
-   "score": 0.685
-  },
-  {
-   "id": "framestore-at-40-how-the-vfx-powerhouse-went-from-take-on-me",
-   "title": "Framestore at 40: How the VFX Powerhouse Went From ‘Take on Me’ to ‘Paddington’ and ‘Harry Potter’",
-   "link": "https://variety.com/2026/artisans/news/framestore-40-paddington-and-harry-potter-1236963682/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "In 2026, Framestore celebrates 40 years of ambitious projects, creative collaboration and technical innovation. The company’s journey began when it worked on A-ha’s “Take on Me” music…",
-   "published": "2026-12-03T18:30:31+00:00",
-   "outlets": 1,
-   "score": 0.682
-  },
-  {
-   "id": "what-s-left-for-tiger-woods-to-accomplish-in-his-latest-come",
-   "title": "What's left for Tiger Woods to accomplish in his latest comeback to golf?",
-   "link": "https://www.cbssports.com/golf/news/tiger-woods-golf-comeback-goals/",
+   "id": "myles-garrett-injury-rams-star-pass-rusher-exits-loss-vs-chi",
+   "title": "Myles Garrett injury: Rams star pass rusher exits loss vs. Chiefs early with hamstring injuries",
+   "link": "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "Woods is back on the course at a professional tournament for the first time in over two years; what is left for him to achieve?",
-   "published": "2026-12-03T18:12:56+00:00",
+   "summary": "Garrett tweaked both of his hamstrings in the Thursday night matchup",
+   "published": "2026-12-04T05:23:40+00:00",
    "outlets": 1,
-   "score": 0.672
+   "score": 0.799
   },
   {
-   "id": "google-tapped-the-studio-behind-monument-valley-for-its-new",
-   "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-   "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed…",
-   "published": "2026-12-03T18:12:53+00:00",
+   "id": "top-chinese-golf-courses-shut-abruptly-in-biggest-scale-crac",
+   "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+   "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+   "source": "CNBC Finance",
+   "topic": "Finance",
+   "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+   "published": "2026-12-04T05:17:33+00:00",
    "outlets": 1,
-   "score": 0.672
+   "score": 0.795
   },
   {
-   "id": "california-opens-one-of-the-world-s-largest-wildlife-bridges",
-   "title": "California Opens One of the World’s Largest Wildlife Bridges",
-   "link": "https://ww2.kqed.org/news/2026/12/03/california-opens-one-of-the-worlds-largest-wildlife-bridges/",
+   "id": "head-of-nobel-peace-prize-committee-won-t-get-second-term-in",
+   "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's…",
+   "published": "2026-12-04T07:12:34+00:00",
+   "outlets": 1,
+   "score": 0.784
+  },
+  {
+   "id": "what-we-learned-from-jensen-huang-s-tense-senate-hearing",
+   "title": "What we learned from Jensen Huang's tense Senate hearing",
+   "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+   "published": "2026-12-04T00:27:23+00:00",
+   "outlets": 3,
+   "score": 0.771
+  },
+  {
+   "id": "nvidia-scandal-deepens-as-congress-grills-ceo-jensen-huang",
+   "title": "Nvidia Scandal Deepens as Congress Grills CEO Jensen Huang",
+   "link": "https://ww2.kqed.org/news/2026/12/03/nvidia-scandal-deepens-as-congress-grills-ceo-jensen-huang/",
    "source": "KQED",
    "topic": "Local",
-   "summary": "The bridge is meant to protect animals from being injured by vehicles.",
-   "published": "2026-12-03T17:34:03+00:00",
-   "outlets": 1,
-   "score": 0.651
+   "summary": "Congress grills Nvidia CEO Jensen Huang about his affair with an alleged Chinese spy as California leaders say the state will move forward with AI regulations on its own.",
+   "published": "2026-12-04T01:10:00+00:00",
+   "outlets": 2,
+   "score": 0.741
   },
   {
-   "id": "trump-wins-to-set-up-o-sullivan-quarter-final",
-   "title": "Trump wins to set up O'Sullivan quarter-final",
-   "link": "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Former world number one Judd Trump defeats Joe O'Connor to set up an enticing UK Championship quarter-final against eight-time winner Ronnie O'Sullivan.",
-   "published": "2026-12-03T17:21:05+00:00",
+   "id": "dog-poo-decoys-and-diy-detectives-parcel-theft-victims-tackl",
+   "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+   "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
+   "published": "2026-12-04T05:58:39+00:00",
    "outlets": 1,
-   "score": 0.644
+   "score": 0.737
   },
   {
-   "id": "nvidia-s-huang-grilled-by-senators-at-hearing-on-chip-scanda",
-   "title": "Nvidia's Huang grilled by senators at hearing on chip scandal",
-   "link": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
-   "source": "CBS News",
+   "id": "judge-halts-washington-law-banning-transgender-girls-from-gi",
+   "title": "Judge halts Washington law banning transgender girls from girls' school sports",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "In Washington, a voter-approved initiative banning trans girls from girls' school sports briefly went into effect Thursday before being temporarily blocked by a judge.",
+   "published": "2026-12-04T09:42:25+00:00",
+   "outlets": 1,
+   "score": 0.683
+  },
+  {
+   "id": "fears-grow-that-iran-war-is-expanding-after-syrian-officers",
+   "title": "Fears grow that Iran war is expanding after Syrian officers killed in Saudi Arabia",
+   "link": "https://www.npr.org/2026/12/04/nx-s1-6063947/fears-grow-that-iran-war-is-expanding-after-syrian-officers-killed-in-saudi-arabia",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "Gulf war expands as head of Syrian navy killed by apparent Houthi strike in Saudi Arabia.",
+   "published": "2026-12-04T09:41:05+00:00",
+   "outlets": 1,
+   "score": 0.683
+  },
+  {
+   "id": "tesla-shareholders-lavish-praise-on-elon-musk-and-his-robots",
+   "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+   "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+   "source": "The Verge",
    "topic": "Tech",
-   "summary": "Nvidia CEO Jensen Huang faced blistering questions from senators of both parties in his first public testimony about the scandal that has engulfed his company.",
-   "published": "2026-12-03T18:16:54+00:00",
+   "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while…",
+   "published": "2026-12-04T00:10:18+00:00",
    "outlets": 1,
-   "score": 0.618
+   "score": 0.615
+  },
+  {
+   "id": "the-nsa-s-six-steps-to-prepare-for-post-quantum-cryptography",
+   "title": "The NSA's six steps to prepare for post-quantum cryptography",
+   "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+   "source": "Ars Technica",
+   "topic": "Tech",
+   "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+   "published": "2026-12-03T22:46:16+00:00",
+   "outlets": 1,
+   "score": 0.573
+  },
+  {
+   "id": "democrat-jake-johnson-flips-minnesota-house-seat-in-major-up",
+   "title": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+   "link": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Democrat Jake Johnson flipped Minnesota's 1st Congressional District after a dayslong recount confirmed his narrow victory over Republican Rep. Brad Finstad, CBS News projected Thursday.",
+   "published": "2026-12-04T02:16:00+00:00",
+   "outlets": 1,
+   "score": 0.565
   }
  ],
  "topics": {
   "U.S.": [
    {
-    "id": "watch-key-moments-from-jensen-huang-s-first-public-us-senate",
-    "title": "Watch: Key moments from Jensen Huang’s first public US Senate hearing",
-    "link": "https://www.bbc.co.uk/news/videos/c699ek1l3ge3o?at_medium=RSS&at_campaign=rss",
+    "id": "morning-news-brief",
+    "title": "Morning news brief",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-6060039/morning-news-brief",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "SCOTUS weighs whether states can ban AR-15-style weapons, Sean Duffy admits gaps in FAA oversight, lawmakers express concerns about testimony from Nvidia's CEO and general council.",
+    "published": "2026-12-04T09:42:53+00:00",
+    "outlets": 1,
+    "score": 1.288
+   },
+   {
+    "id": "jensen-huang-says-ai-chips-were-smuggled-into-china-in-bruis",
+    "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+    "link": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
     "topic": "U.S.",
-    "summary": "US Senator Elizabeth Warren pressed Nvidia CEO Jensen Huang over reports chips were diverted to China, accusing him of misleading the public. Huang says he answered truthfully.",
-    "published": "2026-12-03T17:17:29+00:00",
-    "outlets": 2,
-    "score": 1.393
+    "summary": "The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.",
+    "published": "2026-12-04T07:16:32+00:00",
+    "outlets": 1,
+    "score": 1.141
+   },
+   {
+    "id": "fema-denies-new-mexico-s-request-for-recovery-help-after-his",
+    "title": "FEMA denies New Mexico's request for recovery help after historic flash floods",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6047507/fema-denies-new-mexicos-request-for-recovery-help-after-historic-flash-floods",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "Remote, often ignored communities in Northern New Mexico were hit hard by two rounds of flooding in October and November. The scale of the recovery challenge is only now becoming clear.",
+    "published": "2026-12-04T09:42:17+00:00",
+    "outlets": 1,
+    "score": 0.991
+   },
+   {
+    "id": "what-we-learned-from-jensen-huang-s-tense-senate-hearing",
+    "title": "What we learned from Jensen Huang's tense Senate hearing",
+    "link": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "During the hearing, senators pressed the Nvidia boss over reports of chip smuggling into China, his extramarital affairs and his reinstatement at the company.",
+    "published": "2026-12-04T00:27:23+00:00",
+    "outlets": 3,
+    "score": 0.771
+   },
+   {
+    "id": "democrat-jake-johnson-flips-minnesota-house-seat-in-major-up",
+    "title": "Democrat Jake Johnson flips Minnesota House seat in major upset",
+    "link": "https://www.cbsnews.com/news/jake-johnson-democrat-first-congressional-district/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Democrat Jake Johnson flipped Minnesota's 1st Congressional District after a dayslong recount confirmed his narrow victory over Republican Rep. Brad Finstad, CBS News projected Thursday.",
+    "published": "2026-12-04T02:16:00+00:00",
+    "outlets": 1,
+    "score": 0.565
    },
    {
     "id": "under-scrutiny-smithsonian-announces-new-director-of-african",
@@ -300,404 +344,338 @@
     "summary": "The Smithsonian has announced that acting director Shanita Brackett is the National Museum of African American History and Culture's third director.",
     "published": "2026-12-03T17:48:17+00:00",
     "outlets": 1,
-    "score": 1.241
-   },
-   {
-    "id": "gamestop-auction-of-14-000-gaming-collectibles-hits-100-mill",
-    "title": "GameStop auction of $14,000 gaming collectibles hits $100 million",
-    "link": "https://www.cbsnews.com/news/gamestop-game-informer-vault-ebay-auction/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "According to GameStop, the collection includes vintage video games, consoles, life-size character statues, memorabilia and more.",
-    "published": "2026-12-03T18:23:43+00:00",
-    "outlets": 1,
-    "score": 0.814
-   },
-   {
-    "id": "adrienne-kennedy-a-trailblazing-playwright-has-died-at-95",
-    "title": "Adrienne Kennedy, a trailblazing playwright, has died at 95",
-    "link": "https://www.npr.org/2026/12/03/1186267326/adrienne-kennedy-obit",
-    "source": "NPR",
-    "topic": "U.S.",
-    "summary": "Kennedy was the critically revered author of two dozen plays, including Funnyhouse of a Negro. She wrote with a lyrical quality that dove deep into the subconscious underpinnings of race…",
-    "published": "2026-12-03T16:20:55+00:00",
-    "outlets": 1,
-    "score": 0.607
-   },
-   {
-    "id": "iran-claims-more-tankers-hit-sea-mines-in-strait-of-hormuz",
-    "title": "Iran claims more tankers hit sea mines in Strait of Hormuz",
-    "link": "https://www.cbsnews.com/live-updates/iran-war-trump-no-need-peace-deal-strait-of-hormuz-attacks-continue/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Iran's latest claim of a ship striking a sea mine in the Strait of Hormuz says it was hit despite \"ineffective air cover\" from U.S. jets.",
-    "published": "2026-12-03T18:02:58+00:00",
-    "outlets": 1,
-    "score": 0.494
-   },
-   {
-    "id": "why-are-tech-firms-worried-about-our-online-security",
-    "title": "Why are tech firms worried about our online security?",
-    "link": "https://www.bbc.co.uk/news/videos/c9rkgrxn0623o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "OpenAI, Anthropic, Microsoft and Google are among eight major tech firms calling for stronger encryption standards.",
-    "published": "2026-12-03T15:30:34+00:00",
-    "outlets": 1,
-    "score": 0.471
-   }
-  ],
-  "Sports": [
-   {
-    "id": "chiefs-vs-rams-prediction-odds-time-nfl-thursday-night-footb",
-    "title": "Chiefs vs. Rams prediction, odds, time: NFL 'Thursday Night Football' picks from proven model",
-    "link": "https://www.cbssports.com/betting/news/chiefs-rams-prediction-odds-time-2026-nfl-thursday-night-football-picks-tnf-best-bets/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "SportsLine's model reveals its Chiefs vs. Rams picks for 'Thursday Night Football'",
-    "published": "2026-12-03T18:24:21+00:00",
-    "outlets": 1,
-    "score": 1.279
-   },
-   {
-    "id": "pro-ref-admits-var-error-over-gyokeres-handball",
-    "title": "Pro Ref admits VAR error over Gyokeres handball",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwq6ev29m383o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Referees' body Pro Ref tells Manchester City there should have been an on-field VAR penalty review for handball by Arsenal's Viktor Gyokeres on Sunday.",
-    "published": "2026-12-03T11:08:51+00:00",
-    "outlets": 1,
-    "score": 0.685
-   },
-   {
-    "id": "what-s-left-for-tiger-woods-to-accomplish-in-his-latest-come",
-    "title": "What's left for Tiger Woods to accomplish in his latest comeback to golf?",
-    "link": "https://www.cbssports.com/golf/news/tiger-woods-golf-comeback-goals/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Woods is back on the course at a professional tournament for the first time in over two years; what is left for him to achieve?",
-    "published": "2026-12-03T18:12:56+00:00",
-    "outlets": 1,
-    "score": 0.672
-   },
-   {
-    "id": "trump-wins-to-set-up-o-sullivan-quarter-final",
-    "title": "Trump wins to set up O'Sullivan quarter-final",
-    "link": "https://www.bbc.co.uk/sport/snooker/articles/cx5y1264lg4do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Former world number one Judd Trump defeats Joe O'Connor to set up an enticing UK Championship quarter-final against eight-time winner Ronnie O'Sullivan.",
-    "published": "2026-12-03T17:21:05+00:00",
-    "outlets": 1,
-    "score": 0.644
-   },
-   {
-    "id": "will-joey-porter-jr-have-to-shadow-jaxon-smith-njigba-to-kee",
-    "title": "Will Joey Porter Jr. have to shadow Jaxon Smith-Njigba to keep Cowboys' playoff hopes alive?",
-    "link": "https://www.cbssports.com/nfl/news/will-joey-porter-jr-break-tendency-shadow-jaxon-smith-njigba-cowboys-playoff-hopes/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Porter Jr. hasn't chased down an individual wide receiver this season in Dallas, but the NFL's best wide receiver might demand it",
-    "published": "2026-12-03T18:09:08+00:00",
-    "outlets": 1,
-    "score": 0.511
-   },
-   {
-    "id": "how-genk-goalkeepers-became-envy-of-europe",
-    "title": "How Genk goalkeepers became envy of Europe",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwr7gl1p8zvyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Europe's top clubs all want to know how Genk have become so prolific in producing impressive young goalkeepers.",
-    "published": "2026-12-03T13:16:31+00:00",
-    "outlets": 1,
     "score": 0.401
-   }
-  ],
-  "Politics": [
-   {
-    "id": "senate-banking-committee-authorizes-subpoena-to-howard-lutni",
-    "title": "Senate Banking Committee authorizes subpoena to Howard Lutnick",
-    "link": "https://www.cbsnews.com/news/howard-lutnick-subpoena-senate-banking-committee-nvidia/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Howard Lutnick is expected to appear before the committee on Dec. 17 to answer questions about Nvidia.",
-    "published": "2026-12-03T18:38:36+00:00",
-    "outlets": 1,
-    "score": 1.195
-   },
-   {
-    "id": "scotus-skeptical-in-gun-case-and-nolan-wells-parents-discuss",
-    "title": "SCOTUS skeptical in gun case. And, Nolan Wells' parents discuss fight for answers",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156758/up-first-newsletter-ar-15-scotus-faa-duffy-jensen-huang-nolan-wells",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "The conservative Supreme Court majority appears inclined to bar state and local governments from adopting bans on semi-automatic weapons. And, Nolan Wells' parents sit down for an…",
-    "published": "2026-12-03T12:24:02+00:00",
-    "outlets": 1,
-    "score": 0.729
-   },
-   {
-    "id": "voters-prepare-to-drop-their-marbles-in-uniquely-gambian-ele",
-    "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-    "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-    "source": "The Guardian",
-    "topic": "Politics",
-    "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has…",
-    "published": "2026-12-03T05:00:42+00:00",
-    "outlets": 1,
-    "score": 0.382
-   },
-   {
-    "id": "nvidia-ceo-jensen-huang-testifies-to-senate-committee",
-    "title": "Nvidia CEO Jensen Huang testifies to Senate committee",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6058837/nvidia-jensen-huang-senate-hearing",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "The CEO is facing questions over how his company's advanced AI chips are reaching China, as well as his relationship with Alice Huang, whom U.S. officials say had contact with Chinese…",
-    "published": "2026-12-03T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.34
-   },
-   {
-    "id": "british-police-fly-to-grenada-to-investigate-suspicious-deat",
-    "title": "British police fly to Grenada to investigate suspicious death of UK national",
-    "link": "https://www.theguardian.com/world/2026/dec/03/british-police-grenada-death-uk-national",
-    "source": "The Guardian",
-    "topic": "Politics",
-    "summary": "Met officers to spend a week on Caribbean island after campaign by family of Andrew Frederick, whose body was found in January Metropolitan police officers have flown to the Caribbean to…",
-    "published": "2026-12-03T14:57:17+00:00",
-    "outlets": 1,
-    "score": 0.246
-   },
-   {
-    "id": "sen-kennedy-slams-jensen-huang-over-alice-huang-affair-do-yo",
-    "title": "Sen. Kennedy slams Jensen Huang over Alice Huang affair: \"Do you think Elvis is still alive?\"",
-    "link": "https://www.cbsnews.com/video/sen-john-kennedy-slams-jensen-huang-over-alice-huang-affair-do-you-think-elvis-is-still-alive/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "During a Senate hearing, Sen. John Kennedy pressed Jensen Huang about his affair with Alice Huang, a suspected Chinese spy, and its impact on national security.",
-    "published": "2026-12-03T17:07:39+00:00",
-    "outlets": 1,
-    "score": 0.241
-   }
-  ],
-  "Tech": [
-   {
-    "id": "amazon-and-best-buy-are-running-buy-two-get-one-free-video-g",
-    "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
-    "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony…",
-    "published": "2026-12-03T18:42:42+00:00",
-    "outlets": 1,
-    "score": 0.999
-   },
-   {
-    "id": "microsoft-sued-by-families-sick-of-data-center-s-24-7-noise",
-    "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
-    "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
-    "published": "2026-12-03T18:39:06+00:00",
-    "outlets": 1,
-    "score": 0.996
-   },
-   {
-    "id": "google-tapped-the-studio-behind-monument-valley-for-its-new",
-    "title": "Google tapped the studio behind Monument Valley for its new AI game-making tool",
-    "link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Google is announcing a new experimental AI game-making tool, and Monument Valley developer Ustwo has already started using it. The new Google Labs web tool, called Pillowfort, is designed…",
-    "published": "2026-12-03T18:12:53+00:00",
-    "outlets": 1,
-    "score": 0.672
-   },
-   {
-    "id": "nvidia-s-huang-grilled-by-senators-at-hearing-on-chip-scanda",
-    "title": "Nvidia's Huang grilled by senators at hearing on chip scandal",
-    "link": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
-    "source": "CBS News",
-    "topic": "Tech",
-    "summary": "Nvidia CEO Jensen Huang faced blistering questions from senators of both parties in his first public testimony about the scandal that has engulfed his company.",
-    "published": "2026-12-03T18:16:54+00:00",
-    "outlets": 1,
-    "score": 0.618
-   },
-   {
-    "id": "ford-issues-massive-recall-after-exhaust-leaks-kill-two",
-    "title": "Ford issues massive recall after exhaust leaks kill two",
-    "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
-    "published": "2026-12-03T15:00:02+00:00",
-    "outlets": 1,
-    "score": 0.572
-   },
-   {
-    "id": "my-ai-shopping-agent-failed-me-on-black-friday",
-    "title": "My AI shopping agent failed me on Black Friday",
-    "link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Leading up to the holiday shopping season, tech companies have introduced consumer-facing bots that can read a person's email, browse the web, and supposedly make purchases on their…",
-    "published": "2026-12-03T17:50:09+00:00",
-    "outlets": 1,
-    "score": 0.503
    }
   ],
   "Entertainment": [
    {
-    "id": "roseanne-barr-documentary-in-the-works-at-netflix",
-    "title": "Roseanne Barr Documentary in the Works at Netflix",
-    "link": "https://variety.com/2026/film/news/roseanne-barr-documentary-netflix-1236964679/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Netflix and EverWonder Studios are in the works on another documentary feature, this time about the rise and fall of comedian and former sitcom star Roseanne Barr. An official description…",
-    "published": "2026-12-03T18:42:15+00:00",
-    "outlets": 1,
-    "score": 0.999
-   },
-   {
-    "id": "david-jason-says-online-allegations-of-being-a-sexual-predat",
-    "title": "David Jason says online allegations of being a 'sexual predator' are 'nasty and false'",
-    "link": "https://www.bbc.co.uk/news/articles/c6x28yxye5eno?at_medium=RSS&at_campaign=rss",
+    "id": "us-concerned-by-reported-plans-to-extend-bbc-licence-fee-to",
+    "title": "US 'concerned' by reported plans to extend BBC licence fee to streaming platforms",
+    "link": "https://www.bbc.co.uk/news/articles/cm5y1526nr29o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Entertainment",
     "topic": "Entertainment",
-    "summary": "The Only Fools and Horses star says he wants to \"put the record straight\" about online rumours, which are \"all lies\".",
-    "published": "2026-12-03T18:02:18+00:00",
+    "summary": "The UK government has not confirmed speculation around extra charges for streaming customers who do not watch live TV or use iPlayer.",
+    "published": "2026-12-04T07:12:22+00:00",
     "outlets": 1,
-    "score": 0.966
+    "score": 1.137
    },
    {
-    "id": "framestore-at-40-how-the-vfx-powerhouse-went-from-take-on-me",
-    "title": "Framestore at 40: How the VFX Powerhouse Went From ‘Take on Me’ to ‘Paddington’ and ‘Harry Potter’",
-    "link": "https://variety.com/2026/artisans/news/framestore-40-paddington-and-harry-potter-1236963682/",
+    "id": "russell-brand-appeals-rape-and-sexual-assault-convictions",
+    "title": "Russell Brand Appeals Rape and Sexual Assault Convictions",
+    "link": "https://variety.com/2026/film/global/russell-brand-appeal-rape-sexual-assault-convictions-1236965491/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "In 2026, Framestore celebrates 40 years of ambitious projects, creative collaboration and technical innovation. The company’s journey began when it worked on A-ha’s “Take on Me” music…",
-    "published": "2026-12-03T18:30:31+00:00",
-    "outlets": 1,
-    "score": 0.682
+    "summary": "Russell Brand has submitted an appeal against his convictions for rape and sexual assault. The comedian and actor was sentenced to 10-and-a-half years in prison last month, after he was…",
+    "published": "2026-12-04T09:21:28+00:00",
+    "outlets": 2,
+    "score": 1.055
    },
    {
-    "id": "weather-presenter-tomasz-schafernaker-to-leave-bbc-after-25",
-    "title": "Weather presenter Tomasz Schafernaker to leave BBC after 25 years",
-    "link": "https://www.bbc.co.uk/news/articles/cj752xd45702o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "\"My chapter at BBC Weather will soon draw to a close,\" the long-serving presenter posted on Instagram.",
-    "published": "2026-12-03T16:14:27+00:00",
-    "outlets": 1,
-    "score": 0.609
-   },
-   {
-    "id": "hollywood-hates-ai-will-oscar-voters-reward-andrew-garfield",
-    "title": "Hollywood Hates AI. Will Oscar Voters Reward Andrew Garfield for Playing Sam Altman?",
-    "link": "https://variety.com/2026/film/columns/artificial-oscars-andrew-garfield-sam-altman-ai-1236964556/",
+    "id": "trump-administration-concerned-by-netflix-tax-proposals-in-u",
+    "title": "Trump Administration ‘Concerned’ by ‘Netflix Tax’ Proposals in U.K.",
+    "link": "https://variety.com/2026/tv/global/netflix-tax-uk-bbc-concerning-state-department-1236965501/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Hollywood has plenty of reasons to be nervous about artificial intelligence. Now Neon wants Oscar voters to spend two hours and 20 minutes with its most famous architect, Sam Altman and…",
-    "published": "2026-12-03T18:30:00+00:00",
+    "summary": "The State Department has said it is concerned about a proposed “Netflix tax” in the U.K. to fund the BBC. Currently U.K. viewers must pay a £180 ($240) annual charge called a “license fee”…",
+    "published": "2026-12-04T09:47:59+00:00",
     "outlets": 1,
-    "score": 0.52
+    "score": 0.995
    },
    {
-    "id": "celine-dion-teases-u-k-gigs-as-power-of-love-lyrics-pop-up-a",
-    "title": "Celine Dion Teases U.K. Gigs as ‘Power of Love’ Lyrics Pop Up Across London",
-    "link": "https://variety.com/2026/music/global/celine-dion-london-uk-concerts-1236964606/",
+    "id": "cuba-gooding-jr-s-space-thriller-quantum-supremacy-lands-at",
+    "title": "Cuba Gooding Jr.’s Space Thriller ‘Quantum Supremacy’ Lands at Hong Kong’s Cappu Films (EXCLUSIVE)",
+    "link": "https://variety.com/2026/film/news/cuba-gooding-jr-space-thriller-quantum-supremacy-cappu-sales-1236963080/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Celine Dion looks set to return to the U.K. after a seven-year absence. The “My Heart Will Go On” singer shared pictures of her last London gig, at BST Hyde Park in 2019, on her Instagram…",
-    "published": "2026-12-03T18:28:11+00:00",
+    "summary": "Cuba Gooding Jr.’s deep-space thriller “Quantum Supremacy” has found an international sales home, with Hong Kong outfit Cappu Films handling sales worldwide, excluding North America, the…",
+    "published": "2026-12-04T06:00:00+00:00",
     "outlets": 1,
-    "score": 0.42
+    "score": 0.433
+   },
+   {
+    "id": "druski-releases-debut-album-a-soundtrack-to-his-netflix-seri",
+    "title": "Druski Releases Debut Album, a Soundtrack to His Netflix Series ‘Collect & Praise’",
+    "link": "https://variety.com/2026/music/news/druski-releases-album-collect-and-praise-1236964919/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Comedian, actor and digital content creator Druski is adding another title to his resume: recording artist. To accompany his new Netflix megachurch comedy series “Collect & Praise,” Druski…",
+    "published": "2026-12-04T05:00:00+00:00",
+    "outlets": 1,
+    "score": 0.333
+   },
+   {
+    "id": "cupertino-creators-on-the-shocking-things-they-ve-learned-a",
+    "title": "‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’",
+    "link": "https://variety.com/2026/tv/news/cupertino-spoilers-kings-terrifying-ai-stories-skydance-1236963766/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "SPOILER ALERT: This interview contains major spoilers through Season 1, Episode 9 of CBS’ “Cupertino,” now streaming on Paramount+. Few writers are more adept at crafting legal dramas than…",
+    "published": "2026-12-04T04:00:00+00:00",
+    "outlets": 1,
+    "score": 0.266
    }
   ],
-  "Local": [
+  "Politics": [
    {
-    "id": "5-things-to-know-about-nvidia-s-relationship-with-santa-clar",
-    "title": "5 Things to Know About Nvidia’s Relationship With Santa Clara",
-    "link": "https://ww2.kqed.org/news/2026/12/03/5-things-to-know-about-nvidias-relationship-with-santa-clara/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The company headed by Jensen Huang has been based in Santa Clara for nearly 20 years, and is revered locally for its iconic buildings and tax revenue.",
-    "published": "2026-12-03T18:29:31+00:00",
+    "id": "judge-extends-block-on-arch-siding-with-veterans-and-kennedy",
+    "title": "Judge extends block on arch, siding with veterans and Kennedy family",
+    "link": "https://www.cbsnews.com/news/judge-extends-block-trump-triumphal-arch-veterans-kennedy-family/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "A federal judge extended her block on a 250-foot triumphal arch backed by President Trump, siding with city and state governments, Vietnam War veterans and Kennedy family members.",
+    "published": "2026-12-04T07:38:32+00:00",
     "outlets": 1,
-    "score": 0.988
+    "score": 1.072
    },
    {
-    "id": "california-opens-one-of-the-world-s-largest-wildlife-bridges",
-    "title": "California Opens One of the World’s Largest Wildlife Bridges",
-    "link": "https://ww2.kqed.org/news/2026/12/03/california-opens-one-of-the-worlds-largest-wildlife-bridges/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The bridge is meant to protect animals from being injured by vehicles.",
-    "published": "2026-12-03T17:34:03+00:00",
+    "id": "number-of-new-unemployment-applications-falls-to-lowest-leve",
+    "title": "Number of new unemployment applications falls to lowest level since the 1960s",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6063638/number-of-new-unemployment-applications-falls-to-lowest-level-since-the-1960s",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "New applications for unemployment benefits have fallen to their lowest level in decades. The Labor Department will report on hiring for the month of November on Friday.",
+    "published": "2026-12-04T09:43:48+00:00",
     "outlets": 1,
-    "score": 0.651
+    "score": 0.992
    },
    {
-    "id": "berkeley-parent-joins-class-action-lawsuit-against-google-cl",
-    "title": "Berkeley Parent Joins Class Action Lawsuit Against Google Classroom AI",
-    "link": "https://ww2.kqed.org/news/2026/12/03/berkeley-parent-joins-class-action-lawsuit-against-google-classroom-ai/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Tuesday’s filing asked Google to roll back its classroom AI, calling the technology “defective.”",
-    "published": "2026-12-03T17:00:00+00:00",
+    "id": "judge-halts-washington-law-banning-transgender-girls-from-gi",
+    "title": "Judge halts Washington law banning transgender girls from girls' school sports",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064084/judge-halts-washington-law-banning-transgender-girls-from-girls-school-sports",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "In Washington, a voter-approved initiative banning trans girls from girls' school sports briefly went into effect Thursday before being temporarily blocked by a judge.",
+    "published": "2026-12-04T09:42:25+00:00",
     "outlets": 1,
-    "score": 0.483
+    "score": 0.683
    },
    {
-    "id": "your-fall-weekend-plan-awaits-step-back-in-time-at-a-local-h",
-    "title": "Your Fall Weekend Plan Awaits: Step Back in Time at a Local Historic Ranch",
-    "link": "https://ww2.kqed.org/news/2026/12/03/your-fall-weekend-plan-awaits-step-back-in-time-at-a-local-historic-ranch/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Need new ideas for entertaining kids? Here are three family-friendly parks that take you back in time.",
-    "published": "2026-12-03T15:00:00+00:00",
+    "id": "democrats-have-flipped-49-house-seats-here-s-the-breakdown",
+    "title": "Democrats have flipped 49 House seats. Here's the breakdown.",
+    "link": "https://www.cbsnews.com/news/house-districts-flipped-2026-midterm-elections/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "Democrats won control of the House by flipping dozens of Republican-held seats, picking up perennial swing districts and seats that were once considered deep red.",
+    "published": "2026-12-04T02:02:28+00:00",
     "outlets": 1,
-    "score": 0.353
+    "score": 0.427
    },
    {
-    "id": "judge-denies-feds-request-to-bring-alleged-openai-spy-back-i",
-    "title": "Judge Denies Feds’ Request to Bring Alleged OpenAI Spy Back Into Custody",
-    "link": "https://ww2.kqed.org/news/2026/12/03/federal-prosecutors-want-to-revoke-release-of-alleged-openai-spy/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The U.S. government asked a judge to order Abdulrahman Alfozan back in custody due to his extensive ties to Saudi Arabia.",
-    "published": "2026-12-03T12:00:00+00:00",
+    "id": "supreme-court-rules-against-parent-challenging-state-vaccine",
+    "title": "Supreme Court rules against parent challenging state vaccine laws on religious grounds",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-6051056/supreme-court-vaccines-maine-childs",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "The court denied a request from a Maine parent for his son to be exempted from state-mandated vaccines.",
+    "published": "2026-12-03T21:55:01+00:00",
     "outlets": 1,
-    "score": 0.255
+    "score": 0.304
    },
    {
-    "id": "the-east-oakland-buddha-shrine-that-inspired-neighborhood-ch",
-    "title": "The East Oakland Buddha Shrine That Inspired Neighborhood Change",
-    "link": "https://ww2.kqed.org/news/2026/12/03/the-east-oakland-buddha-shrine-that-inspired-neighborhood-change/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "A shrine to buddha tucked into the corner of a East Oakland intersection has changed the neighborhood.",
-    "published": "2026-12-03T11:05:00+00:00",
+    "id": "nvidia-s-governance-under-scrutiny-amid-jensen-huang-s-senat",
+    "title": "Nvidia's governance under scrutiny amid Jensen Huang's Senate testimony",
+    "link": "https://www.cbsnews.com/video/huang-admits-he-should-have-been-more-careful-amid-criticism-from-senators/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "Nvidia CEO Jensen Huang admitted during his Senate testimony on Thursday that he \"should have been more careful\" as Senators grilled him over his affair with an alleged Chinese spy and…",
+    "published": "2026-12-04T01:38:39+00:00",
     "outlets": 1,
-    "score": 0.21
+    "score": 0.284
+   }
+  ],
+  "World": [
+   {
+    "id": "internal-army-report-raises-questions-about-u-s-preparedness",
+    "title": "Internal Army report raises questions about U.S. preparedness at Iran war's start",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064017/internal-army-report-raises-questions-about-u-s-preparedness-at-iran-wars-start",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "An internal U.S. Army report has raised questions about U.S. preparedness in the first days of the war with Iran, when a drone attack killed six Americans on a base in Kuwait.",
+    "published": "2026-12-04T09:42:42+00:00",
+    "outlets": 1,
+    "score": 0.991
+   },
+   {
+    "id": "five-dead-in-serious-incident-at-russian-nuclear-centre-offi",
+    "title": "Five dead in serious incident at Russian nuclear centre, officials say",
+    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "A key research facility in the closed town of Sarov has reported an emergency, but local officials say there is no cause for concern.",
+    "published": "2026-12-04T09:21:24+00:00",
+    "outlets": 1,
+    "score": 0.974
+   },
+   {
+    "id": "arrest-of-wildlife-reserve-head-sparks-debate-over-conservat",
+    "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+    "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the…",
+    "published": "2026-12-04T07:00:39+00:00",
+    "outlets": 1,
+    "score": 0.952
+   },
+   {
+    "id": "edmundo-gonz-lez-venezuela-s-election-winner-returns-from-ex",
+    "title": "Edmundo González, Venezuela's election winner, returns from exile in Spain",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064742/edmundo-gonzalez-venezuela-return",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "González, the retired ambassador widely recognized as the winner of Venezuela's last presidential election, returned from exile Thursday, more than two years after he left the country to…",
+    "published": "2026-12-04T06:32:22+00:00",
+    "outlets": 2,
+    "score": 0.85
+   },
+   {
+    "id": "head-of-nobel-peace-prize-committee-won-t-get-second-term-in",
+    "title": "Head of Nobel Peace Prize committee won't get second term in rare move",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "The move follows claims by President Trump that the peace prize is political and tied to the Norwegian government. Trump has long coveted for himself what is considered one of the world's…",
+    "published": "2026-12-04T07:12:34+00:00",
+    "outlets": 1,
+    "score": 0.784
+   },
+   {
+    "id": "dog-poo-decoys-and-diy-detectives-parcel-theft-victims-tackl",
+    "title": "Dog-poo decoys and DIY detectives - parcel-theft victims tackle crimes police can't stop",
+    "link": "https://www.bbc.co.uk/news/articles/cm98xj189ly3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Parcel thefts from doorsteps almost never results in an arrest, figures from police forces suggest.",
+    "published": "2026-12-04T05:58:39+00:00",
+    "outlets": 1,
+    "score": 0.737
+   }
+  ],
+  "Science": [
+   {
+    "id": "wildlife-traffic-can-roam-freely-across-this-unique-californ",
+    "title": "Wildlife traffic can roam freely across this unique California highway crossing",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064071/wildlife-traffic-can-roam-freely-across-this-unique-california-highway-crossing",
+    "source": "NPR Science",
+    "topic": "Science",
+    "summary": "The Wallis Annenberg Wildlife Crossing opened Dec. 2, becoming the largest overpass in the world. It stretches across US 101, west of Los Angeles, allowing deer, foxes and mountain lions…",
+    "published": "2026-12-04T09:41:53+00:00",
+    "outlets": 1,
+    "score": 0.99
+   },
+   {
+    "id": "carney-ditches-canada-s-2030-emissions-target-as-house-passe",
+    "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
+    "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
+    "source": "The Guardian",
+    "topic": "Science",
+    "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss…",
+    "published": "2026-12-04T05:24:32+00:00",
+    "outlets": 1,
+    "score": 0.27
+   }
+  ],
+  "Sports": [
+   {
+    "id": "olympic-cycling-gold-medallist-barker-retires-after-crash",
+    "title": "Olympic cycling gold medallist Barker retires after crash",
+    "link": "https://www.bbc.co.uk/sport/olympics/articles/cq2d970k769po?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Elinor Barker says she was left with no choice but to step away from cycling as she continues to recover from a crash while training in the summer.",
+    "published": "2026-12-04T08:00:56+00:00",
+    "outlets": 1,
+    "score": 0.91
+   },
+   {
+    "id": "myles-garrett-injury-rams-star-pass-rusher-exits-loss-vs-chi",
+    "title": "Myles Garrett injury: Rams star pass rusher exits loss vs. Chiefs early with hamstring injuries",
+    "link": "https://www.cbssports.com/nfl/news/myles-garrett-injury-update-hamstring-rams-chiefs-tnf/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Garrett tweaked both of his hamstrings in the Thursday night matchup",
+    "published": "2026-12-04T05:23:40+00:00",
+    "outlets": 1,
+    "score": 0.799
+   },
+   {
+    "id": "usl-seeking-new-ownership-for-spokane-velocity-amid-club-s-r",
+    "title": "USL seeking new ownership for Spokane Velocity amid club’s recent financial crisis",
+    "link": "https://www.cbssports.com/soccer/news/usl-seeking-new-ownership-for-spokane-velocity-amid-recent-financial-crisis/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The league is working to replace ownership group Aequus Sports after missed player paychecks, lapsed health insurance and mounting financial troubles raised questions about the club's future",
+    "published": "2026-12-04T04:29:11+00:00",
+    "outlets": 1,
+    "score": 0.526
+   },
+   {
+    "id": "missing-the-maddison-x-factor-de-zerbi-struggles-for-spurs-f",
+    "title": "Missing the Maddison X-factor - De Zerbi struggles for Spurs fix",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c623jrn9k9gjo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Seeking a response after a poor first half against Fulham, Spurs manager Roberto de Zerbi made a triple substitution and changed his formation. Unfortunately for him, the man he really…",
+    "published": "2026-12-03T22:46:44+00:00",
+    "outlets": 1,
+    "score": 0.396
+   },
+   {
+    "id": "lsu-s-punishment-for-rj-luis-fallout-suspension-for-coach-wi",
+    "title": "LSU's punishment for RJ Luis fallout: Suspension for coach Will Wade, forfeit of non-conference game",
+    "link": "https://www.cbssports.com/college-basketball/news/lsus-punishment-for-rj-luis-fallout-suspension-for-coach-will-wade-forfeit-of-non-conference-game/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The SEC opted against expelling the school and spared Wade the league's standard 16-game ban after Luis played in NBA preseason games before returning to college",
+    "published": "2026-12-04T02:55:39+00:00",
+    "outlets": 1,
+    "score": 0.372
+   },
+   {
+    "id": "the-quickest-fa-cup-goal-that-will-never-be-watched-back",
+    "title": "The quickest FA Cup goal that will never be watched back",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6z0knpdzvpyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Gareth Morris holds a special place in FA Cup folklore after scoring what is believed to be the quickest goal ever scored in the competition.",
+    "published": "2026-12-04T06:35:58+00:00",
+    "outlets": 1,
+    "score": 0.303
    }
   ],
   "Finance": [
    {
-    "id": "gold-jumps-almost-3-as-bitcoin-slides-on-latest-encryption-p",
-    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
-    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "id": "top-chinese-golf-courses-shut-abruptly-in-biggest-scale-crac",
+    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+    "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
     "source": "CNBC Finance",
     "topic": "Finance",
-    "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
-    "published": "2026-12-03T18:15:25+00:00",
+    "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
+    "published": "2026-12-04T05:17:33+00:00",
     "outlets": 1,
-    "score": 0.977
+    "score": 0.795
+   },
+   {
+    "id": "regulator-wants-to-rein-in-prediction-markets-incentive-prog",
+    "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+    "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+    "source": "CNBC Investing",
+    "topic": "Finance",
+    "summary": "It’s the latest move by the Commodity Futures Trading Commission to rein in prediction markets, even as it supports the industry’s growth.",
+    "published": "2026-12-03T19:08:31+00:00",
+    "outlets": 1,
+    "score": 0.478
+   },
+   {
+    "id": "robot-startup-foundation-ceo-fires-co-founder-mike-leblanc-a",
+    "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+    "published": "2026-12-04T02:13:48+00:00",
+    "outlets": 1,
+    "score": 0.47
    },
    {
     "id": "buffett-s-best-advice-for-most-individual-investors",
@@ -708,7 +686,18 @@
     "summary": "Buffett's advice to stick with index funds and avoid high fees is often overlooked — at investors' peril.",
     "published": "2026-12-03T13:46:23+00:00",
     "outlets": 1,
-    "score": 0.781
+    "score": 0.252
+   },
+   {
+    "id": "gold-jumps-almost-3-as-bitcoin-slides-on-latest-encryption-p",
+    "title": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+    "link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems.",
+    "published": "2026-12-03T20:04:53+00:00",
+    "outlets": 1,
+    "score": 0.213
    },
    {
     "id": "major-crypto-political-donors-lend-trump-media-450-million-t",
@@ -719,136 +708,171 @@
     "summary": "Coinbase and Blockchain.com collectively lent Trump Media $450 million through affiliates to help repay debt tied to its bitcoin bet.",
     "published": "2026-12-03T16:13:18+00:00",
     "outlets": 1,
-    "score": 0.608
-   },
-   {
-    "id": "bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital",
-    "title": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
-    "link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street.",
-    "published": "2026-12-03T12:00:01+00:00",
-    "outlets": 1,
-    "score": 0.376
-   },
-   {
-    "id": "bitcoin-is-tanking-amid-quantum-computing-risks-here-s-why",
-    "title": "Bitcoin is tanking amid quantum computing risks. Here's why.",
-    "link": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/",
-    "source": "CBS News",
-    "topic": "Finance",
-    "summary": "Bitcoin tumbled to a two-year low on Thursday after a cybersecurity warning from the National Security Agency.",
-    "published": "2026-12-03T17:02:20+00:00",
-    "outlets": 1,
-    "score": 0.218
-   },
-   {
-    "id": "warren-buffett-the-billionaire-sage-of-investing-dies-at-age",
-    "title": "Warren Buffett, the billionaire sage of investing, dies at age 96",
-    "link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "An affable tycoon and philanthropist, Warren Buffett became one of the world's richest and most respected investors.",
-    "published": "2026-12-02T09:37:40+00:00",
-    "outlets": 2,
-    "score": 0.213
+    "score": 0.148
    }
   ],
-  "World": [
+  "Local": [
    {
-    "id": "detention-of-nigerian-journalists-under-cyberstalking-law-pr",
-    "title": "Detention of Nigerian journalists under cyberstalking law prompts outrage",
-    "link": "https://www.theguardian.com/world/2026/dec/03/detention-nigerian-journalists-cyberstalking-law-daniel-ojukwu-fisayo-soyombo",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Daniel Ojukwu and Fisayo Soyombo, who investigated alleged government corruption, remanded in custody in run-up to general elections The detention under a controversial cyberstalking law…",
-    "published": "2026-12-03T16:13:15+00:00",
-    "outlets": 1,
-    "score": 0.97
+    "id": "nvidia-scandal-deepens-as-congress-grills-ceo-jensen-huang",
+    "title": "Nvidia Scandal Deepens as Congress Grills CEO Jensen Huang",
+    "link": "https://ww2.kqed.org/news/2026/12/03/nvidia-scandal-deepens-as-congress-grills-ceo-jensen-huang/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Congress grills Nvidia CEO Jensen Huang about his affair with an alleged Chinese spy as California leaders say the state will move forward with AI regulations on its own.",
+    "published": "2026-12-04T01:10:00+00:00",
+    "outlets": 2,
+    "score": 0.741
    },
    {
-    "id": "greetings-from-bahrain-whose-ancient-fort-stands-as-empires",
-    "title": "Greetings from Bahrain, whose ancient fort stands as empires come and go",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-6060476/bahrain-fort-qalat-al-bahrain",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "Bahrain's fort, known as Qal'at al-Bahrain, represents what UNESCO calls an \"exceptional example\" of nearly 4,500 years of continuous occupation.",
-    "published": "2026-12-03T17:34:54+00:00",
+    "id": "amazon-unlists-most-ai-chatbot-toys-over-child-safety-concer",
+    "title": "Amazon Unlists Most AI Chatbot Toys Over Child Safety Concerns",
+    "link": "https://ww2.kqed.org/news/2026/12/03/amazon-unlists-most-ai-chatbot-toys-over-child-safety-concerns/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Child advocacy groups urged the online retailer to stop selling AI toys until they’re proven safe. A California law will soon ban the sale of these toys over the next four years.",
+    "published": "2026-12-04T00:54:21+00:00",
     "outlets": 1,
-    "score": 0.944
+    "score": 0.44
    },
    {
-    "id": "tech-companies-issue-urgent-call-for-advanced-security-over",
-    "title": "Tech companies issue urgent call for advanced security over AI threat",
-    "link": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Major tech firms are calling for encryption upgrades after a warning from US security agency the NSA.",
-    "published": "2026-12-03T14:55:41+00:00",
+    "id": "sonoma-county-advocates-ask-for-more-support-after-ice-detai",
+    "title": "Sonoma County Advocates Ask for More Support After ICE Detains 7, Ramps Up Enforcement",
+    "link": "https://ww2.kqed.org/news/2026/12/03/sonoma-county-advocates-ask-for-more-support-after-ice-detains-7-ramps-up-enforcement/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "In one incident on Wednesday, Rohnert Park police pulled over a vehicle for traffic violations and realized it was ICE.",
+    "published": "2026-12-04T00:19:42+00:00",
     "outlets": 1,
-    "score": 0.827
+    "score": 0.326
    },
    {
-    "id": "india-s-parliament-expansion-draws-scrutiny-over-gerrymander",
-    "title": "India's parliament expansion draws scrutiny over gerrymandering, Modi gains",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156762/indias-parliament-expansion-draws-scrutiny-over-gerrymandering-modi-gains",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "The expansion ties to delimitation, potentially affecting representation between northern and southern states. Critics fear it could advantage Modi's strongholds, despite government…",
-    "published": "2026-12-03T14:26:00+00:00",
+    "id": "jury-begins-deliberations-in-sheng-thao-s-bribery-case-as-de",
+    "title": "Jury Begins Deliberations in Sheng Thao’s Bribery Case as Defense Seeks to Toss Verdict",
+    "link": "https://ww2.kqed.org/news/2026/12/03/jury-begins-deliberations-in-sheng-thaos-bribery-case-as-defense-seeks-to-toss-verdict/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "A late-stage motion filed by defense attorneys asks the judge to dismiss the case, arguing that a key witness lied on the stand and that prosecutors failed to correct him.",
+    "published": "2026-12-03T21:55:28+00:00",
     "outlets": 1,
-    "score": 0.556
+    "score": 0.234
    },
    {
-    "id": "russia-strikes-shopping-centre-as-wave-of-deadly-attacks-cau",
-    "title": "Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv",
-    "link": "https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.",
-    "published": "2026-12-03T16:49:43+00:00",
+    "id": "tensions-build-as-proposal-to-cut-san-francisco-real-estate",
+    "title": "Tensions Build as Proposal to Cut San Francisco Real Estate Transfer Tax Moves Forward",
+    "link": "https://ww2.kqed.org/news/2026/12/03/tensions-build-as-proposal-to-cut-san-francisco-real-estate-transfer-tax-moves-forward/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Supporters of the BUILD Act say it will spur development at a time when San Francisco needs to boost housing affordability.",
+    "published": "2026-12-03T20:30:00+00:00",
     "outlets": 1,
-    "score": 0.479
+    "score": 0.183
    },
    {
-    "id": "landlord-tax-to-be-introduced-in-scotland-snp-announces-in",
-    "title": "'Landlord tax' to be introduced in Scotland, SNP announces in budget",
-    "link": "https://www.bbc.co.uk/news/articles/c6qx5y8lgjn1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Finance Secretary Jenny Gilruth has announced the government's tax and spending plans for 2027-28.",
-    "published": "2026-12-03T17:44:42+00:00",
+    "id": "los-gatos-approves-longer-prayer-hours-for-town-s-only-mosqu",
+    "title": "Los Gatos Approves Longer Prayer Hours for Town’s Only Mosque",
+    "link": "https://ww2.kqed.org/news/2026/12/03/los-gatos-approves-later-prayer-hours-for-towns-only-mosque/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The decision will allow the West Valley Muslim Association to stay open later during Ramadan prayer time.",
+    "published": "2026-12-03T20:09:10+00:00",
     "outlets": 1,
-    "score": 0.442
+    "score": 0.155
+   }
+  ],
+  "Tech": [
+   {
+    "id": "tesla-shareholders-lavish-praise-on-elon-musk-and-his-robots",
+    "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while…",
+    "published": "2026-12-04T00:10:18+00:00",
+    "outlets": 1,
+    "score": 0.615
+   },
+   {
+    "id": "the-nsa-s-six-steps-to-prepare-for-post-quantum-cryptography",
+    "title": "The NSA's six steps to prepare for post-quantum cryptography",
+    "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Preparing for quantum-safe encryption means securing today's systems.",
+    "published": "2026-12-03T22:46:16+00:00",
+    "outlets": 1,
+    "score": 0.573
+   },
+   {
+    "id": "silicon-valley-is-this-your-king",
+    "title": "Silicon Valley, is this your king?",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was…",
+    "published": "2026-12-03T23:34:16+00:00",
+    "outlets": 1,
+    "score": 0.412
+   },
+   {
+    "id": "man-dies-after-eating-cheesesteak-deepening-mystery-of-tick",
+    "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+    "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+    "published": "2026-12-03T22:27:30+00:00",
+    "outlets": 1,
+    "score": 0.389
+   },
+   {
+    "id": "rumors-of-the-encryption-ai-apocalypse-keep-coming",
+    "title": "Rumors of the encryption AI apocalypse keep coming",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post.…",
+    "published": "2026-12-03T23:24:01+00:00",
+    "outlets": 1,
+    "score": 0.311
+   },
+   {
+    "id": "9-big-moments-from-jensen-huang-s-hearing",
+    "title": "9 big moments from Jensen Huang’s hearing",
+    "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They…",
+    "published": "2026-12-03T21:59:43+00:00",
+    "outlets": 1,
+    "score": 0.305
    }
   ],
   "Economy": [
    {
-    "id": "electricity-grid-operator-boss-resigns-as-government-backs-f",
-    "title": "Electricity grid operator boss resigns as government backs fresh leadership",
-    "link": "https://www.bbc.co.uk/news/articles/cr20vzlgq2z5o?at_medium=RSS&at_campaign=rss",
+    "id": "bitcoin-hits-two-year-low-over-ai-encryption-fears",
+    "title": "Bitcoin hits two-year low over AI encryption fears",
+    "link": "https://www.bbc.co.uk/news/articles/cw5y12262y5no?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "The government says it supports the decision by Neso's board that fresh leadership was needed",
-    "published": "2026-12-03T17:49:22+00:00",
+    "summary": "Some of the world's biggest tech firms have urged organisations to update their encryption systems.",
+    "published": "2026-12-04T09:37:17+00:00",
     "outlets": 1,
-    "score": 0.956
+    "score": 0.519
    },
    {
-    "id": "petrol-prices-fall-16p-in-november-in-biggest-monthly-drop-o",
-    "title": "Petrol prices fall 16p in November in biggest monthly drop on record",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
+    "id": "the-biggest-revelations-of-jensen-huang-s-week-in-washington",
+    "title": "The biggest revelations of Jensen Huang's week in Washington",
+    "link": "https://www.bbc.co.uk/news/articles/cw1l0r63np6qo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-    "published": "2026-12-03T07:12:58+00:00",
+    "summary": "The Nvidia boss was questioned for many hours by lawmakers in public and private hearings.",
+    "published": "2026-12-03T22:51:27+00:00",
     "outlets": 1,
-    "score": 0.388
+    "score": 0.397
    },
    {
-    "id": "job-hunting-employers-prefer-critical-thinking-skills-to-ai",
-    "title": "Job hunting? Employers prefer critical-thinking skills to AI chops",
+    "id": "new-hires-need-critical-thinking-skills-more-than-ai-tricks",
+    "title": "New hires need critical-thinking skills more than AI tricks, companies say",
     "link": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
     "source": "NPR Economy",
     "topic": "Economy",
@@ -858,37 +882,37 @@
     "score": 0.35
    },
    {
-    "id": "criminal-drug-groups-strengthening-hold-on-brazilian-amazon",
-    "title": "Criminal drug groups strengthening hold on Brazilian Amazon, report finds",
-    "link": "https://www.theguardian.com/world/2026/dec/03/criminal-drug-groups-strengthening-hold-on-brazilian-amazon-report-finds",
-    "source": "The Guardian",
-    "topic": "Economy",
-    "summary": "Factions now in 423 of 773 municipalities, researchers say, with 56% of Amazon’s economy exposed to organised crime Drug factions are strengthening their stranglehold on the Brazilian…",
-    "published": "2026-12-03T17:27:47+00:00",
-    "outlets": 1,
-    "score": 0.318
-   },
-   {
-    "id": "suspected-china-spy-alice-huang-asked-jensen-huang-for-nvidi",
-    "title": "Suspected China spy Alice Huang asked Jensen Huang for Nvidia job, says lawmaker",
-    "link": "https://www.bbc.co.uk/news/articles/ckqx5ywn9r5lo?at_medium=RSS&at_campaign=rss",
+    "id": "number-of-billionaires-hits-record-high-banking-giant-says",
+    "title": "Number of billionaires hits record high, banking giant says",
+    "link": "https://www.bbc.co.uk/news/articles/cm742wxl49p1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "The revelation came from Democratic congressman Gregory Meeks ahead of more testimony on Thursday by Jensen Huang.",
-    "published": "2026-12-03T10:18:30+00:00",
+    "summary": "The combined wealth of the world's billionaires now totals almost $20tn, according to Swiss bank UBS.",
+    "published": "2026-12-04T01:51:56+00:00",
     "outlets": 1,
-    "score": 0.279
+    "score": 0.285
    },
    {
-    "id": "christmas-arrives-for-alstom-with-1-7bn-rail-deal",
-    "title": "'Christmas arrives' for Alstom with £1.7bn rail deal",
-    "link": "https://www.bbc.co.uk/news/articles/c3vg2kq44gx1o?at_medium=RSS&at_campaign=rss",
+    "id": "who-are-the-winners-and-losers-from-the-scottish-budget",
+    "title": "Who are the winners and losers from the Scottish Budget?",
+    "link": "https://www.bbc.co.uk/news/articles/cm868vjl9502o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "Alstom is chosen to deliver the new fleet, which will be built at its base in Derby.",
-    "published": "2026-12-03T12:36:41+00:00",
+    "summary": "BBC Verify has examined what we know about how the Scottish Budget is likely to affect different groups across the country.",
+    "published": "2026-12-04T06:26:00+00:00",
     "outlets": 1,
-    "score": 0.16
+    "score": 0.227
+   },
+   {
+    "id": "from-spending-limits-to-wacky-gifts-what-makes-a-good-secret",
+    "title": "From spending limits to wacky gifts: What makes a good Secret Santa present?",
+    "link": "https://www.bbc.co.uk/news/articles/c8e39xwq0q35o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Shoppers share their thoughts on what makes a good gift exchange and how it can go wrong.",
+    "published": "2026-12-04T00:09:49+00:00",
+    "outlets": 1,
+    "score": 0.22
    }
   ],
   "Health": [
@@ -901,7 +925,7 @@
     "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
     "published": "2026-12-03T15:28:16+00:00",
     "outlets": 1,
-    "score": 0.85
+    "score": 0.398
    },
    {
     "id": "ready-to-find-a-new-life-purpose-here-s-a-tool-to-map-your-n",
@@ -912,7 +936,7 @@
     "summary": "If you're looking for a new direction in midlife, try this no-pressure approach to finding your passion.",
     "published": "2026-12-03T12:01:00+00:00",
     "outlets": 1,
-    "score": 0.493
+    "score": 0.241
    },
    {
     "id": "trump-administration-proposes-new-school-lunch-rules-and-a-d",
@@ -923,20 +947,18 @@
     "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
     "published": "2026-12-03T04:32:36+00:00",
     "outlets": 1,
-    "score": 0.259
-   }
-  ],
-  "Science": [
+    "score": 0.184
+   },
    {
-    "id": "it-s-completely-off-the-charts-el-ni-o-phenomenon-is-strong",
-    "title": "'It's completely off the charts': El Niño phenomenon is strongest since records began, UN declares",
-    "link": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Science",
-    "summary": "This year's El Niño is the strongest since records began in 1950, the UN's weather and climate agency says.",
-    "published": "2026-12-03T09:49:12+00:00",
+    "id": "woman-allegedly-used-fake-cancer-diagnosis-to-con-friends-an",
+    "title": "Woman allegedly used fake cancer diagnosis to con friends and family, prosecutors say",
+    "link": "https://www.cbsnews.com/video/woman-allegedly-used-fake-cancer-diagnosis-con-friends-family-prosecutors-say/",
+    "source": "CBS News",
+    "topic": "Health",
+    "summary": "For over a decade, prosecutors say a young woman in Maryland told friends and family that she had cancer and needed money for treatments, but it was all a lie. Mark Strassmann reports.",
+    "published": "2026-12-04T00:40:00+00:00",
     "outlets": 1,
-    "score": 0.225
+    "score": 0.164
    }
   ]
  }
