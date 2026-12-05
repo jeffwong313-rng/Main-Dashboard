@@ -1,72 +1,226 @@
 {
- "generated": "2026-12-05T01:41:12+00:00",
- "generatedLocal": "2026-12-04 17:41",
+ "generated": "2026-12-05T10:29:23+00:00",
+ "generatedLocal": "2026-12-05 02:29",
  "top": [
+  {
+   "id": "us-ambassador-to-un-mike-waltz-named-as-new-white-house-pres",
+   "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+   "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+   "published": "2026-12-05T10:04:08+00:00",
+   "outlets": 4,
+   "score": 1.592
+  },
+  {
+   "id": "pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormu",
+   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+   "published": "2026-12-05T08:40:39+00:00",
+   "outlets": 2,
+   "score": 1.386
+  },
+  {
+   "id": "what-an-expert-in-good-neighboring-wishes-you-d-do-for-the-f",
+   "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+   "source": "NPR",
+   "topic": "U.S.",
+   "summary": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+   "published": "2026-12-05T10:02:00+00:00",
+   "outlets": 1,
+   "score": 1.271
+  },
+  {
+   "id": "iran-doubles-down-on-demands-to-end-war-reopen-strait-of-hor",
+   "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+   "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+   "published": "2026-12-05T10:04:35+00:00",
+   "outlets": 1,
+   "score": 1.175
+  },
+  {
+   "id": "keep-ai-under-human-control-or-risk-extinction-anthropic-inv",
+   "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+   "published": "2026-12-05T06:57:02+00:00",
+   "outlets": 1,
+   "score": 1.089
+  },
+  {
+   "id": "interactive-animated-feature-replica-unveils-first-trailer-e",
+   "title": "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
+   "link": "https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Next Interactive Studio has debuted the first trailer for “Replica,” an interactive animated feature built to let theater audiences shape the film’s plot in real time. The new footage…",
+   "published": "2026-12-05T10:17:42+00:00",
+   "outlets": 1,
+   "score": 0.99
+  },
+  {
+   "id": "this-is-an-emergency-cities-brace-for-medicaid-cuts-with-di",
+   "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health…",
+   "published": "2026-12-05T10:00:00+00:00",
+   "outlets": 1,
+   "score": 0.976
+  },
+  {
+   "id": "the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually",
+   "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+   "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+   "published": "2026-12-05T10:00:00+00:00",
+   "outlets": 1,
+   "score": 0.976
+  },
+  {
+   "id": "for-some-patients-psychedelic-treatment-brings-new-troubles",
+   "title": "For some patients, psychedelic treatment brings new troubles",
+   "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+   "published": "2026-12-05T10:00:00+00:00",
+   "outlets": 1,
+   "score": 0.875
+  },
+  {
+   "id": "from-anfield-to-harvard-origi-on-liverpool-and-life-after-fo",
+   "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+   "published": "2026-12-05T06:47:58+00:00",
+   "outlets": 1,
+   "score": 0.832
+  },
+  {
+   "id": "heart-surgeon-linked-to-seven-patient-deaths-sacked-by-nhs",
+   "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+   "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+   "published": "2026-12-05T08:53:14+00:00",
+   "outlets": 1,
+   "score": 0.828
+  },
+  {
+   "id": "nba-cup-winners-and-losers-wemby-cooper-duel-doesn-t-disappo",
+   "title": "NBA Cup winners and losers: Wemby-Cooper duel doesn't disappoint; 76ers' perfect clutch record is dead",
+   "link": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "San Antonio and Atlanta advanced to the Cup semifinals with wins on Friday",
+   "published": "2026-12-05T06:41:56+00:00",
+   "outlets": 1,
+   "score": 0.827
+  },
+  {
+   "id": "chamberlain-is-giving-itself-a-permanent-license-to-your-dat",
+   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+   "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right…",
+   "published": "2026-12-05T06:21:39+00:00",
+   "outlets": 1,
+   "score": 0.813
+  },
+  {
+   "id": "at-least-5-reportedly-killed-dozens-held-hostage-in-pakistan",
+   "title": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
+   "link": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "A provincial official blamed the attack, in which at least five people were killed, on separatist militants",
+   "published": "2026-12-05T09:55:26+00:00",
+   "outlets": 1,
+   "score": 0.804
+  },
+  {
+   "id": "huang-said-i-do-not-recall-and-i-don-t-know-more-than-250-ti",
+   "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+   "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+   "published": "2026-12-05T03:44:06+00:00",
+   "outlets": 1,
+   "score": 0.713
+  },
+  {
+   "id": "ranveer-singh-s-dhurandhar-duology-returns-to-cinemas-for-ma",
+   "title": "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
+   "link": "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Ranveer Singh’s blockbuster “Dhurandhar” and its sequel, “Dhurandhar The Revenge,” will return to cinemas as a back-to-back marathon on March 19, 2027, the date the second film turns one.…",
+   "published": "2026-12-05T09:56:26+00:00",
+   "outlets": 1,
+   "score": 0.671
+  },
   {
    "id": "us-supreme-court-will-not-stop-fort-hood-attacker-s-executio",
    "title": "US Supreme Court will not stop Fort Hood attacker's execution",
    "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "topic": "U.S.",
-   "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-   "published": "2026-12-05T01:26:01+00:00",
-   "outlets": 3,
-   "score": 1.935
-  },
-  {
-   "id": "pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormu",
-   "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-   "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
-   "published": "2026-12-05T01:39:30+00:00",
+   "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+   "published": "2026-12-05T02:00:24+00:00",
    "outlets": 2,
-   "score": 1.613
+   "score": 0.67
   },
   {
-   "id": "man-jailed-for-murdering-woman-24-in-attack-copying-dexter-t",
-   "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-   "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
-   "published": "2026-12-04T15:32:43+00:00",
-   "outlets": 1,
-   "score": 1.018
-  },
-  {
-   "id": "nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-mis",
-   "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
-   "link": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
-   "source": "CBS Sports",
+   "id": "bancroft-in-test-contention-despite-cummins-issues",
+   "title": "Bancroft in Test contention despite Cummins issues",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
    "topic": "Sports",
-   "summary": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
-   "published": "2026-12-05T01:36:44+00:00",
+   "summary": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
+   "published": "2026-12-05T08:29:27+00:00",
    "outlets": 1,
-   "score": 0.996
+   "score": 0.624
   },
   {
-   "id": "billie-holiday-gets-trump-pardon-for-1940s-drug-case",
-   "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
-   "link": "https://variety.com/2026/music/news/billie-holiday-trump-pardon-drug-case-1236966361/",
-   "source": "Variety",
+   "id": "15-pop-culture-moments-that-defined-2026-from-bad-bunny-to-b",
+   "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+   "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
    "topic": "Entertainment",
-   "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday…",
-   "published": "2026-12-05T01:19:47+00:00",
+   "summary": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+   "published": "2026-12-05T01:00:02+00:00",
    "outlets": 1,
-   "score": 0.982
+   "score": 0.622
   },
   {
-   "id": "federal-court-allows-kennedy-center-s-main-building-to-close",
-   "title": "Federal court allows Kennedy Center's main building to close for renovations",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public…",
-   "published": "2026-12-04T20:55:52+00:00",
+   "id": "five-killed-and-foreign-hostages-seized-in-militant-attack-o",
+   "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+   "published": "2026-12-05T08:10:36+00:00",
    "outlets": 1,
-   "score": 1.025
+   "score": 0.614
   },
   {
    "id": "it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden",
@@ -77,40 +231,7 @@
    "summary": "The club is immediately shutting down, saying it was unable to secure funding for a new venue and its long-term future.",
    "published": "2026-12-05T00:39:16+00:00",
    "outlets": 1,
-   "score": 0.95
-  },
-  {
-   "id": "chamberlain-is-giving-itself-a-permanent-license-to-your-dat",
-   "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-   "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right…",
-   "published": "2026-12-04T23:53:45+00:00",
-   "outlets": 1,
-   "score": 0.914
-  },
-  {
-   "id": "10-years-on-how-pizzagate-changed-political-discourse-in-the",
-   "title": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. \"Pizzagate\" — as it's now known — has left a lasting mark on American politics.",
-   "published": "2026-12-04T23:28:59+00:00",
-   "outlets": 1,
-   "score": 0.896
-  },
-  {
-   "id": "planes-drop-leaflets-over-havana-calling-for-free-cuban-elec",
-   "title": "Planes drop leaflets over Havana calling for free Cuban elections",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6065247/planes-drop-leaflets-cuba",
-   "source": "NPR World",
-   "topic": "World",
-   "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government…",
-   "published": "2026-12-04T17:45:22+00:00",
-   "outlets": 1,
-   "score": 0.874
+   "score": 0.612
   },
   {
    "id": "california-to-chatbot-weary-customers-starting-in-2027-you-c",
@@ -121,7 +242,7 @@
    "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
    "published": "2026-12-04T22:52:03+00:00",
    "outlets": 1,
-   "score": 0.869
+   "score": 0.559
   },
   {
    "id": "odds-that-jensen-huang-departs-nvidia-again-rise-after-congr",
@@ -132,7 +253,7 @@
    "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
    "published": "2026-12-04T22:49:18+00:00",
    "outlets": 1,
-   "score": 0.867
+   "score": 0.558
   },
   {
    "id": "u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
@@ -143,221 +264,133 @@
    "summary": "The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
    "published": "2026-12-04T22:48:50+00:00",
    "outlets": 1,
-   "score": 0.866
+   "score": 0.558
   },
   {
-   "id": "house-lawmakers-release-jensen-huang-transcript-from-intervi",
-   "title": "House lawmakers release Jensen Huang transcript from interview",
-   "link": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "It was the first time since being ousted and then reinstated as CEO that Nvidia's Jensen Huang appeared before lawmakers. The House members who questioned him were not satisfied.",
-   "published": "2026-12-05T01:37:45+00:00",
-   "outlets": 1,
-   "score": 0.825
-  },
-  {
-   "id": "nvidia-shares-tumble-and-us-markets-slide-on-ongoing-ai-conc",
-   "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-   "published": "2026-12-04T21:14:42+00:00",
-   "outlets": 1,
-   "score": 0.801
-  },
-  {
-   "id": "options-bulls-flock-to-overlooked-cybersecurity-etfs-as-tech",
-   "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
-   "link": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html",
-   "source": "CNBC Investing",
-   "topic": "Finance",
-   "summary": "Cybersecurity ETFs are a standout for options traders as the greater tech sector slides.",
-   "published": "2026-12-04T20:13:14+00:00",
-   "outlets": 1,
-   "score": 0.761
-  },
-  {
-   "id": "five-killed-in-explosion-at-russian-nuclear-centre-officials",
-   "title": "Five killed in explosion at Russian nuclear centre, officials say",
-   "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-   "published": "2026-12-04T18:19:52+00:00",
-   "outlets": 1,
-   "score": 0.692
-  },
-  {
-   "id": "oregon-hires-chip-kelly-as-oc-ducks-reunite-with-former-head",
-   "title": "Oregon hires Chip Kelly as OC: Ducks reunite with former head coach to lead offense",
-   "link": "https://www.cbssports.com/college-football/news/chip-kelly-oregon-offensive-coordinator-hire-candidate/",
+   "id": "illinois-makes-statement-as-national-championship-favorite-w",
+   "title": "Illinois makes statement as national championship favorite with historic romp of UConn",
+   "link": "https://www.cbssports.com/college-basketball/news/illinois-uconn-david-mirkovic-united-center-national-championship-favorite/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "Kelly won three conference titles and played for a national championship as the Ducks' head coach",
-   "published": "2026-12-05T01:32:34+00:00",
+   "summary": "Illinois' 90-68 beatdown of UConn on Friday night had Danny Hurley describing the Illini as this season's national championship favorite",
+   "published": "2026-12-05T05:43:52+00:00",
    "outlets": 1,
-   "score": 0.685
-  },
-  {
-   "id": "fbi-interviews-former-usaid-officials-about-documents-newly",
-   "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-   "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the…",
-   "published": "2026-12-04T17:42:40+00:00",
-   "outlets": 1,
-   "score": 0.671
-  },
-  {
-   "id": "phoebe-bridgers-on-her-primetime-acting-debut-and-rocking-he",
-   "title": "Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’",
-   "link": "https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Before “Primetime,” the very accomplished Phoebe Bridgers had a couple of achievements missing from her resume that many musicians can’t wait to take care of: acting in a film, and doing a…",
-   "published": "2026-12-05T00:54:59+00:00",
-   "outlets": 1,
-   "score": 0.664
-  },
-  {
-   "id": "california-is-about-to-have-its-most-diverse-legislature-in",
-   "title": "California Is About to Have Its Most Diverse Legislature in State History",
-   "link": "https://ww2.kqed.org/news/2026/12/04/california-is-about-to-have-its-most-diverse-legislature-in-state-history/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "When members are sworn in Monday, both the state Senate and Assembly will have gender parity for the first time, with a record number of people of color serving in the State Capitol.",
-   "published": "2026-12-05T00:17:05+00:00",
-   "outlets": 1,
-   "score": 0.643
-  },
-  {
-   "id": "nvidia-delays-sec-quarterly-report-as-it-probes-huang-s-affa",
-   "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-   "link": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
-   "published": "2026-12-05T01:34:31+00:00",
-   "outlets": 1,
-   "score": 0.628
-  },
-  {
-   "id": "tsmc-breaks-ground-on-fifth-arizona-chipmaking-plant",
-   "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-   "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined…",
-   "published": "2026-12-04T22:57:28+00:00",
-   "outlets": 1,
-   "score": 0.602
-  },
-  {
-   "id": "fernandes-needs-to-show-calmness-and-manners-with-officials",
-   "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
-   "published": "2026-12-04T15:14:51+00:00",
-   "outlets": 1,
-   "score": 0.593
-  },
-  {
-   "id": "democrats-learned-lessons-about-investigating-trump-can-they",
-   "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
-   "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight…",
-   "published": "2026-12-04T22:16:55+00:00",
-   "outlets": 1,
-   "score": 0.582
+   "score": 0.544
   }
  ],
  "topics": {
   "U.S.": [
+   {
+    "id": "us-ambassador-to-un-mike-waltz-named-as-new-white-house-pres",
+    "title": "US Ambassador to UN Mike Waltz named as new White House press secretary",
+    "link": "https://www.bbc.co.uk/news/articles/c6894k714nelo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Waltz previously served as National Security Advisor but left the role after he mistakenly added a journalist to a sensitive Signal chat.",
+    "published": "2026-12-05T10:04:08+00:00",
+    "outlets": 4,
+    "score": 1.592
+   },
+   {
+    "id": "what-an-expert-in-good-neighboring-wishes-you-d-do-for-the-f",
+    "title": "What an expert in good neighboring wishes you'd do for the folks next door",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6060574/what-an-expert-in-good-neighboring-wishes-youd-do-for-the-folks-next-door",
+    "source": "NPR",
+    "topic": "U.S.",
+    "summary": "David Burton started a program to help people become better neighbors. His hot take? We don't need more \"good\" neighbors. We need engaged ones.",
+    "published": "2026-12-05T10:02:00+00:00",
+    "outlets": 1,
+    "score": 1.271
+   },
+   {
+    "id": "this-is-an-emergency-cities-brace-for-medicaid-cuts-with-di",
+    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health…",
+    "published": "2026-12-05T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.976
+   },
+   {
+    "id": "at-least-5-reportedly-killed-dozens-held-hostage-in-pakistan",
+    "title": "At least 5 reportedly killed, dozens held hostage in Pakistan mining camp",
+    "link": "https://www.cbsnews.com/news/pakistan-balochistan-mine-attack-hostages/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "A provincial official blamed the attack, in which at least five people were killed, on separatist militants",
+    "published": "2026-12-05T09:55:26+00:00",
+    "outlets": 1,
+    "score": 0.804
+   },
+   {
+    "id": "huang-said-i-do-not-recall-and-i-don-t-know-more-than-250-ti",
+    "title": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "link": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Newly released transcripts show that the Nvidia boss said \"I don't recall\" 138 times and \"I do not know\" 122 times during nearly 12 hours of testimony.",
+    "published": "2026-12-05T03:44:06+00:00",
+    "outlets": 1,
+    "score": 0.713
+   },
    {
     "id": "us-supreme-court-will-not-stop-fort-hood-attacker-s-executio",
     "title": "US Supreme Court will not stop Fort Hood attacker's execution",
     "link": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
     "topic": "U.S.",
-    "summary": "The execution of Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, had been delayed a number of times. It is now scheduled for Saturday.",
-    "published": "2026-12-05T01:26:01+00:00",
-    "outlets": 3,
-    "score": 1.935
-   },
-   {
-    "id": "pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormu",
-    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
-    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Trump said the pilot \"is in great shape\" but that \"nobody knows exactly what happened to the plane\".",
-    "published": "2026-12-05T01:39:30+00:00",
+    "summary": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday. He has filled last-minute bid to halt the execution.",
+    "published": "2026-12-05T02:00:24+00:00",
     "outlets": 2,
-    "score": 1.613
-   },
-   {
-    "id": "federal-court-allows-kennedy-center-s-main-building-to-close",
-    "title": "Federal court allows Kennedy Center's main building to close for renovations",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6065248/kennedy-center-closure-renovations",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "The judge wrote that the center's main facilities and its finances are in such \"a deeply regrettable state\" that anything short of a full closure \"would be detrimental to the public…",
-    "published": "2026-12-04T20:55:52+00:00",
-    "outlets": 1,
-    "score": 1.025
-   },
-   {
-    "id": "house-lawmakers-release-jensen-huang-transcript-from-intervi",
-    "title": "House lawmakers release Jensen Huang transcript from interview",
-    "link": "https://www.cbsnews.com/news/jensen-huang-transcript-release/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "It was the first time since being ousted and then reinstated as CEO that Nvidia's Jensen Huang appeared before lawmakers. The House members who questioned him were not satisfied.",
-    "published": "2026-12-05T01:37:45+00:00",
-    "outlets": 1,
-    "score": 0.825
-   },
-   {
-    "id": "nvidia-delays-sec-quarterly-report-as-it-probes-huang-s-affa",
-    "title": "Nvidia delays SEC quarterly report as it probes Huang's affairs",
-    "link": "https://www.cbsnews.com/news/nvidia-delays-sec-quarterly-report-material-weaknesses-internal-controls-jensen-huang/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Nvidia said in a filing with the SEC that it is still investigating whether Jensen Huang's affair with Alice Huang violated U.S. laws or company policies.",
-    "published": "2026-12-05T01:34:31+00:00",
-    "outlets": 1,
-    "score": 0.628
-   },
-   {
-    "id": "analysis-trump-s-total-backing-for-nvidia-s-boss-comes-with",
-    "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-    "link": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
-    "published": "2026-12-04T20:03:12+00:00",
-    "outlets": 1,
-    "score": 0.52
+    "score": 0.67
    }
   ],
   "World": [
    {
-    "id": "man-jailed-for-murdering-woman-24-in-attack-copying-dexter-t",
-    "title": "Man jailed for murdering woman, 24, in attack copying Dexter TV show",
-    "link": "https://www.bbc.co.uk/news/articles/c98r7mne5pxyo?at_medium=RSS&at_campaign=rss",
+    "id": "pilot-rescued-after-us-fighter-jet-downed-in-strait-of-hormu",
+    "title": "Pilot rescued after US fighter jet downed in Strait of Hormuz",
+    "link": "https://www.bbc.co.uk/news/articles/ck868y92xjy6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Donald Trump says the pilot \"is in great shape\" and \"nobody knows exactly what happened to the plane\".",
+    "published": "2026-12-05T08:40:39+00:00",
+    "outlets": 2,
+    "score": 1.386
+   },
+   {
+    "id": "keep-ai-under-human-control-or-risk-extinction-anthropic-inv",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "published": "2026-12-05T06:57:02+00:00",
+    "outlets": 1,
+    "score": 1.089
+   },
+   {
+    "id": "heart-surgeon-linked-to-seven-patient-deaths-sacked-by-nhs",
+    "title": "Heart surgeon linked to seven patient deaths sacked by NHS",
+    "link": "https://www.bbc.co.uk/news/articles/c6zxvp2z2ndlo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "topic": "World",
-    "summary": "Benjamin Day is handed a life sentence for the \"horrific, premeditated\" murder of Maria Saceanu.",
-    "published": "2026-12-04T15:32:43+00:00",
+    "summary": "Karen Booth carried out operations she was not skilled enough to perform, an investigation found.",
+    "published": "2026-12-05T08:53:14+00:00",
     "outlets": 1,
-    "score": 1.018
+    "score": 0.828
+   },
+   {
+    "id": "five-killed-and-foreign-hostages-seized-in-militant-attack-o",
+    "title": "Five killed and foreign hostages seized in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Australians and South Africans are reportedly among the hostages at the Reko Diq mining project in Balochistan.",
+    "published": "2026-12-05T08:10:36+00:00",
+    "outlets": 1,
+    "score": 0.614
    },
    {
     "id": "planes-drop-leaflets-over-havana-calling-for-free-cuban-elec",
@@ -368,122 +401,133 @@
     "summary": "Two small planes dropped leaflets over Havana, demanding rights including free elections and free speech, in a move denounced by Cuban President Miguel Díaz-Canel as an anti-government…",
     "published": "2026-12-04T17:45:22+00:00",
     "outlets": 1,
-    "score": 0.874
-   },
-   {
-    "id": "five-killed-in-explosion-at-russian-nuclear-centre-officials",
-    "title": "Five killed in explosion at Russian nuclear centre, officials say",
-    "link": "https://www.bbc.co.uk/news/articles/c8zx9325q13eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Emergency officials say there is \"no threat\" after the incident at the nuclear weapons development and research facility.",
-    "published": "2026-12-04T18:19:52+00:00",
-    "outlets": 1,
-    "score": 0.692
-   },
-   {
-    "id": "ex-trump-adviser-john-bolton-jailed-for-mishandling-classifi",
-    "title": "Ex-Trump adviser John Bolton jailed for mishandling classified material",
-    "link": "https://www.bbc.co.uk/news/articles/cwvg2ryy4np3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Trump's former national security adviser is sentenced to six months for sharing diary entries covering high-level briefings and meetings with his family.",
-    "published": "2026-12-04T22:26:29+00:00",
-    "outlets": 1,
-    "score": 0.582
-   },
-   {
-    "id": "trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-i",
-    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "published": "2026-12-04T21:13:36+00:00",
-    "outlets": 1,
-    "score": 0.552
-   },
-   {
-    "id": "moscow-demands-the-release-of-a-russian-tv-journalist-in-ice",
-    "title": "Moscow demands the release of a Russian TV journalist in ICE custody",
-    "link": "https://www.npr.org/2026/12/04/g-s1-156938/ice-detains-russian-journalist-mikhail-akinchenko",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "\"If Washington does not immediately release our journalist ... the Russian side will be compelled to act in accordance with the principle of reciprocity,\" said a Foreign Ministry…",
-    "published": "2026-12-04T16:21:45+00:00",
-    "outlets": 1,
     "score": 0.433
+   },
+   {
+    "id": "arrest-of-wildlife-reserve-head-sparks-debate-over-conservat",
+    "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
+    "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the…",
+    "published": "2026-12-04T07:00:39+00:00",
+    "outlets": 1,
+    "score": 0.385
    }
   ],
-  "Sports": [
+  "Politics": [
    {
-    "id": "nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-mis",
-    "title": "NFL Week 13 injury report: 49ers' Deebo Samuel out, Jaguars missing key pieces on offense",
-    "link": "https://www.cbssports.com/nfl/news/nfl-week-13-injury-report-49ers-deebo-samuel-out-jaguars-missing-key-pieces/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Get the latest Week 13 injury updates on Brock Purdy, Joe Burrow, Will Anderson Jr., the banged-up Giants and other notable NFL players",
-    "published": "2026-12-05T01:36:44+00:00",
+    "id": "iran-doubles-down-on-demands-to-end-war-reopen-strait-of-hor",
+    "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
+    "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
+    "published": "2026-12-05T10:04:35+00:00",
     "outlets": 1,
-    "score": 0.996
+    "score": 1.175
    },
    {
-    "id": "oregon-hires-chip-kelly-as-oc-ducks-reunite-with-former-head",
-    "title": "Oregon hires Chip Kelly as OC: Ducks reunite with former head coach to lead offense",
-    "link": "https://www.cbssports.com/college-football/news/chip-kelly-oregon-offensive-coordinator-hire-candidate/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Kelly won three conference titles and played for a national championship as the Ducks' head coach",
-    "published": "2026-12-05T01:32:34+00:00",
+    "id": "the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually",
+    "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
+    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
+    "published": "2026-12-05T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.685
+    "score": 0.976
    },
    {
-    "id": "fernandes-needs-to-show-calmness-and-manners-with-officials",
-    "title": "Fernandes needs to show calmness and manners with officials - Pochettino",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c6jd7jvv0k31o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Manchester United manager Mauricio Pochettino calls on captain Bruno Fernandes to improve his manners and have some empathy with officials.",
-    "published": "2026-12-04T15:14:51+00:00",
+    "id": "nvidia-s-huang-said-i-do-not-recall-138-times-when-questione",
+    "title": "Nvidia's Huang said 'I do not recall' 138 times when questioned by the House",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6066030/jensen-huang-nvidia-house-testimony",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "U.S. House lawmakers released a 253-page transcript from Jensen Huang's nearly 12 hours of closed-door testimony earlier this week before his blistering Senate hearing.",
+    "published": "2026-12-05T03:49:54+00:00",
     "outlets": 1,
-    "score": 0.593
+    "score": 0.494
    },
    {
-    "id": "woods-still-off-the-pace-but-going-in-right-direction",
-    "title": "Woods still off the pace but going in 'right direction'",
-    "link": "https://www.bbc.co.uk/sport/golf/articles/c6m2lxdgjjx2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Tiger Woods makes \"step in the right direction\" after a marginally improved second round at the Hero World Challenge in the Bahamas.",
-    "published": "2026-12-04T20:50:21+00:00",
+    "id": "trump-renames-southern-california-forest-mountain-after-john",
+    "title": "Trump renames Southern California forest, mountain after John Wayne",
+    "link": "https://www.cbsnews.com/news/trump-rename-san-bernardino-national-forest-santiago-peak-john-wayne/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "President Trump announced he will rename the San Bernardino National Forest after John Wayne, following Orange County's decision to remove the actor's name from its Southern California…",
+    "published": "2026-12-05T05:40:17+00:00",
     "outlets": 1,
-    "score": 0.541
+    "score": 0.337
    },
    {
-    "id": "texas-vs-georgia-odds-prediction-time-2026-sec-championship",
-    "title": "Texas vs. Georgia odds, prediction, time: 2026 SEC Championship Game picks from proven model",
-    "link": "https://www.cbssports.com/betting/news/texas-georgia-odds-prediction-time-spread-2026-sec-championship-game-picks-best-bets/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "SportsLine's model has locked in its best bets for 2026 SEC title game featuring the Georgia Bulldogs vs. Texas Longhorns",
-    "published": "2026-12-05T01:20:21+00:00",
+    "id": "10-years-on-how-pizzagate-changed-political-discourse-in-the",
+    "title": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. \"Pizzagate\" — as it's now known — has left a lasting mark on American politics.",
+    "published": "2026-12-04T23:28:59+00:00",
     "outlets": 1,
-    "score": 0.517
+    "score": 0.304
    },
    {
-    "id": "ufc-fight-night-start-time-for-israel-adesanya-vs-roman-kopy",
-    "title": "UFC Fight Night start time for Israel Adesanya vs. Roman Kopylov: Where to watch live on Paramount+",
-    "link": "https://www.cbssports.com/ufc/news/where-watch-ufc-fight-night-saudi-arabia-start-time-live-stream/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "A legend looks to maintain relevance on Saturday in Saudi Arabia",
-    "published": "2026-12-05T01:00:38+00:00",
+    "id": "democrats-learned-lessons-about-investigating-trump-can-they",
+    "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight…",
+    "published": "2026-12-04T22:16:55+00:00",
     "outlets": 1,
-    "score": 0.411
+    "score": 0.231
    }
   ],
   "Entertainment": [
+   {
+    "id": "interactive-animated-feature-replica-unveils-first-trailer-e",
+    "title": "Interactive Animated Feature ‘Replica’ Unveils First Trailer (EXCLUSIVE)",
+    "link": "https://variety.com/2026/digital/news/interactive-animated-feature-replica-first-trailer-1236966484/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Next Interactive Studio has debuted the first trailer for “Replica,” an interactive animated feature built to let theater audiences shape the film’s plot in real time. The new footage…",
+    "published": "2026-12-05T10:17:42+00:00",
+    "outlets": 1,
+    "score": 0.99
+   },
+   {
+    "id": "ranveer-singh-s-dhurandhar-duology-returns-to-cinemas-for-ma",
+    "title": "Ranveer Singh’s ‘Dhurandhar’ Duology Returns to Cinemas for Marathon Re-Release",
+    "link": "https://variety.com/2026/film/news/ranveer-singh-dhurandhar-duology-marathon-rerelease-1236966492/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Ranveer Singh’s blockbuster “Dhurandhar” and its sequel, “Dhurandhar The Revenge,” will return to cinemas as a back-to-back marathon on March 19, 2027, the date the second film turns one.…",
+    "published": "2026-12-05T09:56:26+00:00",
+    "outlets": 1,
+    "score": 0.671
+   },
+   {
+    "id": "15-pop-culture-moments-that-defined-2026-from-bad-bunny-to-b",
+    "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+    "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
+    "published": "2026-12-05T01:00:02+00:00",
+    "outlets": 1,
+    "score": 0.622
+   },
+   {
+    "id": "trump-issues-order-renaming-san-bernadino-national-forest-af",
+    "title": "Trump Issues Order Renaming San Bernadino National Forest After John Wayne on Heels of Orange County Airport Controversy",
+    "link": "https://variety.com/2026/politics/news/trump-order-san-bernadino-national-forest-renamed-john-wayne-1236966451/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "President Donald Trump issued an order renaming the San Bernardino National Forest in Southern California as “John Wayne National Forest.” The move comes after the Orange County board of…",
+    "published": "2026-12-05T04:22:47+00:00",
+    "outlets": 1,
+    "score": 0.314
+   },
    {
     "id": "billie-holiday-gets-trump-pardon-for-1940s-drug-case",
     "title": "Billie Holiday Gets Trump Pardon for 1940s Drug Case",
@@ -493,18 +537,7 @@
     "summary": "President Trump has granted a posthumous pardon to jazz icon Billie Holiday for her 1947 conviction on a drug possession charge, for which she was sentenced to a year in jail. Holiday…",
     "published": "2026-12-05T01:19:47+00:00",
     "outlets": 1,
-    "score": 0.982
-   },
-   {
-    "id": "phoebe-bridgers-on-her-primetime-acting-debut-and-rocking-he",
-    "title": "Phoebe Bridgers on Her ‘Primetime’ Acting Debut, and Rocking Her Original Theme Song ‘On Video’ on Tour: ‘Seeing Boyfriends or Fathers Who Got Dragged Along Headbang Is a Blast’",
-    "link": "https://variety.com/2026/music/news/phoebe-bridgers-primetime-song-on-video-film-acting-debut-1236966342/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Before “Primetime,” the very accomplished Phoebe Bridgers had a couple of achievements missing from her resume that many musicians can’t wait to take care of: acting in a film, and doing a…",
-    "published": "2026-12-05T00:54:59+00:00",
-    "outlets": 1,
-    "score": 0.664
+    "score": 0.294
    },
    {
     "id": "bbc-boss-warns-of-real-jeopardy-for-uk-media-as-licence-fee",
@@ -515,40 +548,200 @@
     "summary": "There has been a backlash against extending the TV licence to cover streaming services.",
     "published": "2026-12-04T21:32:30+00:00",
     "outlets": 1,
-    "score": 0.561
+    "score": 0.275
+   }
+  ],
+  "Health": [
+   {
+    "id": "for-some-patients-psychedelic-treatment-brings-new-troubles",
+    "title": "For some patients, psychedelic treatment brings new troubles",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+    "published": "2026-12-05T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.875
    },
    {
-    "id": "celine-dion-announces-first-uk-concerts-in-eight-years",
-    "title": "Celine Dion announces first UK concerts in eight years",
-    "link": "https://www.bbc.co.uk/news/articles/cm702lg869j1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "The Canadian superstar recently made an acclaimed comeback after health problems.",
-    "published": "2026-12-04T12:01:14+00:00",
+    "id": "fbi-interviews-former-usaid-officials-about-documents-newly",
+    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
+    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the…",
+    "published": "2026-12-04T17:42:40+00:00",
     "outlets": 1,
-    "score": 0.505
+    "score": 0.227
    },
    {
-    "id": "sanfic-standout-hot-springs-boarded-by-amore-cine-behind-ber",
-    "title": "Sanfic Standout ‘Hot Springs’ Boarded by Amore Cine, Behind Berlin Winner ‘The Message’ (EXCLUSIVE)",
-    "link": "https://variety.com/2026/film/global/sanfic-standout-hot-springs-gema-films-amore-cine-1236966371/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Spain-based Amore Cine has boarded Armín Marchesini Weihmuller’s “Hot Springs,” a big hit at Chile’s Sanfic Industria last month, one of South America’s key industry meets. Sweeping nearly…",
-    "published": "2026-12-05T00:30:16+00:00",
+    "id": "frozen-bits-of-bats-could-harbor-hints-about-the-next-spillo",
+    "title": "Frozen bits of bats could harbor hints about the next spillover virus",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
+    "published": "2026-12-04T10:58:32+00:00",
     "outlets": 1,
-    "score": 0.496
+    "score": 0.149
    },
    {
-    "id": "trump-posthumously-pardons-jazz-legend-billie-holiday",
-    "title": "Trump posthumously pardons jazz legend Billie Holiday",
-    "link": "https://www.bbc.co.uk/news/articles/cje39g12rprwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Trump's pardon comes nearly 80 years after the jazz singer was convicted for possessing narcotics.",
-    "published": "2026-12-04T21:55:57+00:00",
+    "id": "there-s-a-better-way-to-facetime-with-your-grandkids",
+    "title": "There's a better way to FaceTime with your grandkids",
+    "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
+    "published": "2026-12-03T15:28:16+00:00",
     "outlets": 1,
-    "score": 0.436
+    "score": 0.125
+   },
+   {
+    "id": "ready-to-find-a-new-life-purpose-here-s-a-tool-to-map-your-n",
+    "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
+    "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "If you're looking for a new direction in midlife, try this no-pressure approach to finding your passion.",
+    "published": "2026-12-03T12:01:00+00:00",
+    "outlets": 1,
+    "score": 0.108
+   }
+  ],
+  "Sports": [
+   {
+    "id": "from-anfield-to-harvard-origi-on-liverpool-and-life-after-fo",
+    "title": "From Anfield to Harvard: Origi on Liverpool and life after football",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cjy5x9rw9k59o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Divock Origi has swapped football for Harvard. BBC Sport sits down with the former Liverpool forward.",
+    "published": "2026-12-05T06:47:58+00:00",
+    "outlets": 1,
+    "score": 0.832
+   },
+   {
+    "id": "nba-cup-winners-and-losers-wemby-cooper-duel-doesn-t-disappo",
+    "title": "NBA Cup winners and losers: Wemby-Cooper duel doesn't disappoint; 76ers' perfect clutch record is dead",
+    "link": "https://www.cbssports.com/nba/news/nba-cup-quarterfinals-winner-and-losers-76ers-hawks/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "San Antonio and Atlanta advanced to the Cup semifinals with wins on Friday",
+    "published": "2026-12-05T06:41:56+00:00",
+    "outlets": 1,
+    "score": 0.827
+   },
+   {
+    "id": "bancroft-in-test-contention-despite-cummins-issues",
+    "title": "Bancroft in Test contention despite Cummins issues",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwdd1nyl178zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Australia coach Andrew McDonald says Cameron Bancroft remains under consideration for the New Zealand Test series despite his issues with Pat Cummins over the sandpaper scandal.",
+    "published": "2026-12-05T08:29:27+00:00",
+    "outlets": 1,
+    "score": 0.624
+   },
+   {
+    "id": "illinois-makes-statement-as-national-championship-favorite-w",
+    "title": "Illinois makes statement as national championship favorite with historic romp of UConn",
+    "link": "https://www.cbssports.com/college-basketball/news/illinois-uconn-david-mirkovic-united-center-national-championship-favorite/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Illinois' 90-68 beatdown of UConn on Friday night had Danny Hurley describing the Illini as this season's national championship favorite",
+    "published": "2026-12-05T05:43:52+00:00",
+    "outlets": 1,
+    "score": 0.544
+   },
+   {
+    "id": "mcilroy-nine-shots-off-lead-at-australian-open",
+    "title": "McIlroy nine shots off lead at Australian Open",
+    "link": "https://www.bbc.co.uk/sport/golf/articles/cwdd1nyj0vv5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Rory McIlroy says he is unlikely to win the Australian Open after losing more ground to Joaquin Niemann.",
+    "published": "2026-12-05T08:56:19+00:00",
+    "outlets": 1,
+    "score": 0.487
+   },
+   {
+    "id": "college-football-picks-predictions-against-the-spread-odds-b",
+    "title": "College football picks: Predictions against the spread, odds, betting lines for conference championship games",
+    "link": "https://www.cbssports.com/college-football/news/college-football-picks-predictions-betting-lines-odds-top-25-conference-championship-game-picks/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "A closer look at the top games for conference championship week",
+    "published": "2026-12-05T04:28:01+00:00",
+    "outlets": 1,
+    "score": 0.389
+   }
+  ],
+  "Tech": [
+   {
+    "id": "chamberlain-is-giving-itself-a-permanent-license-to-your-dat",
+    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right…",
+    "published": "2026-12-05T06:21:39+00:00",
+    "outlets": 1,
+    "score": 0.813
+   },
+   {
+    "id": "california-to-chatbot-weary-customers-starting-in-2027-you-c",
+    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+    "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
+    "published": "2026-12-04T22:52:03+00:00",
+    "outlets": 1,
+    "score": 0.559
+   },
+   {
+    "id": "tsmc-breaks-ground-on-fifth-arizona-chipmaking-plant",
+    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined…",
+    "published": "2026-12-04T22:57:28+00:00",
+    "outlets": 1,
+    "score": 0.387
+   },
+   {
+    "id": "canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice",
+    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+    "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "LA used 100+ people and 2 helicopters in search for man.",
+    "published": "2026-12-04T22:14:15+00:00",
+    "outlets": 1,
+    "score": 0.374
+   },
+   {
+    "id": "drugs-aren-t-good-for-everyone",
+    "title": "Drugs aren’t good for everyone",
+    "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of…",
+    "published": "2026-12-04T23:36:11+00:00",
+    "outlets": 1,
+    "score": 0.305
+   },
+   {
+    "id": "meet-the-face-behind-a-viral-ai-chatbot",
+    "title": "Meet the face behind a viral AI chatbot",
+    "link": "https://www.bbc.co.uk/news/videos/cxlylgyymvn1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Tech",
+    "summary": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
+    "published": "2026-12-05T06:56:25+00:00",
+    "outlets": 1,
+    "score": 0.294
    }
   ],
   "Local": [
@@ -561,7 +754,7 @@
     "summary": "The club is immediately shutting down, saying it was unable to secure funding for a new venue and its long-term future.",
     "published": "2026-12-05T00:39:16+00:00",
     "outlets": 1,
-    "score": 0.95
+    "score": 0.612
    },
    {
     "id": "california-is-about-to-have-its-most-diverse-legislature-in",
@@ -569,10 +762,10 @@
     "link": "https://ww2.kqed.org/news/2026/12/04/california-is-about-to-have-its-most-diverse-legislature-in-state-history/",
     "source": "KQED",
     "topic": "Local",
-    "summary": "When members are sworn in Monday, both the state Senate and Assembly will have gender parity for the first time, with a record number of people of color serving in the State Capitol.",
+    "summary": "When members are sworn in on Monday, both the state Senate and Assembly will have gender parity for the first time, with a record number of people of color serving in the state Capitol.",
     "published": "2026-12-05T00:17:05+00:00",
     "outlets": 1,
-    "score": 0.643
+    "score": 0.414
    },
    {
     "id": "the-trial-of-former-oakland-mayor-sheng-thao-explained",
@@ -583,7 +776,7 @@
     "summary": "Jurors are now deliberating in the corruption trial of former Oakland Mayor Sheng Thao.",
     "published": "2026-12-05T00:10:00+00:00",
     "outlets": 1,
-    "score": 0.488
+    "score": 0.314
    },
    {
     "id": "no-more-addictive-feeds-how-california-plans-to-restrict-soc",
@@ -594,7 +787,7 @@
     "summary": "Research shows that algorithms, autoplay, notifications and the infinite scroll boost screen time among young social media users. But at the start of 2027, tech companies will have to…",
     "published": "2026-12-05T00:06:51+00:00",
     "outlets": 1,
-    "score": 0.393
+    "score": 0.253
    },
    {
     "id": "ousd-board-could-vote-to-extend-superintendent-s-contract-fo",
@@ -605,7 +798,7 @@
     "summary": "Superintendent Denise Saddler’s contract was extended in May amid calls for the board to continue its search for a permanent chief.",
     "published": "2026-12-04T23:42:14+00:00",
     "outlets": 1,
-    "score": 0.323
+    "score": 0.208
    },
    {
     "id": "yosemite-entrance-fees-are-changing-again-here-s-what-visito",
@@ -616,143 +809,7 @@
     "summary": "Nonresidents heading to the park on a large tour bus will have to pay their own separate entrance fee.",
     "published": "2026-12-04T23:27:45+00:00",
     "outlets": 1,
-    "score": 0.275
-   }
-  ],
-  "Tech": [
-   {
-    "id": "chamberlain-is-giving-itself-a-permanent-license-to-your-dat",
-    "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
-    "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right…",
-    "published": "2026-12-04T23:53:45+00:00",
-    "outlets": 1,
-    "score": 0.914
-   },
-   {
-    "id": "california-to-chatbot-weary-customers-starting-in-2027-you-c",
-    "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
-    "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Large companies must offer a real person within 15 minutes or schedule a call.",
-    "published": "2026-12-04T22:52:03+00:00",
-    "outlets": 1,
-    "score": 0.869
-   },
-   {
-    "id": "tsmc-breaks-ground-on-fifth-arizona-chipmaking-plant",
-    "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
-    "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined…",
-    "published": "2026-12-04T22:57:28+00:00",
-    "outlets": 1,
-    "score": 0.602
-   },
-   {
-    "id": "canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice",
-    "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
-    "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "LA used 100+ people and 2 helicopters in search for man.",
-    "published": "2026-12-04T22:14:15+00:00",
-    "outlets": 1,
-    "score": 0.58
-   },
-   {
-    "id": "drugs-aren-t-good-for-everyone",
-    "title": "Drugs aren’t good for everyone",
-    "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of…",
-    "published": "2026-12-04T23:36:11+00:00",
-    "outlets": 1,
-    "score": 0.474
-   },
-   {
-    "id": "unbelievable-jensen-huang-s-biggest-stumbles-at-the-senate",
-    "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
-    "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Jensen Huang wants to believe Nvidia did nothing wrong.",
-    "published": "2026-12-04T21:12:07+00:00",
-    "outlets": 1,
-    "score": 0.421
-   }
-  ],
-  "Politics": [
-   {
-    "id": "10-years-on-how-pizzagate-changed-political-discourse-in-the",
-    "title": "10 years on, how 'Pizzagate' changed political discourse in the U.S.",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6060531/10-years-on-how-pizzagate-changed-political-discourse-in-the-u-s",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Ten years ago, a man walked into a neighborhood pizza shop in Washington, D.C., and started firing a gun. \"Pizzagate\" — as it's now known — has left a lasting mark on American politics.",
-    "published": "2026-12-04T23:28:59+00:00",
-    "outlets": 1,
-    "score": 0.896
-   },
-   {
-    "id": "democrats-learned-lessons-about-investigating-trump-can-they",
-    "title": "Democrats learned lessons about investigating Trump. Can they apply them this time?",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6043191/democrats-learned-lessons-about-investigating-trump-can-they-apply-them-this-time",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "As Democrats prepare to take over committee gavels, lessons from the last time they held the majority are informing how they can get the administration to comply with their oversight…",
-    "published": "2026-12-04T22:16:55+00:00",
-    "outlets": 1,
-    "score": 0.582
-   },
-   {
-    "id": "john-bolton-sentenced-to-6-months-in-prison-over-sharing-cla",
-    "title": "John Bolton sentenced to 6 months in prison over sharing classified materials",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6065515/john-bolton-sentenced-prison-classified-material",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Bolton was a former national security adviser to President Trump who later became a staunch critic of the president.",
-    "published": "2026-12-04T19:33:51+00:00",
-    "outlets": 1,
-    "score": 0.504
-   },
-   {
-    "id": "gop-rep-fitzpatrick-says-he-s-concerned-protocol-was-not-fol",
-    "title": "GOP Rep. Fitzpatrick says he's concerned \"protocol was not followed\" with Jensen Huang",
-    "link": "https://www.cbsnews.com/video/gop-rep-brian-fitzpatrick-says-hes-very-concerned-that-protocol-was-not-followed-with-huang/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Pennsylvania Rep. Brian Fitzpatrick has become one of the most outspoken Republicans when it comes to concerns over Jensen Huang and his handling of national security. Margaret Brennan…",
-    "published": "2026-12-05T01:26:20+00:00",
-    "outlets": 1,
-    "score": 0.32
-   },
-   {
-    "id": "iran-doubles-down-on-demands-to-end-war-reopen-strait-of-hor",
-    "title": "Iran doubles down on demands to end war, reopen Strait of Hormuz",
-    "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-    "published": "2026-12-05T00:47:28+00:00",
-    "outlets": 1,
-    "score": 0.249
-   },
-   {
-    "id": "voters-prepare-to-drop-their-marbles-in-uniquely-gambian-ele",
-    "title": "Voters prepare to drop their marbles in ‘uniquely Gambian’ electoral process",
-    "link": "https://www.theguardian.com/world/2026/dec/03/gambia-election-voters-drop-marbles",
-    "source": "The Guardian",
-    "topic": "Politics",
-    "summary": "System dates back to colonial era and country’s first universal suffrage election, and endures due to simplicity and transparency In the nine presidential elections that the Gambia has…",
-    "published": "2026-12-03T05:00:42+00:00",
-    "outlets": 1,
-    "score": 0.203
+    "score": 0.177
    }
   ],
   "Finance": [
@@ -765,7 +822,7 @@
     "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
     "published": "2026-12-04T22:49:18+00:00",
     "outlets": 1,
-    "score": 0.867
+    "score": 0.558
    },
    {
     "id": "options-bulls-flock-to-overlooked-cybersecurity-etfs-as-tech",
@@ -776,7 +833,7 @@
     "summary": "Cybersecurity ETFs are a standout for options traders as the greater tech sector slides.",
     "published": "2026-12-04T20:13:14+00:00",
     "outlets": 1,
-    "score": 0.761
+    "score": 0.49
    },
    {
     "id": "carl-icahn-s-stock-tumbles-nearly-20-on-report-creditors-see",
@@ -787,7 +844,7 @@
     "summary": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
     "published": "2026-12-04T19:28:52+00:00",
     "outlets": 1,
-    "score": 0.506
+    "score": 0.326
    },
    {
     "id": "junk-bond-yields-top-18-as-ccc-stress-grows-what-it-means-fo",
@@ -798,7 +855,7 @@
     "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
     "published": "2026-12-04T21:42:58+00:00",
     "outlets": 1,
-    "score": 0.432
+    "score": 0.278
    },
    {
     "id": "top-chinese-golf-courses-shut-abruptly-in-biggest-scale-crac",
@@ -809,7 +866,7 @@
     "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
     "published": "2026-12-04T05:17:33+00:00",
     "outlets": 1,
-    "score": 0.249
+    "score": 0.241
    },
    {
     "id": "robot-startup-foundation-ceo-fires-co-founder-mike-leblanc-a",
@@ -833,7 +890,7 @@
     "summary": "The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
     "published": "2026-12-04T22:48:50+00:00",
     "outlets": 1,
-    "score": 0.866
+    "score": 0.558
    },
    {
     "id": "nvidia-shares-tumble-and-us-markets-slide-on-ongoing-ai-conc",
@@ -844,7 +901,18 @@
     "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
     "published": "2026-12-04T21:14:42+00:00",
     "outlets": 1,
-    "score": 0.801
+    "score": 0.516
+   },
+   {
+    "id": "trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-i",
+    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
+    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
+    "published": "2026-12-05T02:34:15+00:00",
+    "outlets": 1,
+    "score": 0.464
    },
    {
     "id": "how-confidence-hurts-you-in-sports-betting",
@@ -855,7 +923,7 @@
     "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
     "published": "2026-12-04T12:00:00+00:00",
     "outlets": 1,
-    "score": 0.348
+    "score": 0.241
    },
    {
     "id": "surprise-6-000-fall-in-us-jobs-in-november-ahead-of-fed-rate",
@@ -866,7 +934,7 @@
     "summary": "Economists had expected the economy to add 90,000 in the month.",
     "published": "2026-12-04T14:59:42+00:00",
     "outlets": 1,
-    "score": 0.308
+    "score": 0.199
    },
    {
     "id": "wall-street-to-launch-all-night-share-trading",
@@ -877,110 +945,7 @@
     "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
     "published": "2026-12-04T13:26:00+00:00",
     "outlets": 1,
-    "score": 0.231
-   },
-   {
-    "id": "state-pension-and-child-maintenance-sites-back-online-after",
-    "title": "State pension and child maintenance sites back online after cyber-attack",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnrgdxex7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Millions were affected by services being pulled offline, with officials slowly restoring systems.",
-    "published": "2026-12-04T19:29:18+00:00",
-    "outlets": 1,
-    "score": 0.198
-   }
-  ],
-  "Health": [
-   {
-    "id": "fbi-interviews-former-usaid-officials-about-documents-newly",
-    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the…",
-    "published": "2026-12-04T17:42:40+00:00",
-    "outlets": 1,
-    "score": 0.671
-   },
-   {
-    "id": "frozen-bits-of-bats-could-harbor-hints-about-the-next-spillo",
-    "title": "Frozen bits of bats could harbor hints about the next spillover virus",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
-    "published": "2026-12-04T10:58:32+00:00",
-    "outlets": 1,
-    "score": 0.331
-   },
-   {
-    "id": "there-s-a-better-way-to-facetime-with-your-grandkids",
-    "title": "There's a better way to FaceTime with your grandkids",
-    "link": "https://www.npr.org/2026/12/03/g-s1-156611/theres-a-better-way-to-facetime-with-your-grandkids",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Video chatting with little kids can be chaotic for everyone involved. Here's how to make it a more pleasant and meaningful experience.",
-    "published": "2026-12-03T15:28:16+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
-    "id": "girl-dies-after-channel-small-boat-crossing-attempt",
-    "title": "Girl dies after Channel small boat crossing attempt",
-    "link": "https://www.bbc.co.uk/news/articles/cx4gn01ypemno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Health",
-    "summary": "The girl, believed to be of primary-school age, was airlifted to hospital but later pronounced dead.",
-    "published": "2026-12-04T17:49:21+00:00",
-    "outlets": 1,
-    "score": 0.16
-   },
-   {
-    "id": "ready-to-find-a-new-life-purpose-here-s-a-tool-to-map-your-n",
-    "title": "Ready to find a new life purpose? Here's a tool to map your next chapter",
-    "link": "https://www.npr.org/2026/12/03/nx-s1-5996690/life-purpose-find-goals-midlife",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "If you're looking for a new direction in midlife, try this no-pressure approach to finding your passion.",
-    "published": "2026-12-03T12:01:00+00:00",
-    "outlets": 1,
     "score": 0.149
-   },
-   {
-    "id": "trump-administration-proposes-new-school-lunch-rules-and-a-d",
-    "title": "Trump administration proposes new school lunch rules and a definition of ultraprocessed food",
-    "link": "https://www.npr.org/2026/12/02/nx-s1-6062911/trump-administration-proposes-new-school-lunch-rules-and-a-definition-of-ultraprocessed-food",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "The Trump administration proposal calls for cutting sugar levels and boosting protein in student meals.",
-    "published": "2026-12-03T04:32:36+00:00",
-    "outlets": 1,
-    "score": 0.125
-   }
-  ],
-  "Science": [
-   {
-    "id": "watch-what-we-know-about-deadly-accident-at-nuclear-research",
-    "title": "Watch: What we know about deadly accident at nuclear research centre in Sarov",
-    "link": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Science",
-    "summary": "Five people have been killed in an accident at a nuclear research facility in the central Russian town of Sarov, local emergency officials have said.",
-    "published": "2026-12-04T14:19:25+00:00",
-    "outlets": 1,
-    "score": 0.388
-   },
-   {
-    "id": "carney-ditches-canada-s-2030-emissions-target-as-house-passe",
-    "title": "Carney ditches Canada’s 2030 emissions target as House passes bill to fast-track infrastructure projects",
-    "link": "https://www.theguardian.com/world/2026/dec/04/canada-2030-emissions-target-ditched-mark-carney-canadian-politics",
-    "source": "The Guardian",
-    "topic": "Science",
-    "summary": "Prime minister says the certainties around previous climate plan are now ‘long gone’ as he outlines strategy favouring investments over regulations Mark Carney has said Canada will miss…",
-    "published": "2026-12-04T05:24:32+00:00",
-    "outlets": 1,
-    "score": 0.079
    }
   ]
  }
