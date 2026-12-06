@@ -1,18 +1,7 @@
 {
- "generated": "2026-12-06T00:52:03+00:00",
- "generatedLocal": "2026-12-05 16:52",
+ "generated": "2026-12-06T08:42:46+00:00",
+ "generatedLocal": "2026-12-06 00:42",
  "top": [
-  {
-   "id": "us-military-executes-fort-hood-attacker-by-firing-squad",
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-   "published": "2026-12-06T00:20:54+00:00",
-   "outlets": 2,
-   "score": 2.285
-  },
   {
    "id": "trump-renames-2-california-landmarks-in-honor-of-john-wayne",
    "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
@@ -22,7 +11,18 @@
    "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
    "published": "2026-12-06T00:28:49+00:00",
    "outlets": 2,
-   "score": 1.483
+   "score": 1.302
+  },
+  {
+   "id": "48-hours-show-schedule",
+   "title": "\"48 Hours\" show schedule",
+   "link": "https://www.cbsnews.com/48-hours/episode-schedule/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+   "published": "2026-12-06T07:05:15+00:00",
+   "outlets": 1,
+   "score": 1.106
   },
   {
    "id": "what-you-need-to-know-about-new-white-house-press-secretary",
@@ -31,31 +31,97 @@
    "source": "NPR Politics",
    "topic": "Politics",
    "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-   "published": "2026-12-05T22:01:00+00:00",
+   "published": "2026-12-06T03:13:00+00:00",
    "outlets": 3,
-   "score": 1.343
+   "score": 1.083
   },
   {
-   "id": "use-fanduel-promo-code-to-get-200-bonus-bets-by-targeting-in",
-   "title": "Use FanDuel promo code to get $200 bonus bets by targeting Indiana vs. UCLA, college football on Saturday",
-   "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-indiana-vs-ucla-college-football-saturday/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "Sign up and bet with the latest FanDuel promo code on Saturday to get your bonus bets",
-   "published": "2026-12-06T00:34:40+00:00",
-   "outlets": 1,
-   "score": 1.281
-  },
-  {
-   "id": "drake-s-fortnite-concert-draws-19-million-players-sets-recor",
-   "title": "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History",
-   "link": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/",
+   "id": "a-girl-unknown-wins-golden-hanoman-at-jogja-netpac-asian-fi",
+   "title": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
+   "link": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/",
    "source": "Variety",
    "topic": "Entertainment",
-   "summary": "“Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game’s history…",
-   "published": "2026-12-06T00:43:36+00:00",
+   "summary": "Zou Jing’s “A Girl Unknown” has won the Golden Hanoman, the top award at the 21st Jogja-Netpac Asian Film Festival (JAFF), at the closing ceremony at Empire XXI in Yogyakarta, Indonesia.…",
+   "published": "2026-12-06T08:24:02+00:00",
    "outlets": 1,
-   "score": 0.993
+   "score": 0.984
+  },
+  {
+   "id": "hamas-military-chief-killed-in-overnight-gaza-strike-says-id",
+   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+   "published": "2026-12-06T08:13:55+00:00",
+   "outlets": 1,
+   "score": 0.976
+  },
+  {
+   "id": "us-military-executes-fort-hood-attacker-by-firing-squad",
+   "title": "US military executes Fort Hood attacker by firing squad",
+   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+   "published": "2026-12-06T02:39:16+00:00",
+   "outlets": 1,
+   "score": 0.98
+  },
+  {
+   "id": "adding-bbc-licence-fee-to-streaming-subscriptions-would-be-u",
+   "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
+   "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
+   "topic": "Entertainment",
+   "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
+   "published": "2026-12-06T07:57:37+00:00",
+   "outlets": 1,
+   "score": 0.963
+  },
+  {
+   "id": "college-football-playoff-expert-picks-where-will-texas-notre",
+   "title": "College Football Playoff expert picks: Where will Texas, Notre Dame land? 12-team field projections",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-expert-picks-2026-bracket/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Conference championship game results have sparked a fierce debate in the 3-4-5 spots between Notre Dame, Texas and Wake Forest. Which two teams will earn a first-round bye in Sunday's…",
+   "published": "2026-12-06T06:28:20+00:00",
+   "outlets": 1,
+   "score": 0.894
+  },
+  {
+   "id": "who-pulled-the-trigger-in-north-carolina-firefighter-s-shoot",
+   "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
+   "link": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own life after they had an argument. But after an…",
+   "published": "2026-12-06T07:05:15+00:00",
+   "outlets": 1,
+   "score": 0.763
+  },
+  {
+   "id": "do-you-need-a-back-up-bank-account-why-millions-of-people-al",
+   "title": "Do you need a back-up bank account? Why millions of people already have one",
+   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+   "published": "2026-12-06T00:57:49+00:00",
+   "outlets": 1,
+   "score": 0.679
+  },
+  {
+   "id": "college-football-playoff-rankings-prediction-wake-forest-sur",
+   "title": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-prediction-selection-sunday-2026/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Conference title games reshuffle the playoff picture as final seeding, first-round byes and key ranking debates come into focus",
+   "published": "2026-12-06T06:28:55+00:00",
+   "outlets": 1,
+   "score": 0.617
   },
   {
    "id": "bay-area-lawmakers-demand-answers-after-trump-shifts-money-s",
@@ -66,7 +132,7 @@
    "summary": "Millions earmarked for a clinic and veterans cemetery at Alameda Point could instead go to a proposed surgical center in Oklahoma City.",
    "published": "2026-12-05T23:00:00+00:00",
    "outlets": 1,
-   "score": 0.911
+   "score": 0.615
   },
   {
    "id": "chaos-confusion-and-a-game-that-nearly-didn-t-happen",
@@ -77,7 +143,7 @@
    "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
    "published": "2026-12-05T22:58:35+00:00",
    "outlets": 1,
-   "score": 0.91
+   "score": 0.615
   },
   {
    "id": "brooklyn-art-space-faces-backlash-after-hosting-palantir-hol",
@@ -88,7 +154,7 @@
    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists…",
    "published": "2026-12-05T22:49:05+00:00",
    "outlets": 1,
-   "score": 0.903
+   "score": 0.61
   },
   {
    "id": "young-nigerians-going-off-campus-and-getting-online-as-socia",
@@ -99,7 +165,29 @@
    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
    "published": "2026-12-05T22:48:43+00:00",
    "outlets": 1,
-   "score": 0.902
+   "score": 0.61
+  },
+  {
+   "id": "snl-jensen-huang-got-his-job-back-after-the-first-company-m",
+   "title": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update",
+   "link": "https://variety.com/2026/tv/news/snl-weekend-update-jensen-huang-porn-search-wife-1236967001/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Colin Jost opened this week’s “Weekend Update” on “Saturday Night Live” with a series of jokes about Jensen Huang, the scandal-wracked tech executive. “Nvidia CEO Jensen Huang, who got his…",
+   "published": "2026-12-06T06:00:13+00:00",
+   "outlets": 1,
+   "score": 0.602
+  },
+  {
+   "id": "a-utah-family-s-decades-long-search-for-answers-in-teen-s-di",
+   "title": "A Utah family's decades-long search for answers in teen's disappearance",
+   "link": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Kiplyn Davis's family has spent decades looking for their daughter who was 15 when she disappeared from her Spanish Fork, Utah, high school. They believe three of Kiplyn's classmates may…",
+   "published": "2026-12-06T06:05:17+00:00",
+   "outlets": 1,
+   "score": 0.554
   },
   {
    "id": "us-official-china-tested-a-new-kind-of-space-weapon-nobody-e",
@@ -110,18 +198,18 @@
    "summary": "\"China appears to have done something the United States has not done.\"",
    "published": "2026-12-05T20:24:32+00:00",
    "outlets": 1,
-   "score": 0.8
+   "score": 0.541
   },
   {
-   "id": "vance-met-with-uae-qatar-to-discuss-iran-outreach-sources-sa",
-   "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-   "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
-   "source": "CBS News",
-   "topic": "Politics",
-   "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-   "published": "2026-12-05T23:12:01+00:00",
+   "id": "two-british-men-freed-after-18-years-in-dubai-prison",
+   "title": "Two British men freed after 18 years in Dubai prison",
+   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+   "published": "2026-12-06T07:34:17+00:00",
    "outlets": 1,
-   "score": 0.761
+   "score": 0.497
   },
   {
    "id": "trump-just-signed-a-law-to-speed-up-energy-projects-what-it",
@@ -132,51 +220,40 @@
    "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
    "published": "2026-12-05T16:58:33+00:00",
    "outlets": 1,
-   "score": 0.674
+   "score": 0.455
   },
   {
-   "id": "variety-s-hitmakers-honorees-speak-from-the-heart-about-the",
-   "title": "Variety’s Hitmakers Honorees Speak From the Heart About the Road to the Top and the Fight to Stay There: ‘Dance Your Ass Off and Have Fun’",
-   "link": "https://variety.com/2026/music/news/justin-bieber-raye-variety-hitmakers-cardi-b-rodrigo-duff-1236966758/",
+   "id": "amanda-seyfried-gets-pregnant-by-a-horse-in-mean-girls-esque",
+   "title": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’",
+   "link": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/",
    "source": "Variety",
    "topic": "Entertainment",
-   "summary": "After 10 years, artists, musicians, executives and talent reps have come to expect Variety’s annual Hitmakers brunch to be a true insiders-packed celebration of leaders and the under-sung…",
-   "published": "2026-12-06T00:23:26+00:00",
+   "summary": "More than two decades after playing one of the Plastics in “Mean Girls,” Amanda Seyfried returned to the fraught social hierarchy of high school on “Saturday Night Live” — this time on the…",
+   "published": "2026-12-06T05:44:14+00:00",
    "outlets": 1,
-   "score": 0.673
+   "score": 0.454
   },
   {
-   "id": "three-foreigners-among-eight-killed-in-militant-attack-on-pa",
-   "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-   "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-   "published": "2026-12-05T23:09:51+00:00",
-   "outlets": 1,
-   "score": 0.633
-  },
-  {
-   "id": "trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
-   "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-   "source": "NPR National",
+   "id": "keeping-the-porch-light-on-for-kiplyn",
+   "title": "Keeping the Porch Light on for Kiplyn",
+   "link": "https://www.cbsnews.com/video/120526-48-hours-keeping-the-porch-light-on-for-kiplyn-davis/",
+   "source": "CBS News",
    "topic": "U.S.",
-   "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-   "published": "2026-12-05T18:25:34+00:00",
-   "outlets": 2,
-   "score": 0.631
+   "summary": "A Spanish Fork, Utah, family keeps a light on until their missing daughter Kiplyn Davis is found. Her classmates may hold the key. \"48 Hours\" correspondent Peter Van Sant reports.",
+   "published": "2026-12-06T06:00:00+00:00",
+   "outlets": 1,
+   "score": 0.446
   },
   {
-   "id": "watch-what-we-know-about-attack-on-pakistan-mine",
-   "title": "Watch: What we know about attack on Pakistan mine",
-   "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-   "published": "2026-12-05T22:59:01+00:00",
+   "id": "college-football-playoff-selection-show-live-stream-watch-on",
+   "title": "College Football Playoff selection show live stream: Watch online, TV channel, time, 2026 bowl games, picks",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-selection-show-stream-watch-tv-channel-time/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "The CFP Selection Committee will reveal its final rankings Sunday",
+   "published": "2026-12-06T04:58:59+00:00",
    "outlets": 1,
-   "score": 0.623
+   "score": 0.437
   },
   {
    "id": "this-podcast-brings-you-to-the-frontlines-of-operation-metro",
@@ -187,110 +264,22 @@
    "summary": "NPR's Felix Contreras speaks with Ben Hovland, host of the podcast We Had Whistles , from Minnesota Public Radio.",
    "published": "2026-12-05T22:42:54+00:00",
    "outlets": 1,
-   "score": 0.619
+   "score": 0.418
   },
   {
-   "id": "downing-of-u-s-fighter-jet-under-investigation-as-friendly-f",
-   "title": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-   "link": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
-   "published": "2026-12-05T22:49:08+00:00",
+   "id": "surfer-dies-in-shark-attack-in-eastern-australia",
+   "title": "Surfer dies in shark attack in eastern Australia",
+   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+   "published": "2026-12-06T03:04:45+00:00",
    "outlets": 1,
-   "score": 0.57
-  },
-  {
-   "id": "yo-one-of-the-most-pointless-apps-ever-is-back",
-   "title": "Yo, one of the most pointless apps ever, is back",
-   "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\"…",
-   "published": "2026-12-05T20:55:57+00:00",
-   "outlets": 1,
-   "score": 0.566
-  },
-  {
-   "id": "wiegman-building-england-2-0-as-world-cup-beckons",
-   "title": "Wiegman building England 2.0 as World Cup beckons",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-   "published": "2026-12-05T19:31:15+00:00",
-   "outlets": 1,
-   "score": 0.528
-  },
-  {
-   "id": "california-skipped-tribal-consultation-on-a-climate-rule-its",
-   "title": "California Skipped Tribal Consultation on a Climate Rule. Its Fix Leaves Some Out",
-   "link": "https://ww2.kqed.org/news/2026/12/05/california-skipped-tribal-consultation-on-a-climate-rule-its-fix-leaves-some-out/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "State regulators ended a power-line subsidy without consulting tribal governments. Utility commissioners voted to restore it for future projects, but not for tribes whose projects were…",
-   "published": "2026-12-05T19:00:00+00:00",
-   "outlets": 1,
-   "score": 0.514
-  },
-  {
-   "id": "concrete-land-and-fruits-of-despair-among-ida-award-winners",
-   "title": "‘Concrete Land’ and ‘Fruits of Despair’ Among IDA Award Winners",
-   "link": "https://variety.com/2026/film/news/2026-international-documentary-association-award-winners-1236966750/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "“Concrete Land,” “Fruits of Despair” and directors Mehrdad Oskouei and Soraya Akhlaghi were among the winners of the International Documentary Association’s 42nd Annual IDA Documentary…",
-   "published": "2026-12-06T00:02:14+00:00",
-   "outlets": 1,
-   "score": 0.505
-  },
-  {
-   "id": "the-lowest-quality-title-race-in-years-man-city-and-co-stumb",
-   "title": "The lowest-quality title race in years? Man City and Co stumble again",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-   "published": "2026-12-05T23:50:16+00:00",
-   "outlets": 1,
-   "score": 0.5
-  },
-  {
-   "id": "mi6-chief-accuses-russia-of-sabotage-assassinations-and-cybe",
-   "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-   "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "Tech",
-   "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
-   "published": "2026-12-05T12:57:42+00:00",
-   "outlets": 1,
-   "score": 0.494
-  },
-  {
-   "id": "they-tried-psychedelic-treatment-for-mental-illness-they-had",
-   "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
-   "published": "2026-12-05T10:00:00+00:00",
-   "outlets": 1,
-   "score": 0.476
+   "score": 0.397
   }
  ],
  "topics": {
   "U.S.": [
-   {
-    "id": "us-military-executes-fort-hood-attacker-by-firing-squad",
-    "title": "US military executes Fort Hood attacker by firing squad",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "published": "2026-12-06T00:20:54+00:00",
-    "outlets": 2,
-    "score": 2.285
-   },
    {
     "id": "trump-renames-2-california-landmarks-in-honor-of-john-wayne",
     "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
@@ -300,51 +289,62 @@
     "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
     "published": "2026-12-06T00:28:49+00:00",
     "outlets": 2,
-    "score": 1.483
+    "score": 1.302
    },
    {
-    "id": "trump-pardons-jazz-singer-billie-holiday-dozens-of-others",
-    "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "The influential singer was sentenced in 1947 to a year and a day in prison for a federal drug conviction.",
-    "published": "2026-12-05T18:25:34+00:00",
-    "outlets": 2,
-    "score": 0.631
-   },
-   {
-    "id": "this-podcast-brings-you-to-the-frontlines-of-operation-metro",
-    "title": "This podcast brings you to the frontlines of Operation Metro Surge in Minnesota",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "NPR's Felix Contreras speaks with Ben Hovland, host of the podcast We Had Whistles , from Minnesota Public Radio.",
-    "published": "2026-12-05T22:42:54+00:00",
-    "outlets": 1,
-    "score": 0.619
-   },
-   {
-    "id": "downing-of-u-s-fighter-jet-under-investigation-as-friendly-f",
-    "title": "Downing of U.S. fighter jet under investigation as friendly fire incident",
-    "link": "https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/",
+    "id": "48-hours-show-schedule",
+    "title": "\"48 Hours\" show schedule",
+    "link": "https://www.cbsnews.com/48-hours/episode-schedule/",
     "source": "CBS News",
     "topic": "U.S.",
-    "summary": "An American F-16 fighter jet went down near the Strait of Hormuz on Friday. The pilot was rescued by an unmanned surface vessel.",
-    "published": "2026-12-05T22:49:08+00:00",
+    "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+    "published": "2026-12-06T07:05:15+00:00",
     "outlets": 1,
-    "score": 0.57
+    "score": 1.106
    },
    {
-    "id": "watch-soldier-shot-7-times-at-fort-hood-and-his-son-give-sta",
-    "title": "Watch: Soldier shot 7 times at Fort Hood and his son give statement after gunman's execution",
-    "link": "https://www.cbsnews.com/video/watch-soldier-shot-7-times-at-fort-hood-and-his-son-give-statement-after-gunmans-execution/",
+    "id": "us-military-executes-fort-hood-attacker-by-firing-squad",
+    "title": "US military executes Fort Hood attacker by firing squad",
+    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+    "published": "2026-12-06T02:39:16+00:00",
+    "outlets": 1,
+    "score": 0.98
+   },
+   {
+    "id": "who-pulled-the-trigger-in-north-carolina-firefighter-s-shoot",
+    "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
+    "link": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/",
     "source": "CBS News",
     "topic": "U.S.",
-    "summary": "Retired Sgt. Alonzo Lunsford, who was shot seven times by gunman Nidal Hasan during the 2009 Fort Hood shooting but survived his wounds, and his son Alonzo Lunsford III, gave statements at…",
-    "published": "2026-12-05T22:42:52+00:00",
+    "summary": "MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own life after they had an argument. But after an…",
+    "published": "2026-12-06T07:05:15+00:00",
     "outlets": 1,
-    "score": 0.459
+    "score": 0.763
+   },
+   {
+    "id": "a-utah-family-s-decades-long-search-for-answers-in-teen-s-di",
+    "title": "A Utah family's decades-long search for answers in teen's disappearance",
+    "link": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Kiplyn Davis's family has spent decades looking for their daughter who was 15 when she disappeared from her Spanish Fork, Utah, high school. They believe three of Kiplyn's classmates may…",
+    "published": "2026-12-06T06:05:17+00:00",
+    "outlets": 1,
+    "score": 0.554
+   },
+   {
+    "id": "keeping-the-porch-light-on-for-kiplyn",
+    "title": "Keeping the Porch Light on for Kiplyn",
+    "link": "https://www.cbsnews.com/video/120526-48-hours-keeping-the-porch-light-on-for-kiplyn-davis/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "A Spanish Fork, Utah, family keeps a light on until their missing daughter Kiplyn Davis is found. Her classmates may hold the key. \"48 Hours\" correspondent Peter Van Sant reports.",
+    "published": "2026-12-06T06:00:00+00:00",
+    "outlets": 1,
+    "score": 0.446
    }
   ],
   "Politics": [
@@ -355,31 +355,42 @@
     "source": "NPR Politics",
     "topic": "Politics",
     "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-    "published": "2026-12-05T22:01:00+00:00",
+    "published": "2026-12-06T03:13:00+00:00",
     "outlets": 3,
-    "score": 1.343
+    "score": 1.083
    },
    {
-    "id": "vance-met-with-uae-qatar-to-discuss-iran-outreach-sources-sa",
-    "title": "Vance met with UAE, Qatar to discuss Iran outreach, sources say",
-    "link": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/",
+    "id": "head-start-could-soon-see-major-changes-under-white-house-pr",
+    "title": "Head Start could soon see major changes under White House proposal",
+    "link": "https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/",
     "source": "CBS News",
     "topic": "Politics",
-    "summary": "Iran says it will give \"no exceptions\" and \"no discounts\" on its conditions for reopening the Strait of Hormuz as Trump says new Israeli strikes would \"make sense.\"",
-    "published": "2026-12-05T23:12:01+00:00",
+    "summary": "Founded in 1965, Head Start, an early childhood education program, has historically seen itself as an anti-poverty program.",
+    "published": "2026-12-06T02:20:26+00:00",
     "outlets": 1,
-    "score": 0.761
+    "score": 0.236
    },
    {
-    "id": "man-shot-by-ice-agent-in-san-antonio-didn-t-do-anything-witn",
-    "title": "Man shot by ICE agent in San Antonio \"didn't do anything,\" witness says",
-    "link": "https://www.cbsnews.com/news/man-shot-ice-san-antonio/",
+    "id": "jensen-huang-s-senate-grilling-may-be-just-a-preview-for-wha",
+    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
+    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Politics",
+    "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
+    "published": "2026-12-06T01:04:36+00:00",
+    "outlets": 1,
+    "score": 0.176
+   },
+   {
+    "id": "trump-administration-set-to-overhaul-early-childhood-educati",
+    "title": "Trump administration set to overhaul early childhood education program that serves over 700,000",
+    "link": "https://www.cbsnews.com/video/trump-administration-to-overhaul-early-childhood-education-program-that-serves-over-700000/",
     "source": "CBS News",
     "topic": "Politics",
-    "summary": "The shooting was the latest involving federal immigration agents during President Trump's second term.",
-    "published": "2026-12-05T21:03:52+00:00",
+    "summary": "The Trump administration is planning to overhaul Head Start, an early childhood education program that serves over 700,000 children, by slashing 80% of regulations. The Assistant Secretary…",
+    "published": "2026-12-06T01:55:00+00:00",
     "outlets": 1,
-    "score": 0.311
+    "score": 0.169
    },
    {
     "id": "historian-alexander-avi-a-examines-trump-administration-poli",
@@ -390,7 +401,7 @@
     "summary": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
     "published": "2026-12-05T12:39:50+00:00",
     "outlets": 1,
-    "score": 0.194
+    "score": 0.131
    },
    {
     "id": "week-in-politics-jensen-huang-s-senate-hearing-sticking-poin",
@@ -401,31 +412,167 @@
     "summary": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill.",
     "published": "2026-12-05T12:39:45+00:00",
     "outlets": 1,
-    "score": 0.167
+    "score": 0.113
+   }
+  ],
+  "Entertainment": [
+   {
+    "id": "a-girl-unknown-wins-golden-hanoman-at-jogja-netpac-asian-fi",
+    "title": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
+    "link": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Zou Jing’s “A Girl Unknown” has won the Golden Hanoman, the top award at the 21st Jogja-Netpac Asian Film Festival (JAFF), at the closing ceremony at Empire XXI in Yogyakarta, Indonesia.…",
+    "published": "2026-12-06T08:24:02+00:00",
+    "outlets": 1,
+    "score": 0.984
    },
    {
-    "id": "the-u-s-said-it-deported-a-nicaraguan-to-mexico-he-actually",
-    "title": "The U.S. said it deported a Nicaraguan to Mexico. He actually ended up in Africa",
-    "link": "https://www.npr.org/2026/12/05/g-s1-156981/trump-administration-loses-immigrant-mexico-africa",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Advocates say the case of Ruddy Centeno Morales highlights some of the pitfalls of the Trump administration's rapid deportation of migrants to countries where they have no ties.",
-    "published": "2026-12-05T10:00:00+00:00",
+    "id": "adding-bbc-licence-fee-to-streaming-subscriptions-would-be-u",
+    "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
+    "published": "2026-12-06T07:57:37+00:00",
     "outlets": 1,
-    "score": 0.129
+    "score": 0.963
+   },
+   {
+    "id": "snl-jensen-huang-got-his-job-back-after-the-first-company-m",
+    "title": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update",
+    "link": "https://variety.com/2026/tv/news/snl-weekend-update-jensen-huang-porn-search-wife-1236967001/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Colin Jost opened this week’s “Weekend Update” on “Saturday Night Live” with a series of jokes about Jensen Huang, the scandal-wracked tech executive. “Nvidia CEO Jensen Huang, who got his…",
+    "published": "2026-12-06T06:00:13+00:00",
+    "outlets": 1,
+    "score": 0.602
+   },
+   {
+    "id": "amanda-seyfried-gets-pregnant-by-a-horse-in-mean-girls-esque",
+    "title": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’",
+    "link": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "More than two decades after playing one of the Plastics in “Mean Girls,” Amanda Seyfried returned to the fraught social hierarchy of high school on “Saturday Night Live” — this time on the…",
+    "published": "2026-12-06T05:44:14+00:00",
+    "outlets": 1,
+    "score": 0.454
+   },
+   {
+    "id": "amanda-seyfried-quotes-regina-george-from-mean-girls-in-eliz",
+    "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
+    "link": "https://variety.com/2026/tv/news/snl-amanda-seyfried-mean-girls-elizabeth-holmes-mamma-mia-1236966990/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Amanda Seyfried didn’t reference Elizabeth Holmes by name in her “Saturday Night Live” monologue, but she did reference her. But first, she talked about “Mean Girls”: “Not a lot of people…",
+    "published": "2026-12-06T05:14:14+00:00",
+    "outlets": 1,
+    "score": 0.358
+   },
+   {
+    "id": "first-look-at-matthew-rhys-in-new-bbc-drama-dragon-slayers",
+    "title": "First look at Matthew Rhys in new BBC drama Dragon Slayers",
+    "link": "https://www.bbc.co.uk/news/articles/c804w1yykx2ko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "Matthew Rhys says he is \"thrilled\" to be playing former Sunday Times editor Sir Harry Evans.",
+    "published": "2026-12-06T08:05:22+00:00",
+    "outlets": 1,
+    "score": 0.298
+   }
+  ],
+  "World": [
+   {
+    "id": "hamas-military-chief-killed-in-overnight-gaza-strike-says-id",
+    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "published": "2026-12-06T08:13:55+00:00",
+    "outlets": 1,
+    "score": 0.976
+   },
+   {
+    "id": "young-nigerians-going-off-campus-and-getting-online-as-socia",
+    "title": "Young Nigerians going off campus and getting online as social media industry booms",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
+    "published": "2026-12-05T22:48:43+00:00",
+    "outlets": 1,
+    "score": 0.61
+   },
+   {
+    "id": "surfer-dies-in-shark-attack-in-eastern-australia",
+    "title": "Surfer dies in shark attack in eastern Australia",
+    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
+    "published": "2026-12-06T03:04:45+00:00",
+    "outlets": 1,
+    "score": 0.397
+   },
+   {
+    "id": "three-foreigners-among-eight-killed-in-militant-attack-on-pa",
+    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
+    "published": "2026-12-06T03:21:21+00:00",
+    "outlets": 1,
+    "score": 0.326
+   },
+   {
+    "id": "a-zimbabwean-writer-won-a-prestigious-literary-award-then-ca",
+    "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
+    "published": "2026-12-05T12:00:00+00:00",
+    "outlets": 1,
+    "score": 0.245
+   },
+   {
+    "id": "hits-misses-and-hidden-gems-the-games-that-made-2026",
+    "title": "Hits, misses and hidden gems - the games that made 2026",
+    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
+    "published": "2026-12-06T00:37:46+00:00",
+    "outlets": 1,
+    "score": 0.189
    }
   ],
   "Sports": [
    {
-    "id": "use-fanduel-promo-code-to-get-200-bonus-bets-by-targeting-in",
-    "title": "Use FanDuel promo code to get $200 bonus bets by targeting Indiana vs. UCLA, college football on Saturday",
-    "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-indiana-vs-ucla-college-football-saturday/",
+    "id": "college-football-playoff-expert-picks-where-will-texas-notre",
+    "title": "College Football Playoff expert picks: Where will Texas, Notre Dame land? 12-team field projections",
+    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-expert-picks-2026-bracket/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "Sign up and bet with the latest FanDuel promo code on Saturday to get your bonus bets",
-    "published": "2026-12-06T00:34:40+00:00",
+    "summary": "Conference championship game results have sparked a fierce debate in the 3-4-5 spots between Notre Dame, Texas and Wake Forest. Which two teams will earn a first-round bye in Sunday's…",
+    "published": "2026-12-06T06:28:20+00:00",
     "outlets": 1,
-    "score": 1.281
+    "score": 0.894
+   },
+   {
+    "id": "college-football-playoff-rankings-prediction-wake-forest-sur",
+    "title": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
+    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-prediction-selection-sunday-2026/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Conference title games reshuffle the playoff picture as final seeding, first-round byes and key ranking debates come into focus",
+    "published": "2026-12-06T06:28:55+00:00",
+    "outlets": 1,
+    "score": 0.617
    },
    {
     "id": "chaos-confusion-and-a-game-that-nearly-didn-t-happen",
@@ -436,7 +583,18 @@
     "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
     "published": "2026-12-05T22:58:35+00:00",
     "outlets": 1,
-    "score": 0.91
+    "score": 0.615
+   },
+   {
+    "id": "college-football-playoff-selection-show-live-stream-watch-on",
+    "title": "College Football Playoff selection show live stream: Watch online, TV channel, time, 2026 bowl games, picks",
+    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-selection-show-stream-watch-tv-channel-time/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The CFP Selection Committee will reveal its final rankings Sunday",
+    "published": "2026-12-06T04:58:59+00:00",
+    "outlets": 1,
+    "score": 0.437
    },
    {
     "id": "wiegman-building-england-2-0-as-world-cup-beckons",
@@ -447,108 +605,86 @@
     "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
     "published": "2026-12-05T19:31:15+00:00",
     "outlets": 1,
-    "score": 0.528
+    "score": 0.357
    },
    {
-    "id": "the-lowest-quality-title-race-in-years-man-city-and-co-stumb",
-    "title": "The lowest-quality title race in years? Man City and Co stumble again",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c63rgz3wpz4ro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Brentford 1-1 Man City: Premier League title chasing pack continue to falter",
-    "published": "2026-12-05T23:50:16+00:00",
-    "outlets": 1,
-    "score": 0.5
-   },
-   {
-    "id": "trump-to-face-world-champion-wu-in-uk-final",
-    "title": "Trump to face world champion Wu in UK final",
-    "link": "https://www.bbc.co.uk/sport/snooker/articles/cve87wg8zgk6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Former world number one Judd Trump will play China's reigning world champion Wu Yize in an exciting UK Championship final at York Barbican on Sunday.",
-    "published": "2026-12-05T23:43:37+00:00",
-    "outlets": 1,
-    "score": 0.402
-   },
-   {
-    "id": "utsa-vs-north-texas-prediction-odds-2026-american-conference",
-    "title": "UTSA vs. North Texas prediction, odds: 2026 American Conference Championship Game picks from proven model",
-    "link": "https://www.cbssports.com/betting/news/utsa-north-texas-prediction-odds-2026-american-conference-championship-game-picks-best-bets/",
+    "id": "tomorrow-s-top-25-today-ucla-texas-tech-fall-in-college-foot",
+    "title": "Tomorrow's Top 25 Today: UCLA, Texas Tech fall in college football rankings after crushing championship losses",
+    "link": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-cfp-selection-sunday-2026/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "SportsLine's model has locked in its picks for North Texas vs. UTSA in the American Conference title game on Saturday",
-    "published": "2026-12-05T23:51:29+00:00",
+    "summary": "Projecting the new AP Top 25 poll ahead of Selection Sunday",
+    "published": "2026-12-06T04:51:19+00:00",
     "outlets": 1,
-    "score": 0.34
+    "score": 0.351
    }
   ],
-  "Entertainment": [
+  "Economy": [
    {
-    "id": "drake-s-fortnite-concert-draws-19-million-players-sets-recor",
-    "title": "Drake’s ‘Fortnite’ Concert Draws 19 Million Players, Sets Record for Largest Live Event in Game’s History",
-    "link": "https://variety.com/2026/gaming/news/drakes-fortnite-concert-draws-19-million-players-1236966764/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "“Fortnite’s” Out of Time event, which featured a one-time concert by Drake, drew more than 19 million players on Saturday, setting records for the largest live event in the game’s history…",
-    "published": "2026-12-06T00:43:36+00:00",
+    "id": "do-you-need-a-back-up-bank-account-why-millions-of-people-al",
+    "title": "Do you need a back-up bank account? Why millions of people already have one",
+    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+    "published": "2026-12-06T00:57:49+00:00",
     "outlets": 1,
-    "score": 0.993
+    "score": 0.679
    },
    {
-    "id": "variety-s-hitmakers-honorees-speak-from-the-heart-about-the",
-    "title": "Variety’s Hitmakers Honorees Speak From the Heart About the Road to the Top and the Fight to Stay There: ‘Dance Your Ass Off and Have Fun’",
-    "link": "https://variety.com/2026/music/news/justin-bieber-raye-variety-hitmakers-cardi-b-rodrigo-duff-1236966758/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "After 10 years, artists, musicians, executives and talent reps have come to expect Variety’s annual Hitmakers brunch to be a true insiders-packed celebration of leaders and the under-sung…",
-    "published": "2026-12-06T00:23:26+00:00",
+    "id": "two-british-men-freed-after-18-years-in-dubai-prison",
+    "title": "Two British men freed after 18 years in Dubai prison",
+    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
+    "published": "2026-12-06T07:34:17+00:00",
     "outlets": 1,
-    "score": 0.673
+    "score": 0.497
    },
    {
-    "id": "concrete-land-and-fruits-of-despair-among-ida-award-winners",
-    "title": "‘Concrete Land’ and ‘Fruits of Despair’ Among IDA Award Winners",
-    "link": "https://variety.com/2026/film/news/2026-international-documentary-association-award-winners-1236966750/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "“Concrete Land,” “Fruits of Despair” and directors Mehrdad Oskouei and Soraya Akhlaghi were among the winners of the International Documentary Association’s 42nd Annual IDA Documentary…",
-    "published": "2026-12-06T00:02:14+00:00",
-    "outlets": 1,
-    "score": 0.505
-   },
-   {
-    "id": "jesse-eisenberg-says-he-once-worked-with-an-utter-blowhard-a",
-    "title": "Jesse Eisenberg Says He Once Worked With an ‘Utter Blowhard’ Actor Who’s Famous for ‘All the Wrong Reasons’: ‘My Biggest Fear Is to Become That Person’",
-    "link": "https://variety.com/2026/film/news/jesse-eisenberg-utter-blowhard-actor-famous-wrong-reasons-1236966732/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Jesse Eisenberg is getting candid about working with hotshot Hollywood actors, revealing that he once did a movie with a star he deemed a “complete and utter blowhard” whom the public…",
-    "published": "2026-12-05T22:35:03+00:00",
-    "outlets": 1,
-    "score": 0.38
-   },
-   {
-    "id": "15-pop-culture-moments-that-defined-2026-from-bad-bunny-to-b",
-    "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-    "link": "https://www.bbc.co.uk/news/articles/c6gr8814lzxeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Taylor Swift, Wayne Rooney and Count Binface were among the other viral highlights from the last 12 months.",
-    "published": "2026-12-05T01:00:02+00:00",
+    "id": "u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+    "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
+    "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
+    "published": "2026-12-04T22:48:50+00:00",
     "outlets": 1,
     "score": 0.35
    },
    {
-    "id": "vought-rising-trailer-the-boys-prequel-sets-amazon-release",
-    "title": "‘Vought Rising’ Trailer: ‘The Boys’ Prequel Sets Amazon Release Date and Drops Super-Charged Footage",
-    "link": "https://variety.com/2026/tv/news/vought-rising-release-date-trailer-1236966285/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "“The Boys” prequel “Vought Rising” has set its official premiere date on Amazon Prime Video. The highly-anticipated series will debut its first season on March 3, 2027. The announcement…",
-    "published": "2026-12-05T22:30:00+00:00",
+    "id": "how-confidence-hurts-you-in-sports-betting",
+    "title": "How confidence hurts you (in sports betting)",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+    "published": "2026-12-04T12:00:00+00:00",
     "outlets": 1,
-    "score": 0.317
+    "score": 0.241
+   },
+   {
+    "id": "keep-ai-under-human-control-or-risk-extinction-anthropic-inv",
+    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
+    "published": "2026-12-05T10:59:40+00:00",
+    "outlets": 1,
+    "score": 0.241
+   },
+   {
+    "id": "warren-buffett-made-billions-here-s-what-you-can-learn-from",
+    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+    "published": "2026-12-05T01:32:28+00:00",
+    "outlets": 1,
+    "score": 0.149
    }
   ],
   "Local": [
@@ -561,7 +697,7 @@
     "summary": "Millions earmarked for a clinic and veterans cemetery at Alameda Point could instead go to a proposed surgical center in Oklahoma City.",
     "published": "2026-12-05T23:00:00+00:00",
     "outlets": 1,
-    "score": 0.911
+    "score": 0.615
    },
    {
     "id": "california-skipped-tribal-consultation-on-a-climate-rule-its",
@@ -572,7 +708,7 @@
     "summary": "State regulators ended a power-line subsidy without consulting tribal governments. Utility commissioners voted to restore it for future projects, but not for tribes whose projects were…",
     "published": "2026-12-05T19:00:00+00:00",
     "outlets": 1,
-    "score": 0.514
+    "score": 0.347
    },
    {
     "id": "openai-faces-un-human-rights-complaint-over-growing-climate",
@@ -583,7 +719,7 @@
     "summary": "Lawyers are challenging OpenAI’s climate accountability as rising demand for AI data centers drives up electricity use and greenhouse gas emissions.",
     "published": "2026-12-05T15:00:00+00:00",
     "outlets": 1,
-    "score": 0.321
+    "score": 0.217
    },
    {
     "id": "it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden",
@@ -629,7 +765,7 @@
     "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists…",
     "published": "2026-12-05T22:49:05+00:00",
     "outlets": 1,
-    "score": 0.903
+    "score": 0.61
    },
    {
     "id": "us-official-china-tested-a-new-kind-of-space-weapon-nobody-e",
@@ -640,7 +776,7 @@
     "summary": "\"China appears to have done something the United States has not done.\"",
     "published": "2026-12-05T20:24:32+00:00",
     "outlets": 1,
-    "score": 0.8
+    "score": 0.541
    },
    {
     "id": "yo-one-of-the-most-pointless-apps-ever-is-back",
@@ -651,29 +787,18 @@
     "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\"…",
     "published": "2026-12-05T20:55:57+00:00",
     "outlets": 1,
-    "score": 0.566
+    "score": 0.383
    },
    {
-    "id": "mi6-chief-accuses-russia-of-sabotage-assassinations-and-cybe",
-    "title": "MI6 chief accuses Russia of sabotage, assassinations and cyber attacks",
-    "link": "https://www.bbc.co.uk/news/articles/c63rgz4d957qo?at_medium=RSS&at_campaign=rss",
+    "id": "why-housefishing-is-making-it-harder-for-renters-in-new-york",
+    "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
+    "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "topic": "Tech",
-    "summary": "In a surprise speech in Doha, Blaise Metreweli warns that in 2027 she sees a \"world of unpeace\" that is \"complex, contested\" and \"on an escalatory path\".",
-    "published": "2026-12-05T12:57:42+00:00",
+    "summary": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.",
+    "published": "2026-12-06T06:08:17+00:00",
     "outlets": 1,
-    "score": 0.494
-   },
-   {
-    "id": "openai-and-anthropic-say-their-discovery-prompted-us-encrypt",
-    "title": "OpenAI and Anthropic say their discovery prompted US encryption warning",
-    "link": "https://www.bbc.co.uk/news/articles/ckreg03197ygo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Tech",
-    "summary": "The two firms say they identified weaknesses in security systems and disclosed this to the National Security Agency.",
-    "published": "2026-12-05T20:56:26+00:00",
-    "outlets": 1,
-    "score": 0.455
+    "score": 0.309
    },
    {
     "id": "fortnite-launches-its-next-era-with-a-new-way-to-play",
@@ -684,75 +809,18 @@
     "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another…",
     "published": "2026-12-05T20:33:04+00:00",
     "outlets": 1,
-    "score": 0.424
-   }
-  ],
-  "World": [
-   {
-    "id": "young-nigerians-going-off-campus-and-getting-online-as-socia",
-    "title": "Young Nigerians going off campus and getting online as social media industry booms",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-    "published": "2026-12-05T22:48:43+00:00",
-    "outlets": 1,
-    "score": 0.902
+    "score": 0.287
    },
    {
-    "id": "three-foreigners-among-eight-killed-in-militant-attack-on-pa",
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "published": "2026-12-05T23:09:51+00:00",
+    "id": "how-tiktok-turns-teenage-insecurity-into-an-algorithmic-rabb",
+    "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
+    "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
+    "published": "2026-12-05T12:00:40+00:00",
     "outlets": 1,
-    "score": 0.633
-   },
-   {
-    "id": "watch-what-we-know-about-attack-on-pakistan-mine",
-    "title": "Watch: What we know about attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Three foreign nationals and five Pakistanis have been killed in a militant attack on a mining project in Balochistan region of Pakistan, authorities say.",
-    "published": "2026-12-05T22:59:01+00:00",
-    "outlets": 1,
-    "score": 0.623
-   },
-   {
-    "id": "arrest-of-wildlife-reserve-head-sparks-debate-over-conservat",
-    "title": "Arrest of wildlife reserve head sparks debate over conservation in Kenya",
-    "link": "https://www.theguardian.com/environment/2026/dec/04/justin-heath-ol-pejeta-conservancy-kenya-arrested-rhino-deaths-aoe",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Justin Heath’s detention comes amid audit of Ol Pejeta after 17 black rhinos die at leading conservation site this year One of Kenya’s best-known wildlife conservancies has confirmed the…",
-    "published": "2026-12-04T07:00:39+00:00",
-    "outlets": 1,
-    "score": 0.385
-   },
-   {
-    "id": "a-zimbabwean-writer-won-a-prestigious-literary-award-then-ca",
-    "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
-    "published": "2026-12-05T12:00:00+00:00",
-    "outlets": 1,
-    "score": 0.362
-   },
-   {
-    "id": "luigi-mangione-s-lawyers-ask-for-25-year-maximum-prison-sent",
-    "title": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-    "link": "https://www.bbc.co.uk/news/articles/crgj3zn13qy1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Luigi Mangione, 28, pleaded guilty in August to federal charges for the 2024 murder of UnitedHealthcare CEO Brian Thompson.",
-    "published": "2026-12-05T20:46:13+00:00",
-    "outlets": 1,
-    "score": 0.347
+    "score": 0.245
    }
   ],
   "Finance": [
@@ -765,7 +833,7 @@
     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
     "published": "2026-12-05T16:58:33+00:00",
     "outlets": 1,
-    "score": 0.674
+    "score": 0.455
    },
    {
     "id": "options-bulls-flock-to-overlooked-cybersecurity-etfs-as-tech",
@@ -801,15 +869,15 @@
     "score": 0.241
    },
    {
-    "id": "top-chinese-golf-courses-shut-abruptly-in-biggest-scale-crac",
-    "title": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
-    "link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
-    "source": "CNBC Finance",
+    "id": "marking-85-years-since-the-pearl-harbor-attack-that-drew-the",
+    "title": "Marking 85 years since the Pearl Harbor attack that drew the U.S. into WWII",
+    "link": "https://www.cbsnews.com/video/marking-85-years-since-the-pearl-harbor-attack-that-drew-the-us-into-wwii/",
+    "source": "CBS News",
     "topic": "Finance",
-    "summary": "Golf has long had a tenuous relationship with Beijing, which has sought to build international champions while restricting golf course development.",
-    "published": "2026-12-04T05:17:33+00:00",
+    "summary": "Earl \"Chuck\" Kohler was 17 when Japanese forces attacked the U.S. at Pearl Harbor in 1941. Today, at 102 years old, he shares his story to mark the 85th anniversary of the event that drew…",
+    "published": "2026-12-06T02:07:12+00:00",
     "outlets": 1,
-    "score": 0.184
+    "score": 0.208
    },
    {
     "id": "junk-bond-yields-top-18-as-ccc-stress-grows-what-it-means-fo",
@@ -833,7 +901,7 @@
     "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
     "published": "2026-12-05T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.476
+    "score": 0.35
    },
    {
     "id": "this-is-an-emergency-cities-brace-for-medicaid-cuts-with-di",
@@ -844,7 +912,7 @@
     "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health…",
     "published": "2026-12-05T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.328
+    "score": 0.241
    },
    {
     "id": "fbi-interviews-former-usaid-officials-about-documents-newly",
@@ -865,74 +933,6 @@
     "topic": "Health",
     "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
     "published": "2026-12-04T10:58:32+00:00",
-    "outlets": 1,
-    "score": 0.149
-   }
-  ],
-  "Economy": [
-   {
-    "id": "u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
-    "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
-    "published": "2026-12-04T22:48:50+00:00",
-    "outlets": 1,
-    "score": 0.35
-   },
-   {
-    "id": "nvidia-shares-tumble-and-us-markets-slide-on-ongoing-ai-conc",
-    "title": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-    "link": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-    "published": "2026-12-04T21:14:42+00:00",
-    "outlets": 1,
-    "score": 0.35
-   },
-   {
-    "id": "how-confidence-hurts-you-in-sports-betting",
-    "title": "How confidence hurts you (in sports betting)",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
-    "published": "2026-12-04T12:00:00+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "trump-defends-jensen-huang-day-after-nvidia-ceo-s-grilling-i",
-    "title": "Trump defends Jensen Huang day after Nvidia CEO's grilling in Congress",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gn0k3yl1do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "The US president called chips \"the most powerful weapon in the world\" and said Huang must be protected.",
-    "published": "2026-12-05T02:34:15+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "surprise-6-000-fall-in-us-jobs-in-november-ahead-of-fed-rate",
-    "title": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-    "link": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Economists had expected the economy to add 90,000 in the month.",
-    "published": "2026-12-04T14:59:42+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
-    "id": "wall-street-to-launch-all-night-share-trading",
-    "title": "Wall Street to launch all-night share trading",
-    "link": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-    "published": "2026-12-04T13:26:00+00:00",
     "outlets": 1,
     "score": 0.149
    }
