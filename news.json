@@ -1,353 +1,386 @@
 {
- "generated": "2026-12-06T08:42:46+00:00",
- "generatedLocal": "2026-12-06 00:42",
+ "generated": "2026-12-06T17:46:04+00:00",
+ "generatedLocal": "2026-12-06 09:46",
  "top": [
   {
-   "id": "trump-renames-2-california-landmarks-in-honor-of-john-wayne",
-   "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
-   "published": "2026-12-06T00:28:49+00:00",
-   "outlets": 2,
-   "score": 1.302
-  },
-  {
-   "id": "48-hours-show-schedule",
-   "title": "\"48 Hours\" show schedule",
-   "link": "https://www.cbsnews.com/48-hours/episode-schedule/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-   "published": "2026-12-06T07:05:15+00:00",
-   "outlets": 1,
-   "score": 1.106
-  },
-  {
-   "id": "what-you-need-to-know-about-new-white-house-press-secretary",
-   "title": "What you need to know about new White House press secretary Mike Waltz",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-   "published": "2026-12-06T03:13:00+00:00",
-   "outlets": 3,
-   "score": 1.083
-  },
-  {
-   "id": "a-girl-unknown-wins-golden-hanoman-at-jogja-netpac-asian-fi",
-   "title": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
-   "link": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Zou Jing’s “A Girl Unknown” has won the Golden Hanoman, the top award at the 21st Jogja-Netpac Asian Film Festival (JAFF), at the closing ceremony at Empire XXI in Yogyakarta, Indonesia.…",
-   "published": "2026-12-06T08:24:02+00:00",
-   "outlets": 1,
-   "score": 0.984
-  },
-  {
-   "id": "hamas-military-chief-killed-in-overnight-gaza-strike-says-id",
-   "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "id": "israeli-strike-kills-hamas-military-chief-in-gaza",
+   "title": "Israeli strike kills Hamas military chief in Gaza",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "source": "NPR World",
    "topic": "World",
-   "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-   "published": "2026-12-06T08:13:55+00:00",
-   "outlets": 1,
-   "score": 0.976
+   "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+   "published": "2026-12-06T14:55:35+00:00",
+   "outlets": 2,
+   "score": 1.432
   },
   {
-   "id": "us-military-executes-fort-hood-attacker-by-firing-squad",
-   "title": "US military executes Fort Hood attacker by firing squad",
-   "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+   "id": "a-skyscraper-in-saudi-arabia-s-capital-is-hit-in-attack-clai",
+   "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+   "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the…",
+   "published": "2026-12-06T17:13:38+00:00",
+   "outlets": 1,
+   "score": 1.265
+  },
+  {
+   "id": "schumer-on-2028-retirement-this-is-where-i-pass-the-baton",
+   "title": "Schumer on 2028 retirement: \"This is where I pass the baton\"",
+   "link": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"this journey of a lifetime will draw to a close.\"",
+   "published": "2026-12-06T17:27:52+00:00",
+   "outlets": 1,
+   "score": 1.182
+  },
+  {
+   "id": "democratic-senate-leader-chuck-schumer-will-not-seek-re-elec",
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "topic": "U.S.",
-   "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-   "published": "2026-12-06T02:39:16+00:00",
-   "outlets": 1,
-   "score": 0.98
+   "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+   "published": "2026-12-06T16:08:49+00:00",
+   "outlets": 2,
+   "score": 1.164
   },
   {
-   "id": "adding-bbc-licence-fee-to-streaming-subscriptions-would-be-u",
-   "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
+   "id": "criticism-grows-of-potential-bbc-funding-proposal-as-licence",
+   "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
    "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Entertainment",
    "topic": "Entertainment",
-   "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
-   "published": "2026-12-06T07:57:37+00:00",
+   "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+   "published": "2026-12-06T15:00:43+00:00",
    "outlets": 1,
-   "score": 0.963
+   "score": 1.133
   },
   {
-   "id": "college-football-playoff-expert-picks-where-will-texas-notre",
-   "title": "College Football Playoff expert picks: Where will Texas, Notre Dame land? 12-team field projections",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-expert-picks-2026-bracket/",
+   "id": "college-football-playoff-bracket-georgia-utah-notre-dame-wak",
+   "title": "College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-matchups-2026-2027/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "Conference championship game results have sparked a fierce debate in the 3-4-5 spots between Notre Dame, Texas and Wake Forest. Which two teams will earn a first-round bye in Sunday's…",
-   "published": "2026-12-06T06:28:20+00:00",
+   "summary": "The 12 teams that will compete in the 2026-27 College Football Playoff have officially been decided",
+   "published": "2026-12-06T17:30:55+00:00",
    "outlets": 1,
-   "score": 0.894
+   "score": 0.987
   },
   {
-   "id": "who-pulled-the-trigger-in-north-carolina-firefighter-s-shoot",
-   "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
-   "link": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own life after they had an argument. But after an…",
-   "published": "2026-12-06T07:05:15+00:00",
-   "outlets": 1,
-   "score": 0.763
-  },
-  {
-   "id": "do-you-need-a-back-up-bank-account-why-millions-of-people-al",
-   "title": "Do you need a back-up bank account? Why millions of people already have one",
-   "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-   "published": "2026-12-06T00:57:49+00:00",
-   "outlets": 1,
-   "score": 0.679
-  },
-  {
-   "id": "college-football-playoff-rankings-prediction-wake-forest-sur",
-   "title": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-prediction-selection-sunday-2026/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "Conference title games reshuffle the playoff picture as final seeding, first-round byes and key ranking debates come into focus",
-   "published": "2026-12-06T06:28:55+00:00",
-   "outlets": 1,
-   "score": 0.617
-  },
-  {
-   "id": "bay-area-lawmakers-demand-answers-after-trump-shifts-money-s",
-   "title": "Bay Area Lawmakers Demand Answers After Trump Shifts Money Slated for Alameda Veterans Clinic to Oklahoma",
-   "link": "https://ww2.kqed.org/news/2026/12/05/bay-area-lawmakers-demand-answers-after-trump-shifts-money-slated-for-alameda-veterans-clinic-to-oklahoma/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "Millions earmarked for a clinic and veterans cemetery at Alameda Point could instead go to a proposed surgical center in Oklahoma City.",
-   "published": "2026-12-05T23:00:00+00:00",
-   "outlets": 1,
-   "score": 0.615
-  },
-  {
-   "id": "chaos-confusion-and-a-game-that-nearly-didn-t-happen",
-   "title": "Chaos, confusion and a game that nearly didn't happen",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-   "published": "2026-12-05T22:58:35+00:00",
-   "outlets": 1,
-   "score": 0.615
-  },
-  {
-   "id": "brooklyn-art-space-faces-backlash-after-hosting-palantir-hol",
-   "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists…",
-   "published": "2026-12-05T22:49:05+00:00",
-   "outlets": 1,
-   "score": 0.61
-  },
-  {
-   "id": "young-nigerians-going-off-campus-and-getting-online-as-socia",
-   "title": "Young Nigerians going off campus and getting online as social media industry booms",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-   "source": "NPR World",
-   "topic": "World",
-   "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-   "published": "2026-12-05T22:48:43+00:00",
-   "outlets": 1,
-   "score": 0.61
-  },
-  {
-   "id": "snl-jensen-huang-got-his-job-back-after-the-first-company-m",
-   "title": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update",
-   "link": "https://variety.com/2026/tv/news/snl-weekend-update-jensen-huang-porn-search-wife-1236967001/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Colin Jost opened this week’s “Weekend Update” on “Saturday Night Live” with a series of jokes about Jensen Huang, the scandal-wracked tech executive. “Nvidia CEO Jensen Huang, who got his…",
-   "published": "2026-12-06T06:00:13+00:00",
-   "outlets": 1,
-   "score": 0.602
-  },
-  {
-   "id": "a-utah-family-s-decades-long-search-for-answers-in-teen-s-di",
-   "title": "A Utah family's decades-long search for answers in teen's disappearance",
-   "link": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Kiplyn Davis's family has spent decades looking for their daughter who was 15 when she disappeared from her Spanish Fork, Utah, high school. They believe three of Kiplyn's classmates may…",
-   "published": "2026-12-06T06:05:17+00:00",
-   "outlets": 1,
-   "score": 0.554
-  },
-  {
-   "id": "us-official-china-tested-a-new-kind-of-space-weapon-nobody-e",
-   "title": "US official: China tested a new kind of space weapon nobody else has",
-   "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+   "id": "prime-video-drops-vought-rising-trailer-at-ccxp-brazil",
+   "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
    "source": "Ars Technica",
    "topic": "Tech",
-   "summary": "\"China appears to have done something the United States has not done.\"",
-   "published": "2026-12-05T20:24:32+00:00",
+   "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+   "published": "2026-12-06T17:29:12+00:00",
    "outlets": 1,
-   "score": 0.541
+   "score": 0.986
   },
   {
-   "id": "two-british-men-freed-after-18-years-in-dubai-prison",
-   "title": "Two British men freed after 18 years in Dubai prison",
-   "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
-   "published": "2026-12-06T07:34:17+00:00",
-   "outlets": 1,
-   "score": 0.497
-  },
-  {
-   "id": "trump-just-signed-a-law-to-speed-up-energy-projects-what-it",
-   "title": "Trump just signed a law to speed up energy projects. What it means for consumers and businesses",
-   "link": "https://www.cnbc.com/2026/12/05/baaja-permitting-law-energy-data-centers.html",
-   "source": "CNBC Finance",
-   "topic": "Finance",
-   "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
-   "published": "2026-12-05T16:58:33+00:00",
-   "outlets": 1,
-   "score": 0.455
-  },
-  {
-   "id": "amanda-seyfried-gets-pregnant-by-a-horse-in-mean-girls-esque",
-   "title": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’",
-   "link": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/",
+   "id": "los-angeles-film-critics-awards-2026-winners-list-updating-l",
+   "title": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
+   "link": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
    "source": "Variety",
    "topic": "Entertainment",
-   "summary": "More than two decades after playing one of the Plastics in “Mean Girls,” Amanda Seyfried returned to the fraught social hierarchy of high school on “Saturday Night Live” — this time on the…",
-   "published": "2026-12-06T05:44:14+00:00",
+   "summary": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST, throughout the day. The 52nd annual vote arrives…",
+   "published": "2026-12-06T17:20:00+00:00",
    "outlets": 1,
-   "score": 0.454
+   "score": 0.979
   },
   {
-   "id": "keeping-the-porch-light-on-for-kiplyn",
-   "title": "Keeping the Porch Light on for Kiplyn",
-   "link": "https://www.cbsnews.com/video/120526-48-hours-keeping-the-porch-light-on-for-kiplyn-davis/",
+   "id": "trump-takes-control-of-uk-championship-final-against-wu",
+   "title": "Trump takes control of UK Championship final against Wu",
+   "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.",
+   "published": "2026-12-06T16:27:23+00:00",
+   "outlets": 1,
+   "score": 0.937
+  },
+  {
+   "id": "youtube-is-demonetizing-ai-music",
+   "title": "YouTube is demonetizing AI music",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully…",
+   "published": "2026-12-06T16:21:15+00:00",
+   "outlets": 1,
+   "score": 0.932
+  },
+  {
+   "id": "fight-against-ai-in-oakland-goes-beyond-data-centers",
+   "title": "Fight Against AI in Oakland Goes Beyond Data Centers",
+   "link": "https://ww2.kqed.org/news/2026/12/06/fight-against-ai-in-oakland-goes-beyond-data-centers/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Residents in West Oakland say that they want to put a stop to two reported physical AI projects that they say risk displacement and rising living costs.",
+   "published": "2026-12-06T15:00:00+00:00",
+   "outlets": 1,
+   "score": 0.871
+  },
+  {
+   "id": "business-secretary-warns-against-laws-to-slow-ai-development",
+   "title": "Business secretary warns against laws to slow AI development",
+   "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+   "published": "2026-12-06T14:43:37+00:00",
+   "outlets": 1,
+   "score": 0.859
+  },
+  {
+   "id": "people-ask-ai-chatbots-for-diet-advice-it-could-be-making-th",
+   "title": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "The advice people with eating disorders may get from AI chatbots could make their conditions worse.",
+   "published": "2026-12-06T13:43:00+00:00",
+   "outlets": 1,
+   "score": 0.817
+  },
+  {
+   "id": "there-will-never-be-another-dems-praise-schumer-upon-retire",
+   "title": "\"There will never be another\": Dems praise Schumer upon retirement",
+   "link": "https://www.cbsnews.com/news/chuck-schumer-retirement-democrats-reaction/",
    "source": "CBS News",
    "topic": "U.S.",
-   "summary": "A Spanish Fork, Utah, family keeps a light on until their missing daughter Kiplyn Davis is found. Her classmates may hold the key. \"48 Hours\" correspondent Peter Van Sant reports.",
-   "published": "2026-12-06T06:00:00+00:00",
+   "summary": "Sen. Chuck Schumer's announcement that he won't seek reelection in 2028 prompted reaction from throughout the political sphere, as leaders lauded the New York Democrat's five decades in…",
+   "published": "2026-12-06T17:23:23+00:00",
    "outlets": 1,
-   "score": 0.446
+   "score": 0.812
   },
   {
-   "id": "college-football-playoff-selection-show-live-stream-watch-on",
-   "title": "College Football Playoff selection show live stream: Watch online, TV channel, time, 2026 bowl games, picks",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-selection-show-stream-watch-tv-channel-time/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "The CFP Selection Committee will reveal its final rankings Sunday",
-   "published": "2026-12-06T04:58:59+00:00",
-   "outlets": 1,
-   "score": 0.437
-  },
-  {
-   "id": "this-podcast-brings-you-to-the-frontlines-of-operation-metro",
-   "title": "This podcast brings you to the frontlines of Operation Metro Surge in Minnesota",
-   "link": "https://www.npr.org/2026/12/05/nx-s1-6060535/this-podcast-brings-you-to-the-frontlines-of-operation-metro-surge-in-minnesota",
+   "id": "trump-administration-releases-hundreds-of-unredacted-usaid-d",
+   "title": "Trump administration releases hundreds of unredacted USAID documents",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents",
    "source": "NPR National",
    "topic": "U.S.",
-   "summary": "NPR's Felix Contreras speaks with Ben Hovland, host of the podcast We Had Whistles , from Minnesota Public Radio.",
-   "published": "2026-12-05T22:42:54+00:00",
+   "summary": "The Trump administration has released hundreds of unredacted documents from the U.S. Agency for International Development, which was gutted at the start of President Trump's second term.",
+   "published": "2026-12-06T13:35:53+00:00",
    "outlets": 1,
-   "score": 0.418
+   "score": 0.812
   },
   {
-   "id": "surfer-dies-in-shark-attack-in-eastern-australia",
-   "title": "Surfer dies in shark attack in eastern Australia",
-   "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+   "id": "politics-chat-huang-hearing-g20-summit-schumer-s-last-term",
+   "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
+   "published": "2026-12-06T13:12:31+00:00",
+   "outlets": 1,
+   "score": 0.796
+  },
+  {
+   "id": "could-a-new-treatment-for-west-nile-and-dengue-come-from-igu",
+   "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+   "source": "NPR Science",
+   "topic": "Science",
+   "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals…",
+   "published": "2026-12-06T12:00:00+00:00",
+   "outlets": 1,
+   "score": 0.749
+  },
+  {
+   "id": "crowds-gather-on-bondi-beach-to-mark-anniversary-of-mass-sho",
+   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+   "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "topic": "World",
-   "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-   "published": "2026-12-06T03:04:45+00:00",
+   "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+   "published": "2026-12-06T10:51:18+00:00",
    "outlets": 1,
-   "score": 0.397
+   "score": 0.708
+  },
+  {
+   "id": "week-13-nfl-odds-picks-predictions-computer-model-backs-lion",
+   "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-top-predictions-today-spreads-betting-lines-for-week-13-2026/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+   "published": "2026-12-06T17:30:50+00:00",
+   "outlets": 1,
+   "score": 0.681
+  },
+  {
+   "id": "dune-part-three-costume-designer-jacqueline-west-on-reflect",
+   "title": "‘Dune: Part Three’ Costume Designer Jacqueline West on Reflecting Paul Atreides’ Heavy Burden and Using Natural Fabrics to Ground Looks in Reality",
+   "link": "https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "In “Dune: Part Three,” Timothée Chalamet returns as Paul Atreides, continuing the storyafter his ascent to power at the end of “Dune: Part Two.” Inspired by Frank Herbert’s novel “Dune…",
+   "published": "2026-12-06T17:17:00+00:00",
+   "outlets": 1,
+   "score": 0.673
+  },
+  {
+   "id": "emotional-verstappen-passes-piastri-for-thrilling-win",
+   "title": "Emotional Verstappen passes Piastri for thrilling win",
+   "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
+   "published": "2026-12-06T15:35:45+00:00",
+   "outlets": 1,
+   "score": 0.619
+  },
+  {
+   "id": "sen-chuck-schumer-won-t-run-for-reelection-in-2028",
+   "title": "Sen. Chuck Schumer won't run for reelection in 2028",
+   "link": "https://www.cbsnews.com/video/sen-chuck-schumer-wont-run-for-reelection-in-2028/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, will not seek reelection in 2028, he announced Sunday.",
+   "published": "2026-12-06T17:20:09+00:00",
+   "outlets": 1,
+   "score": 0.618
+  },
+  {
+   "id": "police-probe-part-of-lucy-letby-investigation",
+   "title": "Police probe part of Lucy Letby investigation",
+   "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+   "published": "2026-12-06T14:06:13+00:00",
+   "outlets": 1,
+   "score": 0.57
+  },
+  {
+   "id": "mortality-gap-between-black-and-white-americans-has-narrowed",
+   "title": "Mortality gap between Black and white Americans has narrowed, research shows",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has…",
+   "published": "2026-12-06T13:35:47+00:00",
+   "outlets": 1,
+   "score": 0.56
+  },
+  {
+   "id": "california-could-be-the-first-state-to-require-standards-for",
+   "title": "California could be the first state to require standards for powerful AI models",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't…",
+   "published": "2026-12-06T12:38:44+00:00",
+   "outlets": 1,
+   "score": 0.534
   }
  ],
  "topics": {
-  "U.S.": [
+  "World": [
    {
-    "id": "trump-renames-2-california-landmarks-in-honor-of-john-wayne",
-    "title": "Trump renames 2 California landmarks in honor of John Wayne after airport name change",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6066541/trump-renames-2-california-landmarks-in-honor-of-john-wayne-after-airport-name-change",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "President Trump called the decision to remove the movie's star name from the Orange County airport \"terrible.\"",
-    "published": "2026-12-06T00:28:49+00:00",
+    "id": "israeli-strike-kills-hamas-military-chief-in-gaza",
+    "title": "Israeli strike kills Hamas military chief in Gaza",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+    "published": "2026-12-06T14:55:35+00:00",
     "outlets": 2,
-    "score": 1.302
+    "score": 1.432
    },
    {
-    "id": "48-hours-show-schedule",
-    "title": "\"48 Hours\" show schedule",
-    "link": "https://www.cbsnews.com/48-hours/episode-schedule/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
-    "published": "2026-12-06T07:05:15+00:00",
+    "id": "a-skyscraper-in-saudi-arabia-s-capital-is-hit-in-attack-clai",
+    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the…",
+    "published": "2026-12-06T17:13:38+00:00",
     "outlets": 1,
-    "score": 1.106
+    "score": 1.265
    },
    {
-    "id": "us-military-executes-fort-hood-attacker-by-firing-squad",
-    "title": "US military executes Fort Hood attacker by firing squad",
-    "link": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
-    "published": "2026-12-06T02:39:16+00:00",
+    "id": "crowds-gather-on-bondi-beach-to-mark-anniversary-of-mass-sho",
+    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
+    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
+    "published": "2026-12-06T10:51:18+00:00",
     "outlets": 1,
-    "score": 0.98
+    "score": 0.708
    },
    {
-    "id": "who-pulled-the-trigger-in-north-carolina-firefighter-s-shoot",
-    "title": "Who pulled the trigger in North Carolina firefighter's shooting death?",
-    "link": "https://www.cbsnews.com/news/mj-auman-heather-auman-seagrove-north-carolina-firefighter-shot-dead-48-hours/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "MJ Auman, 37, a Seagrove, N.C. firefighter and devoted father, died of a gunshot wound. His wife, Heather Auman, told police he took his own life after they had an argument. But after an…",
-    "published": "2026-12-06T07:05:15+00:00",
+    "id": "police-probe-part-of-lucy-letby-investigation",
+    "title": "Police probe part of Lucy Letby investigation",
+    "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
+    "published": "2026-12-06T14:06:13+00:00",
     "outlets": 1,
-    "score": 0.763
+    "score": 0.57
    },
    {
-    "id": "a-utah-family-s-decades-long-search-for-answers-in-teen-s-di",
-    "title": "A Utah family's decades-long search for answers in teen's disappearance",
-    "link": "https://www.cbsnews.com/news/kiplyn-davis-utah-teen-disappearance-48-hours/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Kiplyn Davis's family has spent decades looking for their daughter who was 15 when she disappeared from her Spanish Fork, Utah, high school. They believe three of Kiplyn's classmates may…",
-    "published": "2026-12-06T06:05:17+00:00",
+    "id": "two-men-arrested-after-girl-dies-crossing-channel",
+    "title": "Two men arrested after girl dies crossing Channel",
+    "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
+    "published": "2026-12-06T13:48:30+00:00",
     "outlets": 1,
-    "score": 0.554
+    "score": 0.454
    },
    {
-    "id": "keeping-the-porch-light-on-for-kiplyn",
-    "title": "Keeping the Porch Light on for Kiplyn",
-    "link": "https://www.cbsnews.com/video/120526-48-hours-keeping-the-porch-light-on-for-kiplyn-davis/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "A Spanish Fork, Utah, family keeps a light on until their missing daughter Kiplyn Davis is found. Her classmates may hold the key. \"48 Hours\" correspondent Peter Van Sant reports.",
-    "published": "2026-12-06T06:00:00+00:00",
+    "id": "french-presidential-hopeful-le-pen-joins-italy-s-meloni-for",
+    "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
+    "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
+    "published": "2026-12-06T17:18:09+00:00",
     "outlets": 1,
-    "score": 0.446
+    "score": 0.391
    }
   ],
   "Politics": [
+   {
+    "id": "schumer-on-2028-retirement-this-is-where-i-pass-the-baton",
+    "title": "Schumer on 2028 retirement: \"This is where I pass the baton\"",
+    "link": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"this journey of a lifetime will draw to a close.\"",
+    "published": "2026-12-06T17:27:52+00:00",
+    "outlets": 1,
+    "score": 1.182
+   },
+   {
+    "id": "politics-chat-huang-hearing-g20-summit-schumer-s-last-term",
+    "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
+    "published": "2026-12-06T13:12:31+00:00",
+    "outlets": 1,
+    "score": 0.796
+   },
+   {
+    "id": "sen-chuck-schumer-won-t-run-for-reelection-in-2028",
+    "title": "Sen. Chuck Schumer won't run for reelection in 2028",
+    "link": "https://www.cbsnews.com/video/sen-chuck-schumer-wont-run-for-reelection-in-2028/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, will not seek reelection in 2028, he announced Sunday.",
+    "published": "2026-12-06T17:20:09+00:00",
+    "outlets": 1,
+    "score": 0.618
+   },
    {
     "id": "what-you-need-to-know-about-new-white-house-press-secretary",
     "title": "What you need to know about new White House press secretary Mike Waltz",
@@ -355,42 +388,9 @@
     "source": "NPR Politics",
     "topic": "Politics",
     "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-    "published": "2026-12-06T03:13:00+00:00",
-    "outlets": 3,
-    "score": 1.083
-   },
-   {
-    "id": "head-start-could-soon-see-major-changes-under-white-house-pr",
-    "title": "Head Start could soon see major changes under White House proposal",
-    "link": "https://www.cbsnews.com/news/head-start-could-see-major-changes-white-house-proposal/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Founded in 1965, Head Start, an early childhood education program, has historically seen itself as an anti-poverty program.",
-    "published": "2026-12-06T02:20:26+00:00",
-    "outlets": 1,
-    "score": 0.236
-   },
-   {
-    "id": "jensen-huang-s-senate-grilling-may-be-just-a-preview-for-wha",
-    "title": "Jensen Huang's Senate grilling may be just a preview for what big tech has coming",
-    "link": "https://www.bbc.co.uk/news/articles/cmlywz07290po?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Politics",
-    "summary": "Big Tech allied itself with Trump's Republicans. Soon, the Democrats will control Congress - and executives are rethinking",
-    "published": "2026-12-06T01:04:36+00:00",
-    "outlets": 1,
-    "score": 0.176
-   },
-   {
-    "id": "trump-administration-set-to-overhaul-early-childhood-educati",
-    "title": "Trump administration set to overhaul early childhood education program that serves over 700,000",
-    "link": "https://www.cbsnews.com/video/trump-administration-to-overhaul-early-childhood-education-program-that-serves-over-700000/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "The Trump administration is planning to overhaul Head Start, an early childhood education program that serves over 700,000 children, by slashing 80% of regulations. The Assistant Secretary…",
-    "published": "2026-12-06T01:55:00+00:00",
-    "outlets": 1,
-    "score": 0.169
+    "published": "2026-12-05T22:01:00+00:00",
+    "outlets": 2,
+    "score": 0.296
    },
    {
     "id": "historian-alexander-avi-a-examines-trump-administration-poli",
@@ -401,7 +401,7 @@
     "summary": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
     "published": "2026-12-05T12:39:50+00:00",
     "outlets": 1,
-    "score": 0.131
+    "score": 0.084
    },
    {
     "id": "week-in-politics-jensen-huang-s-senate-hearing-sticking-poin",
@@ -412,235 +412,360 @@
     "summary": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill.",
     "published": "2026-12-05T12:39:45+00:00",
     "outlets": 1,
-    "score": 0.113
+    "score": 0.076
+   }
+  ],
+  "U.S.": [
+   {
+    "id": "democratic-senate-leader-chuck-schumer-will-not-seek-re-elec",
+    "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+    "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
+    "published": "2026-12-06T16:08:49+00:00",
+    "outlets": 2,
+    "score": 1.164
+   },
+   {
+    "id": "there-will-never-be-another-dems-praise-schumer-upon-retire",
+    "title": "\"There will never be another\": Dems praise Schumer upon retirement",
+    "link": "https://www.cbsnews.com/news/chuck-schumer-retirement-democrats-reaction/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Sen. Chuck Schumer's announcement that he won't seek reelection in 2028 prompted reaction from throughout the political sphere, as leaders lauded the New York Democrat's five decades in…",
+    "published": "2026-12-06T17:23:23+00:00",
+    "outlets": 1,
+    "score": 0.812
+   },
+   {
+    "id": "trump-administration-releases-hundreds-of-unredacted-usaid-d",
+    "title": "Trump administration releases hundreds of unredacted USAID documents",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6064910/trump-administration-releases-hundreds-of-unredacted-usaid-documents",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "The Trump administration has released hundreds of unredacted documents from the U.S. Agency for International Development, which was gutted at the start of President Trump's second term.",
+    "published": "2026-12-06T13:35:53+00:00",
+    "outlets": 1,
+    "score": 0.812
+   },
+   {
+    "id": "california-could-be-the-first-state-to-require-standards-for",
+    "title": "California could be the first state to require standards for powerful AI models",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't…",
+    "published": "2026-12-06T12:38:44+00:00",
+    "outlets": 1,
+    "score": 0.534
+   },
+   {
+    "id": "new-yorkers-march-to-honour-immigrant-chef-killed-in-subway",
+    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
+    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
+    "published": "2026-12-06T16:45:33+00:00",
+    "outlets": 1,
+    "score": 0.5
+   },
+   {
+    "id": "transcript-hugging-face-ceo-clement-delangue-on-face-the-nat",
+    "title": "Transcript: Hugging Face CEO Clement Delangue on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
+    "link": "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "The following is the transcript of the interview with Hugging Face CEO Clement Delangue that aired on \"Face the Nation with Margaret Brennan\" on Dec. 6, 2026.",
+    "published": "2026-12-06T17:17:39+00:00",
+    "outlets": 1,
+    "score": 0.499
    }
   ],
   "Entertainment": [
    {
-    "id": "a-girl-unknown-wins-golden-hanoman-at-jogja-netpac-asian-fi",
-    "title": "‘A Girl Unknown’ Wins Golden Hanoman at Jogja-Netpac Asian Film Festival, ‘Jani Be Good’ Takes Indonesian Screen Awards Best Film",
-    "link": "https://variety.com/2026/film/festivals/girl-unknown-top-prize-jogja-netpac-asian-film-festival-1236967012/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Zou Jing’s “A Girl Unknown” has won the Golden Hanoman, the top award at the 21st Jogja-Netpac Asian Film Festival (JAFF), at the closing ceremony at Empire XXI in Yogyakarta, Indonesia.…",
-    "published": "2026-12-06T08:24:02+00:00",
-    "outlets": 1,
-    "score": 0.984
-   },
-   {
-    "id": "adding-bbc-licence-fee-to-streaming-subscriptions-would-be-u",
-    "title": "Adding BBC licence fee to streaming subscriptions would be unfair, says Badenoch",
+    "id": "criticism-grows-of-potential-bbc-funding-proposal-as-licence",
+    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
     "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Entertainment",
     "topic": "Entertainment",
-    "summary": "The Conservative leader is calling for ministers to \"go back to the drawing board\" about how to fund the corporation.",
-    "published": "2026-12-06T07:57:37+00:00",
+    "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+    "published": "2026-12-06T15:00:43+00:00",
     "outlets": 1,
-    "score": 0.963
+    "score": 1.133
    },
    {
-    "id": "snl-jensen-huang-got-his-job-back-after-the-first-company-m",
-    "title": "‘SNL’: Jensen Huang Got His Job Back After ‘The First Company-Mandated No Nut November,’ Colin Jost Says in Weekend Update",
-    "link": "https://variety.com/2026/tv/news/snl-weekend-update-jensen-huang-porn-search-wife-1236967001/",
+    "id": "los-angeles-film-critics-awards-2026-winners-list-updating-l",
+    "title": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
+    "link": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Colin Jost opened this week’s “Weekend Update” on “Saturday Night Live” with a series of jokes about Jensen Huang, the scandal-wracked tech executive. “Nvidia CEO Jensen Huang, who got his…",
-    "published": "2026-12-06T06:00:13+00:00",
+    "summary": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST, throughout the day. The 52nd annual vote arrives…",
+    "published": "2026-12-06T17:20:00+00:00",
     "outlets": 1,
-    "score": 0.602
+    "score": 0.979
    },
    {
-    "id": "amanda-seyfried-gets-pregnant-by-a-horse-in-mean-girls-esque",
-    "title": "Amanda Seyfried Gets Pregnant by a Horse in ‘Mean Girls’-Esque ‘SNL’ Sketch: ‘It’s Legal for Girls to Marry Horses and No One Thinks It’s Weird!’",
-    "link": "https://variety.com/2026/tv/news/amanda-seyfried-snl-mean-girls-sketch-pregnant-by-horse-1236967000/",
+    "id": "dune-part-three-costume-designer-jacqueline-west-on-reflect",
+    "title": "‘Dune: Part Three’ Costume Designer Jacqueline West on Reflecting Paul Atreides’ Heavy Burden and Using Natural Fabrics to Ground Looks in Reality",
+    "link": "https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "More than two decades after playing one of the Plastics in “Mean Girls,” Amanda Seyfried returned to the fraught social hierarchy of high school on “Saturday Night Live” — this time on the…",
-    "published": "2026-12-06T05:44:14+00:00",
+    "summary": "In “Dune: Part Three,” Timothée Chalamet returns as Paul Atreides, continuing the storyafter his ascent to power at the end of “Dune: Part Two.” Inspired by Frank Herbert’s novel “Dune…",
+    "published": "2026-12-06T17:17:00+00:00",
     "outlets": 1,
-    "score": 0.454
+    "score": 0.673
    },
    {
-    "id": "amanda-seyfried-quotes-regina-george-from-mean-girls-in-eliz",
-    "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
-    "link": "https://variety.com/2026/tv/news/snl-amanda-seyfried-mean-girls-elizabeth-holmes-mamma-mia-1236966990/",
+    "id": "box-office-hunger-games-sunrise-on-the-reaping-remains-no-1",
+    "title": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 as ‘Violent Night 2’ Fizzles With $7.5 Million Debut",
+    "link": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Amanda Seyfried didn’t reference Elizabeth Holmes by name in her “Saturday Night Live” monologue, but she did reference her. But first, she talked about “Mean Girls”: “Not a lot of people…",
-    "published": "2026-12-06T05:14:14+00:00",
+    "summary": "Too early for Christmas spirit? “Violent Night 2,” starring David Harbour as a vengeful Saint Nick, couldn’t muster enough holiday cheer at the box office, debuting to a ho-hum $7.5…",
+    "published": "2026-12-06T16:21:07+00:00",
     "outlets": 1,
-    "score": 0.358
-   },
-   {
-    "id": "first-look-at-matthew-rhys-in-new-bbc-drama-dragon-slayers",
-    "title": "First look at Matthew Rhys in new BBC drama Dragon Slayers",
-    "link": "https://www.bbc.co.uk/news/articles/c804w1yykx2ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Matthew Rhys says he is \"thrilled\" to be playing former Sunday Times editor Sir Harry Evans.",
-    "published": "2026-12-06T08:05:22+00:00",
-    "outlets": 1,
-    "score": 0.298
-   }
-  ],
-  "World": [
-   {
-    "id": "hamas-military-chief-killed-in-overnight-gaza-strike-says-id",
-    "title": "Hamas military chief killed in overnight Gaza strike, says IDF",
-    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The IDF says Nafiz Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
-    "published": "2026-12-06T08:13:55+00:00",
-    "outlets": 1,
-    "score": 0.976
-   },
-   {
-    "id": "young-nigerians-going-off-campus-and-getting-online-as-socia",
-    "title": "Young Nigerians going off campus and getting online as social media industry booms",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6035811/young-nigerians-going-off-campus-and-getting-online-as-social-media-industry-booms",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "As Nigeria's creator economy booms, more young people are ditching college for social media fame and fortune, sparking a fierce debate over the future of education.",
-    "published": "2026-12-05T22:48:43+00:00",
-    "outlets": 1,
-    "score": 0.61
-   },
-   {
-    "id": "surfer-dies-in-shark-attack-in-eastern-australia",
-    "title": "Surfer dies in shark attack in eastern Australia",
-    "link": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Police said the remains of a man in his 20s were found during a search and rescue mission at Handkerchief beach in New South Wales.",
-    "published": "2026-12-06T03:04:45+00:00",
-    "outlets": 1,
-    "score": 0.397
-   },
-   {
-    "id": "three-foreigners-among-eight-killed-in-militant-attack-on-pa",
-    "title": "Three foreigners among eight killed in militant attack on Pakistan mine",
-    "link": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Dozens more were held hostage in the attack on the Reko Diq mining project in Balochistan.",
-    "published": "2026-12-06T03:21:21+00:00",
-    "outlets": 1,
-    "score": 0.326
-   },
-   {
-    "id": "a-zimbabwean-writer-won-a-prestigious-literary-award-then-ca",
-    "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "The case of a Zimbabwean writer cleared of AI-writing allegations has raised questions about racial bias, the reliability of AI detectors — and who gets to define human writing.",
-    "published": "2026-12-05T12:00:00+00:00",
-    "outlets": 1,
-    "score": 0.245
+    "score": 0.49
    },
    {
     "id": "hits-misses-and-hidden-gems-the-games-that-made-2026",
     "title": "Hits, misses and hidden gems - the games that made 2026",
     "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
     "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-    "published": "2026-12-06T00:37:46+00:00",
+    "published": "2026-12-06T10:17:43+00:00",
     "outlets": 1,
-    "score": 0.189
+    "score": 0.362
+   },
+   {
+    "id": "rocky-on-rocky-sylvester-stallone-meets-anthony-ippolito-to",
+    "title": "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
+    "link": "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4…",
+    "published": "2026-12-06T14:00:00+00:00",
+    "outlets": 1,
+    "score": 0.352
    }
   ],
   "Sports": [
    {
-    "id": "college-football-playoff-expert-picks-where-will-texas-notre",
-    "title": "College Football Playoff expert picks: Where will Texas, Notre Dame land? 12-team field projections",
-    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-expert-picks-2026-bracket/",
+    "id": "college-football-playoff-bracket-georgia-utah-notre-dame-wak",
+    "title": "College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana",
+    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-matchups-2026-2027/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "Conference championship game results have sparked a fierce debate in the 3-4-5 spots between Notre Dame, Texas and Wake Forest. Which two teams will earn a first-round bye in Sunday's…",
-    "published": "2026-12-06T06:28:20+00:00",
+    "summary": "The 12 teams that will compete in the 2026-27 College Football Playoff have officially been decided",
+    "published": "2026-12-06T17:30:55+00:00",
     "outlets": 1,
-    "score": 0.894
+    "score": 0.987
    },
    {
-    "id": "college-football-playoff-rankings-prediction-wake-forest-sur",
-    "title": "College Football Playoff Rankings prediction: Wake Forest surges into top 4, earns bye in final top 25",
-    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-rankings-top-25-prediction-selection-sunday-2026/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Conference title games reshuffle the playoff picture as final seeding, first-round byes and key ranking debates come into focus",
-    "published": "2026-12-06T06:28:55+00:00",
-    "outlets": 1,
-    "score": 0.617
-   },
-   {
-    "id": "chaos-confusion-and-a-game-that-nearly-didn-t-happen",
-    "title": "Chaos, confusion and a game that nearly didn't happen",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cj62pdvd1zyeo?at_medium=RSS&at_campaign=rss",
+    "id": "trump-takes-control-of-uk-championship-final-against-wu",
+    "title": "Trump takes control of UK Championship final against Wu",
+    "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "topic": "Sports",
-    "summary": "Manchester United's players were stuck on buses for three-and-a-half hours during a fan protest that almost caused their Premier League match against Coventry to be called off.",
-    "published": "2026-12-05T22:58:35+00:00",
+    "summary": "Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.",
+    "published": "2026-12-06T16:27:23+00:00",
     "outlets": 1,
-    "score": 0.615
+    "score": 0.937
    },
    {
-    "id": "college-football-playoff-selection-show-live-stream-watch-on",
-    "title": "College Football Playoff selection show live stream: Watch online, TV channel, time, 2026 bowl games, picks",
-    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-selection-show-stream-watch-tv-channel-time/",
+    "id": "week-13-nfl-odds-picks-predictions-computer-model-backs-lion",
+    "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
+    "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-top-predictions-today-spreads-betting-lines-for-week-13-2026/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "The CFP Selection Committee will reveal its final rankings Sunday",
-    "published": "2026-12-06T04:58:59+00:00",
+    "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
+    "published": "2026-12-06T17:30:50+00:00",
     "outlets": 1,
-    "score": 0.437
+    "score": 0.681
    },
    {
-    "id": "wiegman-building-england-2-0-as-world-cup-beckons",
-    "title": "Wiegman building England 2.0 as World Cup beckons",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckge3z3j1y47o?at_medium=RSS&at_campaign=rss",
+    "id": "emotional-verstappen-passes-piastri-for-thrilling-win",
+    "title": "Emotional Verstappen passes Piastri for thrilling win",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "topic": "Sports",
-    "summary": "England's spot at the 2027 Women's World Cup is secure but how has manager Sarina Wiegman been evolving the squad in preparation for it?",
-    "published": "2026-12-05T19:31:15+00:00",
+    "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
+    "published": "2026-12-06T15:35:45+00:00",
     "outlets": 1,
-    "score": 0.357
+    "score": 0.619
    },
    {
-    "id": "tomorrow-s-top-25-today-ucla-texas-tech-fall-in-college-foot",
-    "title": "Tomorrow's Top 25 Today: UCLA, Texas Tech fall in college football rankings after crushing championship losses",
-    "link": "https://www.cbssports.com/college-football/news/college-football-rankings-tomorrows-top-25-cfp-selection-sunday-2026/",
+    "id": "use-fanduel-promo-code-to-get-200-bonus-bets-for-nfl-week-13",
+    "title": "Use FanDuel promo code to get $200 bonus bets for NFL Week 13 picks, Steelers-Texans, Dolphins-Broncos",
+    "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-nfl-week-13-picks-steelers-texans-dolphins-broncos/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "Projecting the new AP Top 25 poll ahead of Selection Sunday",
-    "published": "2026-12-06T04:51:19+00:00",
+    "summary": "Sign up to wager on Sunday NFL Week 13 games with the latest FanDuel promo code to get your bonus bets",
+    "published": "2026-12-06T17:26:52+00:00",
     "outlets": 1,
-    "score": 0.351
+    "score": 0.518
+   },
+   {
+    "id": "antonelli-hugely-impressive-but-who-has-been-a-revelation-20",
+    "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
+    "link": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season.",
+    "published": "2026-12-06T16:58:02+00:00",
+    "outlets": 1,
+    "score": 0.506
+   }
+  ],
+  "Tech": [
+   {
+    "id": "prime-video-drops-vought-rising-trailer-at-ccxp-brazil",
+    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+    "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+    "published": "2026-12-06T17:29:12+00:00",
+    "outlets": 1,
+    "score": 0.986
+   },
+   {
+    "id": "youtube-is-demonetizing-ai-music",
+    "title": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully…",
+    "published": "2026-12-06T16:21:15+00:00",
+    "outlets": 1,
+    "score": 0.932
+   },
+   {
+    "id": "steam-s-canceled-next-fest-leaves-indie-developers-scramblin",
+    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+    "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+    "published": "2026-12-06T12:15:42+00:00",
+    "outlets": 1,
+    "score": 0.524
+   },
+   {
+    "id": "framework-s-laptop-12-is-still-flawed-but-it-s-more-fun-with",
+    "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+    "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows…",
+    "published": "2026-12-06T08:42:23+00:00",
+    "outlets": 1,
+    "score": 0.438
+   },
+   {
+    "id": "us-official-china-tested-a-new-kind-of-space-weapon-nobody-e",
+    "title": "US official: China tested a new kind of space weapon nobody else has",
+    "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "\"China appears to have done something the United States has not done.\"",
+    "published": "2026-12-05T20:24:32+00:00",
+    "outlets": 1,
+    "score": 0.184
+   },
+   {
+    "id": "there-are-too-many-yearly-app-recaps",
+    "title": "There are too many yearly app recaps",
+    "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes…",
+    "published": "2026-12-04T19:13:43+00:00",
+    "outlets": 1,
+    "score": 0.184
+   }
+  ],
+  "Local": [
+   {
+    "id": "fight-against-ai-in-oakland-goes-beyond-data-centers",
+    "title": "Fight Against AI in Oakland Goes Beyond Data Centers",
+    "link": "https://ww2.kqed.org/news/2026/12/06/fight-against-ai-in-oakland-goes-beyond-data-centers/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Residents in West Oakland say that they want to put a stop to two reported physical AI projects that they say risk displacement and rising living costs.",
+    "published": "2026-12-06T15:00:00+00:00",
+    "outlets": 1,
+    "score": 0.871
+   },
+   {
+    "id": "bay-area-lawmakers-demand-answers-after-trump-shifts-money-s",
+    "title": "Bay Area Lawmakers Demand Answers After Trump Shifts Money Slated for Alameda Veterans Clinic to Oklahoma",
+    "link": "https://ww2.kqed.org/news/2026/12/05/bay-area-lawmakers-demand-answers-after-trump-shifts-money-slated-for-alameda-veterans-clinic-to-oklahoma/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Millions earmarked for a clinic and veterans cemetery at Alameda Point could instead go to a proposed surgical center in Oklahoma City.",
+    "published": "2026-12-05T23:00:00+00:00",
+    "outlets": 1,
+    "score": 0.27
+   },
+   {
+    "id": "california-skipped-tribal-consultation-on-a-climate-rule-its",
+    "title": "California Skipped Tribal Consultation on a Climate Rule. Its Fix Leaves Some Out",
+    "link": "https://ww2.kqed.org/news/2026/12/05/california-skipped-tribal-consultation-on-a-climate-rule-its-fix-leaves-some-out/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "State regulators ended a power-line subsidy without consulting tribal governments. Utility commissioners voted to restore it for future projects, but not for tribes whose projects were…",
+    "published": "2026-12-05T19:00:00+00:00",
+    "outlets": 1,
+    "score": 0.184
+   },
+   {
+    "id": "openai-faces-un-human-rights-complaint-over-growing-climate",
+    "title": "OpenAI Faces UN Human Rights Complaint Over Growing Climate Footprint",
+    "link": "https://ww2.kqed.org/news/2026/12/05/openai-faces-un-human-rights-complaint-over-growing-climate-footprint/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Lawyers are challenging OpenAI’s climate accountability as rising demand for AI data centers drives up electricity use and greenhouse gas emissions.",
+    "published": "2026-12-05T15:00:00+00:00",
+    "outlets": 1,
+    "score": 0.149
+   },
+   {
+    "id": "it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden",
+    "title": "‘It Hurts’: Oakland Fans Mourn Roots Soccer Club After Sudden Closure",
+    "link": "https://ww2.kqed.org/news/2026/12/04/it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden-closure/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The club is immediately shutting down, saying it was unable to secure funding for a new venue and its long-term future.",
+    "published": "2026-12-05T00:39:16+00:00",
+    "outlets": 1,
+    "score": 0.125
+   },
+   {
+    "id": "california-is-about-to-have-its-most-diverse-legislature-in",
+    "title": "California Is About to Have Its Most Diverse Legislature in State History",
+    "link": "https://ww2.kqed.org/news/2026/12/04/california-is-about-to-have-its-most-diverse-legislature-in-state-history/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "When members are sworn in on Monday, both the state Senate and Assembly will have gender parity for the first time, with a record number of people of color serving in the state Capitol.",
+    "published": "2026-12-05T00:17:05+00:00",
+    "outlets": 1,
+    "score": 0.108
    }
   ],
   "Economy": [
    {
-    "id": "do-you-need-a-back-up-bank-account-why-millions-of-people-al",
-    "title": "Do you need a back-up bank account? Why millions of people already have one",
-    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
+    "id": "business-secretary-warns-against-laws-to-slow-ai-development",
+    "title": "Business secretary warns against laws to slow AI development",
+    "link": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
-    "published": "2026-12-06T00:57:49+00:00",
+    "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+    "published": "2026-12-06T14:43:37+00:00",
     "outlets": 1,
-    "score": 0.679
-   },
-   {
-    "id": "two-british-men-freed-after-18-years-in-dubai-prison",
-    "title": "Two British men freed after 18 years in Dubai prison",
-    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Ryan Cornelius and Charles Ridley completed their original 10-year prison sentences in 2018, but UAE authorities extended their detention",
-    "published": "2026-12-06T07:34:17+00:00",
-    "outlets": 1,
-    "score": 0.497
+    "score": 0.859
    },
    {
     "id": "u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
@@ -654,173 +779,107 @@
     "score": 0.35
    },
    {
-    "id": "how-confidence-hurts-you-in-sports-betting",
-    "title": "How confidence hurts you (in sports betting)",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
-    "published": "2026-12-04T12:00:00+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "keep-ai-under-human-control-or-risk-extinction-anthropic-inv",
-    "title": "Keep AI under human control or risk extinction, Anthropic investor warns",
-    "link": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
+    "id": "two-british-men-freed-after-18-years-in-dubai-prison",
+    "title": "Two British men freed after 18 years in Dubai prison",
+    "link": "https://www.bbc.co.uk/news/articles/c6x208vg39yvo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-    "published": "2026-12-05T10:59:40+00:00",
+    "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
+    "published": "2026-12-06T11:04:08+00:00",
     "outlets": 1,
-    "score": 0.241
+    "score": 0.304
    },
    {
-    "id": "warren-buffett-made-billions-here-s-what-you-can-learn-from",
-    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
-    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "id": "do-you-need-a-back-up-bank-account-why-millions-of-people-al",
+    "title": "Do you need a back-up bank account? Why millions of people already have one",
+    "link": "https://www.bbc.co.uk/news/articles/c6174zezjlvzo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-    "published": "2026-12-05T01:32:28+00:00",
+    "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
+    "published": "2026-12-06T00:57:49+00:00",
     "outlets": 1,
-    "score": 0.149
+    "score": 0.227
+   },
+   {
+    "id": "burnham-s-meetings-with-man-city-to-be-published-shortly-min",
+    "title": "Burnham's meetings with Man City to be published 'shortly', minister says",
+    "link": "https://www.bbc.co.uk/news/articles/ckq6eq6l16zyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
+    "published": "2026-12-06T12:58:27+00:00",
+    "outlets": 1,
+    "score": 0.213
+   },
+   {
+    "id": "australia-lags-behind-asian-trading-partners-in-electrificat",
+    "title": "Australia lags behind Asian trading partners in electrification, report finds",
+    "link": "https://www.theguardian.com/environment/2026/dec/07/australia-lags-behind-asian-trading-partners-electrification",
+    "source": "The Guardian",
+    "topic": "Economy",
+    "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam…",
+    "published": "2026-12-06T14:01:00+00:00",
+    "outlets": 1,
+    "score": 0.166
    }
   ],
-  "Local": [
+  "Health": [
    {
-    "id": "bay-area-lawmakers-demand-answers-after-trump-shifts-money-s",
-    "title": "Bay Area Lawmakers Demand Answers After Trump Shifts Money Slated for Alameda Veterans Clinic to Oklahoma",
-    "link": "https://ww2.kqed.org/news/2026/12/05/bay-area-lawmakers-demand-answers-after-trump-shifts-money-slated-for-alameda-veterans-clinic-to-oklahoma/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Millions earmarked for a clinic and veterans cemetery at Alameda Point could instead go to a proposed surgical center in Oklahoma City.",
-    "published": "2026-12-05T23:00:00+00:00",
+    "id": "people-ask-ai-chatbots-for-diet-advice-it-could-be-making-th",
+    "title": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-5985251/people-ask-ai-chatbots-for-diet-advice-it-could-be-making-their-eating-disorders-worse",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "The advice people with eating disorders may get from AI chatbots could make their conditions worse.",
+    "published": "2026-12-06T13:43:00+00:00",
     "outlets": 1,
-    "score": 0.615
+    "score": 0.817
    },
    {
-    "id": "california-skipped-tribal-consultation-on-a-climate-rule-its",
-    "title": "California Skipped Tribal Consultation on a Climate Rule. Its Fix Leaves Some Out",
-    "link": "https://ww2.kqed.org/news/2026/12/05/california-skipped-tribal-consultation-on-a-climate-rule-its-fix-leaves-some-out/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "State regulators ended a power-line subsidy without consulting tribal governments. Utility commissioners voted to restore it for future projects, but not for tribes whose projects were…",
-    "published": "2026-12-05T19:00:00+00:00",
+    "id": "mortality-gap-between-black-and-white-americans-has-narrowed",
+    "title": "Mortality gap between Black and white Americans has narrowed, research shows",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has…",
+    "published": "2026-12-06T13:35:47+00:00",
     "outlets": 1,
-    "score": 0.347
+    "score": 0.56
    },
    {
-    "id": "openai-faces-un-human-rights-complaint-over-growing-climate",
-    "title": "OpenAI Faces UN Human Rights Complaint Over Growing Climate Footprint",
-    "link": "https://ww2.kqed.org/news/2026/12/05/openai-faces-un-human-rights-complaint-over-growing-climate-footprint/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Lawyers are challenging OpenAI’s climate accountability as rising demand for AI data centers drives up electricity use and greenhouse gas emissions.",
-    "published": "2026-12-05T15:00:00+00:00",
-    "outlets": 1,
-    "score": 0.217
-   },
-   {
-    "id": "it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden",
-    "title": "‘It Hurts’: Oakland Fans Mourn Roots Soccer Club After Sudden Closure",
-    "link": "https://ww2.kqed.org/news/2026/12/04/it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden-closure/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The club is immediately shutting down, saying it was unable to secure funding for a new venue and its long-term future.",
-    "published": "2026-12-05T00:39:16+00:00",
+    "id": "they-tried-psychedelic-treatment-for-mental-illness-they-had",
+    "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
+    "published": "2026-12-05T10:00:00+00:00",
     "outlets": 1,
     "score": 0.149
    },
    {
-    "id": "california-is-about-to-have-its-most-diverse-legislature-in",
-    "title": "California Is About to Have Its Most Diverse Legislature in State History",
-    "link": "https://ww2.kqed.org/news/2026/12/04/california-is-about-to-have-its-most-diverse-legislature-in-state-history/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "When members are sworn in on Monday, both the state Senate and Assembly will have gender parity for the first time, with a record number of people of color serving in the state Capitol.",
-    "published": "2026-12-05T00:17:05+00:00",
+    "id": "this-is-an-emergency-cities-brace-for-medicaid-cuts-with-di",
+    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health…",
+    "published": "2026-12-05T10:00:00+00:00",
     "outlets": 1,
     "score": 0.125
-   },
-   {
-    "id": "the-trial-of-former-oakland-mayor-sheng-thao-explained",
-    "title": "The Trial of Former Oakland Mayor Sheng Thao, Explained",
-    "link": "https://ww2.kqed.org/news/2026/12/04/the-trial-of-former-oakland-mayor-sheng-thao-explained/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Jurors are now deliberating in the corruption trial of former Oakland Mayor Sheng Thao.",
-    "published": "2026-12-05T00:10:00+00:00",
-    "outlets": 1,
-    "score": 0.108
    }
   ],
-  "Tech": [
+  "Science": [
    {
-    "id": "brooklyn-art-space-faces-backlash-after-hosting-palantir-hol",
-    "title": "Brooklyn art space faces backlash after hosting Palantir holiday party",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1050956/brooklyn-art-space-faces-backlash-after-hosting-palantir-holiday-party",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Pioneer Works, a non-profit arts venue in Red Hook, Brooklyn, is facing intense backlash and has been forced to apologize after hosting Palantir's holiday party. Dozens of artists…",
-    "published": "2026-12-05T22:49:05+00:00",
+    "id": "could-a-new-treatment-for-west-nile-and-dengue-come-from-igu",
+    "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas",
+    "source": "NPR Science",
+    "topic": "Science",
+    "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals…",
+    "published": "2026-12-06T12:00:00+00:00",
     "outlets": 1,
-    "score": 0.61
-   },
-   {
-    "id": "us-official-china-tested-a-new-kind-of-space-weapon-nobody-e",
-    "title": "US official: China tested a new kind of space weapon nobody else has",
-    "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "\"China appears to have done something the United States has not done.\"",
-    "published": "2026-12-05T20:24:32+00:00",
-    "outlets": 1,
-    "score": 0.541
-   },
-   {
-    "id": "yo-one-of-the-most-pointless-apps-ever-is-back",
-    "title": "Yo, one of the most pointless apps ever, is back",
-    "link": "https://www.theverge.com/tech/1050940/yo-social-app-back",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "A decade after it originally shut down, Yo is back. In 2014, one of the silliest apps ever created, Yo, debuted. It allowed you to send a \"yo\" to a friend - literally just the word \"yo\"…",
-    "published": "2026-12-05T20:55:57+00:00",
-    "outlets": 1,
-    "score": 0.383
-   },
-   {
-    "id": "why-housefishing-is-making-it-harder-for-renters-in-new-york",
-    "title": "Why 'housefishing' is making it harder for renters in New York to find a home",
-    "link": "https://www.bbc.co.uk/news/articles/cw62p0vv2g62o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Tech",
-    "summary": "BBC Verify found nearly a third of rental listings in Manhattan posted on Zillow-owned real estate site StreetEasy featured images with signs of AI-editing or generation.",
-    "published": "2026-12-06T06:08:17+00:00",
-    "outlets": 1,
-    "score": 0.309
-   },
-   {
-    "id": "fortnite-launches-its-next-era-with-a-new-way-to-play",
-    "title": "Fortnite launches its ‘next era’ with a new way to play",
-    "link": "https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Epic Games is rebooting Fortnite once again, and the game's \"next era,\" called Fortnite Infinite, comes with a major change. If you win a battle royale match, you can appear in another…",
-    "published": "2026-12-05T20:33:04+00:00",
-    "outlets": 1,
-    "score": 0.287
-   },
-   {
-    "id": "how-tiktok-turns-teenage-insecurity-into-an-algorithmic-rabb",
-    "title": "How TikTok turns teenage insecurity into an algorithmic rabbit hole",
-    "link": "https://arstechnica.com/tech-policy/2026/12/tiktok-pushed-looksmaxxing-self-harm-videos-to-fake-teen-accounts/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Researchers say one in four recommended videos violated TikTok's own safety policies.",
-    "published": "2026-12-05T12:00:40+00:00",
-    "outlets": 1,
-    "score": 0.245
+    "score": 0.749
    }
   ],
   "Finance": [
@@ -833,7 +892,7 @@
     "summary": "A new measure signed into law by President Donald Trump could speed up the federal permitting timeline. These groups are likely to benefit from it.",
     "published": "2026-12-05T16:58:33+00:00",
     "outlets": 1,
-    "score": 0.455
+    "score": 0.35
    },
    {
     "id": "options-bulls-flock-to-overlooked-cybersecurity-etfs-as-tech",
@@ -845,6 +904,17 @@
     "published": "2026-12-04T20:13:14+00:00",
     "outlets": 1,
     "score": 0.35
+   },
+   {
+    "id": "it-s-called-23-5-and-it-marks-a-big-change-for-stocks-in-the",
+    "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
+    "source": "NPR",
+    "topic": "Finance",
+    "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
+    "published": "2026-12-06T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.271
    },
    {
     "id": "odds-that-jensen-huang-departs-nvidia-again-rise-after-congr",
@@ -869,17 +939,6 @@
     "score": 0.241
    },
    {
-    "id": "marking-85-years-since-the-pearl-harbor-attack-that-drew-the",
-    "title": "Marking 85 years since the Pearl Harbor attack that drew the U.S. into WWII",
-    "link": "https://www.cbsnews.com/video/marking-85-years-since-the-pearl-harbor-attack-that-drew-the-us-into-wwii/",
-    "source": "CBS News",
-    "topic": "Finance",
-    "summary": "Earl \"Chuck\" Kohler was 17 when Japanese forces attacked the U.S. at Pearl Harbor in 1941. Today, at 102 years old, he shares his story to mark the 85th anniversary of the event that drew…",
-    "published": "2026-12-06T02:07:12+00:00",
-    "outlets": 1,
-    "score": 0.208
-   },
-   {
     "id": "junk-bond-yields-top-18-as-ccc-stress-grows-what-it-means-fo",
     "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
     "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
@@ -889,52 +948,6 @@
     "published": "2026-12-04T21:42:58+00:00",
     "outlets": 1,
     "score": 0.184
-   }
-  ],
-  "Health": [
-   {
-    "id": "they-tried-psychedelic-treatment-for-mental-illness-they-had",
-    "title": "They tried psychedelic treatment for mental illness. They had lingering side effects",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6065496/psychedelic-side-effects",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Psychedelics could transform mental health care, but some advocates and researchers say there needs to be more focus on people with persistent troubles after using these drugs.",
-    "published": "2026-12-05T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.35
-   },
-   {
-    "id": "this-is-an-emergency-cities-brace-for-medicaid-cuts-with-di",
-    "title": "'This is an emergency.' Cities brace for Medicaid cuts with disaster plans",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6062429/medicaid-work-boston-portland-disaster-incident-command",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "\"Incident command\" protocols were first developed to deal with wildfires in the 1970s. Now, several cities are using them to help navigate the rollout of steep Medicaid cuts. Health…",
-    "published": "2026-12-05T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "fbi-interviews-former-usaid-officials-about-documents-newly",
-    "title": "FBI interviews former USAID officials about documents newly posted on agency website",
-    "link": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the…",
-    "published": "2026-12-04T17:42:40+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
-    "id": "frozen-bits-of-bats-could-harbor-hints-about-the-next-spillo",
-    "title": "Frozen bits of bats could harbor hints about the next spillover virus",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6062460/coronavirus-covid-bats-frozen",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "How do you find the next virus that might spillover from animals to humans? Fieldwork is essential. But what about digging into museum collections of frozen animal parts?",
-    "published": "2026-12-04T10:58:32+00:00",
-    "outlets": 1,
-    "score": 0.149
    }
   ]
  }
