@@ -1,17 +1,127 @@
 {
- "generated": "2026-12-06T17:46:04+00:00",
- "generatedLocal": "2026-12-06 09:46",
+ "generated": "2026-12-07T00:03:50+00:00",
+ "generatedLocal": "2026-12-06 16:03",
  "top": [
   {
-   "id": "israeli-strike-kills-hamas-military-chief-in-gaza",
-   "title": "Israeli strike kills Hamas military chief in Gaza",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+   "id": "doj-investigating-alice-huang-for-potential-foreign-agent-vi",
+   "title": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
+   "link": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China…",
+   "published": "2026-12-06T23:30:05+00:00",
+   "outlets": 1,
+   "score": 1.167
+  },
+  {
+   "id": "gadi-eisenkot-set-to-become-israel-s-next-prime-minister-her",
+   "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
    "source": "NPR World",
    "topic": "World",
-   "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+   "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+   "published": "2026-12-06T20:46:57+00:00",
+   "outlets": 1,
+   "score": 1.103
+  },
+  {
+   "id": "democratic-senate-leader-chuck-schumer-will-not-seek-re-elec",
+   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
+   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+   "published": "2026-12-06T18:02:44+00:00",
+   "outlets": 2,
+   "score": 1.046
+  },
+  {
+   "id": "no-doubt-man-city-chairman-knew-of-disguised-funding-says-n",
+   "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+   "published": "2026-12-06T18:46:09+00:00",
+   "outlets": 1,
+   "score": 0.998
+  },
+  {
+   "id": "college-football-playoff-bracket-picks-expert-predictions-fo",
+   "title": "College Football Playoff bracket picks: Expert predictions for who will win 2026 national championship",
+   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-expert-picks-bracket-2026-27-national-champion/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Our CBS Sports experts have prognosticated how the 2026-27 College Football Playoff will play out",
+   "published": "2026-12-06T23:59:55+00:00",
+   "outlets": 1,
+   "score": 0.997
+  },
+  {
+   "id": "trump-administration-investigates-uc-berkeley-stanford-for-r",
+   "title": "Trump Administration Investigates UC Berkeley, Stanford for ‘Race-Based’ Housing",
+   "link": "https://ww2.kqed.org/news/2026/12/06/trump-administration-investigates-uc-berkeley-stanford-for-race-based-housing/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "UC Berkeley and Stanford say the programs aren’t discriminatory — and students say they’re offering them much-needed community.",
+   "published": "2026-12-06T23:45:19+00:00",
+   "outlets": 1,
+   "score": 0.985
+  },
+  {
+   "id": "kevin-godley-10cc-founding-drummer-behind-hits-like-i-m-not",
+   "title": "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
+   "link": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Kevin Godley, the founding drummer of pop group 10cc, has died. He was 81. Godley’s death was announced by PR entrepreneur Lynne Franks. No cause of death was reported. “The saddest news…",
+   "published": "2026-12-06T23:06:43+00:00",
+   "outlets": 1,
+   "score": 0.954
+  },
+  {
+   "id": "israel-s-gadi-eisenkot-announces-formation-of-government",
+   "title": "Israel's Gadi Eisenkot announces formation of government",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+   "published": "2026-12-06T22:49:07+00:00",
+   "outlets": 1,
+   "score": 0.94
+  },
+  {
+   "id": "senator-schumer-announces-plans-to-retire",
+   "title": "Senator Schumer announces plans to retire",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Democrats' incoming Senate leader Chuck Schumer says he'll step down in 2028 after a half-century in public life.",
+   "published": "2026-12-06T22:49:06+00:00",
+   "outlets": 1,
+   "score": 0.94
+  },
+  {
+   "id": "kevin-godley-10cc-star-and-music-video-pioneer-dies-aged-81",
+   "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+   "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
+   "topic": "Entertainment",
+   "summary": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+   "published": "2026-12-06T21:45:56+00:00",
+   "outlets": 1,
+   "score": 0.891
+  },
+  {
+   "id": "hamas-military-chief-killed-in-overnight-gaza-strike",
+   "title": "Hamas military chief killed in overnight Gaza strike",
+   "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
    "published": "2026-12-06T14:55:35+00:00",
    "outlets": 2,
-   "score": 1.432
+   "score": 0.87
   },
   {
    "id": "a-skyscraper-in-saudi-arabia-s-capital-is-hit-in-attack-clai",
@@ -22,29 +132,40 @@
    "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the…",
    "published": "2026-12-06T17:13:38+00:00",
    "outlets": 1,
-   "score": 1.265
+   "score": 0.828
   },
   {
-   "id": "schumer-on-2028-retirement-this-is-where-i-pass-the-baton",
-   "title": "Schumer on 2028 retirement: \"This is where I pass the baton\"",
-   "link": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
-   "source": "CBS News",
-   "topic": "Politics",
-   "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"this journey of a lifetime will draw to a close.\"",
-   "published": "2026-12-06T17:27:52+00:00",
+   "id": "apple-could-build-an-app-store-for-ai-agents",
+   "title": "Apple could build an App Store for AI agents",
+   "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions…",
+   "published": "2026-12-06T19:11:59+00:00",
    "outlets": 1,
-   "score": 1.182
+   "score": 0.784
   },
   {
-   "id": "democratic-senate-leader-chuck-schumer-will-not-seek-re-elec",
-   "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
-   "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
+   "id": "multiple-tornados-as-storm-system-pushes-across-south",
+   "title": "Multiple tornados as storm system pushes across South",
+   "link": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
+   "source": "CBS News",
    "topic": "U.S.",
-   "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
-   "published": "2026-12-06T16:08:49+00:00",
-   "outlets": 2,
-   "score": 1.164
+   "summary": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
+   "published": "2026-12-06T22:43:07+00:00",
+   "outlets": 1,
+   "score": 0.774
+  },
+  {
+   "id": "the-powerful-figures-and-detail-behind-man-city-deception-ov",
+   "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+   "published": "2026-12-06T18:46:09+00:00",
+   "outlets": 1,
+   "score": 0.767
   },
   {
    "id": "criticism-grows-of-potential-bbc-funding-proposal-as-licence",
@@ -55,18 +176,7 @@
    "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
    "published": "2026-12-06T15:00:43+00:00",
    "outlets": 1,
-   "score": 1.133
-  },
-  {
-   "id": "college-football-playoff-bracket-georgia-utah-notre-dame-wak",
-   "title": "College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana",
-   "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-matchups-2026-2027/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "The 12 teams that will compete in the 2026-27 College Football Playoff have officially been decided",
-   "published": "2026-12-06T17:30:55+00:00",
-   "outlets": 1,
-   "score": 0.987
+   "score": 0.741
   },
   {
    "id": "prime-video-drops-vought-rising-trailer-at-ccxp-brazil",
@@ -77,51 +187,51 @@
    "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
    "published": "2026-12-06T17:29:12+00:00",
    "outlets": 1,
-   "score": 0.986
+   "score": 0.72
   },
   {
-   "id": "los-angeles-film-critics-awards-2026-winners-list-updating-l",
-   "title": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
-   "link": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST, throughout the day. The 52nd annual vote arrives…",
-   "published": "2026-12-06T17:20:00+00:00",
+   "id": "texans-vs-steelers-odds-prediction-betting-preview-start-tim",
+   "title": "Texans vs. Steelers odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+   "link": "https://www.cbssports.com/betting/news/texans-vs-steelers-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Best bets and betting preview for Pittsburgh Steelers vs. Houston Texans on Sunday Night Football",
+   "published": "2026-12-06T23:59:36+00:00",
    "outlets": 1,
-   "score": 0.979
+   "score": 0.687
   },
   {
-   "id": "trump-takes-control-of-uk-championship-final-against-wu",
-   "title": "Trump takes control of UK Championship final against Wu",
-   "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+   "id": "we-know-what-they-re-capable-of-now-can-spurs-push-for-cham",
+   "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "topic": "Sports",
-   "summary": "Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.",
-   "published": "2026-12-06T16:27:23+00:00",
+   "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+   "published": "2026-12-06T23:27:20+00:00",
    "outlets": 1,
-   "score": 0.937
+   "score": 0.669
   },
   {
-   "id": "youtube-is-demonetizing-ai-music",
-   "title": "YouTube is demonetizing AI music",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully…",
-   "published": "2026-12-06T16:21:15+00:00",
+   "id": "two-years-after-the-fall-of-assad-regime-some-syrian-minorit",
+   "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+   "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+   "published": "2026-12-06T22:49:03+00:00",
    "outlets": 1,
-   "score": 0.932
+   "score": 0.648
   },
   {
-   "id": "fight-against-ai-in-oakland-goes-beyond-data-centers",
-   "title": "Fight Against AI in Oakland Goes Beyond Data Centers",
-   "link": "https://ww2.kqed.org/news/2026/12/06/fight-against-ai-in-oakland-goes-beyond-data-centers/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "Residents in West Oakland say that they want to put a stop to two reported physical AI projects that they say risk displacement and rising living costs.",
-   "published": "2026-12-06T15:00:00+00:00",
+   "id": "british-independent-film-awards-i-see-buildings-fall-like-li",
+   "title": "British Independent Film Awards: ‘I See Buildings Fall Like Lightning’ Claims Top Honor as Newcomer Jonathan Jules Wins Best Lead Performance",
+   "link": "https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "“I See Buildings Fall Like Lightning,” Clio Barnard’s drama about a group of disillusioned working-class friends navigating adulthood and inequality, has claimed the top honor at the…",
+   "published": "2026-12-06T22:41:01+00:00",
    "outlets": 1,
-   "score": 0.871
+   "score": 0.644
   },
   {
    "id": "business-secretary-warns-against-laws-to-slow-ai-development",
@@ -132,7 +242,7 @@
    "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
    "published": "2026-12-06T14:43:37+00:00",
    "outlets": 1,
-   "score": 0.859
+   "score": 0.627
   },
   {
    "id": "people-ask-ai-chatbots-for-diet-advice-it-could-be-making-th",
@@ -143,18 +253,7 @@
    "summary": "The advice people with eating disorders may get from AI chatbots could make their conditions worse.",
    "published": "2026-12-06T13:43:00+00:00",
    "outlets": 1,
-   "score": 0.817
-  },
-  {
-   "id": "there-will-never-be-another-dems-praise-schumer-upon-retire",
-   "title": "\"There will never be another\": Dems praise Schumer upon retirement",
-   "link": "https://www.cbsnews.com/news/chuck-schumer-retirement-democrats-reaction/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Sen. Chuck Schumer's announcement that he won't seek reelection in 2028 prompted reaction from throughout the political sphere, as leaders lauded the New York Democrat's five decades in…",
-   "published": "2026-12-06T17:23:23+00:00",
-   "outlets": 1,
-   "score": 0.812
+   "score": 0.596
   },
   {
    "id": "trump-administration-releases-hundreds-of-unredacted-usaid-d",
@@ -165,18 +264,7 @@
    "summary": "The Trump administration has released hundreds of unredacted documents from the U.S. Agency for International Development, which was gutted at the start of President Trump's second term.",
    "published": "2026-12-06T13:35:53+00:00",
    "outlets": 1,
-   "score": 0.812
-  },
-  {
-   "id": "politics-chat-huang-hearing-g20-summit-schumer-s-last-term",
-   "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
-   "published": "2026-12-06T13:12:31+00:00",
-   "outlets": 1,
-   "score": 0.796
+   "score": 0.593
   },
   {
    "id": "could-a-new-treatment-for-west-nile-and-dengue-come-from-igu",
@@ -187,256 +275,43 @@
    "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals…",
    "published": "2026-12-06T12:00:00+00:00",
    "outlets": 1,
-   "score": 0.749
-  },
-  {
-   "id": "crowds-gather-on-bondi-beach-to-mark-anniversary-of-mass-sho",
-   "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-   "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-   "published": "2026-12-06T10:51:18+00:00",
-   "outlets": 1,
-   "score": 0.708
-  },
-  {
-   "id": "week-13-nfl-odds-picks-predictions-computer-model-backs-lion",
-   "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-   "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-top-predictions-today-spreads-betting-lines-for-week-13-2026/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "published": "2026-12-06T17:30:50+00:00",
-   "outlets": 1,
-   "score": 0.681
-  },
-  {
-   "id": "dune-part-three-costume-designer-jacqueline-west-on-reflect",
-   "title": "‘Dune: Part Three’ Costume Designer Jacqueline West on Reflecting Paul Atreides’ Heavy Burden and Using Natural Fabrics to Ground Looks in Reality",
-   "link": "https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "In “Dune: Part Three,” Timothée Chalamet returns as Paul Atreides, continuing the storyafter his ascent to power at the end of “Dune: Part Two.” Inspired by Frank Herbert’s novel “Dune…",
-   "published": "2026-12-06T17:17:00+00:00",
-   "outlets": 1,
-   "score": 0.673
-  },
-  {
-   "id": "emotional-verstappen-passes-piastri-for-thrilling-win",
-   "title": "Emotional Verstappen passes Piastri for thrilling win",
-   "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
-   "published": "2026-12-06T15:35:45+00:00",
-   "outlets": 1,
-   "score": 0.619
-  },
-  {
-   "id": "sen-chuck-schumer-won-t-run-for-reelection-in-2028",
-   "title": "Sen. Chuck Schumer won't run for reelection in 2028",
-   "link": "https://www.cbsnews.com/video/sen-chuck-schumer-wont-run-for-reelection-in-2028/",
-   "source": "CBS News",
-   "topic": "Politics",
-   "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, will not seek reelection in 2028, he announced Sunday.",
-   "published": "2026-12-06T17:20:09+00:00",
-   "outlets": 1,
-   "score": 0.618
-  },
-  {
-   "id": "police-probe-part-of-lucy-letby-investigation",
-   "title": "Police probe part of Lucy Letby investigation",
-   "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
-   "published": "2026-12-06T14:06:13+00:00",
-   "outlets": 1,
-   "score": 0.57
-  },
-  {
-   "id": "mortality-gap-between-black-and-white-americans-has-narrowed",
-   "title": "Mortality gap between Black and white Americans has narrowed, research shows",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-6062450/mortality-gap-between-black-and-white-americans-has-narrowed-research-shows",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has…",
-   "published": "2026-12-06T13:35:47+00:00",
-   "outlets": 1,
-   "score": 0.56
-  },
-  {
-   "id": "california-could-be-the-first-state-to-require-standards-for",
-   "title": "California could be the first state to require standards for powerful AI models",
-   "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't…",
-   "published": "2026-12-06T12:38:44+00:00",
-   "outlets": 1,
-   "score": 0.534
+   "score": 0.547
   }
  ],
  "topics": {
-  "World": [
-   {
-    "id": "israeli-strike-kills-hamas-military-chief-in-gaza",
-    "title": "Israeli strike kills Hamas military chief in Gaza",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-    "published": "2026-12-06T14:55:35+00:00",
-    "outlets": 2,
-    "score": 1.432
-   },
-   {
-    "id": "a-skyscraper-in-saudi-arabia-s-capital-is-hit-in-attack-clai",
-    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the…",
-    "published": "2026-12-06T17:13:38+00:00",
-    "outlets": 1,
-    "score": 1.265
-   },
-   {
-    "id": "crowds-gather-on-bondi-beach-to-mark-anniversary-of-mass-sho",
-    "title": "Crowds gather on Bondi Beach to mark anniversary of mass shooting",
-    "link": "https://www.bbc.co.uk/news/articles/cmy0e526n42jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Thousands gathered in Sydney to commemorate a year since a deadly mass shooting at a Hanukkah celebration.",
-    "published": "2026-12-06T10:51:18+00:00",
-    "outlets": 1,
-    "score": 0.708
-   },
-   {
-    "id": "police-probe-part-of-lucy-letby-investigation",
-    "title": "Police probe part of Lucy Letby investigation",
-    "link": "https://www.bbc.co.uk/news/articles/cqm2l8l8edwno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "The Met Police are asked to look at one \"specific aspect\" of the original Lucy Letby investigation.",
-    "published": "2026-12-06T14:06:13+00:00",
-    "outlets": 1,
-    "score": 0.57
-   },
-   {
-    "id": "two-men-arrested-after-girl-dies-crossing-channel",
-    "title": "Two men arrested after girl dies crossing Channel",
-    "link": "https://www.bbc.co.uk/news/articles/cqly42yxz4pro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Two men, aged 23 and 26, are being held on suspicion of manslaughter, Kent Police says.",
-    "published": "2026-12-06T13:48:30+00:00",
-    "outlets": 1,
-    "score": 0.454
-   },
-   {
-    "id": "french-presidential-hopeful-le-pen-joins-italy-s-meloni-for",
-    "title": "French presidential hopeful Le Pen joins Italy's Meloni for right-wing festival",
-    "link": "https://www.bbc.co.uk/news/articles/c83vge4n64qyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "French hard-right leader Marine Le Pen is a one-time ally of the Italian president, who introduced her at the annual political event.",
-    "published": "2026-12-06T17:18:09+00:00",
-    "outlets": 1,
-    "score": 0.391
-   }
-  ],
-  "Politics": [
-   {
-    "id": "schumer-on-2028-retirement-this-is-where-i-pass-the-baton",
-    "title": "Schumer on 2028 retirement: \"This is where I pass the baton\"",
-    "link": "https://www.cbsnews.com/news/chuck-schumer-retiring-2028-senate-democrats/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, said \"this journey of a lifetime will draw to a close.\"",
-    "published": "2026-12-06T17:27:52+00:00",
-    "outlets": 1,
-    "score": 1.182
-   },
-   {
-    "id": "politics-chat-huang-hearing-g20-summit-schumer-s-last-term",
-    "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
-    "published": "2026-12-06T13:12:31+00:00",
-    "outlets": 1,
-    "score": 0.796
-   },
-   {
-    "id": "sen-chuck-schumer-won-t-run-for-reelection-in-2028",
-    "title": "Sen. Chuck Schumer won't run for reelection in 2028",
-    "link": "https://www.cbsnews.com/video/sen-chuck-schumer-wont-run-for-reelection-in-2028/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Sen. Chuck Schumer, the powerful Senate Democratic leader who has been in elected office for 50 years, will not seek reelection in 2028, he announced Sunday.",
-    "published": "2026-12-06T17:20:09+00:00",
-    "outlets": 1,
-    "score": 0.618
-   },
-   {
-    "id": "what-you-need-to-know-about-new-white-house-press-secretary",
-    "title": "What you need to know about new White House press secretary Mike Waltz",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
-    "published": "2026-12-05T22:01:00+00:00",
-    "outlets": 2,
-    "score": 0.296
-   },
-   {
-    "id": "historian-alexander-avi-a-examines-trump-administration-poli",
-    "title": "Historian Alexander Aviña examines Trump administration policies in Latin America",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
-    "published": "2026-12-05T12:39:50+00:00",
-    "outlets": 1,
-    "score": 0.084
-   },
-   {
-    "id": "week-in-politics-jensen-huang-s-senate-hearing-sticking-poin",
-    "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
-    "link": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill.",
-    "published": "2026-12-05T12:39:45+00:00",
-    "outlets": 1,
-    "score": 0.076
-   }
-  ],
   "U.S.": [
+   {
+    "id": "doj-investigating-alice-huang-for-potential-foreign-agent-vi",
+    "title": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
+    "link": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China…",
+    "published": "2026-12-06T23:30:05+00:00",
+    "outlets": 1,
+    "score": 1.167
+   },
    {
     "id": "democratic-senate-leader-chuck-schumer-will-not-seek-re-elec",
     "title": "Democratic Senate leader Chuck Schumer will not seek re-election in 2028",
     "link": "https://www.bbc.co.uk/news/articles/c804w3w6el56o?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
     "topic": "U.S.",
-    "summary": "Schumer first won election to public office in 1974, and will serve as the Senate's majority leader for his final two years in Congress.",
-    "published": "2026-12-06T16:08:49+00:00",
+    "summary": "The incoming Senate majority leader, who first won office in 1974, says that \"this is where I pass the baton\".",
+    "published": "2026-12-06T18:02:44+00:00",
     "outlets": 2,
-    "score": 1.164
+    "score": 1.046
    },
    {
-    "id": "there-will-never-be-another-dems-praise-schumer-upon-retire",
-    "title": "\"There will never be another\": Dems praise Schumer upon retirement",
-    "link": "https://www.cbsnews.com/news/chuck-schumer-retirement-democrats-reaction/",
+    "id": "multiple-tornados-as-storm-system-pushes-across-south",
+    "title": "Multiple tornados as storm system pushes across South",
+    "link": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
     "source": "CBS News",
     "topic": "U.S.",
-    "summary": "Sen. Chuck Schumer's announcement that he won't seek reelection in 2028 prompted reaction from throughout the political sphere, as leaders lauded the New York Democrat's five decades in…",
-    "published": "2026-12-06T17:23:23+00:00",
+    "summary": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
+    "published": "2026-12-06T22:43:07+00:00",
     "outlets": 1,
-    "score": 0.812
+    "score": 0.774
    },
    {
     "id": "trump-administration-releases-hundreds-of-unredacted-usaid-d",
@@ -447,247 +322,190 @@
     "summary": "The Trump administration has released hundreds of unredacted documents from the U.S. Agency for International Development, which was gutted at the start of President Trump's second term.",
     "published": "2026-12-06T13:35:53+00:00",
     "outlets": 1,
-    "score": 0.812
+    "score": 0.593
    },
    {
-    "id": "california-could-be-the-first-state-to-require-standards-for",
-    "title": "California could be the first state to require standards for powerful AI models",
-    "link": "https://www.npr.org/2026/12/06/nx-s1-5094150/california-could-be-the-first-state-to-require-standards-for-powerful-ai-models",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "California lawmakers passed a bill that seeks to prevent AI-induced \"catastrophes.\" Companies that build large AI models would be required to test their products to make sure they don't…",
-    "published": "2026-12-06T12:38:44+00:00",
-    "outlets": 1,
-    "score": 0.534
-   },
-   {
-    "id": "new-yorkers-march-to-honour-immigrant-chef-killed-in-subway",
-    "title": "New Yorkers march to honour immigrant chef killed in subway attack",
-    "link": "https://www.bbc.co.uk/news/articles/cr782l5pwg94o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
-    "published": "2026-12-06T16:45:33+00:00",
-    "outlets": 1,
-    "score": 0.5
-   },
-   {
-    "id": "transcript-hugging-face-ceo-clement-delangue-on-face-the-nat",
-    "title": "Transcript: Hugging Face CEO Clement Delangue on \"Face the Nation with Margaret Brennan,\" Dec. 6, 2026",
-    "link": "https://www.cbsnews.com/news/clement-delangue-hugging-face-ceo-face-the-nation-transcript-12-06-2026/",
+    "id": "israeli-opposition-leader-says-he-has-formed-a-new-governmen",
+    "title": "Israeli opposition leader says he has formed a new government",
+    "link": "https://www.cbsnews.com/news/israel-gadi-eisenkot-new-government-netanyahu/",
     "source": "CBS News",
     "topic": "U.S.",
-    "summary": "The following is the transcript of the interview with Hugging Face CEO Clement Delangue that aired on \"Face the Nation with Margaret Brennan\" on Dec. 6, 2026.",
-    "published": "2026-12-06T17:17:39+00:00",
+    "summary": "The new government, which would unseat Prime Minister Benjamin Netanyahu, would need Knesset approval.",
+    "published": "2026-12-06T21:06:49+00:00",
     "outlets": 1,
-    "score": 0.499
+    "score": 0.545
+   },
+   {
+    "id": "downing-of-u-s-f-16-fighter-jet-confirmed-as-friendly-fire",
+    "title": "Downing of U.S. F-16 fighter jet confirmed as friendly fire",
+    "link": "https://www.cbsnews.com/news/us-f-16-fighter-friendly-fire-confirmed-strait-of-hormuz/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "CENTCOM said the jet's pilot \"conducted an emergency ejection on Dec. 4 due to incorrect targeting by another U.S. aircraft.\"",
+    "published": "2026-12-06T21:01:15+00:00",
+    "outlets": 1,
+    "score": 0.439
    }
   ],
-  "Entertainment": [
+  "World": [
    {
-    "id": "criticism-grows-of-potential-bbc-funding-proposal-as-licence",
-    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
-    "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
-    "published": "2026-12-06T15:00:43+00:00",
+    "id": "gadi-eisenkot-set-to-become-israel-s-next-prime-minister-her",
+    "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
+    "published": "2026-12-06T20:46:57+00:00",
     "outlets": 1,
-    "score": 1.133
+    "score": 1.103
    },
    {
-    "id": "los-angeles-film-critics-awards-2026-winners-list-updating-l",
-    "title": "Los Angeles Film Critics Awards 2026: Winners List (Updating Live)",
-    "link": "https://variety.com/2026/film/awards/los-angeles-film-critics-lafca-winners-2026-1236967081/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "The Los Angeles Film Critics Association is voting on the best in film for 2026, with winners being announced beginning at 9:30 a.m. PST, throughout the day. The 52nd annual vote arrives…",
-    "published": "2026-12-06T17:20:00+00:00",
+    "id": "no-doubt-man-city-chairman-knew-of-disguised-funding-says-n",
+    "title": "'No doubt' Man City chairman knew of disguised funding, says new 958-page document",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "A document released by the Premier League details how Man City were found guilty of all charges related to serious breaches of financial rules.",
+    "published": "2026-12-06T18:46:09+00:00",
     "outlets": 1,
-    "score": 0.979
+    "score": 0.998
    },
    {
-    "id": "dune-part-three-costume-designer-jacqueline-west-on-reflect",
-    "title": "‘Dune: Part Three’ Costume Designer Jacqueline West on Reflecting Paul Atreides’ Heavy Burden and Using Natural Fabrics to Ground Looks in Reality",
-    "link": "https://variety.com/2026/artisans/news/dune-part-3-costumes-paul-atreides-1236966324/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "In “Dune: Part Three,” Timothée Chalamet returns as Paul Atreides, continuing the storyafter his ascent to power at the end of “Dune: Part Two.” Inspired by Frank Herbert’s novel “Dune…",
-    "published": "2026-12-06T17:17:00+00:00",
+    "id": "israel-s-gadi-eisenkot-announces-formation-of-government",
+    "title": "Israel's Gadi Eisenkot announces formation of government",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "Israel's Gadi Eisenkot tells President Herzog he has formed a coalition and is ready to seek Knesset approval, paving the way to become Israel's 15th prime minister.",
+    "published": "2026-12-06T22:49:07+00:00",
     "outlets": 1,
-    "score": 0.673
+    "score": 0.94
    },
    {
-    "id": "box-office-hunger-games-sunrise-on-the-reaping-remains-no-1",
-    "title": "Box Office: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 as ‘Violent Night 2’ Fizzles With $7.5 Million Debut",
-    "link": "https://variety.com/2026/film/box-office/sunrise-on-the-reaping-box-office-rules-violent-night-struggles-1236967044/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Too early for Christmas spirit? “Violent Night 2,” starring David Harbour as a vengeful Saint Nick, couldn’t muster enough holiday cheer at the box office, debuting to a ho-hum $7.5…",
-    "published": "2026-12-06T16:21:07+00:00",
-    "outlets": 1,
-    "score": 0.49
+    "id": "hamas-military-chief-killed-in-overnight-gaza-strike",
+    "title": "Hamas military chief killed in overnight Gaza strike",
+    "link": "https://www.bbc.co.uk/news/articles/cmkgk17zkgqeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "The IDF says Nafez Sabih, the head of Hamas's military wing, was killed \"to remove the threat he posed\".",
+    "published": "2026-12-06T14:55:35+00:00",
+    "outlets": 2,
+    "score": 0.87
    },
    {
-    "id": "hits-misses-and-hidden-gems-the-games-that-made-2026",
-    "title": "Hits, misses and hidden gems - the games that made 2026",
-    "link": "https://www.bbc.co.uk/news/articles/cwm25d75l8gro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "These are the games that caught our attention, and what they told us about the wider video game industry.",
-    "published": "2026-12-06T10:17:43+00:00",
+    "id": "a-skyscraper-in-saudi-arabia-s-capital-is-hit-in-attack-clai",
+    "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+    "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the…",
+    "published": "2026-12-06T17:13:38+00:00",
     "outlets": 1,
-    "score": 0.362
+    "score": 0.828
    },
    {
-    "id": "rocky-on-rocky-sylvester-stallone-meets-anthony-ippolito-to",
-    "title": "Rocky on Rocky: Sylvester Stallone Meets Anthony Ippolito to Unpack Why the Movie Could Never Be Made Today and Acting With 140-Pound Dogs",
-    "link": "https://variety.com/2026/film/features/sylvester-stallone-rocky-anthony-ippolito-interview-1236962040/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4…",
-    "published": "2026-12-06T14:00:00+00:00",
+    "id": "two-years-after-the-fall-of-assad-regime-some-syrian-minorit",
+    "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "Two years after Assad's fall, Syria's minorities on the Mediterranean coast are mourning loved ones lost to violence and questioning whether there is a place for them in the new Syria.",
+    "published": "2026-12-06T22:49:03+00:00",
     "outlets": 1,
-    "score": 0.352
+    "score": 0.648
    }
   ],
   "Sports": [
    {
-    "id": "college-football-playoff-bracket-georgia-utah-notre-dame-wak",
-    "title": "College Football Playoff bracket: Georgia, Utah, Notre Dame, Wake Forest earn byes with BYU home over Indiana",
-    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-bracket-matchups-2026-2027/",
+    "id": "college-football-playoff-bracket-picks-expert-predictions-fo",
+    "title": "College Football Playoff bracket picks: Expert predictions for who will win 2026 national championship",
+    "link": "https://www.cbssports.com/college-football/news/college-football-playoff-expert-picks-bracket-2026-27-national-champion/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "The 12 teams that will compete in the 2026-27 College Football Playoff have officially been decided",
-    "published": "2026-12-06T17:30:55+00:00",
+    "summary": "Our CBS Sports experts have prognosticated how the 2026-27 College Football Playoff will play out",
+    "published": "2026-12-06T23:59:55+00:00",
     "outlets": 1,
-    "score": 0.987
+    "score": 0.997
    },
    {
-    "id": "trump-takes-control-of-uk-championship-final-against-wu",
-    "title": "Trump takes control of UK Championship final against Wu",
-    "link": "https://www.bbc.co.uk/sport/snooker/articles/cxlyld2g9d69o?at_medium=RSS&at_campaign=rss",
+    "id": "the-powerful-figures-and-detail-behind-man-city-deception-ov",
+    "title": "The powerful figures and detail behind Man City deception - over 958 pages",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c60rkx81qxg7o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "topic": "Sports",
-    "summary": "Judd Trump produces a dominant display to establish a 6-2 lead over world champion Wu Yize in the opening session of the UK Championship final in York.",
-    "published": "2026-12-06T16:27:23+00:00",
+    "summary": "BBC Sport looks at the key points from the 958-page judgement of an independent commission into Man City's financial breaches.",
+    "published": "2026-12-06T18:46:09+00:00",
     "outlets": 1,
-    "score": 0.937
+    "score": 0.767
    },
    {
-    "id": "week-13-nfl-odds-picks-predictions-computer-model-backs-lion",
-    "title": "Week 13 NFL odds, picks, predictions: Computer model backs Lions and Commanders",
-    "link": "https://www.cbssports.com/betting/news/nfl-odds-picks-top-predictions-today-spreads-betting-lines-for-week-13-2026/",
+    "id": "texans-vs-steelers-odds-prediction-betting-preview-start-tim",
+    "title": "Texans vs. Steelers odds, prediction, betting preview, start time: Sunday Night Football picks, best bets",
+    "link": "https://www.cbssports.com/betting/news/texans-vs-steelers-odds-prediction-betting-preview-start-time-sunday-night-football-picks-best-bets/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "SportsLine's advanced model has simulated every game on the Week 13 NFL schedule 10,000 times and locked in its NFL best bets today",
-    "published": "2026-12-06T17:30:50+00:00",
+    "summary": "Best bets and betting preview for Pittsburgh Steelers vs. Houston Texans on Sunday Night Football",
+    "published": "2026-12-06T23:59:36+00:00",
     "outlets": 1,
-    "score": 0.681
+    "score": 0.687
    },
    {
-    "id": "emotional-verstappen-passes-piastri-for-thrilling-win",
-    "title": "Emotional Verstappen passes Piastri for thrilling win",
-    "link": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo?at_medium=RSS&at_campaign=rss",
+    "id": "we-know-what-they-re-capable-of-now-can-spurs-push-for-cham",
+    "title": "'We know what they're capable of now' - can Spurs push for Champions League?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c9n70jpnvkyvo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "topic": "Sports",
-    "summary": "Red Bull's Max Verstappen drives one of his great races to win a gripping Abu Dhabi Grand Prix, passing four cars in the closing stages.",
-    "published": "2026-12-06T15:35:45+00:00",
+    "summary": "Match of the Day pundit Danny Murphy explains why Tottenham's performance in Sunday's draw with Arsenal was so encouraging for their players and fans.",
+    "published": "2026-12-06T23:27:20+00:00",
     "outlets": 1,
-    "score": 0.619
+    "score": 0.669
    },
    {
-    "id": "use-fanduel-promo-code-to-get-200-bonus-bets-for-nfl-week-13",
-    "title": "Use FanDuel promo code to get $200 bonus bets for NFL Week 13 picks, Steelers-Texans, Dolphins-Broncos",
-    "link": "https://www.cbssports.com/betting/news/use-fanduel-promo-code-to-get-200-bonus-bets-nfl-week-13-picks-steelers-texans-dolphins-broncos/",
+    "id": "titans-cam-ward-calls-out-commanders-defense-says-washington",
+    "title": "Titans' Cam Ward calls out Commanders defense, says Washington has 'dirty players'",
+    "link": "https://www.cbssports.com/nfl/news/titans-cam-ward-calls-out-commanders-defense-washington-dirty-players/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "Sign up to wager on Sunday NFL Week 13 games with the latest FanDuel promo code to get your bonus bets",
-    "published": "2026-12-06T17:26:52+00:00",
+    "summary": "Ward shredded the Commanders defense for 285 passing yards, 2 passing touchdowns and a 3-yard rushing touchdown",
+    "published": "2026-12-06T23:54:14+00:00",
     "outlets": 1,
-    "score": 0.518
+    "score": 0.422
    },
    {
-    "id": "antonelli-hugely-impressive-but-who-has-been-a-revelation-20",
-    "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
-    "link": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo?at_medium=RSS&at_campaign=rss",
+    "id": "extraordinary-era-is-over-but-arsenal-set-pace-in-throwback",
+    "title": "Extraordinary era is over - but Arsenal set pace in throwback season",
+    "link": "https://www.bbc.co.uk/sport/football/articles/crx20epv4p14o?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "topic": "Sports",
-    "summary": "BBC Radio 5 Live F1 commentator Harry Benjamin rates how the drivers performed during the 2026 season.",
-    "published": "2026-12-06T16:58:02+00:00",
+    "summary": "An element of normality is returning to the Premier League after an extraordinary era of entertainment - but Arsenal's draw at Tottenham proves the Gunners remain the team to beat.",
+    "published": "2026-12-06T21:31:26+00:00",
     "outlets": 1,
-    "score": 0.506
-   }
-  ],
-  "Tech": [
-   {
-    "id": "prime-video-drops-vought-rising-trailer-at-ccxp-brazil",
-    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
-    "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
-    "published": "2026-12-06T17:29:12+00:00",
-    "outlets": 1,
-    "score": 0.986
-   },
-   {
-    "id": "youtube-is-demonetizing-ai-music",
-    "title": "YouTube is demonetizing AI music",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully…",
-    "published": "2026-12-06T16:21:15+00:00",
-    "outlets": 1,
-    "score": 0.932
-   },
-   {
-    "id": "steam-s-canceled-next-fest-leaves-indie-developers-scramblin",
-    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
-    "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
-    "published": "2026-12-06T12:15:42+00:00",
-    "outlets": 1,
-    "score": 0.524
-   },
-   {
-    "id": "framework-s-laptop-12-is-still-flawed-but-it-s-more-fun-with",
-    "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
-    "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows…",
-    "published": "2026-12-06T08:42:23+00:00",
-    "outlets": 1,
-    "score": 0.438
-   },
-   {
-    "id": "us-official-china-tested-a-new-kind-of-space-weapon-nobody-e",
-    "title": "US official: China tested a new kind of space weapon nobody else has",
-    "link": "https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "\"China appears to have done something the United States has not done.\"",
-    "published": "2026-12-05T20:24:32+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
-    "id": "there-are-too-many-yearly-app-recaps",
-    "title": "There are too many yearly app recaps",
-    "link": "https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on tech trends, follow Emma Roth. The Stepback arrives in our subscribers' inboxes…",
-    "published": "2026-12-04T19:13:43+00:00",
-    "outlets": 1,
-    "score": 0.184
+    "score": 0.375
    }
   ],
   "Local": [
+   {
+    "id": "trump-administration-investigates-uc-berkeley-stanford-for-r",
+    "title": "Trump Administration Investigates UC Berkeley, Stanford for ‘Race-Based’ Housing",
+    "link": "https://ww2.kqed.org/news/2026/12/06/trump-administration-investigates-uc-berkeley-stanford-for-race-based-housing/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "UC Berkeley and Stanford say the programs aren’t discriminatory — and students say they’re offering them much-needed community.",
+    "published": "2026-12-06T23:45:19+00:00",
+    "outlets": 1,
+    "score": 0.985
+   },
+   {
+    "id": "i-was-in-fear-why-maternal-mental-health-screenings-aren-t",
+    "title": "‘I Was in Fear’: Why Maternal Mental Health Screenings Aren’t Working for Many California Moms",
+    "link": "https://ww2.kqed.org/news/2026/12/06/i-was-in-fear-why-maternal-mental-health-screenings-arent-working-for-many-california-moms/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Some mothers say they hide symptoms on screenings, fearing honest answers could lead to losing their kids.",
+    "published": "2026-12-06T18:00:00+00:00",
+    "outlets": 1,
+    "score": 0.509
+   },
    {
     "id": "fight-against-ai-in-oakland-goes-beyond-data-centers",
     "title": "Fight Against AI in Oakland Goes Beyond Data Centers",
@@ -697,7 +515,7 @@
     "summary": "Residents in West Oakland say that they want to put a stop to two reported physical AI projects that they say risk displacement and rising living costs.",
     "published": "2026-12-06T15:00:00+00:00",
     "outlets": 1,
-    "score": 0.871
+    "score": 0.335
    },
    {
     "id": "bay-area-lawmakers-demand-answers-after-trump-shifts-money-s",
@@ -708,7 +526,7 @@
     "summary": "Millions earmarked for a clinic and veterans cemetery at Alameda Point could instead go to a proposed surgical center in Oklahoma City.",
     "published": "2026-12-05T23:00:00+00:00",
     "outlets": 1,
-    "score": 0.27
+    "score": 0.149
    },
    {
     "id": "california-skipped-tribal-consultation-on-a-climate-rule-its",
@@ -719,7 +537,7 @@
     "summary": "State regulators ended a power-line subsidy without consulting tribal governments. Utility commissioners voted to restore it for future projects, but not for tribes whose projects were…",
     "published": "2026-12-05T19:00:00+00:00",
     "outlets": 1,
-    "score": 0.184
+    "score": 0.125
    },
    {
     "id": "openai-faces-un-human-rights-complaint-over-growing-climate",
@@ -730,29 +548,211 @@
     "summary": "Lawyers are challenging OpenAI’s climate accountability as rising demand for AI data centers drives up electricity use and greenhouse gas emissions.",
     "published": "2026-12-05T15:00:00+00:00",
     "outlets": 1,
-    "score": 0.149
-   },
-   {
-    "id": "it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden",
-    "title": "‘It Hurts’: Oakland Fans Mourn Roots Soccer Club After Sudden Closure",
-    "link": "https://ww2.kqed.org/news/2026/12/04/it-hurts-oakland-fans-mourn-roots-soccer-club-after-sudden-closure/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The club is immediately shutting down, saying it was unable to secure funding for a new venue and its long-term future.",
-    "published": "2026-12-05T00:39:16+00:00",
-    "outlets": 1,
-    "score": 0.125
-   },
-   {
-    "id": "california-is-about-to-have-its-most-diverse-legislature-in",
-    "title": "California Is About to Have Its Most Diverse Legislature in State History",
-    "link": "https://ww2.kqed.org/news/2026/12/04/california-is-about-to-have-its-most-diverse-legislature-in-state-history/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "When members are sworn in on Monday, both the state Senate and Assembly will have gender parity for the first time, with a record number of people of color serving in the state Capitol.",
-    "published": "2026-12-05T00:17:05+00:00",
-    "outlets": 1,
     "score": 0.108
+   }
+  ],
+  "Entertainment": [
+   {
+    "id": "kevin-godley-10cc-founding-drummer-behind-hits-like-i-m-not",
+    "title": "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
+    "link": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Kevin Godley, the founding drummer of pop group 10cc, has died. He was 81. Godley’s death was announced by PR entrepreneur Lynne Franks. No cause of death was reported. “The saddest news…",
+    "published": "2026-12-06T23:06:43+00:00",
+    "outlets": 1,
+    "score": 0.954
+   },
+   {
+    "id": "kevin-godley-10cc-star-and-music-video-pioneer-dies-aged-81",
+    "title": "Kevin Godley: 10cc star and music video pioneer dies aged 81",
+    "link": "https://www.bbc.co.uk/news/articles/cqrmg8m28gd2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "He won international acclaims for songs like I'm Not in Love; and videos for U2 and Duran Duran.",
+    "published": "2026-12-06T21:45:56+00:00",
+    "outlets": 1,
+    "score": 0.891
+   },
+   {
+    "id": "criticism-grows-of-potential-bbc-funding-proposal-as-licence",
+    "title": "Criticism grows of potential BBC funding proposal as licence fee decision looms",
+    "link": "https://www.bbc.co.uk/news/articles/cw8dv58jd8n6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "Business Secretary Jonathan Reynolds says the government is committed to finding a long-term sustainable model for the broadcaster.",
+    "published": "2026-12-06T15:00:43+00:00",
+    "outlets": 1,
+    "score": 0.741
+   },
+   {
+    "id": "british-independent-film-awards-i-see-buildings-fall-like-li",
+    "title": "British Independent Film Awards: ‘I See Buildings Fall Like Lightning’ Claims Top Honor as Newcomer Jonathan Jules Wins Best Lead Performance",
+    "link": "https://variety.com/2026/film/global/bifa-winners-announced-i-see-buildings-top-award-1236967048/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "“I See Buildings Fall Like Lightning,” Clio Barnard’s drama about a group of disillusioned working-class friends navigating adulthood and inequality, has claimed the top honor at the…",
+    "published": "2026-12-06T22:41:01+00:00",
+    "outlets": 1,
+    "score": 0.644
+   },
+   {
+    "id": "denis-villeneuve-says-he-s-meditating-on-florence-pugh-s-req",
+    "title": "Denis Villeneuve Says He’s ‘Meditating’ on Florence Pugh’s Request to Play a Bond Villain: ‘One Thing at a Time’",
+    "link": "https://variety.com/2026/film/news/denis-villeneuve-florence-pugh-bond-villain-1236967213/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Florence Pugh has made her desire to play a villain in Denis Villeneuve’s forthcoming James Bond film abundantly clear, and now the director is weighing in on the chances of seeing the…",
+    "published": "2026-12-06T21:53:46+00:00",
+    "outlets": 1,
+    "score": 0.472
+   },
+   {
+    "id": "gwyneth-paltrow-says-madonna-wrote-a-letter-urging-her-to-qu",
+    "title": "Gwyneth Paltrow Says Madonna Wrote a Letter Urging Her to Quit Smoking as a Teen and Signed It ‘Good Girls Live Longer’",
+    "link": "https://variety.com/2026/film/news/madonna-letter-gwyneth-paltrow-smoking-1236967177/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Gwyneth Paltrow recently recalled the time she received a letter from Madonna encouraging her to stop smoking as a teenager. The actor and Goop founder revealed her father, Bruce Paltrow…",
+    "published": "2026-12-06T21:20:23+00:00",
+    "outlets": 1,
+    "score": 0.371
+   }
+  ],
+  "Politics": [
+   {
+    "id": "senator-schumer-announces-plans-to-retire",
+    "title": "Senator Schumer announces plans to retire",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6067262/senator-schumer-announces-plans-to-retire",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Democrats' incoming Senate leader Chuck Schumer says he'll step down in 2028 after a half-century in public life.",
+    "published": "2026-12-06T22:49:06+00:00",
+    "outlets": 1,
+    "score": 0.94
+   },
+   {
+    "id": "politics-chat-huang-hearing-g20-summit-schumer-s-last-term",
+    "title": "Politics chat: Huang hearing, G20 summit, Schumer's last term",
+    "link": "https://www.npr.org/2026/12/06/nx-s1-6065234/politics-chat-huang-hearing-g20-summit-schumers-last-term",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "It's looking to be a busy final few weeks of the 119th Congress, and the next two years will be the last for Sen. Chuck Schumer, D-N.Y.",
+    "published": "2026-12-06T13:12:31+00:00",
+    "outlets": 1,
+    "score": 0.401
+   },
+   {
+    "id": "what-you-need-to-know-about-new-white-house-press-secretary",
+    "title": "What you need to know about new White House press secretary Mike Waltz",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "President Trump tapped the U.N. ambassador to fill a role that's been largely vacant since the summer. Waltz left his national security adviser post last year after the \"Signalgate\" scandal.",
+    "published": "2026-12-05T22:01:00+00:00",
+    "outlets": 2,
+    "score": 0.202
+   },
+   {
+    "id": "blanche-no-evidence-jensen-huang-has-been-offered-pardon",
+    "title": "Blanche: \"No evidence\" Jensen Huang has been offered pardon",
+    "link": "https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "Attorney General Todd Blanche said that he's seen \"no evidence\" that Nvidia CEO Jensen Huang has been offered a pardon by President Trump.",
+    "published": "2026-12-06T18:55:13+00:00",
+    "outlets": 1,
+    "score": 0.156
+   },
+   {
+    "id": "historian-alexander-avi-a-examines-trump-administration-poli",
+    "title": "Historian Alexander Aviña examines Trump administration policies in Latin America",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6062156/historian-alexander-avina-examines-trump-administration-policies-in-latin-america",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "NPR's Eyder Peralta talks to Alexander Aviña, associate professor of Latin American history at Arizona State University, about the Trump Administrations policies in the region.",
+    "published": "2026-12-05T12:39:50+00:00",
+    "outlets": 1,
+    "score": 0.076
+   },
+   {
+    "id": "week-in-politics-jensen-huang-s-senate-hearing-sticking-poin",
+    "title": "Week in Politics: Jensen Huang's Senate hearing; sticking points on funding bill",
+    "link": "https://www.npr.org/2026/12/05/nx-s1-6060150/week-in-politics-jensen-huangs-senate-hearing-sticking-points-on-funding-bill",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "We look at Nvidia Jensen Huang's remarkable hearing before the Senate Banking Committee as well as the sticking points in Congress on passing an urgently needed government funding bill.",
+    "published": "2026-12-05T12:39:45+00:00",
+    "outlets": 1,
+    "score": 0.069
+   }
+  ],
+  "Tech": [
+   {
+    "id": "apple-could-build-an-app-store-for-ai-agents",
+    "title": "Apple could build an App Store for AI agents",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions…",
+    "published": "2026-12-06T19:11:59+00:00",
+    "outlets": 1,
+    "score": 0.784
+   },
+   {
+    "id": "prime-video-drops-vought-rising-trailer-at-ccxp-brazil",
+    "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+    "link": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "\"We will transform you from tools of the military into symbols of prosperity.\"",
+    "published": "2026-12-06T17:29:12+00:00",
+    "outlets": 1,
+    "score": 0.72
+   },
+   {
+    "id": "the-uncredited-father-of-the-cd-has-died",
+    "title": "The uncredited father of the CD has died",
+    "link": "https://www.theverge.com/tech/1051076/the-uncredited-father-of-the-cd-has-died",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "James T. Russell conceived the idea of replacing the phonograph needle with a beam of light and storing music digitally as far back as 1964. He even developed an error correction process…",
+    "published": "2026-12-06T18:25:52+00:00",
+    "outlets": 1,
+    "score": 0.52
+   },
+   {
+    "id": "steam-s-canceled-next-fest-leaves-indie-developers-scramblin",
+    "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+    "link": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Waiting four more months isn't an option for developers “on the cusp of insolvency.\"",
+    "published": "2026-12-06T12:15:42+00:00",
+    "outlets": 1,
+    "score": 0.382
+   },
+   {
+    "id": "youtube-is-demonetizing-ai-music",
+    "title": "YouTube is demonetizing AI music",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "YouTube is demonetizing AI-generated music across its platforms. The move comes after other streaming platforms including Tidal and Deezer have taken steps to remove most fully…",
+    "published": "2026-12-06T16:21:15+00:00",
+    "outlets": 1,
+    "score": 0.358
+   },
+   {
+    "id": "framework-s-laptop-12-is-still-flawed-but-it-s-more-fun-with",
+    "title": "Framework’s Laptop 12 is still flawed but it’s more fun with Linux",
+    "link": "https://www.theverge.com/tech/1050996/framework-laptop-12-fedora-linux-intel-wildcat-lake-8gb-review",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "From the modular ports to the easy repairs and upgradeability, using a Framework laptop always feels a little special. But that sense of empowerment you feel can be offset a bit by Windows…",
+    "published": "2026-12-06T08:42:23+00:00",
+    "outlets": 1,
+    "score": 0.197
    }
   ],
   "Economy": [
@@ -765,18 +765,7 @@
     "summary": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
     "published": "2026-12-06T14:43:37+00:00",
     "outlets": 1,
-    "score": 0.859
-   },
-   {
-    "id": "u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
-    "title": "U.S. job growth stalls in November with loss of 6,000 jobs",
-    "link": "https://www.npr.org/2026/12/04/nx-s1-6064911/u-s-job-growth-stalls-in-november-with-loss-of-6-000-jobs",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "The U.S. job market stalled last month. Employers cut 6,000 jobs in November and job gains for September and October were revised down.",
-    "published": "2026-12-04T22:48:50+00:00",
-    "outlets": 1,
-    "score": 0.35
+    "score": 0.627
    },
    {
     "id": "two-british-men-freed-after-18-years-in-dubai-prison",
@@ -787,7 +776,7 @@
     "summary": "Ryan Cornelius and Charles Ridley completed their 10-year prison sentences in 2018, but UAE authorities extended their detention.",
     "published": "2026-12-06T11:04:08+00:00",
     "outlets": 1,
-    "score": 0.304
+    "score": 0.186
    },
    {
     "id": "do-you-need-a-back-up-bank-account-why-millions-of-people-al",
@@ -798,7 +787,7 @@
     "summary": "From putting money aside to making budgeting easier, there are plenty of reasons why people have more than one account.",
     "published": "2026-12-06T00:57:49+00:00",
     "outlets": 1,
-    "score": 0.227
+    "score": 0.149
    },
    {
     "id": "burnham-s-meetings-with-man-city-to-be-published-shortly-min",
@@ -809,7 +798,7 @@
     "summary": "Burnham has faced pressure over his meetings with the club, since it was charged with Premier League rule breaches.",
     "published": "2026-12-06T12:58:27+00:00",
     "outlets": 1,
-    "score": 0.213
+    "score": 0.138
    },
    {
     "id": "australia-lags-behind-asian-trading-partners-in-electrificat",
@@ -820,7 +809,18 @@
     "summary": "WWF-Australia says structural shift across Asia towards electricity and domestic sources of energy leaves Australian economy exposed Sign up for climate and environment editor Adam…",
     "published": "2026-12-06T14:01:00+00:00",
     "outlets": 1,
-    "score": 0.166
+    "score": 0.121
+   },
+   {
+    "id": "warren-buffett-made-billions-here-s-what-you-can-learn-from",
+    "title": "Warren Buffett made billions - here's what you can learn from his approach to money",
+    "link": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
+    "published": "2026-12-05T01:32:28+00:00",
+    "outlets": 1,
+    "score": 0.095
    }
   ],
   "Health": [
@@ -833,7 +833,7 @@
     "summary": "The advice people with eating disorders may get from AI chatbots could make their conditions worse.",
     "published": "2026-12-06T13:43:00+00:00",
     "outlets": 1,
-    "score": 0.817
+    "score": 0.596
    },
    {
     "id": "mortality-gap-between-black-and-white-americans-has-narrowed",
@@ -844,7 +844,7 @@
     "summary": "NPR's Ayesha Rascoe speaks with Dr. Steven Woolf, who teaches health at Virginia Commonwealth University, about new research showing the mortality gap between Black and white Americans has…",
     "published": "2026-12-06T13:35:47+00:00",
     "outlets": 1,
-    "score": 0.56
+    "score": 0.409
    },
    {
     "id": "they-tried-psychedelic-treatment-for-mental-illness-they-had",
@@ -879,7 +879,7 @@
     "summary": "An immune protein found in Iguanas has strong anti-dengue/yellow fever/west nile virus capabilities. It's a long way from being used in humans, but there's value in looking for antivirals…",
     "published": "2026-12-06T12:00:00+00:00",
     "outlets": 1,
-    "score": 0.749
+    "score": 0.547
    }
   ],
   "Finance": [
@@ -895,17 +895,6 @@
     "score": 0.35
    },
    {
-    "id": "options-bulls-flock-to-overlooked-cybersecurity-etfs-as-tech",
-    "title": "Options bulls flock to overlooked cybersecurity ETFs as tech stocks suffer",
-    "link": "https://www.cnbc.com/2026/12/04/as-tech-stocks-tank-options-bulls-find-new-hero-in-overlooked-cyber-etfs.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "Cybersecurity ETFs are a standout for options traders as the greater tech sector slides.",
-    "published": "2026-12-04T20:13:14+00:00",
-    "outlets": 1,
-    "score": 0.35
-   },
-   {
     "id": "it-s-called-23-5-and-it-marks-a-big-change-for-stocks-in-the",
     "title": "It's called '23/5' -- and it marks a big change for stocks in the US",
     "link": "https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it",
@@ -914,40 +903,7 @@
     "summary": "It's called 23/5 — and it means people can trade stocks from Sunday evening to Friday evening for 23 hours a day. It could have big implications but many in Wall Street are not thrilled.",
     "published": "2026-12-06T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.271
-   },
-   {
-    "id": "odds-that-jensen-huang-departs-nvidia-again-rise-after-congr",
-    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-    "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "Huang faced tough questions from both sides of the aisle over his relationship with former Megaspeed executive Alice Huang.",
-    "published": "2026-12-04T22:49:18+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "carl-icahn-s-stock-tumbles-nearly-20-on-report-creditors-see",
-    "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-    "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "Yields on Icahn Enterprises' bonds have reached distressed levels.",
-    "published": "2026-12-04T19:28:52+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "junk-bond-yields-top-18-as-ccc-stress-grows-what-it-means-fo",
-    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-    "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
-    "published": "2026-12-04T21:42:58+00:00",
-    "outlets": 1,
-    "score": 0.184
+    "score": 0.155
    }
   ]
  }
