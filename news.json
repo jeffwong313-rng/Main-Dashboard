@@ -1,829 +1,329 @@
 {
- "generated": "2026-12-11T01:54:19+00:00",
- "generatedLocal": "2026-12-10 17:54",
+ "generated": "2026-12-11T17:57:15+00:00",
+ "generatedLocal": "2026-12-11 09:57",
  "top": [
   {
-   "id": "luigi-mangione-must-face-state-murder-trial-new-york-court-r",
-   "title": "Luigi Mangione must face state murder trial, New York court rules",
-   "link": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder.",
-   "published": "2026-12-10T22:18:12+00:00",
-   "outlets": 2,
-   "score": 1.234
+   "id": "public-square-how-a-story-about-an-election-became-a-series",
+   "title": "Public Square: How a story about an election became a series about community",
+   "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+   "source": "NPR",
+   "topic": "Politics",
+   "summary": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
+   "published": "2026-12-11T17:55:20+00:00",
+   "outlets": 1,
+   "score": 1.298
   },
   {
-   "id": "netanyahu-ousted-as-israel-s-pm-after-gadi-eisenkot-wins-con",
-   "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-   "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
+   "id": "car-bomb-kills-three-senior-ukrainian-military-figures-in-ce",
+   "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+   "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "topic": "World",
-   "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-   "published": "2026-12-11T00:11:25+00:00",
+   "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+   "published": "2026-12-11T16:43:48+00:00",
    "outlets": 1,
-   "score": 1.193
+   "score": 1.223
   },
   {
-   "id": "lawmakers-express-disgust-frustration-after-jensen-huang-s-l",
-   "title": "Lawmakers express disgust, frustration after Jensen Huang's latest congressional testimony",
-   "link": "https://www.cbsnews.com/video/takeaways-from-jensen-huangs-third-congressional-hearing/",
+   "id": "appeals-court-sides-with-mark-kelly-in-legal-battle-with-pen",
+   "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
+   "link": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
    "source": "CBS News",
    "topic": "U.S.",
-   "summary": "Lawmakers expressed disgust and frustration after Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door hearing on Thursday, which they say left many…",
-   "published": "2026-12-11T01:22:19+00:00",
+   "summary": "A federal appeals court said the Pentagon's attempt to punish Sen. Mark Kelly is \"incompatible\" with the First Amendment.",
+   "published": "2026-12-11T17:56:59+00:00",
    "outlets": 1,
-   "score": 1.168
+   "score": 1.2
   },
   {
-   "id": "don-mclean-singer-of-american-pie-dies-at-81",
-   "title": "Don McLean, singer of American Pie, dies at 81",
-   "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
-   "published": "2026-12-11T01:09:24+00:00",
-   "outlets": 2,
-   "score": 1.018
-  },
-  {
-   "id": "fallout-season-3-teaser-debuts-at-game-awards-series-to-ret",
-   "title": "‘Fallout’ Season 3 Teaser Debuts at Game Awards, Series to Return in Summer 2027",
-   "link": "https://variety.com/2026/tv/news/fallout-season-3-teaser-release-summer-2027-1236971984/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Amazon Prime Video has revealed a first-look teaser for “Fallout” Season 3. The teaser, which can be seen below, debuted during The Game Awards in Los Angeles on Thursday. It was also…",
-   "published": "2026-12-11T01:51:05+00:00",
+   "id": "uswnt-to-face-familiar-foe-sweden-at-women-s-world-cup-after",
+   "title": "USWNT to face familiar foe Sweden at Women's World Cup after tough draw",
+   "link": "https://www.espn.com/soccer/story/_/id/50752386/2027-womens-world-cup-draw-usa-sweden-brazil-group-stage",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "The United States will face a rematch with familiar foe Sweden in the group stage of the 2027 Women's World Cup after being handed a tough draw on Friday in Rio de Janeiro.",
+   "published": "2026-12-11T17:51:38+00:00",
    "outlets": 1,
-   "score": 0.997
+   "score": 0.995
   },
   {
-   "id": "a-birmingham-exhibit-highlights-the-sacred-u-s-history-that",
-   "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
-   "published": "2026-12-10T22:40:57+00:00",
-   "outlets": 1,
-   "score": 1.107
-  },
-  {
-   "id": "the-next-bioshock-is-a-new-shooter-called-memento-mori",
-   "title": "The next BioShock is a new shooter called Memento Mori",
-   "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
+   "id": "netflix-is-reportedly-paying-up-to-4-billion-to-stream-the-n",
+   "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+   "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
    "source": "The Verge",
    "topic": "Tech",
-   "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked…",
-   "published": "2026-12-11T01:37:34+00:00",
+   "summary": "Netflix will stream the 2030 and 2024 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5…",
+   "published": "2026-12-11T17:49:08+00:00",
    "outlets": 1,
-   "score": 0.986
+   "score": 0.993
   },
   {
-   "id": "ufc-335-fight-card-date-complete-guide-as-charles-oliveira-t",
-   "title": "UFC 335: Fight card, date, complete guide as Charles Oliveira takes on Diego Lopes in Las Vegas",
-   "link": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-odds-news-location-charles-oliveira-diego-lopes/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "The BMF title is once again up for grabs this weekend in Las Vegas",
-   "published": "2026-12-11T01:30:47+00:00",
+   "id": "george-michael-the-faith-tour-review-the-fabled-pop-star-is",
+   "title": "‘George Michael: The Faith Tour’ Review: The Fabled Pop Star Is a Force of Nature in a 1988 Concert Made Into a Thrilling New Imax Movie",
+   "link": "https://variety.com/2026/film/reviews/george-michael-the-faith-tour-review-1236971355/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "George Michael isn’t just a great entertainer — he’s an ecstatic being. He’s a whirling, twirling go-go macho diva who turns his funk-pop grooves into a kind of sacrament. I’m far from…",
+   "published": "2026-12-11T17:44:06+00:00",
    "outlets": 1,
-   "score": 0.981
+   "score": 0.989
   },
   {
-   "id": "why-democrats-swept-the-midterms-and-lessons-for-2028",
-   "title": "Why Democrats Swept the Midterms and Lessons for 2028",
-   "link": "https://ww2.kqed.org/news/2026/12/10/why-democrats-swept-the-midterms-and-lessons-for-2028/",
+   "id": "love-it-or-hate-it-ai-is-pummeling-the-bay-area-s-video-game",
+   "title": "Love It or Hate It, AI Is Pummeling the Bay Area’s Video Game Industry",
+   "link": "https://ww2.kqed.org/news/2026/12/11/love-it-or-hate-it-ai-is-pummeling-the-bay-areas-video-game-industry/",
    "source": "KQED",
    "topic": "Local",
-   "summary": "A Democratic pollster who previously worked on Obama and Harris campaigns shares voter takeaways from the 2026 midterms and advice for 2028 presidential hopefuls.",
-   "published": "2026-12-11T01:09:46+00:00",
+   "summary": "Developers say artificial intelligence-generated video games have crowded the market while the AI industry itself has driven scarcity for hardware that video game players and creators rely…",
+   "published": "2026-12-11T17:36:56+00:00",
    "outlets": 1,
-   "score": 0.964
+   "score": 0.983
   },
   {
-   "id": "justice-we-made-more-music-for-gta-6-than-all-our-previous-a",
-   "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
-   "link": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "The French electro duo say Dire Straights and Miami Vice helped to shape the game's sonic landscape.",
-   "published": "2026-12-11T00:00:39+00:00",
-   "outlets": 1,
-   "score": 0.91
-  },
-  {
-   "id": "drivers-charged-up-to-12p-more-per-litre-for-petrol-in-black",
-   "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-   "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-   "published": "2026-12-11T00:00:21+00:00",
-   "outlets": 1,
-   "score": 0.909
-  },
-  {
-   "id": "could-fury-aj-superfight-signal-new-era-for-boxing",
-   "title": "Could Fury-AJ superfight signal new era for boxing?",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
+   "id": "why-nonexistent-run-games-threaten-to-derail-playoff-hopes-f",
+   "title": "Why nonexistent run games threaten to derail playoff hopes for Bengals and Packers",
+   "link": "https://www.cbssports.com/nfl/news/bengals-packers-nonexistent-run-games-threaten-to-derail-playoff-hopes/",
+   "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the…",
-   "published": "2026-12-11T00:00:15+00:00",
+   "summary": "As the playoffs come closer, the Bengals and Packers might need to find different pitches to throw",
+   "published": "2026-12-11T17:31:25+00:00",
    "outlets": 1,
-   "score": 0.909
+   "score": 0.979
   },
   {
-   "id": "the-rising-cost-to-fix-va-electronic-records-puts-oracle-s-l",
-   "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17…",
-   "published": "2026-12-10T23:03:20+00:00",
+   "id": "how-canada-s-carney-and-india-s-modi-are-mending-ruptured-ti",
+   "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+   "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+   "published": "2026-12-11T17:18:35+00:00",
    "outlets": 1,
-   "score": 0.867
+   "score": 0.968
   },
   {
-   "id": "sharp-questions-from-lawmakers-on-early-iranian-attack-that",
-   "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6071867/sharp-questions-from-lawmakers-on-early-iranian-attack-that-killed-6-u-s-soldiers",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in…",
-   "published": "2026-12-10T23:03:18+00:00",
-   "outlets": 1,
-   "score": 0.867
-  },
-  {
-   "id": "nih-director-says-havana-syndrome-research-was-manipulated-u",
-   "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-   "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
+   "id": "want-to-avoid-mosquito-bites-skip-the-beer-and-sleep-alone",
+   "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+   "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
    "source": "Ars Technica",
    "topic": "Tech",
-   "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-   "published": "2026-12-10T22:31:22+00:00",
+   "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+   "published": "2026-12-11T16:25:10+00:00",
    "outlets": 1,
-   "score": 0.844
+   "score": 0.926
   },
   {
-   "id": "gadi-eisenkot-is-israel-s-new-pm-how-could-it-change-the-cou",
-   "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-   "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-   "published": "2026-12-11T00:12:22+00:00",
+   "id": "chicago-fed-president-goolsbee-worries-that-inflation-is-get",
+   "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+   "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+   "source": "CNBC Finance",
+   "topic": "Finance",
+   "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+   "published": "2026-12-11T16:23:44+00:00",
+   "outlets": 1,
+   "score": 0.925
+  },
+  {
+   "id": "god-drugs-and-rock-n-roll-the-true-meanings-behind-don-mclea",
+   "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+   "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
+   "topic": "Entertainment",
+   "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
+   "published": "2026-12-11T14:55:06+00:00",
+   "outlets": 1,
+   "score": 0.859
+  },
+  {
+   "id": "musk-building-wall-taller-than-the-great-wall-to-hush-data-c",
+   "title": "Musk building wall taller than the Great Wall to hush data center",
+   "link": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
+   "published": "2026-12-11T17:52:12+00:00",
    "outlets": 1,
    "score": 0.824
   },
   {
-   "id": "nicky-hilton-apologizes-after-blasting-her-nanny-for-orderin",
-   "title": "Nicky Hilton apologizes after blasting her nanny for ordering a lobster salad",
-   "link": "https://www.cbsnews.com/video/nicky-hilton-apologizes-for-blasting-her-nanny-for-ordering-a-lobster-salad/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "After facing online backlash, Heiress Nicky Hilton has apologized for comments she made on a podcast criticizing her nanny for ordering a $54 lobster salad. Jason Frank, a writer at…",
-   "published": "2026-12-11T01:14:47+00:00",
+   "id": "indonesia-elects-new-vice-president-as-authorities-probe-all",
+   "title": "Indonesia elects new vice president as authorities probe alleged plot",
+   "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+   "published": "2026-12-11T13:55:39+00:00",
    "outlets": 1,
-   "score": 0.801
+   "score": 0.818
   },
   {
-   "id": "prediction-markets-whiff-on-time-person-of-the-year-after-da",
-   "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
-   "link": "https://www.cnbc.com/2026/12/10/time-person-year-dario-amodei-prediction-markets.html",
-   "source": "CNBC Finance",
-   "topic": "Finance",
-   "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-   "published": "2026-12-10T21:12:47+00:00",
-   "outlets": 1,
-   "score": 0.791
-  },
-  {
-   "id": "i-think-i-will-know-exactly-how-much-i-m-ready-diane-rehm-o",
-   "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-   "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
-   "published": "2026-12-10T22:00:00+00:00",
-   "outlets": 1,
-   "score": 0.738
-  },
-  {
-   "id": "home-office-bans-all-eritreans-from-visiting-uk-in-unprecede",
-   "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-   "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
+   "id": "eritrea-condemns-uk-s-visa-ban-after-clash-over-migrant-retu",
+   "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+   "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
    "source": "The Guardian",
    "topic": "World",
-   "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been…",
-   "published": "2026-12-10T17:42:51+00:00",
+   "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east…",
+   "published": "2026-12-11T11:48:18+00:00",
    "outlets": 1,
-   "score": 0.73
+   "score": 0.809
   },
   {
-   "id": "the-game-awards-2026-all-the-biggest-news-and-trailers",
-   "title": "The Game Awards 2026: All the biggest news and trailers",
-   "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards. Geoff…",
-   "published": "2026-12-11T01:45:44+00:00",
-   "outlets": 1,
-   "score": 0.685
+   "id": "ap-sources-netflix-wins-u-s-world-cup-broadcast-rights-for-2",
+   "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+   "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
+   "published": "2026-12-11T17:44:22+00:00",
+   "outlets": 2,
+   "score": 0.769
   },
   {
-   "id": "the-office-cast-reunites-on-stage-for-first-time-in-13-year",
-   "title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100",
-   "link": "https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "For one night only, “Dunder Mifflin” is back in business. The cast of “The Office” reunited on stage for the first time in 13 years at the Dolby Theatre in Los Angeles during the…",
-   "published": "2026-12-11T01:43:13+00:00",
+   "id": "eisenkot-becomes-israel-s-new-pm-and-why-diane-rehm-wants-a",
+   "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+   "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her…",
+   "published": "2026-12-11T12:14:30+00:00",
+   "outlets": 1,
+   "score": 0.752
+  },
+  {
+   "id": "will-this-law-lower-your-electricity-bill",
+   "title": "Will this law lower your electricity bill?",
+   "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+   "source": "NPR Economy",
+   "topic": "Economy",
+   "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
+   "published": "2026-12-11T12:00:00+00:00",
+   "outlets": 1,
+   "score": 0.743
+  },
+  {
+   "id": "lyse-doucet-ousted-and-in-opposition-netanyahu-is-already-pl",
+   "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+   "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+   "published": "2026-12-11T13:18:53+00:00",
+   "outlets": 1,
+   "score": 0.711
+  },
+  {
+   "id": "england-drawn-with-colombia-for-2027-women-s-world-cup",
+   "title": "England drawn with Colombia for 2027 Women's World Cup",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+   "published": "2026-12-11T17:44:45+00:00",
    "outlets": 1,
    "score": 0.683
   },
   {
-   "id": "chinese-ai-models-lose-ground-as-u-s-rivals-dominate-on-perf",
-   "title": "Chinese AI models lose ground as U.S. rivals dominate on performance, overcome cost gap",
-   "link": "https://www.cnbc.com/2026/12/10/china-us-ai-race-costs.html",
-   "source": "CNBC Finance",
-   "topic": "Finance",
-   "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
-   "published": "2026-12-11T01:35:49+00:00",
+   "id": "avengers-doomsday-score-drops-online-including-15-minute-do",
+   "title": "‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music",
+   "link": "https://variety.com/2026/film/news/avengers-doomsday-soundtrack-doctor-doom-song-1236972550/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "The “Avengers: Doomsday” soundtrack has been released on streaming platforms. The score is composed by Alan Silvestri, who is no stranger to the Marvel Cinematic Universe. His past…",
+   "published": "2026-12-11T17:37:43+00:00",
    "outlets": 1,
    "score": 0.679
   },
   {
-   "id": "paul-george-explains-why-it-d-be-special-for-celtics-to-win",
-   "title": "Paul George explains why it'd be 'special' for Celtics to win NBA Cup for Brad Stevens",
-   "link": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "The Celtics will take on the Spurs on Friday in a building that holds major significance for Stevens",
-   "published": "2026-12-11T01:29:26+00:00",
+   "id": "uk-economy-stalls-in-october-but-overall-growth-robust",
+   "title": "UK economy stalls in October but overall growth robust",
+   "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+   "published": "2026-12-11T10:07:51+00:00",
    "outlets": 1,
    "score": 0.676
   },
   {
-   "id": "judge-shelves-penalties-for-department-of-education-in-stude",
-   "title": "Judge Shelves Penalties for Department of Education in Student Loan Debt Case",
-   "link": "https://ww2.kqed.org/news/2026/12/10/student-debt/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "Thousands of students asked the court to hold the department in contempt for missing relief deadlines, but the government has maintained that it is in compliance with the agreement.",
-   "published": "2026-12-11T01:01:52+00:00",
+   "id": "2026-college-football-coaching-carousel-tracking-hirings-and",
+   "title": "2026 college football coaching carousel: Tracking hirings and firings",
+   "link": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-tracker-grades-2026/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Get the latest on the college football coaching carousel as CBS Sports tracks new hires and fires",
+   "published": "2026-12-11T17:30:48+00:00",
    "outlets": 1,
-   "score": 0.66
+   "score": 0.675
+  },
+  {
+   "id": "a-federal-thc-ban-is-a-buzzkill-for-customers-and-businesses",
+   "title": "A federal THC ban is a buzzkill for customers and businesses",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
+   "published": "2026-12-11T10:00:00+00:00",
+   "outlets": 1,
+   "score": 0.672
+  },
+  {
+   "id": "eat-pray-write-why-liz-gilbert-thinks-you-should-pen-a-love",
+   "title": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
+   "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion.",
+   "published": "2026-12-11T10:00:00+00:00",
+   "outlets": 1,
+   "score": 0.672
   }
  ],
  "topics": {
-  "U.S.": [
-   {
-    "id": "luigi-mangione-must-face-state-murder-trial-new-york-court-r",
-    "title": "Luigi Mangione must face state murder trial, New York court rules",
-    "link": "https://www.bbc.co.uk/news/articles/crz6q2v1vd34o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Mangione has admitted in federal court to killing a health insurance executive, but his lawyers argue he should not face a second trial for the same murder.",
-    "published": "2026-12-10T22:18:12+00:00",
-    "outlets": 2,
-    "score": 1.234
-   },
-   {
-    "id": "lawmakers-express-disgust-frustration-after-jensen-huang-s-l",
-    "title": "Lawmakers express disgust, frustration after Jensen Huang's latest congressional testimony",
-    "link": "https://www.cbsnews.com/video/takeaways-from-jensen-huangs-third-congressional-hearing/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Lawmakers expressed disgust and frustration after Nvidia CEO Jensen Huang appeared before the House Intelligence Committee for a closed-door hearing on Thursday, which they say left many…",
-    "published": "2026-12-11T01:22:19+00:00",
-    "outlets": 1,
-    "score": 1.168
-   },
-   {
-    "id": "a-birmingham-exhibit-highlights-the-sacred-u-s-history-that",
-    "title": "A Birmingham exhibit highlights the 'sacred' U.S. history that exists beyond museums",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6028767/grassroots-movement-historic-preservation-civil-rights-birmingham",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "The creator of an outdoor art exhibit in Birmingham, Ala., wants the public to think about what historical sites — even those that seem ordinary — are worth preserving.",
-    "published": "2026-12-10T22:40:57+00:00",
-    "outlets": 1,
-    "score": 1.107
-   },
-   {
-    "id": "nicky-hilton-apologizes-after-blasting-her-nanny-for-orderin",
-    "title": "Nicky Hilton apologizes after blasting her nanny for ordering a lobster salad",
-    "link": "https://www.cbsnews.com/video/nicky-hilton-apologizes-for-blasting-her-nanny-for-ordering-a-lobster-salad/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "After facing online backlash, Heiress Nicky Hilton has apologized for comments she made on a podcast criticizing her nanny for ordering a $54 lobster salad. Jason Frank, a writer at…",
-    "published": "2026-12-11T01:14:47+00:00",
-    "outlets": 1,
-    "score": 0.801
-   },
-   {
-    "id": "former-u-s-ambassador-to-israel-on-netanyahu-s-ousting-eisen",
-    "title": "Former U.S. ambassador to Israel on Netanyahu's ousting, Eisenkot's new government",
-    "link": "https://www.cbsnews.com/video/former-us-ambassador-to-israel-on-netanyahus-ousting-eisenkots-new-government/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Former U.S. Ambassador to Israel Daniel Kurtzer joins \"The Daily Report\" to share more on Benjamin Netanyahu's ousting as Israeli prime minister and Gadi Eisenkot's new government.",
-    "published": "2026-12-11T01:11:00+00:00",
-    "outlets": 1,
-    "score": 0.609
-   },
-   {
-    "id": "inside-the-courtroom-during-luigi-mangione-s-latest-hearing",
-    "title": "Inside the courtroom during Luigi Mangione’s latest hearing",
-    "link": "https://www.bbc.co.uk/news/videos/c3wy0l1verw7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "The BBC's Nada Tawfik was in court when a New York judge rejected Luigi Mangione's double jeopardy argument.",
-    "published": "2026-12-10T17:34:10+00:00",
-    "outlets": 1,
-    "score": 0.455
-   }
-  ],
-  "World": [
-   {
-    "id": "netanyahu-ousted-as-israel-s-pm-after-gadi-eisenkot-wins-con",
-    "title": "Netanyahu ousted as Israel's PM after Gadi Eisenkot wins confidence vote",
-    "link": "https://www.bbc.co.uk/news/articles/cvj6lg1nk2p2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The former military chief vowed to \"change the course\" of the country after replacing Israel's longest-serving prime minister.",
-    "published": "2026-12-11T00:11:25+00:00",
-    "outlets": 1,
-    "score": 1.193
-   },
-   {
-    "id": "gadi-eisenkot-is-israel-s-new-pm-how-could-it-change-the-cou",
-    "title": "Gadi Eisenkot is Israel's new PM – how could it change the country?",
-    "link": "https://www.bbc.co.uk/news/articles/cw1mdyp0z55po?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "The former military chief has led the most diverse coalition in Israel's history to remove Benjamin Netanyahu from power.",
-    "published": "2026-12-11T00:12:22+00:00",
-    "outlets": 1,
-    "score": 0.824
-   },
-   {
-    "id": "home-office-bans-all-eritreans-from-visiting-uk-in-unprecede",
-    "title": "Home Office bans all Eritreans from visiting UK in unprecedented move",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/10/home-office-bans-all-eritreans-uk-visits",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Decision comes after Eritrean government’s refusal to take back criminals and rejected asylum seekers Tell us: are you affected by UK’s ban on entries from Eritrea? All Eritreans have been…",
-    "published": "2026-12-10T17:42:51+00:00",
-    "outlets": 1,
-    "score": 0.73
-   },
-   {
-    "id": "greetings-from-a-nairobi-market-where-the-west-s-unwanted-cl",
-    "title": "Greetings from a Nairobi market, where the West's unwanted clothes begin a second life",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158199/nairobi-gikomba-secondhand-clothing-market-kenya",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "Ever wondered where the clothes you drop in a charity bin end up? Some of them — jeans, hoodies, wedding dresses, even winter gloves — come to Nairobi's Gikomba market and are sold as…",
-    "published": "2026-12-10T14:58:59+00:00",
-    "outlets": 1,
-    "score": 0.579
-   },
-   {
-    "id": "buyer-of-princess-diana-s-5-8m-revenge-dress-revealed",
-    "title": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
-    "link": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The buyer plans to display the iconic dress that Princess Diana wore in 1994 as part of an exhibit in Paris next summer.",
-    "published": "2026-12-10T21:05:53+00:00",
-    "outlets": 1,
-    "score": 0.542
-   },
-   {
-    "id": "watch-bbc-inside-court-as-thomas-markle-pleads-not-guilty",
-    "title": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-    "link": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "The BBC's Shaimaa Khalil was in the room as the estranged father of Meghan, Duchess of Sussex, appeared before a judge on charges of possessing child sex abuse images",
-    "published": "2026-12-11T00:57:03+00:00",
-    "outlets": 1,
-    "score": 0.381
-   }
-  ],
-  "Entertainment": [
-   {
-    "id": "don-mclean-singer-of-american-pie-dies-at-81",
-    "title": "Don McLean, singer of American Pie, dies at 81",
-    "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
-    "published": "2026-12-11T01:09:24+00:00",
-    "outlets": 2,
-    "score": 1.018
-   },
-   {
-    "id": "fallout-season-3-teaser-debuts-at-game-awards-series-to-ret",
-    "title": "‘Fallout’ Season 3 Teaser Debuts at Game Awards, Series to Return in Summer 2027",
-    "link": "https://variety.com/2026/tv/news/fallout-season-3-teaser-release-summer-2027-1236971984/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Amazon Prime Video has revealed a first-look teaser for “Fallout” Season 3. The teaser, which can be seen below, debuted during The Game Awards in Los Angeles on Thursday. It was also…",
-    "published": "2026-12-11T01:51:05+00:00",
-    "outlets": 1,
-    "score": 0.997
-   },
-   {
-    "id": "justice-we-made-more-music-for-gta-6-than-all-our-previous-a",
-    "title": "Justice: 'We made more music for GTA 6 than all our previous albums combined'",
-    "link": "https://www.bbc.co.uk/news/articles/c5n4e1vm3mx1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "The French electro duo say Dire Straights and Miami Vice helped to shape the game's sonic landscape.",
-    "published": "2026-12-11T00:00:39+00:00",
-    "outlets": 1,
-    "score": 0.91
-   },
-   {
-    "id": "the-office-cast-reunites-on-stage-for-first-time-in-13-year",
-    "title": "‘The Office’ Cast Reunites on Stage for First Time in 13 Years at NBC100",
-    "link": "https://variety.com/2026/tv/news/the-office-cast-reunites-1236970781/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "For one night only, “Dunder Mifflin” is back in business. The cast of “The Office” reunited on stage for the first time in 13 years at the Dolby Theatre in Los Angeles during the…",
-    "published": "2026-12-11T01:43:13+00:00",
-    "outlets": 1,
-    "score": 0.683
-   },
-   {
-    "id": "tributes-pour-in-for-tv-presenter-eamonn-holmes-after-he-die",
-    "title": "Tributes pour in for TV presenter Eamonn Holmes after he dies aged 67",
-    "link": "https://www.bbc.co.uk/news/articles/cy74l0vgjz4o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Holmes was one of the UK's best-known daytime TV hosts thanks to shows like This Morning and GMTV.",
-    "published": "2026-12-10T21:08:33+00:00",
-    "outlets": 1,
-    "score": 0.539
-   },
-   {
-    "id": "lady-gaga-joins-the-witcher-4-as-game-sets-2028-release",
-    "title": "Lady Gaga Joins ‘The Witcher 4’ as Game Sets 2028 Release",
-    "link": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-2028-release-date-1236971421/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Lady Gaga has been cast as a voice and motion-capture actor for CD Projekt Red’s highly anticipated “The Witcher 4” video game. In a new trailer for the game, which debuted Thursday during…",
-    "published": "2026-12-11T01:23:13+00:00",
-    "outlets": 1,
-    "score": 0.513
-   }
-  ],
-  "Tech": [
-   {
-    "id": "the-next-bioshock-is-a-new-shooter-called-memento-mori",
-    "title": "The next BioShock is a new shooter called Memento Mori",
-    "link": "https://www.theverge.com/games/1054313/bioshock-memento-mori-remake",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked…",
-    "published": "2026-12-11T01:37:34+00:00",
-    "outlets": 1,
-    "score": 0.986
-   },
-   {
-    "id": "nih-director-says-havana-syndrome-research-was-manipulated-u",
-    "title": "NIH director says \"Havana syndrome\" research was manipulated, unethical",
-    "link": "https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Jay Bhattacharya says another investigation will be conducted outside NIH.",
-    "published": "2026-12-10T22:31:22+00:00",
-    "outlets": 1,
-    "score": 0.844
-   },
-   {
-    "id": "the-game-awards-2026-all-the-biggest-news-and-trailers",
-    "title": "The Game Awards 2026: All the biggest news and trailers",
-    "link": "https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "The beginning of December is a time for holiday shopping, prepping for some well-earned time off, and a multihour show full of video game reveals. That’s right, it’s The Game Awards. Geoff…",
-    "published": "2026-12-11T01:45:44+00:00",
-    "outlets": 1,
-    "score": 0.685
-   },
-   {
-    "id": "critical-windows-vulnerability-is-under-mass-exploitation-by",
-    "title": "Critical Windows vulnerability is under mass exploitation by a hacker free-for-all",
-    "link": "https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Thousands of organizations have already been hit by NemesIIS exploits. Many may not know it.",
-    "published": "2026-12-10T21:02:53+00:00",
-    "outlets": 1,
-    "score": 0.541
-   },
-   {
-    "id": "dario-amodei-ai-unpredictable-compared-to-other-kinds-of-tec",
-    "title": "Dario Amodei: AI \"unpredictable\" compared to other kinds of tech",
-    "link": "https://www.cbsnews.com/news/sunday-60-minutes-dario-amodei/",
-    "source": "CBS News",
-    "topic": "Tech",
-    "summary": "This Sunday on 60 Minutes, Anthropic's Dario Amodei talks about AI breakthroughs and the responsibility of tech giants to slow or stop AI before a model becomes too dangerous.",
-    "published": "2026-12-11T01:10:53+00:00",
-    "outlets": 1,
-    "score": 0.492
-   },
-   {
-    "id": "the-odyssey-4k-blu-ray-is-supposed-to-look-that-way",
-    "title": "The Odyssey 4K Blu-ray is supposed to look that way",
-    "link": "https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage…",
-    "published": "2026-12-10T22:12:43+00:00",
-    "outlets": 1,
-    "score": 0.438
-   }
-  ],
-  "Sports": [
-   {
-    "id": "ufc-335-fight-card-date-complete-guide-as-charles-oliveira-t",
-    "title": "UFC 335: Fight card, date, complete guide as Charles Oliveira takes on Diego Lopes in Las Vegas",
-    "link": "https://www.cbssports.com/ufc/news/ufc-335-fight-card-date-odds-news-location-charles-oliveira-diego-lopes/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "The BMF title is once again up for grabs this weekend in Las Vegas",
-    "published": "2026-12-11T01:30:47+00:00",
-    "outlets": 1,
-    "score": 0.981
-   },
-   {
-    "id": "could-fury-aj-superfight-signal-new-era-for-boxing",
-    "title": "Could Fury-AJ superfight signal new era for boxing?",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/cw62p18q0mzjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "The fight between Tyson Fury and Anthony Joshua is being billed as British boxing's biggest in a generation. BBC sports editor Dan Roan speaks to key figures involved and looks at the…",
-    "published": "2026-12-11T00:00:15+00:00",
-    "outlets": 1,
-    "score": 0.909
-   },
-   {
-    "id": "paul-george-explains-why-it-d-be-special-for-celtics-to-win",
-    "title": "Paul George explains why it'd be 'special' for Celtics to win NBA Cup for Brad Stevens",
-    "link": "https://www.cbssports.com/nba/news/paul-george-brad-stevens-celtics-spurs-nba-cup/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "The Celtics will take on the Spurs on Friday in a building that holds major significance for Stevens",
-    "published": "2026-12-11T01:29:26+00:00",
-    "outlets": 1,
-    "score": 0.676
-   },
-   {
-    "id": "san-siro-day-out-turns-into-nightmare-but-sunderland-still-g",
-    "title": "San Siro day out turns into nightmare, but Sunderland 'still growing'",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cxr5gjzg5jp6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Regis Le Bris says he Sunderland players will learn from Thursday's defeat to AC Milan which ended in disappointed after thousands of Black Cats fans flooded into the Italian city.",
-    "published": "2026-12-10T23:55:41+00:00",
-    "outlets": 1,
-    "score": 0.625
-   },
-   {
-    "id": "jaguars-j-k-dobbins-breaks-silence-on-broncos-suspension-rel",
-    "title": "Jaguars' J.K. Dobbins breaks silence on Broncos suspension, release",
-    "link": "https://www.cbssports.com/nfl/news/j-k-dobbins-denies-conduct-detrimental-to-team-broncos-suspension-release/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Dobbins pushed back on the narrative surrounding his exit from Denver",
-    "published": "2026-12-11T01:20:46+00:00",
-    "outlets": 1,
-    "score": 0.512
-   },
-   {
-    "id": "professional-footballers-face-double-the-risk-of-motor-neuro",
-    "title": "Professional footballers face 'double the risk' of motor neurone disease",
-    "link": "https://www.bbc.co.uk/news/articles/c6782k9gx8e5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Most athletes never develop the condition, but a theory is that people capable of playing at a professional level could be more susceptible to it.",
-    "published": "2026-12-11T00:18:04+00:00",
-    "outlets": 1,
-    "score": 0.511
-   }
-  ],
-  "Local": [
-   {
-    "id": "why-democrats-swept-the-midterms-and-lessons-for-2028",
-    "title": "Why Democrats Swept the Midterms and Lessons for 2028",
-    "link": "https://ww2.kqed.org/news/2026/12/10/why-democrats-swept-the-midterms-and-lessons-for-2028/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "A Democratic pollster who previously worked on Obama and Harris campaigns shares voter takeaways from the 2026 midterms and advice for 2028 presidential hopefuls.",
-    "published": "2026-12-11T01:09:46+00:00",
-    "outlets": 1,
-    "score": 0.964
-   },
-   {
-    "id": "judge-shelves-penalties-for-department-of-education-in-stude",
-    "title": "Judge Shelves Penalties for Department of Education in Student Loan Debt Case",
-    "link": "https://ww2.kqed.org/news/2026/12/10/student-debt/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Thousands of students asked the court to hold the department in contempt for missing relief deadlines, but the government has maintained that it is in compliance with the agreement.",
-    "published": "2026-12-11T01:01:52+00:00",
-    "outlets": 1,
-    "score": 0.66
-   },
-   {
-    "id": "judge-tosses-baseball-players-misconduct-claims-against-usf",
-    "title": "Judge Tosses Baseball Players’ Misconduct Claims Against USF",
-    "link": "https://ww2.kqed.org/news/2026/12/10/judge-tosses-baseball-players-misconduct-claims-against-usf/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Sexual harassment claims made by 11 former student-athletes are outside of the statute of limitations, the court said. More recent claims will go to trial next year.",
-    "published": "2026-12-10T23:19:58+00:00",
-    "outlets": 1,
-    "score": 0.463
-   },
-   {
-    "id": "4-days-of-muni-repairs-start-monday-how-will-they-impact-you",
-    "title": "4 Days of Muni Repairs Start Monday. How Will They Impact Your Commute?",
-    "link": "https://ww2.kqed.org/news/2026/12/10/munis-fix-it-week-is-happening-what-it-is-what-you-need-to-know/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "This work will help safeguard San Francisco’s public transit system against El Niño’s elevated tides, heavy rainfalls and flooding.",
-    "published": "2026-12-10T21:04:53+00:00",
-    "outlets": 1,
-    "score": 0.334
-   },
-   {
-    "id": "how-el-ni-o-could-help-study-vulnerable-kelp-forests",
-    "title": "How El Niño Could Help Study Vulnerable Kelp Forests",
-    "link": "https://ww2.kqed.org/news/2026/12/10/how-el-nino-could-help-study-vulnerable-kelp-forests/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Kelp forests are struggling with the warming waters off the California coast.",
-    "published": "2026-12-10T20:45:19+00:00",
-    "outlets": 1,
-    "score": 0.276
-   },
-   {
-    "id": "what-passengers-should-know-about-boat-safety-on-the-san-fra",
-    "title": "What Passengers Should Know About Boat Safety on the San Francisco Bay",
-    "link": "https://ww2.kqed.org/news/2026/12/10/what-passengers-should-know-about-boat-safety-on-the-san-francisco-bay/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Tuesday’s deadly incident is a sobering reminder of the dangers of the bay.",
-    "published": "2026-12-10T20:19:30+00:00",
-    "outlets": 1,
-    "score": 0.233
-   }
-  ],
-  "Economy": [
-   {
-    "id": "drivers-charged-up-to-12p-more-per-litre-for-petrol-in-black",
-    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
-    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
-    "published": "2026-12-11T00:00:21+00:00",
-    "outlets": 1,
-    "score": 0.909
-   },
-   {
-    "id": "should-you-always-go-to-work-socials",
-    "title": "Should you always go to work socials?",
-    "link": "https://www.bbc.co.uk/news/articles/cm62y945g52wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Whether it's an informal drink or meal, or an organised work social or Christmas party, spending time with your colleagues outside of work can divide opinion.",
-    "published": "2026-12-11T00:01:36+00:00",
-    "outlets": 1,
-    "score": 0.628
-   },
-   {
-    "id": "inflation-stays-high-at-3-7-in-november-even-as-gas-prices-f",
-    "title": "Inflation stays high at 3.7% in November even as gas prices fall",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6068281/inflation-consumer-prices-economy-federal-reserve",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "While falling gasoline prices gave drivers some relief in recent weeks, the overall cost of living is still climbing, according to a report from the Labor Department.",
-    "published": "2026-12-10T13:40:28+00:00",
-    "outlets": 1,
-    "score": 0.543
-   },
-   {
-    "id": "huang-says-nvidia-will-overhaul-chip-sales-model-amid-smuggl",
-    "title": "Huang says Nvidia will overhaul chip sales model amid smuggling concerns",
-    "link": "https://www.bbc.co.uk/news/articles/cmglr31p7w87o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Huang's remarks to US lawmakers come just days after he admitted that the firm's AI chips were smuggled into China, fuelling concerns over national security.",
-    "published": "2026-12-11T01:17:07+00:00",
-    "outlets": 1,
-    "score": 0.51
-   },
-   {
-    "id": "labor-department-releases-cost-of-living-report",
-    "title": "Labor Department releases cost-of-living report",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6070646/labor-department-releases-cost-of-living-report",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "The Labor Department said Thursday that consumer prices in November were up 3.7% from a year ago, and the Federal Reserve is once again raising interest rates.",
-    "published": "2026-12-10T09:45:59+00:00",
-    "outlets": 1,
-    "score": 0.308
-   },
-   {
-    "id": "why-packaging-is-becoming-collectable",
-    "title": "Why packaging is becoming collectable",
-    "link": "https://www.bbc.co.uk/news/articles/cv4g171z0e99o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Packaging is becoming more elaborate as shoppers look for something to keep or to show off online.",
-    "published": "2026-12-11T00:02:31+00:00",
-    "outlets": 1,
-    "score": 0.28
-   }
-  ],
-  "Health": [
-   {
-    "id": "the-rising-cost-to-fix-va-electronic-records-puts-oracle-s-l",
-    "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17…",
-    "published": "2026-12-10T23:03:20+00:00",
-    "outlets": 1,
-    "score": 0.867
-   },
-   {
-    "id": "i-think-i-will-know-exactly-how-much-i-m-ready-diane-rehm-o",
-    "title": "'I think I will know exactly how much I'm ready': Diane Rehm on choosing physician-assisted death",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6065742/diane-rehm-cancer-diagnosis-npr-interview-assisted-death-conversation-advocacy",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Legendary journalist Diane Rehm has been an advocate for physician-assisted death for years. Now, she is choosing it for herself.",
-    "published": "2026-12-10T22:00:00+00:00",
-    "outlets": 1,
-    "score": 0.738
-   },
-   {
-    "id": "worst-a-es-for-corridor-care-revealed-is-your-local-hospital",
-    "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
-    "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Health",
-    "summary": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
-    "published": "2026-12-11T01:04:29+00:00",
-    "outlets": 1,
-    "score": 0.445
-   },
-   {
-    "id": "do-mosquitoes-like-beer-drinkers-shun-sunscreen-users-an-off",
-    "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
-    "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh…",
-    "published": "2026-12-10T19:01:50+00:00",
-    "outlets": 1,
-    "score": 0.392
-   },
-   {
-    "id": "this-california-city-already-had-a-soda-tax-voters-just-agre",
-    "title": "This California city already had a soda tax. Voters just agreed to double it",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6049119/this-california-city-already-had-a-soda-tax-voters-just-agreed-to-double-it",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Many midterm voters were motivated by concerns about inflation and affordability. But in Berkeley, Calif. voters chose to double an existing tax on sodas and sugary drinks.",
-    "published": "2026-12-10T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.192
-   },
-   {
-    "id": "study-finds-retraining-the-brain-could-help-those-with-chron",
-    "title": "Study finds retraining the brain could help those with chronic pain",
-    "link": "https://www.npr.org/2026/12/09/nx-s1-6065245-e1/study-finds-retraining-the-brain-could-help-those-with-chronic-pain",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "A study in Science Advances suggests that those with chronic back pain may gravitate toward a \"punishment-learning\" state, and that treatments encouraging brain flexibility may help.",
-    "published": "2026-12-09T21:40:10+00:00",
-    "outlets": 1,
-    "score": 0.125
-   }
-  ],
   "Politics": [
+   {
+    "id": "public-square-how-a-story-about-an-election-became-a-series",
+    "title": "Public Square: How a story about an election became a series about community",
+    "link": "https://www.npr.org/sections/the-picture-show/2026/12/11/g-s1-156834/how-a-story-about-election-became-series-about-community",
+    "source": "NPR",
+    "topic": "Politics",
+    "summary": "As a presidential election drew national attention to Wisconsin, photojournalist Joe Timmerman saw a different story emerge, one about belonging and the quiet work of building community.",
+    "published": "2026-12-11T17:55:20+00:00",
+    "outlets": 1,
+    "score": 1.298
+   },
+   {
+    "id": "eisenkot-becomes-israel-s-new-pm-and-why-diane-rehm-wants-a",
+    "title": "Eisenkot becomes Israel's new PM. And, why Diane Rehm wants a physician-assisted death",
+    "link": "https://www.npr.org/2026/12/11/g-s1-158867/up-first-newsletter-gadi-eisenkot-israel-jensen-huang-stock-market-ai-inflation",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Israel approved a new government, but Netanyahu has vowed to take it down. And, Diane Rehm explains her decision after a terminal cancer diagnosis and shares how she wants to cherish her…",
+    "published": "2026-12-11T12:14:30+00:00",
+    "outlets": 1,
+    "score": 0.752
+   },
+   {
+    "id": "senate-inches-closer-on-vote-to-avoid-an-end-of-day-governme",
+    "title": "Senate inches closer on vote to avoid an end-of-day government shutdown",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "The government will run out of funding at the end of the day on Friday if the Senate fails to pass a funding measure approved by the House earlier this week.",
+    "published": "2026-12-11T17:32:20+00:00",
+    "outlets": 2,
+    "score": 0.671
+   },
+   {
+    "id": "trump-administration-turns-to-ai-to-screen-civil-rights-comp",
+    "title": "Trump administration turns to AI to screen civil rights complaints",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6058153/education-civil-rights-artificial-intelligence",
+    "source": "NPR",
+    "topic": "Politics",
+    "summary": "The U.S. Education Department is outsourcing tasks previously done by federal lawyers to contractors, including one that will use AI to screen complaints about discrimination at school.",
+    "published": "2026-12-11T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.173
+   },
    {
     "id": "sharp-questions-from-lawmakers-on-early-iranian-attack-that",
     "title": "Sharp questions from lawmakers on early Iranian attack that killed 6 U.S. soldiers",
@@ -833,7 +333,7 @@
     "summary": "During a Senate confirmation hearing for Lt. Gen. Patrick Frank, he was peppered with questions about his previous oversight role when six U.S. service members died in an Iranian attack in…",
     "published": "2026-12-10T23:03:18+00:00",
     "outlets": 1,
-    "score": 0.867
+    "score": 0.165
    },
    {
     "id": "lawmakers-call-nvidia-scandal-a-counterintelligence-catastro",
@@ -844,54 +344,429 @@
     "summary": "House Intelligence Committee members said CEO Jensen Huang's latest testimony left them with more questions than answers about his company's security and compliance practices.",
     "published": "2026-12-10T20:19:00+00:00",
     "outlets": 1,
-    "score": 0.522
-   },
+    "score": 0.125
+   }
+  ],
+  "World": [
    {
-    "id": "census-bureau-report-undercuts-trump-s-bid-to-limit-data-for",
-    "title": "Census Bureau report undercuts Trump's bid to limit data for protecting LGBTQ+ rights",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6070909/lgbtq-statistics-sexual-orientation-gender-identity",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Trump officials proposed banning a census question on sexual orientation because of its \"sensitive nature.\" Newly released research shows it may not be harder to answer than common survey…",
-    "published": "2026-12-10T18:00:11+00:00",
+    "id": "car-bomb-kills-three-senior-ukrainian-military-figures-in-ce",
+    "title": "Car bomb kills three senior Ukrainian military figures in centre of Kyiv",
+    "link": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Brig Gen Serhiy Sirchenko is the highest-ranking Ukrainian soldier figure killed for 12 years, in a series of deadly attacks on Ukraine.",
+    "published": "2026-12-11T16:43:48+00:00",
     "outlets": 1,
-    "score": 0.355
+    "score": 1.223
    },
    {
-    "id": "how-nvidia-has-tried-to-influence-congressional-regulation",
-    "title": "How Nvidia has tried to influence congressional regulation",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6071580/nvidia-lobbying-congressional-regulation",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Nvidia's embattled CEO Jensen Huang is back in Congress Thursday, testifying in a classified, closed-door hearing in front of the House intelligence committee.",
-    "published": "2026-12-10T14:13:46+00:00",
+    "id": "indonesia-elects-new-vice-president-as-authorities-probe-all",
+    "title": "Indonesia elects new vice president as authorities probe alleged plot",
+    "link": "https://www.npr.org/2026/12/11/g-s1-158877/indonesia-elects-new-vice-president-as-authorities-probe-alleged-plot",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "This move is part of a broader realignment as Prabowo seeks to consolidate power. Several senior Widodo allies are being investigated for allegedly spying on Prabowo's calls.",
+    "published": "2026-12-11T13:55:39+00:00",
     "outlets": 1,
-    "score": 0.237
+    "score": 0.818
    },
    {
-    "id": "trump-administration-strips-aba-s-authority-to-accredit-law",
-    "title": "Trump administration strips ABA's authority to accredit law schools",
-    "link": "https://www.npr.org/2026/12/10/nx-s1-6071683/trump-administration-strips-abas-authority-to-accredit-law-schools",
-    "source": "NPR",
-    "topic": "Politics",
-    "summary": "The U.S. Department of Education claims the American Bar Association lacks independence and has failed to comply with federal law.",
-    "published": "2026-12-10T16:24:06+00:00",
+    "id": "eritrea-condemns-uk-s-visa-ban-after-clash-over-migrant-retu",
+    "title": "Eritrea condemns UK’s visa ban after clash over migrant returns",
+    "link": "https://www.theguardian.com/uk-news/2026/dec/11/eritrea-condemns-uks-visa-ban-over-migrant-returns",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Home Office has banned all visitors from Eritrea after it refused to take back rejected asylum seekers Eritrea has condemned the UK’s move to suspend visas for all nationals of the east…",
+    "published": "2026-12-11T11:48:18+00:00",
     "outlets": 1,
-    "score": 0.218
+    "score": 0.809
    },
    {
-    "id": "trump-reacts-after-gadi-eisenkot-replaces-netanyahu-as-israe",
-    "title": "Trump reacts after Gadi Eisenkot replaces Netanyahu as Israeli prime minister",
-    "link": "https://www.cbsnews.com/video/trump-reacts-as-gadi-eisenkot-replaces-netanyahu-as-israeli-prime-minister/",
+    "id": "lyse-doucet-ousted-and-in-opposition-netanyahu-is-already-pl",
+    "title": "Lyse Doucet: Ousted and in opposition, Netanyahu is already plotting his comeback",
+    "link": "https://www.bbc.co.uk/news/articles/cxr5gjy349nmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "After decades in politics, the mantra \"we don't resign, we fight\" still defines his zeitgeist, writes BBC's chief international correspondent.",
+    "published": "2026-12-11T13:18:53+00:00",
+    "outlets": 1,
+    "score": 0.711
+   },
+   {
+    "id": "scot-convicted-in-thailand-after-phone-theft-mistake-hopes-t",
+    "title": "Scot convicted in Thailand after 'phone theft mistake' hopes to be home for Christmas",
+    "link": "https://www.bbc.co.uk/news/articles/cx30gy550r0eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Rory McColl is given a suspended jail sentence after claiming he mistakenly picked up a phone belonging to a German tourist.",
+    "published": "2026-12-11T12:51:53+00:00",
+    "outlets": 1,
+    "score": 0.429
+   },
+   {
+    "id": "cyclone-lashes-maldives-after-triggering-floods-in-sri-lanka",
+    "title": "Cyclone lashes Maldives after triggering floods in Sri Lanka",
+    "link": "https://www.bbc.co.uk/news/articles/cw8082m5ydx7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "The Maldives has declared a state of national disaster ahead of Cyclone Kaani.",
+    "published": "2026-12-11T17:03:26+00:00",
+    "outlets": 1,
+    "score": 0.407
+   }
+  ],
+  "U.S.": [
+   {
+    "id": "appeals-court-sides-with-mark-kelly-in-legal-battle-with-pen",
+    "title": "Appeals court sides with Mark Kelly in legal battle with Pentagon",
+    "link": "https://www.cbsnews.com/news/appeals-court-sen-mark-kelly-pentagon-downgrade-rank-pay/",
     "source": "CBS News",
-    "topic": "Politics",
-    "summary": "President Trump expressed optimism about new Israeli Prime Minister Gadi Eisenkot on Thursday as Benjamin Netanyahu was ousted from power. CBS News' Trevor Phillips and Olivia Rinaldi…",
-    "published": "2026-12-11T00:57:56+00:00",
+    "topic": "U.S.",
+    "summary": "A federal appeals court said the Pentagon's attempt to punish Sen. Mark Kelly is \"incompatible\" with the First Amendment.",
+    "published": "2026-12-11T17:56:59+00:00",
     "outlets": 1,
-    "score": 0.192
+    "score": 1.2
+   },
+   {
+    "id": "how-canada-s-carney-and-india-s-modi-are-mending-ruptured-ti",
+    "title": "How Canada's Carney and India's Modi are mending ruptured ties",
+    "link": "https://www.bbc.co.uk/news/articles/cxq6e15l223vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The two leaders put trade ties ahead of thorny bilateral issues as Modi begins his first official visit to Canada in more than a decade.",
+    "published": "2026-12-11T17:18:35+00:00",
+    "outlets": 1,
+    "score": 0.968
+   },
+   {
+    "id": "musk-building-wall-taller-than-the-great-wall-to-hush-data-c",
+    "title": "Musk building wall taller than the Great Wall to hush data center",
+    "link": "https://www.cbsnews.com/news/elon-musk-wall-spacex-data-center-mississippi-noise/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "SpaceX plans to erect a 64-foot barrier around parts of a Mississippi data center after nearby residents complained about noise and vibrations.",
+    "published": "2026-12-11T17:52:12+00:00",
+    "outlets": 1,
+    "score": 0.824
+   },
+   {
+    "id": "a-federal-thc-ban-is-a-buzzkill-for-customers-and-businesses",
+    "title": "A federal THC ban is a buzzkill for customers and businesses",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6065813/federal-thc-ban-north-carolina",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "A new federal ban on products containing hemp-derived THC is taking effect, closing a loophole that's created a booming, multi-generational market for cannabis drinks and edibles.",
+    "published": "2026-12-11T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.672
+   },
+   {
+    "id": "ukraine-under-top-alert-after-surprising-car-explosion-in-ky",
+    "title": "Ukraine under top alert after surprising car explosion in Kyiv",
+    "link": "https://www.cbsnews.com/video/ukraine-under-top-alert-after-surprising-car-explosion-in-kyiv/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "A deadly car explosion rocked Ukrainians on Friday. Dan Johnson with BBC News, a CBS News partner, joins with more details.",
+    "published": "2026-12-11T17:51:34+00:00",
+    "outlets": 1,
+    "score": 0.629
+   },
+   {
+    "id": "u-s-military-destroys-alleged-narco-sub-killing-2-people",
+    "title": "U.S. military destroys alleged \"narco sub,\" killing 2 people",
+    "link": "https://www.cbsnews.com/news/us-military-strikes-narco-sub-eastern-pacific-killing-2/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "The strike was the second one this week on an alleged trafficking vessel after SOCOM sank a ship in the Caribbean​ on Sunday.",
+    "published": "2026-12-11T17:48:20+00:00",
+    "outlets": 1,
+    "score": 0.507
+   }
+  ],
+  "Sports": [
+   {
+    "id": "uswnt-to-face-familiar-foe-sweden-at-women-s-world-cup-after",
+    "title": "USWNT to face familiar foe Sweden at Women's World Cup after tough draw",
+    "link": "https://www.espn.com/soccer/story/_/id/50752386/2027-womens-world-cup-draw-usa-sweden-brazil-group-stage",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "The United States will face a rematch with familiar foe Sweden in the group stage of the 2027 Women's World Cup after being handed a tough draw on Friday in Rio de Janeiro.",
+    "published": "2026-12-11T17:51:38+00:00",
+    "outlets": 1,
+    "score": 0.995
+   },
+   {
+    "id": "why-nonexistent-run-games-threaten-to-derail-playoff-hopes-f",
+    "title": "Why nonexistent run games threaten to derail playoff hopes for Bengals and Packers",
+    "link": "https://www.cbssports.com/nfl/news/bengals-packers-nonexistent-run-games-threaten-to-derail-playoff-hopes/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "As the playoffs come closer, the Bengals and Packers might need to find different pitches to throw",
+    "published": "2026-12-11T17:31:25+00:00",
+    "outlets": 1,
+    "score": 0.979
+   },
+   {
+    "id": "ap-sources-netflix-wins-u-s-world-cup-broadcast-rights-for-2",
+    "title": "AP sources: Netflix wins U.S. World Cup broadcast rights for 2030, 2034",
+    "link": "https://www.espn.com/soccer/story/_/id/50752979/netflix-wins-us-world-cup-broadcast-rights-2030-2034-ap-sources",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "Netflix has won the U.S. rights to stream the 2030 and 2034 men's World Cups, three people with knowledge of the negotiations told The Associated Press on Friday.",
+    "published": "2026-12-11T17:44:22+00:00",
+    "outlets": 2,
+    "score": 0.769
+   },
+   {
+    "id": "england-drawn-with-colombia-for-2027-women-s-world-cup",
+    "title": "England drawn with Colombia for 2027 Women's World Cup",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cmedq4d9j9xyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "England are drawn with Denmark, Colombia and Morocco in their group for the 2027 Women's World Cup.",
+    "published": "2026-12-11T17:44:45+00:00",
+    "outlets": 1,
+    "score": 0.683
+   },
+   {
+    "id": "2026-college-football-coaching-carousel-tracking-hirings-and",
+    "title": "2026 college football coaching carousel: Tracking hirings and firings",
+    "link": "https://www.cbssports.com/college-football/news/college-football-coaching-carousel-tracker-grades-2026/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Get the latest on the college football coaching carousel as CBS Sports tracks new hires and fires",
+    "published": "2026-12-11T17:30:48+00:00",
+    "outlets": 1,
+    "score": 0.675
+   },
+   {
+    "id": "when-the-world-stopped-for-cardiff-s-first-battle-of-britain",
+    "title": "When the world stopped for Cardiff's first Battle of Britain",
+    "link": "https://www.bbc.co.uk/sport/boxing/articles/ckn9041w0q0wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Before Tyson Fury v Anthony Joshua, Cardiff was the stage for the remarkable story of Frank Bruno and Lennox Lewis' 1993 world title fight.",
+    "published": "2026-12-11T08:47:39+00:00",
+    "outlets": 1,
+    "score": 0.633
+   }
+  ],
+  "Tech": [
+   {
+    "id": "netflix-is-reportedly-paying-up-to-4-billion-to-stream-the-n",
+    "title": "Netflix is reportedly paying up to $4 billion to stream the next two World Cups",
+    "link": "https://www.theverge.com/entertainment/1054906/netflix-mens-world-cup-streaming-deal",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Netflix will stream the 2030 and 2024 FIFA Men's World Cup events, winning the rights instead of competitors like Fox and Amazon, according to Bloomberg. The deal is worth \"between $3.5…",
+    "published": "2026-12-11T17:49:08+00:00",
+    "outlets": 1,
+    "score": 0.993
+   },
+   {
+    "id": "want-to-avoid-mosquito-bites-skip-the-beer-and-sleep-alone",
+    "title": "Want to avoid mosquito bites? Skip the beer and sleep alone.",
+    "link": "https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "\"If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen.\"",
+    "published": "2026-12-11T16:25:10+00:00",
+    "outlets": 1,
+    "score": 0.926
+   },
+   {
+    "id": "sneaking-a-warrantless-wiretapping-extension-into-congress-f",
+    "title": "Sneaking a warrantless wiretapping extension into Congress failed — for now",
+    "link": "https://www.theverge.com/policy/1053262/fisa-section-702-ndaa",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Surveillance hawks in Congress failed to sneak a controversial warrantless wiretapping authority into the National Defense Authorization Act (NDAA), seemingly scuttling their last-ditch…",
+    "published": "2026-12-11T17:23:51+00:00",
+    "outlets": 1,
+    "score": 0.671
+   },
+   {
+    "id": "we-may-have-spotted-the-first-exomoons",
+    "title": "We may have spotted the first exomoons",
+    "link": "https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "We're not sure if the planet they're orbiting orbits a star.",
+    "published": "2026-12-11T16:08:58+00:00",
+    "outlets": 1,
+    "score": 0.63
+   },
+   {
+    "id": "researcher-accessed-sam-altman-bill-gates-and-world-leaders",
+    "title": "Researcher accessed Sam Altman, Bill Gates, and world leaders’ passports after uncovering border control flaws",
+    "link": "https://www.theverge.com/tech/1054819/cybersecurity-researcher-passport-immigration-system-flaws",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "A cybersecurity researcher accessed passport details belonging to OpenAI CEO Sam Altman, Bill Gates, Prince Harry and his wife Meghan Markle, along with several other high-profile figures…",
+    "published": "2026-12-11T16:41:53+00:00",
+    "outlets": 1,
+    "score": 0.494
+   },
+   {
+    "id": "rocket-report-starlink-no-longer-relies-on-falcon-9-super-he",
+    "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
+    "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
+    "published": "2026-12-11T13:34:23+00:00",
+    "outlets": 1,
+    "score": 0.423
+   }
+  ],
+  "Entertainment": [
+   {
+    "id": "george-michael-the-faith-tour-review-the-fabled-pop-star-is",
+    "title": "‘George Michael: The Faith Tour’ Review: The Fabled Pop Star Is a Force of Nature in a 1988 Concert Made Into a Thrilling New Imax Movie",
+    "link": "https://variety.com/2026/film/reviews/george-michael-the-faith-tour-review-1236971355/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "George Michael isn’t just a great entertainer — he’s an ecstatic being. He’s a whirling, twirling go-go macho diva who turns his funk-pop grooves into a kind of sacrament. I’m far from…",
+    "published": "2026-12-11T17:44:06+00:00",
+    "outlets": 1,
+    "score": 0.989
+   },
+   {
+    "id": "god-drugs-and-rock-n-roll-the-true-meanings-behind-don-mclea",
+    "title": "God, drugs and rock 'n' roll - the true meanings behind Don McLean's American Pie",
+    "link": "https://www.bbc.co.uk/news/articles/cm8792v3zn8lo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "The song's lyrics sparked fevered speculation, but McLean did reveal their secrets several years ago.",
+    "published": "2026-12-11T14:55:06+00:00",
+    "outlets": 1,
+    "score": 0.859
+   },
+   {
+    "id": "avengers-doomsday-score-drops-online-including-15-minute-do",
+    "title": "‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music",
+    "link": "https://variety.com/2026/film/news/avengers-doomsday-soundtrack-doctor-doom-song-1236972550/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "The “Avengers: Doomsday” soundtrack has been released on streaming platforms. The score is composed by Alan Silvestri, who is no stranger to the Marvel Cinematic Universe. His past…",
+    "published": "2026-12-11T17:37:43+00:00",
+    "outlets": 1,
+    "score": 0.679
+   },
+   {
+    "id": "don-mclean-singer-of-american-pie-dies-at-81",
+    "title": "Don McLean, singer of American Pie, dies at 81",
+    "link": "https://www.bbc.co.uk/news/articles/cmregl3w379wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "US folk singer Don McLean, whose songs include the 1971 hit American Pie, has died aged 81.",
+    "published": "2026-12-11T11:39:40+00:00",
+    "outlets": 2,
+    "score": 0.641
+   },
+   {
+    "id": "from-wraps-production-on-fifth-and-final-season",
+    "title": "‘From’ Wraps Production on Fifth and Final Season",
+    "link": "https://variety.com/2026/tv/news/from-final-season-5-production-wrap-1236972577/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "The MGM+ horror series “From” has wrapped production on its fifth and final season. The cast shared the news in an Instagram post on the show’s official account. The fifth season does not…",
+    "published": "2026-12-11T17:34:23+00:00",
+    "outlets": 1,
+    "score": 0.516
+   },
+   {
+    "id": "stephan-james-to-star-in-molepeople-from-paramount-primal-bl",
+    "title": "Stephan James to Star in ‘Molepeople’ From Paramount Primal, Blumhouse Atomic (EXCLUSIVE)",
+    "link": "https://variety.com/2026/film/news/stephan-james-molepeople-ben-mendelsohn-1236958161/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Emmy and Golden Globe nominee Stephan James has signed on as the new star of “Molepeople,” the upcoming horror-thriller from Paramount Primal and Blumhouse Atomic. James will star opposite…",
+    "published": "2026-12-11T17:30:00+00:00",
+    "outlets": 1,
+    "score": 0.416
+   }
+  ],
+  "Local": [
+   {
+    "id": "love-it-or-hate-it-ai-is-pummeling-the-bay-area-s-video-game",
+    "title": "Love It or Hate It, AI Is Pummeling the Bay Area’s Video Game Industry",
+    "link": "https://ww2.kqed.org/news/2026/12/11/love-it-or-hate-it-ai-is-pummeling-the-bay-areas-video-game-industry/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Developers say artificial intelligence-generated video games have crowded the market while the AI industry itself has driven scarcity for hardware that video game players and creators rely…",
+    "published": "2026-12-11T17:36:56+00:00",
+    "outlets": 1,
+    "score": 0.983
+   },
+   {
+    "id": "san-luis-obispo-s-1925-landmark-where-the-word-motel-was-bor",
+    "title": "San Luis Obispo’s 1925 Landmark: Where the Word ‘Motel’ Was Born",
+    "link": "https://ww2.kqed.org/news/2026/12/11/san-luis-obispos-1925-landmark-where-the-word-motel-was-born/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The Motel Inn advertised itself as luxury bungalows where weary travelers en route between San Francisco and Los Angeles could park their cars right outside their rooms.",
+    "published": "2026-12-11T17:00:00+00:00",
+    "outlets": 1,
+    "score": 0.658
+   },
+   {
+    "id": "surveillance-pricing-changes-what-you-pay-online-here-s-what",
+    "title": "Surveillance Pricing Changes What You Pay Online. Here’s What Californians Can Do About It",
+    "link": "https://ww2.kqed.org/news/2026/12/11/surveillance-pricing-changes-what-you-pay-online-heres-what-californians-can-do-about-it/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "‘Tis the season for hunting deals on travel and holiday gifts. But the online price tags for hotels, airfare or retail products may not match the prices shown to other shoppers.",
+    "published": "2026-12-11T15:00:00+00:00",
+    "outlets": 1,
+    "score": 0.454
+   },
+   {
+    "id": "stewarding-san-francisco-s-urban-forest-with-21st-century-to",
+    "title": "Stewarding San Francisco’s Urban Forest With 21st-Century Tools",
+    "link": "https://ww2.kqed.org/news/2026/12/11/stewarding-san-franciscos-urban-forest-with-21st-century-tools/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "As climate change brings unprecedented rains to California, activists embrace new technologies in their mission to green San Francisco.",
+    "published": "2026-12-11T12:00:00+00:00",
+    "outlets": 1,
+    "score": 0.316
+   },
+   {
+    "id": "san-jos-welcomes-data-centers-with-new-standards",
+    "title": "San José Welcomes Data Centers — With New Standards",
+    "link": "https://ww2.kqed.org/news/2026/12/11/san-jose-welcomes-data-centers-with-new-standards/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The city is bucking the trend on moratoriums and welcoming — while also regulating — new data centers.",
+    "published": "2026-12-11T11:00:00+00:00",
+    "outlets": 1,
+    "score": 0.252
+   },
+   {
+    "id": "why-democrats-swept-the-midterms-and-lessons-for-2028",
+    "title": "Why Democrats Swept the Midterms and Lessons for 2028",
+    "link": "https://ww2.kqed.org/news/2026/12/10/why-democrats-swept-the-midterms-and-lessons-for-2028/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "A Democratic pollster who previously worked on Obama and Harris campaigns shares voter takeaways from the 2026 midterms and advice for 2028 presidential hopefuls.",
+    "published": "2026-12-11T01:09:46+00:00",
+    "outlets": 1,
+    "score": 0.133
    }
   ],
   "Finance": [
+   {
+    "id": "chicago-fed-president-goolsbee-worries-that-inflation-is-get",
+    "title": "Chicago Fed President Goolsbee worries that inflation is 'getting worse'",
+    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
+    "published": "2026-12-11T16:23:44+00:00",
+    "outlets": 1,
+    "score": 0.925
+   },
    {
     "id": "prediction-markets-whiff-on-time-person-of-the-year-after-da",
     "title": "Prediction markets whiff on Time ‘Person of the Year’ after Dario Amodei revealed as winner",
@@ -899,9 +774,9 @@
     "source": "CNBC Finance",
     "topic": "Finance",
     "summary": "Anthropic CEO Dario Amodei had just a 1% chance of receiving the honor. New York City Mayor Zohran Mamdani had more than 90% odds.",
-    "published": "2026-12-10T21:12:47+00:00",
-    "outlets": 1,
-    "score": 0.791
+    "published": "2026-12-11T04:44:15+00:00",
+    "outlets": 2,
+    "score": 0.338
    },
    {
     "id": "chinese-ai-models-lose-ground-as-u-s-rivals-dominate-on-perf",
@@ -912,7 +787,7 @@
     "summary": "As of Thursday, no Chinese AI model made the top 10 list on rankings from Artificial Analysis, which runs an industry intelligence benchmark.",
     "published": "2026-12-11T01:35:49+00:00",
     "outlets": 1,
-    "score": 0.679
+    "score": 0.232
    },
    {
     "id": "here-are-the-five-key-takeaways-from-the-fed-rate-decision-a",
@@ -923,18 +798,7 @@
     "summary": "The Federal Reserve on Wednesday delivered on a quarter-percentage-point rate increase",
     "published": "2026-12-09T22:10:57+00:00",
     "outlets": 1,
-    "score": 0.184
-   },
-   {
-    "id": "junk-bond-yields-top-18-as-ccc-stress-grows-what-it-means-fo",
-    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
-    "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
-    "published": "2026-12-10T12:42:37+00:00",
-    "outlets": 1,
-    "score": 0.159
+    "score": 0.149
    },
    {
     "id": "doubleline-s-gundlach-warns-of-classic-signs-of-credit-deter",
@@ -945,18 +809,167 @@
     "summary": "DoubleLine CEO Jeffrey Gundlach warned of worsening credit conditions after the Fed raised rates and projected a higher 2027 policy path.",
     "published": "2026-12-09T22:31:06+00:00",
     "outlets": 1,
-    "score": 0.149
+    "score": 0.125
    },
    {
-    "id": "jamie-dimon-david-solomon-to-attend-white-house-ai-security",
-    "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-    "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-    "source": "CNBC Finance",
+    "id": "junk-bond-yields-top-18-as-ccc-stress-grows-what-it-means-fo",
+    "title": "Junk bond yields top 18% as CCC stress grows. What it means for fund investors",
+    "link": "https://www.cnbc.com/2026/12/04/junk-bond-ccc-yields-bond-funds.html",
+    "source": "CNBC Investing",
     "topic": "Finance",
-    "summary": "CEOs from JPMorgan Chase, Goldman Sachs and IBM are set to join JD Vance and Jay Clayton at a White House AI security roundtable.",
-    "published": "2026-12-09T14:35:28+00:00",
+    "summary": "CCC and below junk bonds are yielding over 18% as spreads widen, while higher-quality BB debt remains more resilient. Here’s what fund investors should watch.",
+    "published": "2026-12-10T12:42:37+00:00",
     "outlets": 1,
-    "score": 0.125
+    "score": 0.108
+   }
+  ],
+  "Economy": [
+   {
+    "id": "will-this-law-lower-your-electricity-bill",
+    "title": "Will this law lower your electricity bill?",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/11/nx-s1-6072179/will-this-law-lower-your-electricity-bill",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "For the first time in decades, the U.S. will take a new approach to getting certain infrastructure projects off the ground. But will it actually save you money?",
+    "published": "2026-12-11T12:00:00+00:00",
+    "outlets": 1,
+    "score": 0.743
+   },
+   {
+    "id": "uk-economy-stalls-in-october-but-overall-growth-robust",
+    "title": "UK economy stalls in October but overall growth robust",
+    "link": "https://www.bbc.co.uk/news/articles/c34gnyrvexzpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The economy failed to grow in October, which was weaker than analysts had expected.",
+    "published": "2026-12-11T10:07:51+00:00",
+    "outlets": 1,
+    "score": 0.676
+   },
+   {
+    "id": "drivers-charged-up-to-12p-more-per-litre-for-petrol-in-black",
+    "title": "Drivers charged up to 12p more per litre for petrol in 'blackspots'",
+    "link": "https://www.bbc.co.uk/news/articles/cky97rvwd9eyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The competition regulator said garages charged more in areas where there were fewer retailers competing.",
+    "published": "2026-12-11T13:47:05+00:00",
+    "outlets": 1,
+    "score": 0.56
+   },
+   {
+    "id": "economist-discusses-latest-consumer-price-index-report",
+    "title": "Economist discusses latest Consumer Price Index report",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6070992/economist-discusses-latest-consumer-price-index-report",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "NPR's Steve Inskeep speaks with economist Ken Rogoff about the Consumer Price Index inflation report released Thursday.",
+    "published": "2026-12-11T11:38:54+00:00",
+    "outlets": 1,
+    "score": 0.503
+   },
+   {
+    "id": "oil-price-falls-to-lowest-since-august-on-us-iran-war-peace",
+    "title": "Oil price falls to lowest since August on US-Iran war peace hopes",
+    "link": "https://www.bbc.co.uk/news/articles/c3vg2qy2v857o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Benchmark oil prices fall after events in US and Israel prompt hopes of an easing to hostilities in the Middle East.",
+    "published": "2026-12-11T13:53:36+00:00",
+    "outlets": 1,
+    "score": 0.43
+   },
+   {
+    "id": "can-the-lessons-of-1929-help-us-avert-another-economic-crisi",
+    "title": "Can the lessons of 1929 help us avert another economic crisis?",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6070688/can-the-lessons-of-1929-help-us-avert-another-economic-crisis",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "The New York Times financial columnist Andrew Ross Sorkin draws parallels between the stock market crash of 1929 and today's economic uncertainty. Originally broadcast Dec. 10, 2025.",
+    "published": "2026-12-11T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.354
+   }
+  ],
+  "Health": [
+   {
+    "id": "eat-pray-write-why-liz-gilbert-thinks-you-should-pen-a-love",
+    "title": "Eat, pray, write. Why Liz Gilbert thinks you should pen a love letter to yourself",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6068158/self-doubt-love-yourself-elizabeth-gilbert",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "The Eat, Pray, Love author has come through some tumultuous times by practicing a radical form of self love. She shares a practice to unlock your own voice of compassion.",
+    "published": "2026-12-11T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.672
+   },
+   {
+    "id": "what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
+    "title": "What does CVS breakup say about the state of U.S. healthcare?",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6068140/what-does-cvs-breakup-say-about-the-state-of-u-s-healthcare",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "After spending billions of dollars to become a healthcare empire, CVS now wants to split its retail pharmacy from its health insurance side. What does it say about the state of U.S.…",
+    "published": "2026-12-11T09:41:41+00:00",
+    "outlets": 1,
+    "score": 0.456
+   },
+   {
+    "id": "annual-respiratory-virus-season-is-here",
+    "title": "Annual respiratory virus season is here",
+    "link": "https://www.npr.org/2026/12/11/nx-s1-6067990/annual-respiratory-virus-season-is-here",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "First, this year's flu season started early. Then, the usual menagerie of germs that can cause miserable colds returned. Now, the annual winter surge of COVID-19 appears to have begun.",
+    "published": "2026-12-11T09:38:22+00:00",
+    "outlets": 1,
+    "score": 0.347
+   },
+   {
+    "id": "worst-a-es-for-corridor-care-revealed-is-your-local-hospital",
+    "title": "Worst A&Es for corridor care revealed - is your local hospital one of them?",
+    "link": "https://www.bbc.co.uk/news/articles/c8dx1ppy9e0zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Health",
+    "summary": "Half of the corridor cases last month were seen at just 26 of the 120 hospital trusts in England.",
+    "published": "2026-12-11T01:04:29+00:00",
+    "outlets": 1,
+    "score": 0.294
+   },
+   {
+    "id": "the-rising-cost-to-fix-va-electronic-records-puts-oracle-s-l",
+    "title": "The rising cost to fix VA electronic records puts Oracle's Larry Ellison in the hotseat",
+    "link": "https://www.npr.org/2026/12/10/nx-s1-6071876/the-rising-cost-to-fix-va-electronic-records-puts-oracles-larry-ellison-in-the-hotseat",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "Larry Ellison of Oracle faced a House Committee about his company's $10 billion no-bid contract to modernize the VA's electronic health records — and why the price has gone up another $17…",
+    "published": "2026-12-10T23:03:20+00:00",
+    "outlets": 1,
+    "score": 0.165
+   },
+   {
+    "id": "do-mosquitoes-like-beer-drinkers-shun-sunscreen-users-an-off",
+    "title": "Do mosquitoes like beer drinkers? Shun sunscreen users? An offbeat study dives in",
+    "link": "https://www.npr.org/2026/12/10/g-s1-158411/mosquitoes-beer-sunscreen-viruses",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "At a Dutch music festival, researchers came up with an unusual plan to learn what attracts — and repels — skeeters. It involved human volunteers. Warning: This story could make you laugh…",
+    "published": "2026-12-10T19:01:50+00:00",
+    "outlets": 1,
+    "score": 0.108
+   }
+  ],
+  "Science": [
+   {
+    "id": "nike-s-iconic-air-jordan-11-space-jam-shoes-are-back",
+    "title": "Nike's iconic Air Jordan 11 \"Space Jam\" shoes are back",
+    "link": "https://www.cbsnews.com/video/nikes-iconic-air-jordan-11-space-jam-shoes-are-back/",
+    "source": "CBS News",
+    "topic": "Science",
+    "summary": "Nike is re-releasing the popular shoes Michael Jordan wore during major moments in his career. Content creator TJ Keasal joins with more details.",
+    "published": "2026-12-11T17:11:15+00:00",
+    "outlets": 1,
+    "score": 0.229
    }
   ]
  }
