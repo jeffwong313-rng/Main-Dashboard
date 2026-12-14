@@ -1,7 +1,216 @@
 {
- "generated": "2026-12-13T14:57:20+00:00",
- "generatedLocal": "2026-12-13 06:57",
+ "generated": "2026-12-14T05:32:44+00:00",
+ "generatedLocal": "2026-12-13 21:32",
  "top": [
+  {
+   "id": "14-dead-more-than-1-700-injured-at-explosives-factory-in-ser",
+   "title": "14 dead, more than 1,700 injured at explosives factory in Serbia",
+   "link": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+   "published": "2026-12-14T03:39:08+00:00",
+   "outlets": 1,
+   "score": 1.092
+  },
+  {
+   "id": "human-rights-must-not-be-afterthought-in-dealings-with-gulf",
+   "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+   "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+   "source": "The Guardian",
+   "topic": "World",
+   "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU has been urged to press for human rights reforms in the Gulf as…",
+   "published": "2026-12-14T05:00:27+00:00",
+   "outlets": 1,
+   "score": 1.071
+  },
+  {
+   "id": "burnham-will-call-out-putin-if-he-joins-g20-via-video",
+   "title": "Burnham will call out Putin if he joins G20 via video",
+   "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+   "published": "2026-12-14T01:18:38+00:00",
+   "outlets": 1,
+   "score": 1.052
+  },
+  {
+   "id": "anthropic-boss-says-we-don-t-know-how-ai-models-work",
+   "title": "Anthropic boss says 'we don't know how' AI models work",
+   "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+   "published": "2026-12-14T04:45:19+00:00",
+   "outlets": 1,
+   "score": 0.961
+  },
+  {
+   "id": "lee-majors-star-of-the-six-million-dollar-man-dies-at-87",
+   "title": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
+   "link": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Lee Majors, who was among the biggest names in television and American pop culture in the 1970s and '80s, has died.",
+   "published": "2026-12-14T02:20:57+00:00",
+   "outlets": 2,
+   "score": 0.932
+  },
+  {
+   "id": "mls-cup-final-storylines-vancouver-whitecaps-new-england-rev",
+   "title": "MLS Cup final storylines: Vancouver Whitecaps, New England Revolution aim to end championship heartbreak",
+   "link": "https://www.cbssports.com/soccer/news/mls-cup-final-storylines-vancouver-whitecaps-new-england-revolution-aim-to-end-championship-heartbreak/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "The Whitecaps seek redemption after last year's defeat, while the Revolution hope their sixth MLS Cup final appearance will be the charm",
+   "published": "2026-12-14T03:45:47+00:00",
+   "outlets": 1,
+   "score": 0.915
+  },
+  {
+   "id": "after-8-days-on-the-lam-in-an-indian-forest-an-escaped-tiger",
+   "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+   "published": "2026-12-13T22:28:54+00:00",
+   "outlets": 1,
+   "score": 0.913
+  },
+  {
+   "id": "jake-reiner-speaks-out-on-deaths-of-parents-rob-and-michele",
+   "title": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
+   "link": "https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Jake Reiner is speaking out after his parents, Rob and Michele Reiner, were killed at their home one year ago Monday. Nick Reiner, Rob Reiner’s son and Jake’s brother, has pleaded not…",
+   "published": "2026-12-14T02:30:19+00:00",
+   "outlets": 1,
+   "score": 0.859
+  },
+  {
+   "id": "canada-s-former-prime-minister-paul-martin-dies-aged-88",
+   "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+   "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+   "published": "2026-12-14T01:24:02+00:00",
+   "outlets": 2,
+   "score": 0.828
+  },
+  {
+   "id": "survivors-to-address-grooming-gangs-inquiry-as-public-hearin",
+   "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+   "link": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.",
+   "published": "2026-12-14T02:09:48+00:00",
+   "outlets": 1,
+   "score": 0.757
+  },
+  {
+   "id": "oakland-roots-celebrate-one-last-hurrah",
+   "title": "Oakland Roots Celebrate One ‘Last Hurrah’",
+   "link": "https://ww2.kqed.org/news/2026/12/13/oakland-roots-celebrate-one-last-hurrah/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "The Oakland Roots and Soul Sports Club announced its closure this month due to financial issues.",
+   "published": "2026-12-13T23:38:06+00:00",
+   "outlets": 1,
+   "score": 0.744
+  },
+  {
+   "id": "earthquake-in-northwestern-china-kills-more-than-3-dozen-peo",
+   "title": "Earthquake in northwestern China kills more than 3 dozen people",
+   "link": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.",
+   "published": "2026-12-14T03:17:51+00:00",
+   "outlets": 1,
+   "score": 0.74
+  },
+  {
+   "id": "defensive-shambles-and-missed-chances-man-utd-survival-in-se",
+   "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+   "published": "2026-12-13T23:23:53+00:00",
+   "outlets": 1,
+   "score": 0.735
+  },
+  {
+   "id": "asian-communities-grapple-with-fears-of-hate-following-killi",
+   "title": "Asian communities grapple with fears of hate following killing of Jacky Liang",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "The fatal attack of Chinese immigrant Liang \"Jacky\" Jiecai on a New York subway train has spurred diverse reactions from Asian American communities.",
+   "published": "2026-12-13T22:01:51+00:00",
+   "outlets": 1,
+   "score": 0.687
+  },
+  {
+   "id": "bp-agrees-3-6bn-deal-to-exit-north-sea-after-60-years",
+   "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+   "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+   "published": "2026-12-14T03:42:45+00:00",
+   "outlets": 1,
+   "score": 0.629
+  },
+  {
+   "id": "justin-herbert-s-resurgence-raises-questions-about-delayed-o",
+   "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
+   "link": "https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a…",
+   "published": "2026-12-14T03:17:27+00:00",
+   "outlets": 1,
+   "score": 0.616
+  },
+  {
+   "id": "justice-made-more-music-for-gta-vi-than-the-rest-of-their-al",
+   "title": "Justice made more music for GTA VI than the rest of their albums combined",
+   "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the…",
+   "published": "2026-12-13T19:43:13+00:00",
+   "outlets": 1,
+   "score": 0.612
+  },
+  {
+   "id": "nithya-raman-urges-los-angeles-to-drop-its-cynicism-as-she-b",
+   "title": "Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City’s 44th Mayor",
+   "link": "https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Nithya Raman took the oath on Sunday to become Los Angeles’ 44th mayor, and urged Angelenos to set aside their cynicism and ask more from City Hall. In her inaugural address, Raman touched…",
+   "published": "2026-12-14T01:20:35+00:00",
+   "outlets": 1,
+   "score": 0.559
+  },
+  {
+   "id": "what-to-know-as-trump-prepares-to-host-g20-summit-at-doral-r",
+   "title": "What to know as Trump prepares to host G20 summit at Doral resort",
+   "link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
+   "published": "2026-12-14T02:27:08+00:00",
+   "outlets": 1,
+   "score": 0.541
+  },
   {
    "id": "republicans-win-last-two-house-seats-of-midterms-following-l",
    "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
@@ -9,277 +218,123 @@
    "source": "BBC US & Canada",
    "topic": "U.S.",
    "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-   "published": "2026-12-13T14:50:45+00:00",
-   "outlets": 2,
-   "score": 1.211
-  },
-  {
-   "id": "this-week-on-sunday-morning-dec-13",
-   "title": "This week on \"Sunday Morning\" (Dec. 13)",
-   "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "published": "2026-12-13T14:56:31+00:00",
+   "published": "2026-12-13T11:33:40+00:00",
    "outlets": 1,
-   "score": 1.199
+   "score": 0.529
   },
   {
-   "id": "lee-majors-six-million-dollar-man-star-dies-at-87",
-   "title": "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
-   "link": "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his…",
-   "published": "2026-12-13T14:14:04+00:00",
-   "outlets": 1,
-   "score": 0.965
-  },
-  {
-   "id": "week-14-nfl-odds-picks-predictions-computer-model-backs-pant",
-   "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
-   "link": "https://www.cbssports.com/betting/news/nfl-odds-betting-lines-spread-picks-game-predictions-week-14-2026/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
-   "published": "2026-12-13T14:02:14+00:00",
-   "outlets": 1,
-   "score": 0.955
-  },
-  {
-   "id": "gb-s-keith-seals-european-cross-country-silver",
-   "title": "GB's Keith seals European cross country silver",
-   "link": "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Great Britain's Megan Keith takes silver behind Italy's Nadia Battocletti in the women's senior race at the European Cross Country Championships for the second successive year.",
-   "published": "2026-12-13T13:21:00+00:00",
-   "outlets": 1,
-   "score": 0.923
-  },
-  {
-   "id": "a-116-year-old-pennsylvania-woman-has-been-named-the-world-s",
-   "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
-   "published": "2026-12-13T12:45:12+00:00",
-   "outlets": 1,
-   "score": 1.164
-  },
-  {
-   "id": "how-midterm-losses-are-emboldening-republicans-to-push-back",
-   "title": "How midterm losses are emboldening Republicans to push back against Trump",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
-   "published": "2026-12-13T12:15:52+00:00",
-   "outlets": 1,
-   "score": 0.874
-  },
-  {
-   "id": "crypto-and-private-equity-could-come-to-your-401-k-under-new",
-   "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6069511/crypto-and-private-equity-could-come-to-your-401k-under-new-labor-department-rule",
-   "source": "NPR Economy",
-   "topic": "Economy",
-   "summary": "The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
-   "published": "2026-12-13T12:15:50+00:00",
-   "outlets": 1,
-   "score": 0.874
-  },
-  {
-   "id": "dementia-can-spark-psychiatric-crises-with-few-places-to-tur",
-   "title": "Dementia can spark psychiatric crises with few places to turn",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6035815/dementia-can-spark-psychiatric-crises-with-few-places-to-turn",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "Dementia causes memory problems but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
-   "published": "2026-12-13T12:15:40+00:00",
-   "outlets": 1,
-   "score": 0.874
-  },
-  {
-   "id": "el-ni-os-can-trigger-disease-outbreaks-can-surveillance-get",
-   "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
-   "link": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
-   "published": "2026-12-13T12:05:14+00:00",
-   "outlets": 1,
-   "score": 0.866
-  },
-  {
-   "id": "drivers-sue-uber-saying-it-s-overcharging-them-for-insurance",
-   "title": "Drivers Sue Uber, Saying It’s Overcharging Them for Insurance",
-   "link": "https://ww2.kqed.org/news/2026/12/13/drivers-sue-uber-saying-its-overcharging-them-for-insurance/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "Uber, which has its own insurance company, is accused of requiring drivers to shoulder high and variable insurance fees.",
-   "published": "2026-12-13T12:00:00+00:00",
-   "outlets": 1,
-   "score": 0.863
-  },
-  {
-   "id": "palace-warning-over-andrew-bankers-north-korea-links",
-   "title": "Palace warning over Andrew bankers' North Korea links",
-   "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-   "published": "2026-12-13T06:01:25+00:00",
-   "outlets": 1,
-   "score": 0.832
-  },
-  {
-   "id": "rewriting-the-rules-how-a-self-published-author-s-novel-beca",
-   "title": "Rewriting the rules: How a self-published author's novel became a New York Times bestseller",
-   "link": "https://www.cbsnews.com/news/theo-of-golden-how-a-self-published-authors-novel-became-a-new-york-times-bestseller/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "When first-time novelist Allen Levi wrote \"Theo of Golden,\" he had no agent or track record, and opted to self-publish. The result? Brisk sales, book club support, a contract with a major…",
-   "published": "2026-12-13T14:55:26+00:00",
-   "outlets": 1,
-   "score": 0.826
-  },
-  {
-   "id": "serbian-town-of-baric-shows-widespread-damage-after-factory",
-   "title": "Serbian town of Baric shows widespread damage after factory explosion",
-   "link": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.",
-   "published": "2026-12-13T12:57:57+00:00",
-   "outlets": 1,
-   "score": 0.812
-  },
-  {
-   "id": "smoke-rises-from-site-of-serbia-blast-as-cause-remains-uncle",
-   "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-   "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-   "published": "2026-12-13T10:38:08+00:00",
-   "outlets": 1,
-   "score": 0.806
-  },
-  {
-   "id": "judge-blocks-trump-s-dc-golf-course-redo-in-latest-setback-f",
-   "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent…",
-   "published": "2026-12-13T12:04:23+00:00",
-   "outlets": 1,
-   "score": 0.776
-  },
-  {
-   "id": "why-i-m-returning-the-hottest-cameras-of-the-year",
-   "title": "Why I’m returning the hottest cameras of the year",
-   "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of…",
-   "published": "2026-12-13T08:31:06+00:00",
-   "outlets": 1,
-   "score": 0.725
-  },
-  {
-   "id": "merit-in-bbc-being-funded-by-everyone-director-general-says",
-   "title": "Merit in BBC being funded by everyone, director general says",
-   "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+   "id": "lacey-turner-quit-strictly-with-suspected-broken-rib",
+   "title": "Lacey Turner quit Strictly with suspected broken rib",
+   "link": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Entertainment",
    "topic": "Entertainment",
-   "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
-   "published": "2026-12-13T14:41:42+00:00",
+   "summary": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+   "published": "2026-12-13T16:28:26+00:00",
    "outlets": 1,
-   "score": 0.681
+   "score": 0.52
   },
   {
-   "id": "jordan-firstman-and-guitarricadelafuente-on-coming-out-as-ga",
-   "title": "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
-   "link": "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4…",
-   "published": "2026-12-13T14:00:00+00:00",
-   "outlets": 1,
-   "score": 0.657
-  },
-  {
-   "id": "giants-vs-seahawks-odds-week-14-nfl-picks-use-best-kalshi-pr",
-   "title": "Giants vs. Seahawks odds, Week 14 NFL picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-   "link": "https://www.cbssports.com/prediction/news/giants-vs-seahawks-odds-week-14-nfl-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "Here are the prediction markets available at Kalshi for Giants vs. Seahawks in NFL Week 14 on Sunday",
-   "published": "2026-12-13T13:55:29+00:00",
-   "outlets": 1,
-   "score": 0.655
-  },
-  {
-   "id": "pope-announces-7-new-cardinals-including-the-archbishop-of-n",
-   "title": "Pope announces 7 new cardinals, including the archbishop of New York",
-   "link": "https://www.cbsnews.com/news/pope-leo-xiv-announces-7-new-cardinals-including-american/",
-   "source": "CBS News",
+   "id": "new-york-archbishop-named-among-pope-leo-s-first-new-cardina",
+   "title": "New York Archbishop named among Pope Leo's first new cardinals",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6077452/new-york-archbishop-named-among-pope-leos-first-new-cardinals",
+   "source": "NPR",
    "topic": "U.S.",
-   "summary": "The seven new cardinals include Ronald Hicks, the archbishop of New York City.",
-   "published": "2026-12-13T14:53:19+00:00",
+   "summary": "Pope Leo XIV said Sunday that seven men will be made cardinals in February, including New York Archbishop Ronald Hicks.",
+   "published": "2026-12-13T17:58:29+00:00",
    "outlets": 1,
-   "score": 0.629
+   "score": 0.503
   },
   {
-   "id": "unrwa-s-interim-chief-fights-to-keep-the-agency-alive",
-   "title": "UNRWA's interim chief fights to keep the agency alive",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
+   "id": "brentwood-settles-for-7-5m-in-woman-s-death-after-arrest",
+   "title": "Brentwood Settles for $7.5M in Woman’s Death After Arrest",
+   "link": "https://ww2.kqed.org/news/2026/12/13/brentwood-settles-for-7-5m-in-womans-death-after-arrest/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Yolanda Ramirez died days after she was arrested by Brentwood police officers, but competing autopsies didn’t agree on the cause of death. The family is now asking for state criminal…",
+   "published": "2026-12-13T23:03:51+00:00",
+   "outlets": 1,
+   "score": 0.499
+  },
+  {
+   "id": "a-return-to-haiti-s-hotel-oloffson",
+   "title": "A return to Haiti's Hotel Oloffson",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
    "source": "NPR World",
    "topic": "World",
-   "summary": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
-   "published": "2026-12-13T12:15:46+00:00",
+   "summary": "After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.",
+   "published": "2026-12-13T22:01:53+00:00",
    "outlets": 1,
-   "score": 0.603
+   "score": 0.474
   },
   {
-   "id": "all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-   "title": "All eyes are on Trump and Xi at the Miami G20 summit",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
-   "published": "2026-12-13T12:15:36+00:00",
+   "id": "how-tech-is-replacing-shoe-leather-detective-work-to-solve-h",
+   "title": "How tech is replacing shoe leather detective work to solve homicides in Philly",
+   "link": "https://www.npr.org/2026/12/13/nx-s1-6071680/how-tech-is-replacing-shoe-leather-detective-work-to-solve-homicides-in-philly",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "Homicides in Philadelphia this year have been at the lowest rate in 60 year, thanks in part to a new set of tech tools - according to a six month investigation by Ellie Rushing of The…",
+   "published": "2026-12-13T22:01:49+00:00",
    "outlets": 1,
-   "score": 0.603
-  },
-  {
-   "id": "protest-against-israel-s-new-government-leads-to-arrests",
-   "title": "Protest against Israel's new government leads to arrests",
-   "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-   "source": "NPR World",
-   "topic": "World",
-   "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's…",
-   "published": "2026-12-13T11:52:27+00:00",
-   "outlets": 1,
-   "score": 0.587
-  },
-  {
-   "id": "a-nun-accused-a-bishop-of-rape-questioned-her-faith-and-then",
-   "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
-   "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can…",
-   "published": "2026-12-13T10:00:00+00:00",
-   "outlets": 1,
-   "score": 0.538
+   "score": 0.474
   }
  ],
  "topics": {
   "U.S.": [
+   {
+    "id": "14-dead-more-than-1-700-injured-at-explosives-factory-in-ser",
+    "title": "14 dead, more than 1,700 injured at explosives factory in Serbia",
+    "link": "https://www.cbsnews.com/news/serbia-explosives-factory-explosion/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "A detonation triggered a chain reaction at an explosives factory in Serbia, ripping through houses and forcing evacuations.",
+    "published": "2026-12-14T03:39:08+00:00",
+    "outlets": 1,
+    "score": 1.092
+   },
+   {
+    "id": "lee-majors-star-of-the-six-million-dollar-man-dies-at-87",
+    "title": "Lee Majors, star of \"The Six Million Dollar Man,\" dies at 87",
+    "link": "https://www.cbsnews.com/news/lee-majors-actor-six-million-dollar-man-fall-guy-dies-87/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Lee Majors, who was among the biggest names in television and American pop culture in the 1970s and '80s, has died.",
+    "published": "2026-12-14T02:20:57+00:00",
+    "outlets": 2,
+    "score": 0.932
+   },
+   {
+    "id": "canada-s-former-prime-minister-paul-martin-dies-aged-88",
+    "title": "Canada's former Prime Minister Paul Martin dies aged 88",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3kdx61ln8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Prime Minister Mark Carney said Martin \"was devoted to his country and leaves an extraordinary legacy of public service\".",
+    "published": "2026-12-14T01:24:02+00:00",
+    "outlets": 2,
+    "score": 0.828
+   },
+   {
+    "id": "earthquake-in-northwestern-china-kills-more-than-3-dozen-peo",
+    "title": "Earthquake in northwestern China kills more than 3 dozen people",
+    "link": "https://www.cbsnews.com/news/gansu-china-deadly-earthquake/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "China's President Xi Jinping is in Miami for the G20 summit meeting as a strong earthquake strikes northwestern China's Gansu province.",
+    "published": "2026-12-14T03:17:51+00:00",
+    "outlets": 1,
+    "score": 0.74
+   },
+   {
+    "id": "asian-communities-grapple-with-fears-of-hate-following-killi",
+    "title": "Asian communities grapple with fears of hate following killing of Jacky Liang",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6072203/asian-communities-grapple-with-fears-of-hate-following-killing-of-jacky-liang",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "The fatal attack of Chinese immigrant Liang \"Jacky\" Jiecai on a New York subway train has spurred diverse reactions from Asian American communities.",
+    "published": "2026-12-13T22:01:51+00:00",
+    "outlets": 1,
+    "score": 0.687
+   },
    {
     "id": "republicans-win-last-two-house-seats-of-midterms-following-l",
     "title": "Republicans win last two House seats of midterms following Louisiana runoffs",
@@ -287,271 +342,102 @@
     "source": "BBC US & Canada",
     "topic": "U.S.",
     "summary": "Saturday's vote was triggered after no candidate won a majority in November's midterm elections.",
-    "published": "2026-12-13T14:50:45+00:00",
-    "outlets": 2,
-    "score": 1.211
-   },
-   {
-    "id": "this-week-on-sunday-morning-dec-13",
-    "title": "This week on \"Sunday Morning\" (Dec. 13)",
-    "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-13-2026/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-    "published": "2026-12-13T14:56:31+00:00",
+    "published": "2026-12-13T11:33:40+00:00",
     "outlets": 1,
-    "score": 1.199
-   },
-   {
-    "id": "a-116-year-old-pennsylvania-woman-has-been-named-the-world-s",
-    "title": "A 116-year-old Pennsylvania woman has been named the world's oldest person",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6076865/oldest-person-in-world-american-naomi-whitehead-116",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "Naomi Whitehead becomes the first American to be named the world's oldest person in over a decade.",
-    "published": "2026-12-13T12:45:12+00:00",
-    "outlets": 1,
-    "score": 1.164
-   },
-   {
-    "id": "rewriting-the-rules-how-a-self-published-author-s-novel-beca",
-    "title": "Rewriting the rules: How a self-published author's novel became a New York Times bestseller",
-    "link": "https://www.cbsnews.com/news/theo-of-golden-how-a-self-published-authors-novel-became-a-new-york-times-bestseller/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "When first-time novelist Allen Levi wrote \"Theo of Golden,\" he had no agent or track record, and opted to self-publish. The result? Brisk sales, book club support, a contract with a major…",
-    "published": "2026-12-13T14:55:26+00:00",
-    "outlets": 1,
-    "score": 0.826
-   },
-   {
-    "id": "judge-blocks-trump-s-dc-golf-course-redo-in-latest-setback-f",
-    "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent…",
-    "published": "2026-12-13T12:04:23+00:00",
-    "outlets": 1,
-    "score": 0.776
-   },
-   {
-    "id": "pope-announces-7-new-cardinals-including-the-archbishop-of-n",
-    "title": "Pope announces 7 new cardinals, including the archbishop of New York",
-    "link": "https://www.cbsnews.com/news/pope-leo-xiv-announces-7-new-cardinals-including-american/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The seven new cardinals include Ronald Hicks, the archbishop of New York City.",
-    "published": "2026-12-13T14:53:19+00:00",
-    "outlets": 1,
-    "score": 0.629
+    "score": 0.529
    }
   ],
-  "Entertainment": [
+  "World": [
    {
-    "id": "lee-majors-six-million-dollar-man-star-dies-at-87",
-    "title": "Lee Majors, ‘Six Million Dollar Man’ Star, Dies at 87",
-    "link": "https://variety.com/2026/tv/news/lee-majors-dead-six-million-dollar-man-1236973375/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Lee Majors, who starred in TV phenomenon “The Six Million Dollar Man” as well other series including “The Fall Guy” and, early on, “The Big Valley,” has died. He was 87. Faith Majors, his…",
-    "published": "2026-12-13T14:14:04+00:00",
+    "id": "human-rights-must-not-be-afterthought-in-dealings-with-gulf",
+    "title": "Human rights must not be afterthought in dealings with Gulf states, EU told",
+    "link": "https://www.theguardian.com/world/2026/dec/14/human-rights-must-not-be-afterthought-in-dealings-with-gulf-states-eu-told",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Campaigners highlight plight of political prisoners and abuse of migrant labour before security summit in Brussels The EU has been urged to press for human rights reforms in the Gulf as…",
+    "published": "2026-12-14T05:00:27+00:00",
     "outlets": 1,
-    "score": 0.965
+    "score": 1.071
    },
    {
-    "id": "merit-in-bbc-being-funded-by-everyone-director-general-says",
-    "title": "Merit in BBC being funded by everyone, director general says",
-    "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
-    "published": "2026-12-13T14:41:42+00:00",
+    "id": "burnham-will-call-out-putin-if-he-joins-g20-via-video",
+    "title": "Burnham will call out Putin if he joins G20 via video",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "The prime minister says he will demand an immediate ceasefire in Ukraine in any meeting with the Russian president.",
+    "published": "2026-12-14T01:18:38+00:00",
     "outlets": 1,
-    "score": 0.681
+    "score": 1.052
    },
    {
-    "id": "jordan-firstman-and-guitarricadelafuente-on-coming-out-as-ga",
-    "title": "Jordan Firstman and Guitarricadelafuente on Coming Out as Gay, ‘Club Kid’ Conservative Claims and Queer Cinema’s ‘Monumental Year’",
-    "link": "https://variety.com/2026/film/features/jordan-firstman-guitarricadelafuente-gay-club-kid-conservative-la-bola-negra-1236965954/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "This interview is part of Variety and CNN’s Actors on Actors series. Watch the full video interview now at CNN.com/Watch (or on the CNN app) and on Variety’s YouTube channel, starting at 4…",
-    "published": "2026-12-13T14:00:00+00:00",
+    "id": "after-8-days-on-the-lam-in-an-indian-forest-an-escaped-tiger",
+    "title": "After 8 days on the lam in an Indian forest, an escaped tiger has been captured",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6077505/tiger-caught-india",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "The tiger killed two people before being brought to the wildlife rescue center, according to Indian officials.",
+    "published": "2026-12-13T22:28:54+00:00",
     "outlets": 1,
-    "score": 0.657
+    "score": 0.913
    },
    {
-    "id": "pride-and-prejudice-fans-fired-up-over-feminist-scene-how-fa",
-    "title": "Pride and Prejudice fans fired-up over 'feminist' scene - how far is too far when reinventing a classic?",
-    "link": "https://www.bbc.co.uk/news/articles/cmr4gpre6pxxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "\"Wrong, wrong, wrong,\" says one Austen biographer, as the new series faces backlash for rewriting some of the characters.",
-    "published": "2026-12-13T02:21:28+00:00",
+    "id": "survivors-to-address-grooming-gangs-inquiry-as-public-hearin",
+    "title": "Survivors to address grooming gangs inquiry as public hearings begin",
+    "link": "https://www.bbc.co.uk/news/articles/cqvg25yvrlyyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The national inquiry is beginning a week of hearings - but continues to face scepticism from victims not taking part.",
+    "published": "2026-12-14T02:09:48+00:00",
     "outlets": 1,
-    "score": 0.533
+    "score": 0.757
    },
    {
-    "id": "amelie-star-audrey-tautou-writing-animated-feature-eyes-chi",
-    "title": "‘Amelie’ Star Audrey Tautou Writing Animated Feature, Eyes Chinese Collaborators",
-    "link": "https://variety.com/2026/film/festivals/amelie-star-audrey-tautou-animated-feature-china-1236973362/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Audrey Tautou is writing the screenplay for an animated feature and is open to working with Chinese producers and directors, the “Amelie” star said at a masterclass at the 8th Hainan…",
-    "published": "2026-12-13T12:42:26+00:00",
+    "id": "a-return-to-haiti-s-hotel-oloffson",
+    "title": "A return to Haiti's Hotel Oloffson",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6069754-e1/a-return-to-haitis-hotel-oloffson",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "After gang violence and fire destroyed Haiti's iconic Hotel Oloffson, the man who ran it for nearly four decades returns to the ruins – and finds a reason for hope.",
+    "published": "2026-12-13T22:01:53+00:00",
     "outlets": 1,
-    "score": 0.47
+    "score": 0.474
    },
    {
-    "id": "snl-weekend-update-rips-into-former-israel-pm-benjamin-neta",
-    "title": "‘SNL’ Weekend Update Rips Into Former Israel PM Benjamin Netanyahu",
-    "link": "https://variety.com/2026/tv/news/snl-weekend-update-benjamin-netanyahu-mockery-1236973317/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Despite a game host in Robert De Niro, this week’s “Saturday Night Live” was a pretty brutal affair, from its uninspired cold open sending up the White House Christmas party and opening…",
-    "published": "2026-12-13T06:07:13+00:00",
+    "id": "mps-urge-home-secretary-to-urgently-review-prince-harry-s-fa",
+    "title": "MPs urge home secretary to 'urgently review' Prince Harry's family security",
+    "link": "https://www.bbc.co.uk/news/articles/cm1j645ed4z0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The group argue the Duke of Sussex's protection should be considered as he is \"one of the most recognisable people in the world\".",
+    "published": "2026-12-14T01:44:41+00:00",
     "outlets": 1,
-    "score": 0.274
-   }
-  ],
-  "Sports": [
-   {
-    "id": "week-14-nfl-odds-picks-predictions-computer-model-backs-pant",
-    "title": "Week 14 NFL odds, picks, predictions: Computer model backs Panthers and Chargers",
-    "link": "https://www.cbssports.com/betting/news/nfl-odds-betting-lines-spread-picks-game-predictions-week-14-2026/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "SportsLine's advanced model has simulated every game on the Week 14 NFL schedule 10,000 times and locked in its NFL best bets today",
-    "published": "2026-12-13T14:02:14+00:00",
-    "outlets": 1,
-    "score": 0.955
-   },
-   {
-    "id": "gb-s-keith-seals-european-cross-country-silver",
-    "title": "GB's Keith seals European cross country silver",
-    "link": "https://www.bbc.co.uk/sport/athletics/articles/cw20xvmpjvm6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Great Britain's Megan Keith takes silver behind Italy's Nadia Battocletti in the women's senior race at the European Cross Country Championships for the second successive year.",
-    "published": "2026-12-13T13:21:00+00:00",
-    "outlets": 1,
-    "score": 0.923
-   },
-   {
-    "id": "giants-vs-seahawks-odds-week-14-nfl-picks-use-best-kalshi-pr",
-    "title": "Giants vs. Seahawks odds, Week 14 NFL picks: Use best Kalshi promo code CBSSPORTS55 for $55 bonus",
-    "link": "https://www.cbssports.com/prediction/news/giants-vs-seahawks-odds-week-14-nfl-picks-use-best-kalshi-promo-code-cbssports55-for-55-bonus/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Here are the prediction markets available at Kalshi for Giants vs. Seahawks in NFL Week 14 on Sunday",
-    "published": "2026-12-13T13:55:29+00:00",
-    "outlets": 1,
-    "score": 0.655
-   },
-   {
-    "id": "australia-grind-out-draw-in-first-test-with-new-zealand",
-    "title": "Australia grind out draw in first Test with New Zealand",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqdr1vr5eyk3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Australia captain Pat Cummins and wicketkeeper Alex Carey dig in against New Zealand, ensuring the home side come out of the first Test in Perth with a draw.",
-    "published": "2026-12-13T09:01:28+00:00",
-    "outlets": 1,
-    "score": 0.513
-   },
-   {
-    "id": "nfl-dfs-week-14-top-daily-fantasy-picks-draftkings-fanduel-l",
-    "title": "NFL DFS, Week 14: Top daily Fantasy picks, DraftKings, FanDuel lineups for the Sunday main slate",
-    "link": "https://www.cbssports.com/betting/news/nfl-dfs-week-14-daily-fantasy-football-picks-draftkings-fanudel-lineups-sunday-afternoon-main-slate-contests/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the Week 14 NFL DFS main slate",
-    "published": "2026-12-13T13:54:30+00:00",
-    "outlets": 1,
-    "score": 0.499
-   },
-   {
-    "id": "how-fans-versus-owners-battle-gives-pochettino-opportunity-a",
-    "title": "How fans versus owners battle gives Pochettino opportunity at Man Utd",
-    "link": "https://www.bbc.co.uk/sport/football/articles/crgqxpdp77pgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Tony Pulis explains why Mauricio Pochettino's situation at Manchester United shows managers are not just tacticians and psychologists - they have to be politicians and peacemakers too.",
-    "published": "2026-12-13T07:39:01+00:00",
-    "outlets": 1,
-    "score": 0.365
-   }
-  ],
-  "Politics": [
-   {
-    "id": "how-midterm-losses-are-emboldening-republicans-to-push-back",
-    "title": "How midterm losses are emboldening Republicans to push back against Trump",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
-    "published": "2026-12-13T12:15:52+00:00",
-    "outlets": 1,
-    "score": 0.874
-   },
-   {
-    "id": "all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-    "title": "All eyes are on Trump and Xi at the Miami G20 summit",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
-    "published": "2026-12-13T12:15:36+00:00",
-    "outlets": 1,
-    "score": 0.603
-   },
-   {
-    "id": "he-went-to-buy-a-couch-that-s-when-he-found-out-he-could-be",
-    "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall…",
-    "published": "2026-12-13T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.312
-   },
-   {
-    "id": "why-aoc-s-senate-bid-didn-t-come-as-a-surprise-to-those-who",
-    "title": "Why AOC's Senate bid didn't come as a surprise to those who were watching",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6076323/why-aocs-senate-bid-didnt-come-as-a-surprise-to-those-who-were-watching",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "NPR's Felix Contreras speaks with political reporters, including the Wall Street Journal's Sabrina Rodriguez and Holly Otterbein of Axios, about the impact of Alexandria Ocasio-Cortez's…",
-    "published": "2026-12-12T22:33:45+00:00",
-    "outlets": 1,
-    "score": 0.136
-   },
-   {
-    "id": "a-majority-of-states-will-soon-be-led-by-democratic-governor",
-    "title": "A majority of states will soon be led by Democratic governors",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6068103/a-majority-of-states-will-soon-be-led-by-democratic-governors",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "In January, there will be more Democrats running states than Republicans after major wins up and down the ballot in the midterm election, raising questions about priorities amid divided…",
-    "published": "2026-12-12T22:33:42+00:00",
-    "outlets": 1,
-    "score": 0.119
-   },
-   {
-    "id": "week-in-politics-government-spending-bill-passes-nvidia-ceo",
-    "title": "Week in Politics: Government spending bill passes; Nvidia CEO testifies to House",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6070616/week-in-politics-government-spending-bill-passes-nvidia-ceo-testifies-to-house",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "We look at the government spending bill, as well as what we know about Nvidia CEO Jensen Huang's closed-door hearing before the House Intelligence Committee this week.",
-    "published": "2026-12-12T12:40:31+00:00",
-    "outlets": 1,
-    "score": 0.076
+    "score": 0.457
    }
   ],
   "Economy": [
+   {
+    "id": "anthropic-boss-says-we-don-t-know-how-ai-models-work",
+    "title": "Anthropic boss says 'we don't know how' AI models work",
+    "link": "https://www.bbc.co.uk/news/articles/cr0qjxl5dkwdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "\"It's a little bit more like growing a plant than it is like designing a bridge,\" Amodei told the BBC's US news partner CBS.",
+    "published": "2026-12-14T04:45:19+00:00",
+    "outlets": 1,
+    "score": 0.961
+   },
+   {
+    "id": "bp-agrees-3-6bn-deal-to-exit-north-sea-after-60-years",
+    "title": "BP agrees $3.6bn deal to exit North Sea after 60 years",
+    "link": "https://www.bbc.co.uk/news/articles/c9zr5zyk16r5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The move is likely to trigger fresh debate about Britain's energy strategy and the future of its oil and gas industry.",
+    "published": "2026-12-14T03:42:45+00:00",
+    "outlets": 1,
+    "score": 0.629
+   },
    {
     "id": "crypto-and-private-equity-could-come-to-your-401-k-under-new",
     "title": "Crypto and private equity could come to your 401(k) under new Labor Department rule",
@@ -561,18 +447,29 @@
     "summary": "The Department of Labor has lowered the guardrails that have kept riskier private assets out of employees' retirement accounts.",
     "published": "2026-12-13T12:15:50+00:00",
     "outlets": 1,
-    "score": 0.874
+    "score": 0.421
    },
    {
-    "id": "palace-warning-over-andrew-bankers-north-korea-links",
-    "title": "Palace warning over Andrew bankers' North Korea links",
-    "link": "https://www.bbc.co.uk/news/articles/c64gnyz3ryepo?at_medium=RSS&at_campaign=rss",
+    "id": "there-s-no-stigma-in-asking-how-to-split-the-cost-of-christ",
+    "title": "'There's no stigma in asking': How to split the cost of Christmas dinner without falling out",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p4rgnndeo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "The Palace relayed information about ex-Prince Andrew's business associates to a foreign government.",
-    "published": "2026-12-13T06:01:25+00:00",
+    "summary": "Sharing the cost can ease the financial burden, but asking guests to chip in may feel awkward.",
+    "published": "2026-12-14T00:01:45+00:00",
     "outlets": 1,
-    "score": 0.832
+    "score": 0.323
+   },
+   {
+    "id": "should-india-s-bank-customers-be-worried-about-their-money",
+    "title": "Should India's bank customers be worried about their money?",
+    "link": "https://www.bbc.co.uk/news/articles/c6lym1534vj5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Global attacks are fuelling customer fears, even as lenders strengthen safeguards.",
+    "published": "2026-12-13T23:34:11+00:00",
+    "outlets": 1,
+    "score": 0.2
    },
    {
     "id": "the-hunt-for-missing-flight-mh370-is-back-on-but-will-findin",
@@ -583,89 +480,225 @@
     "summary": "The Malaysia Airlines plane disappeared in 2014. Even if the wreckage were found today, would it tell us anything about what happened?",
     "published": "2026-12-13T00:27:57+00:00",
     "outlets": 1,
-    "score": 0.334
-   },
-   {
-    "id": "how-to-keep-your-parcels-safe-from-thieves-ahead-of-christma",
-    "title": "How to keep your parcels safe from thieves ahead of Christmas",
-    "link": "https://www.bbc.co.uk/news/articles/cm8x028v5l2yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Experts share tips on how to prevent doorstep parcel theft and what to do if your parcel is stolen.",
-    "published": "2026-12-13T01:30:35+00:00",
-    "outlets": 1,
-    "score": 0.269
-   },
-   {
-    "id": "ryanair-and-jet2-hit-by-data-breach-on-575-000-passengers",
-    "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
-    "link": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Ryanair said the data breach was on about 500,000 passengers while Jet2 said 75,000 customers had their \"limited personal data\" impacted",
-    "published": "2026-12-12T11:14:55+00:00",
-    "outlets": 1,
-    "score": 0.149
-   },
-   {
-    "id": "a-22-pigeon-cap-reveals-how-britain-s-museums-are-changing-a",
-    "title": "A £22 pigeon cap reveals how Britain's museums are changing - and embracing 'vibes'",
-    "link": "https://www.bbc.co.uk/news/articles/cw80820g2ppko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Museums have changed over the last 20 years, with an arguably greater focus on parties, shops and experiences.",
-    "published": "2026-12-13T00:03:30+00:00",
-    "outlets": 1,
-    "score": 0.146
+    "score": 0.184
    }
   ],
-  "Health": [
+  "Sports": [
    {
-    "id": "dementia-can-spark-psychiatric-crises-with-few-places-to-tur",
-    "title": "Dementia can spark psychiatric crises with few places to turn",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6035815/dementia-can-spark-psychiatric-crises-with-few-places-to-turn",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Dementia causes memory problems but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
-    "published": "2026-12-13T12:15:40+00:00",
+    "id": "mls-cup-final-storylines-vancouver-whitecaps-new-england-rev",
+    "title": "MLS Cup final storylines: Vancouver Whitecaps, New England Revolution aim to end championship heartbreak",
+    "link": "https://www.cbssports.com/soccer/news/mls-cup-final-storylines-vancouver-whitecaps-new-england-revolution-aim-to-end-championship-heartbreak/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The Whitecaps seek redemption after last year's defeat, while the Revolution hope their sixth MLS Cup final appearance will be the charm",
+    "published": "2026-12-14T03:45:47+00:00",
     "outlets": 1,
-    "score": 0.874
+    "score": 0.915
    },
    {
-    "id": "a-nun-accused-a-bishop-of-rape-questioned-her-faith-and-then",
-    "title": "A nun accused a bishop of rape, questioned her faith -- and then found it anew",
-    "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can…",
-    "published": "2026-12-13T10:00:00+00:00",
+    "id": "defensive-shambles-and-missed-chances-man-utd-survival-in-se",
+    "title": "Defensive shambles and missed chances - Man Utd survival in serious doubt",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c6x28zwg58xqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Manchester United are facing up to the real prospect of being bottom of the Premier League on Christmas Day.",
+    "published": "2026-12-13T23:23:53+00:00",
     "outlets": 1,
-    "score": 0.538
+    "score": 0.735
    },
    {
-    "id": "women-drivers-love-these-autorickshaws-so-does-prince-willia",
-    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
-    "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated…",
-    "published": "2026-12-12T10:00:00+00:00",
+    "id": "justin-herbert-s-resurgence-raises-questions-about-delayed-o",
+    "title": "Justin Herbert's resurgence raises questions about delayed OC change for Chargers",
+    "link": "https://www.cbssports.com/nfl/news/justin-herbert-resurgence-chargers-oc-jim-harbaugh/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Justin Herbert delivered his best performance in months with a new play-caller, offering a glimpse of his old self while raising questions about why the Chargers waited so long to make a…",
+    "published": "2026-12-14T03:17:27+00:00",
     "outlets": 1,
-    "score": 0.184
+    "score": 0.616
    },
    {
-    "id": "when-people-with-eating-disorders-turn-to-ai-chatbots-sick-c",
-    "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
-    "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
-    "published": "2026-12-12T10:00:00+00:00",
+    "id": "2027-nfl-draft-order-full-list-of-first-round-picks-dolphins",
+    "title": "2027 NFL Draft order, full list of first-round picks: Dolphins take lead in Jeremiah Smith sweepstakes",
+    "link": "https://www.cbssports.com/nfl/news/2027-nfl-draft-order-first-round-picks-dolphins-jeremiah-smith-sweepstakes/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Miami, the Titans and the Chargers headline the battle for the No. 1 overall pick, while the Jets hold three selections inside the top 12",
+    "published": "2026-12-14T02:41:40+00:00",
     "outlets": 1,
-    "score": 0.149
+    "score": 0.456
+   },
+   {
+    "id": "kane-wins-bbc-sports-personality-of-the-year-2026",
+    "title": "Kane wins BBC Sports Personality of the Year 2026",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwg7lm9924kyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "England captain Harry Kane is named BBC Sports Personality of the Year and Men's Footballer of the Year 2026.",
+    "published": "2026-12-13T19:42:44+00:00",
+    "outlets": 1,
+    "score": 0.422
+   },
+   {
+    "id": "week-14-fantasy-football-standouts-early-week-15-waiver-wire",
+    "title": "Week 14 Fantasy football standouts: Early Week 15 waiver wire adds to boost your rest-of-season rosters",
+    "link": "https://www.cbssports.com/fantasy/football/news/week-14-fantasy-football-standouts-early-week-15-waiver-wire-adds-to-boost-your-rest-of-season-rosters/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Justin Herbert looked like his old self in a four-touchdown performance, while Ted Hurst and Tommy Tremble emerged as legitimate multi-touchdown targets just in time for the fantasy playoffs",
+    "published": "2026-12-14T02:36:24+00:00",
+    "outlets": 1,
+    "score": 0.367
+   }
+  ],
+  "Entertainment": [
+   {
+    "id": "jake-reiner-speaks-out-on-deaths-of-parents-rob-and-michele",
+    "title": "Jake Reiner Speaks Out on Deaths of Parents Rob and Michele One Year Later, Says ‘There Was No Argument’ With Brother Nick at Conan O’Brien Party",
+    "link": "https://variety.com/2026/film/news/jake-reiner-speaks-out-parents-death-no-argument-1236973638/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Jake Reiner is speaking out after his parents, Rob and Michele Reiner, were killed at their home one year ago Monday. Nick Reiner, Rob Reiner’s son and Jake’s brother, has pleaded not…",
+    "published": "2026-12-14T02:30:19+00:00",
+    "outlets": 1,
+    "score": 0.859
+   },
+   {
+    "id": "nithya-raman-urges-los-angeles-to-drop-its-cynicism-as-she-b",
+    "title": "Nithya Raman Urges Los Angeles to Drop Its Cynicism as She Becomes City’s 44th Mayor",
+    "link": "https://variety.com/2026/politics/news/nithya-raman-los-angeles-cynicism-1236973623/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Nithya Raman took the oath on Sunday to become Los Angeles’ 44th mayor, and urged Angelenos to set aside their cynicism and ask more from City Hall. In her inaugural address, Raman touched…",
+    "published": "2026-12-14T01:20:35+00:00",
+    "outlets": 1,
+    "score": 0.559
+   },
+   {
+    "id": "lacey-turner-quit-strictly-with-suspected-broken-rib",
+    "title": "Lacey Turner quit Strictly with suspected broken rib",
+    "link": "https://www.bbc.co.uk/news/articles/cwe85exggxx3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "The EastEnders star and her professional dance partner Vito Coppola were due to appear in Saturday's semi-final show.",
+    "published": "2026-12-13T16:28:26+00:00",
+    "outlets": 1,
+    "score": 0.52
+   },
+   {
+    "id": "denis-villeneuve-says-feeling-so-free-directing-dune-is-why",
+    "title": "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
+    "link": "https://variety.com/2026/film/news/denis-villeneuve-why-direct-bond-robert-pattinson-1236973605/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "With the casting question out of the way, director Denis Villeneuve is starting to talk more about his forthcoming James Bond film — and why he wanted to helm the franchise’s first…",
+    "published": "2026-12-14T00:40:08+00:00",
+    "outlets": 1,
+    "score": 0.412
+   },
+   {
+    "id": "tv-actor-lee-majors-dies-aged-87",
+    "title": "TV actor Lee Majors dies aged 87",
+    "link": "https://www.bbc.co.uk/news/articles/cqx2wzne0v47o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "Majors skyrocketed to fame in the 1960s to 1980s, with TV roles in The Fall Guy and The Six Million Dollar Man.",
+    "published": "2026-12-13T16:43:12+00:00",
+    "outlets": 1,
+    "score": 0.363
+   },
+   {
+    "id": "merit-in-bbc-being-funded-by-everyone-but-council-tax-idea-n",
+    "title": "Merit in BBC being funded by everyone but council tax idea not 'great', director general says",
+    "link": "https://www.bbc.co.uk/news/articles/cw8r7n7xzx0go?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "The government is due to set out its preferred funding model in a white paper that could overhaul the £180-a year licence fee.",
+    "published": "2026-12-13T22:00:49+00:00",
+    "outlets": 1,
+    "score": 0.361
+   }
+  ],
+  "Local": [
+   {
+    "id": "oakland-roots-celebrate-one-last-hurrah",
+    "title": "Oakland Roots Celebrate One ‘Last Hurrah’",
+    "link": "https://ww2.kqed.org/news/2026/12/13/oakland-roots-celebrate-one-last-hurrah/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The Oakland Roots and Soul Sports Club announced its closure this month due to financial issues.",
+    "published": "2026-12-13T23:38:06+00:00",
+    "outlets": 1,
+    "score": 0.744
+   },
+   {
+    "id": "brentwood-settles-for-7-5m-in-woman-s-death-after-arrest",
+    "title": "Brentwood Settles for $7.5M in Woman’s Death After Arrest",
+    "link": "https://ww2.kqed.org/news/2026/12/13/brentwood-settles-for-7-5m-in-womans-death-after-arrest/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Yolanda Ramirez died days after she was arrested by Brentwood police officers, but competing autopsies didn’t agree on the cause of death. The family is now asking for state criminal…",
+    "published": "2026-12-13T23:03:51+00:00",
+    "outlets": 1,
+    "score": 0.499
+   },
+   {
+    "id": "family-of-backcountry-skier-killed-in-california-avalanche-f",
+    "title": "Family of Backcountry Skier Killed in California Avalanche Files Lawsuit Against Guides",
+    "link": "https://ww2.kqed.org/news/2026/12/13/family-of-backcountry-skier-killed-in-california-avalanche-files-lawsuit-against-guides/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The lawsuit contends four guides took 11 backcountry skiers out of a shelter even as the Sierra Avalanche Center issued an avalanche warning.",
+    "published": "2026-12-13T21:06:04+00:00",
+    "outlets": 1,
+    "score": 0.345
+   },
+   {
+    "id": "san-franciscans-mourn-beloved-educator-killed-by-off-duty-fe",
+    "title": "San Franciscans Mourn Beloved Educator Killed by Off-Duty Federal Agent",
+    "link": "https://ww2.kqed.org/news/2026/12/13/san-franciscans-mourn-beloved-educator-killed-by-off-duty-federal-agent/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "A Customs and Border Protection officer shot Olivia Kim Quinn during a “road rage incident” on Friday, according to police.",
+    "published": "2026-12-13T16:39:41+00:00",
+    "outlets": 1,
+    "score": 0.223
+   },
+   {
+    "id": "california-s-homeless-housing-is-running-out-of-money",
+    "title": "California’s Homeless Housing Is Running Out of Money",
+    "link": "https://ww2.kqed.org/news/2026/12/13/californias-homeless-housing-is-running-out-of-money/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "California is at risk of losing at least 10,500 units of permanent supportive housing in the next few years due to a lack of funding, according to a new report.",
+    "published": "2026-12-13T15:00:00+00:00",
+    "outlets": 1,
+    "score": 0.173
+   },
+   {
+    "id": "drivers-sue-uber-saying-it-s-overcharging-them-for-insurance",
+    "title": "Drivers Sue Uber, Saying It’s Overcharging Them for Insurance",
+    "link": "https://ww2.kqed.org/news/2026/12/13/drivers-sue-uber-saying-its-overcharging-them-for-insurance/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Uber, which has its own insurance company, is accused of requiring drivers to shoulder high and variable insurance fees.",
+    "published": "2026-12-13T12:00:00+00:00",
+    "outlets": 1,
+    "score": 0.128
    }
   ],
   "Tech": [
+   {
+    "id": "justice-made-more-music-for-gta-vi-than-the-rest-of-their-al",
+    "title": "Justice made more music for GTA VI than the rest of their albums combined",
+    "link": "https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the…",
+    "published": "2026-12-13T19:43:13+00:00",
+    "outlets": 1,
+    "score": 0.612
+   },
    {
     "id": "el-ni-os-can-trigger-disease-outbreaks-can-surveillance-get",
     "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
@@ -675,18 +708,29 @@
     "summary": "As \"Super El Niño” breaks records, an early-warning model can help detect disease.",
     "published": "2026-12-13T12:05:14+00:00",
     "outlets": 1,
-    "score": 0.866
+    "score": 0.418
    },
    {
-    "id": "why-i-m-returning-the-hottest-cameras-of-the-year",
-    "title": "Why I’m returning the hottest cameras of the year",
-    "link": "https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins",
+    "id": "nintendo-s-switch-2-sports-resort-bundle-is-30-off-for-the-h",
+    "title": "Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays",
+    "link": "https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026",
     "source": "The Verge",
     "topic": "Tech",
-    "summary": "Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of…",
-    "published": "2026-12-13T08:31:06+00:00",
+    "summary": "If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort…",
+    "published": "2026-12-13T15:34:23+00:00",
     "outlets": 1,
-    "score": 0.725
+    "score": 0.343
+   },
+   {
+    "id": "my-favorite-albums-of-2026",
+    "title": "My favorite albums of 2026",
+    "link": "https://www.theverge.com/entertainment/1055235/best-albums-of-2026",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please…",
+    "published": "2026-12-13T18:13:48+00:00",
+    "outlets": 1,
+    "score": 0.299
    },
    {
     "id": "for-sale-custom-space-program-ready-to-launch",
@@ -700,176 +744,132 @@
     "score": 0.241
    },
    {
-    "id": "researchers-derailed-ai-cyberattacks-with-video-games",
-    "title": "Researchers derailed AI cyberattacks with video games",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games",
+    "id": "sega-wants-players-to-vote-on-what-franchise-to-bring-back-i",
+    "title": "Sega wants players to vote on what franchise to bring back in 2027",
+    "link": "https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027",
     "source": "The Verge",
     "topic": "Tech",
-    "summary": "Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several…",
-    "published": "2026-12-12T19:13:34+00:00",
+    "summary": "Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the…",
+    "published": "2026-12-13T15:28:44+00:00",
     "outlets": 1,
-    "score": 0.196
+    "score": 0.211
+   }
+  ],
+  "Politics": [
+   {
+    "id": "what-to-know-as-trump-prepares-to-host-g20-summit-at-doral-r",
+    "title": "What to know as Trump prepares to host G20 summit at Doral resort",
+    "link": "https://www.cbsnews.com/news/trump-g20-summit-doral-xi-jinping-vladimir-putin/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "President Trump is scheduled to host Chinese President Xi Jinping for a private dinner on Tuesday evening, which a senior U.S. official described as a \"fairly unscripted meeting.\"",
+    "published": "2026-12-14T02:27:08+00:00",
+    "outlets": 1,
+    "score": 0.541
    },
    {
-    "id": "astronaut-others-letters-to-arthur-c-clarke-need-your-help-d",
-    "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
-    "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "95,000 pages: A transcription odyssey.",
-    "published": "2026-12-12T11:00:57+00:00",
+    "id": "how-midterm-losses-are-emboldening-republicans-to-push-back",
+    "title": "How midterm losses are emboldening Republicans to push back against Trump",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6072470/how-midterm-losses-are-emboldening-republicans-to-push-back-against-trump",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "China is a source of many of the challenges facing the Trump administration at the moment.",
+    "published": "2026-12-13T12:15:52+00:00",
+    "outlets": 1,
+    "score": 0.421
+   },
+   {
+    "id": "all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+    "title": "All eyes are on Trump and Xi at the Miami G20 summit",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6069878/all-eyes-are-on-trump-and-xi-at-the-miami-g20-summit",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "President Trump will meet China's President Xi Jinping again this week. They will be attending a summit of world leaders in Miami starting Monday.",
+    "published": "2026-12-13T12:15:36+00:00",
+    "outlets": 1,
+    "score": 0.291
+   },
+   {
+    "id": "judge-blocks-trump-s-dc-golf-course-redo-in-latest-setback-f",
+    "title": "Judge blocks Trump's DC golf course redo, in latest setback for the president's Washington revamp",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6077377/judge-blocks-trumps-dc-golf-course-redo",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "A federal judge issued a preliminary injunction to halt potential work the Trump administration planned for Washington's historic East Potomac Park golf course, citing recent…",
+    "published": "2026-12-13T12:04:23+00:00",
+    "outlets": 1,
+    "score": 0.22
+   },
+   {
+    "id": "this-paralympian-fled-afghanistan-in-2021-now-he-welcomes-re",
+    "title": "This Paralympian fled Afghanistan in 2021. Now he welcomes refugees to the U.S.",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6060208/refugee-afghanistan",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Muhammad Bilal helps resettle people in the U.S. He doesn't let the fact that his country is banned impact how he greets newcomers. He tells them, \"you will have lots of opportunity.\"",
+    "published": "2026-12-13T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.16
+   },
+   {
+    "id": "he-went-to-buy-a-couch-that-s-when-he-found-out-he-could-be",
+    "title": "He went to buy a couch; that's when he found out he could be sent back to prison",
+    "link": "https://www.npr.org/2026/12/13/nx-s1-6065237/supreme-court-ruling-prison",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Rodney Taylor is one of 13 people who face a return to prison after the high court limited who qualifies for compassionate release. White House clemency is the only real way to forestall…",
+    "published": "2026-12-13T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.134
+   }
+  ],
+  "Health": [
+   {
+    "id": "a-nun-accused-a-bishop-of-rape-now-she-s-started-a-clothing",
+    "title": "A nun accused a bishop of rape. Now she's started a clothing brand 'Stand By Me'",
+    "link": "https://www.npr.org/2026/12/13/g-s1-158884/nun-rape-faith-india-clothing",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "A court found the bishop innocent. Her order shunned her. The nun stands by her story. And she found people to stand by her, who helped her launch a clothing brand to survive. You can…",
+    "published": "2026-12-13T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.376
+   },
+   {
+    "id": "women-drivers-love-these-autorickshaws-so-does-prince-willia",
+    "title": "Women drivers love these autorickshaws. So does Prince William's Earthshot Prize",
+    "link": "https://www.npr.org/2026/12/12/g-s1-158133/earthshot-prize-prince-william-india-rickshaws",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "The makers of this electric rickshaw were one of the 2026 Earthshot Prize winners. It doesn't pollute like the gas-powered version. Drivers love saving money on fuel. In a male-dominated…",
+    "published": "2026-12-12T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.241
+   },
+   {
+    "id": "when-people-with-eating-disorders-turn-to-ai-chatbots-sick-c",
+    "title": "When people with eating disorders turn to AI chatbots, 'sick choices' can happen",
+    "link": "https://www.npr.org/2026/12/12/nx-s1-6068150/eating-disorders-open-ai-chatgpt-gemini-claude",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "A growing number of people have called the National Alliance for Eating Disorders helpline, saying chatbots reinforced their disordered eating habits.",
+    "published": "2026-12-12T10:00:00+00:00",
     "outlets": 1,
     "score": 0.184
-   },
-   {
-    "id": "i-tested-a-bunch-of-switch-2-screen-protectors-and-these-are",
-    "title": "I tested a bunch of Switch 2 screen protectors, and these are the best",
-    "link": "https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as…",
-    "published": "2026-12-12T18:01:14+00:00",
-    "outlets": 1,
-    "score": 0.149
-   }
-  ],
-  "Local": [
-   {
-    "id": "drivers-sue-uber-saying-it-s-overcharging-them-for-insurance",
-    "title": "Drivers Sue Uber, Saying It’s Overcharging Them for Insurance",
-    "link": "https://ww2.kqed.org/news/2026/12/13/drivers-sue-uber-saying-its-overcharging-them-for-insurance/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Uber, which has its own insurance company, is accused of requiring drivers to shoulder high and variable insurance fees.",
-    "published": "2026-12-13T12:00:00+00:00",
-    "outlets": 1,
-    "score": 0.863
-   },
-   {
-    "id": "bay-area-residents-rally-for-jacky-liang-and-asian-safety",
-    "title": "Bay Area Residents Rally for Jacky Liang and Asian Safety",
-    "link": "https://ww2.kqed.org/news/2026/12/12/bay-area-residents-rally-for-jacky-liang-and-asian-safety/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Part of a nationwide “National Jacky Liang Day,” marchers called for better protections for Asian Americans and honored a Chinese chef fatally beaten in New York.",
-    "published": "2026-12-12T23:31:49+00:00",
-    "outlets": 1,
-    "score": 0.319
-   },
-   {
-    "id": "off-duty-federal-officer-fatally-shoots-driver-in-san-franci",
-    "title": "Off-duty Federal Officer Fatally Shoots Driver in San Francisco",
-    "link": "https://ww2.kqed.org/news/2026/12/12/off-duty-federal-officer-fatally-shoots-driver-in-san-francisco/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "San Francisco police said the off-duty U.S. Customs and Border Protection officer and other driver were involved in an apparent “road rage incident.”",
-    "published": "2026-12-12T18:42:26+00:00",
-    "outlets": 1,
-    "score": 0.191
-   },
-   {
-    "id": "california-supreme-court-weighs-newsom-s-bid-to-spare-382-pe",
-    "title": "California Supreme Court Weighs Newsom’s Bid to Spare 382 People on Death Row",
-    "link": "https://ww2.kqed.org/news/2026/12/12/california-supreme-court-weighs-newsoms-bid-to-spare-382-people-on-death-row/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "State law requires the court to approve commutations for hundreds of condemned people.",
-    "published": "2026-12-12T15:00:00+00:00",
-    "outlets": 1,
-    "score": 0.149
-   },
-   {
-    "id": "where-to-buy-a-last-minute-christmas-tree-in-the-bay-area",
-    "title": "Where to Buy a Last-Minute Christmas Tree in the Bay Area",
-    "link": "https://ww2.kqed.org/news/2026/12/12/where-to-buy-a-last-minute-christmas-tree-in-the-bay-area/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "There are still Christmas tree farms ready for a weekend visit. Or pick out your tree at one of the local lots.",
-    "published": "2026-12-12T12:00:00+00:00",
-    "outlets": 1,
-    "score": 0.125
-   },
-   {
-    "id": "contra-costa-residents-officials-call-for-audit-of-flock-sys",
-    "title": "Contra Costa Residents, Officials Call for Audit of Flock System",
-    "link": "https://ww2.kqed.org/news/2026/12/11/contra-costa-residents-officials-call-for-audit-of-flock-system/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The county Sheriff’s Office said it isn’t aware of any data sharing, but hasn’t addressed the many out-of-state searches made on its system in 2025, according to its own records.",
-    "published": "2026-12-12T01:03:41+00:00",
-    "outlets": 1,
-    "score": 0.108
-   }
-  ],
-  "World": [
-   {
-    "id": "serbian-town-of-baric-shows-widespread-damage-after-factory",
-    "title": "Serbian town of Baric shows widespread damage after factory explosion",
-    "link": "https://www.bbc.co.uk/news/videos/crz9dzpv5d8qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Europe correspondent Nick Beake reports from inside Baric a day after a deadly blast killed 13 people.",
-    "published": "2026-12-13T12:57:57+00:00",
-    "outlets": 1,
-    "score": 0.812
-   },
-   {
-    "id": "smoke-rises-from-site-of-serbia-blast-as-cause-remains-uncle",
-    "title": "Smoke rises from site of Serbia blast as cause remains unclear",
-    "link": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The blast killed 13 people and injured almost 1,800 others, with residents still not allowed to return to their homes.",
-    "published": "2026-12-13T10:38:08+00:00",
-    "outlets": 1,
-    "score": 0.806
-   },
-   {
-    "id": "unrwa-s-interim-chief-fights-to-keep-the-agency-alive",
-    "title": "UNRWA's interim chief fights to keep the agency alive",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6070490/unrwas-interim-chief-fights-to-keep-the-agency-alive",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "UNRWA's new chief tells NPR the agency for Palestinian refugees must adapt to survive, as he faces criticism from within and challenges from outside.",
-    "published": "2026-12-13T12:15:46+00:00",
-    "outlets": 1,
-    "score": 0.603
-   },
-   {
-    "id": "protest-against-israel-s-new-government-leads-to-arrests",
-    "title": "Protest against Israel's new government leads to arrests",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6077374/protest-against-israels-new-government",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "Police in Israel arrested people blocking Tel Aviv's main highway during protest against Gadi Eisenkot's new government, while pro-government rally expressed relief at Benjamin Netanyahu's…",
-    "published": "2026-12-13T11:52:27+00:00",
-    "outlets": 1,
-    "score": 0.587
-   },
-   {
-    "id": "stonehenge-will-host-weddings-starting-in-2027",
-    "title": "Stonehenge will host weddings starting in 2027",
-    "link": "https://www.npr.org/2026/12/13/nx-s1-6070912/stonehenge-will-host-weddings-starting-in-2027",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "Will Stonehenge be the newest destination wedding spot? NPR's Ayesha Rascoe talks with Jennifer Wexler of the charity English Heritage about newly-legal nuptials at the site.",
-    "published": "2026-12-13T12:15:43+00:00",
-    "outlets": 1,
-    "score": 0.46
-   },
-   {
-    "id": "what-we-know-about-the-deadly-serbia-factory-blast",
-    "title": "What we know about the deadly Serbia factory blast",
-    "link": "https://www.bbc.co.uk/news/articles/c6jrevxpgnrgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Authorities have not ruled out the possibility of sabotage triggering multiple explosions that killed 13 people and injured hundreds.",
-    "published": "2026-12-13T06:34:05+00:00",
-    "outlets": 1,
-    "score": 0.453
    }
   ],
   "Science": [
+   {
+    "id": "what-a-100m-rocket-part-gathering-dust-in-stevenage-reveals",
+    "title": "What a £100m rocket part gathering dust in Stevenage reveals about Europe's space dilemma",
+    "link": "https://www.bbc.co.uk/news/articles/cwyvd0j1ml0lo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Science",
+    "summary": "Some Europeans dream of not relying on the US to reach the stars - but that comes with a price tag.",
+    "published": "2026-12-14T01:09:17+00:00",
+    "outlets": 1,
+    "score": 0.373
+   },
    {
     "id": "one-of-the-biggest-meteor-showers-of-the-year-peaks-sunday-h",
     "title": "One of the biggest meteor showers of the year peaks Sunday. Here's how to see it",
@@ -879,7 +879,7 @@
     "summary": "Stargazers can expect to see around 50 to 150 Geminid meteors per hour under the best conditions, according to NASA.",
     "published": "2026-12-12T20:20:28+00:00",
     "outlets": 1,
-    "score": 0.394
+    "score": 0.35
    }
   ],
   "Finance": [
@@ -892,7 +892,7 @@
     "summary": "Janus Henderson Investors' Michael Contopoulos warns a dilemma may be unfolding for the Federal Reserve.",
     "published": "2026-12-12T18:00:01+00:00",
     "outlets": 1,
-    "score": 0.351
+    "score": 0.35
    },
    {
     "id": "from-sports-combos-to-election-contracts-here-s-where-kalshi",
@@ -915,17 +915,6 @@
     "published": "2026-12-12T16:00:01+00:00",
     "outlets": 1,
     "score": 0.241
-   },
-   {
-    "id": "fed-s-goolsbee-worries-that-inflation-is-getting-worse-walle",
-    "title": "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
-    "link": "https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas.",
-    "published": "2026-12-11T19:52:02+00:00",
-    "outlets": 1,
-    "score": 0.184
    }
   ]
  }
