@@ -1,363 +1,679 @@
 {
- "generated": "2026-12-17T07:02:55+00:00",
- "generatedLocal": "2026-12-16 23:02",
+ "generated": "2026-12-17T14:09:28+00:00",
+ "generatedLocal": "2026-12-17 06:09",
  "top": [
   {
-   "id": "trump-vetoes-epstein-files-bill-minutes-before-deadline",
-   "title": "Trump vetoes Epstein files bill minutes before deadline",
+   "id": "congress-to-vote-on-overriding-trump-after-he-vetoes-new-eps",
+   "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-   "published": "2026-12-17T06:10:50+00:00",
-   "outlets": 3,
-   "score": 3.289
-  },
-  {
-   "id": "shinkai-makoto-reveals-suzume-follow-up-is-titled-window-bet",
-   "title": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
-   "link": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Shinkai Makoto’s follow-up to “Suzume” is titled “Window Between Us,” and the Japanese animation filmmaker’s new feature will reach cinemas in 2027. Crunchyroll, Toho Co., CoMix Wave Films…",
-   "published": "2026-12-17T06:59:20+00:00",
-   "outlets": 1,
-   "score": 0.997
-  },
-  {
-   "id": "uk-had-its-warmest-year-in-2026-met-office-says-data-will-sh",
-   "title": "UK had its warmest year in 2026, Met Office says data will show",
-   "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-   "published": "2026-12-17T00:51:09+00:00",
-   "outlets": 1,
-   "score": 0.954
-  },
-  {
-   "id": "aaron-gordon-trade-grades-nuggets-go-all-in-on-this-season-w",
-   "title": "Aaron Gordon trade grades: Nuggets go all-in on this season with no exit strategy; Clippers add valuable asset",
-   "link": "https://www.cbssports.com/nba/news/aaron-gordon-trade-grades-nuggets-clippers-rui-hachimura-derrick-jones-kris-dunn/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "Denver shipped out a franchise mainstay as it looks to contend in a loaded West with Nikola Jokić's possible free agency looming",
-   "published": "2026-12-17T05:25:31+00:00",
-   "outlets": 1,
-   "score": 0.922
-  },
-  {
-   "id": "small-businesses-are-betting-against-their-own-losses-here-s",
-   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "source": "CNBC Finance",
-   "topic": "Finance",
-   "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
-   "published": "2026-12-17T05:07:40+00:00",
-   "outlets": 1,
-   "score": 0.908
-  },
-  {
-   "id": "a-trump-order-led-to-an-english-only-federal-voter-registrat",
-   "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20…",
-   "published": "2026-12-16T22:57:06+00:00",
-   "outlets": 1,
-   "score": 0.777
-  },
-  {
-   "id": "robert-pattinson-will-be-a-rock-star-james-bond-director-say",
-   "title": "Robert Pattinson will be 'a rock star James Bond', director says",
-   "link": "https://www.bbc.co.uk/news/articles/cqx2x8xd72nyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-   "published": "2026-12-17T01:07:04+00:00",
-   "outlets": 1,
-   "score": 0.743
-  },
-  {
-   "id": "san-francisco-ice-director-admits-officers-conducted-warrant",
-   "title": "San Francisco ICE Director Admits Officers Conducted Warrantless Arrests",
-   "link": "https://ww2.kqed.org/news/2026/12/16/san-francisco-ice-director-admits-officers-conducted-warrantless-arrests/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "The director of ICE’s San Francisco field office said he became aware of the issue after the fact and that he directed a supervisor to change the practice.",
-   "published": "2026-12-17T00:59:03+00:00",
-   "outlets": 1,
-   "score": 0.738
-  },
-  {
-   "id": "nvidia-boss-huang-admitted-more-sexual-encounters-with-forei",
-   "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-   "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "topic": "U.S.",
-   "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-   "published": "2026-12-17T00:18:13+00:00",
-   "outlets": 1,
-   "score": 0.714
+   "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+   "published": "2026-12-17T14:05:07+00:00",
+   "outlets": 2,
+   "score": 2.094
   },
   {
-   "id": "interest-rate-vote-on-knife-edge-ahead-of-decision",
-   "title": "Interest rate vote on knife-edge ahead of decision",
+   "id": "watch-live-commerce-secretary-howard-lutnick-testifies-to-se",
+   "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding…",
+   "published": "2026-12-17T14:08:04+00:00",
+   "outlets": 3,
+   "score": 1.995
+  },
+  {
+   "id": "trump-vetoes-epstein-bill-and-scotus-to-hear-doj-s-appeal-of",
+   "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+   "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements…",
+   "published": "2026-12-17T13:31:22+00:00",
+   "outlets": 2,
+   "score": 1.595
+  },
+  {
+   "id": "analysis-burnham-s-plan-felt-like-the-launch-of-a-personal-m",
+   "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+   "link": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+   "published": "2026-12-17T13:23:16+00:00",
+   "outlets": 1,
+   "score": 1.251
+  },
+  {
+   "id": "grades-for-the-nuggets-clippers-trade-how-much-does-aaron-go",
+   "title": "Grades for the Nuggets-Clippers trade: How much does Aaron Gordon have left?",
+   "link": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn.",
+   "published": "2026-12-17T13:22:05+00:00",
+   "outlets": 1,
+   "score": 1.25
+  },
+  {
+   "id": "poundland-rescued-in-last-minute-deal-that-will-save-more-th",
+   "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+   "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+   "published": "2026-12-17T14:04:59+00:00",
+   "outlets": 1,
+   "score": 0.996
+  },
+  {
+   "id": "chargers-vs-49ers-odds-prediction-betting-preview-start-time",
+   "title": "Chargers vs. 49ers odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+   "link": "https://www.cbssports.com/betting/news/chargers-vs-49ers-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Best bets and betting preview for Los Angeles Chargers vs. San Francisco 49ers on Thursday Night Football",
+   "published": "2026-12-17T14:03:20+00:00",
+   "outlets": 1,
+   "score": 0.995
+  },
+  {
+   "id": "don-johnson-and-alice-krige-join-supernatural-family-drama-k",
+   "title": "Don Johnson and Alice Krige Join Supernatural Family Drama ‘Kindred Spirits’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/global/don-johnson-alice-krige-supernatural-drama-kindred-spirits-1236977790/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Veteran actors Don Johnson and Alice Krige are the latest names to be added to the cast of upcoming supernatural family drama “Kindred Spirits.” Now shooting in the U.K., the independent…",
+   "published": "2026-12-17T14:00:00+00:00",
+   "outlets": 1,
+   "score": 0.992
+  },
+  {
+   "id": "up-and-coming-cybersecurity-companies-may-get-edge-in-battle",
+   "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+   "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+   "source": "CNBC Finance",
+   "topic": "Finance",
+   "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+   "published": "2026-12-17T13:51:23+00:00",
+   "outlets": 1,
+   "score": 0.985
+  },
+  {
+   "id": "science-corp-is-making-a-living-brain-implant",
+   "title": "Science Corp. is making a \"living\" brain implant",
+   "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+   "source": "Ars Technica",
+   "topic": "Tech",
+   "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+   "published": "2026-12-17T13:00:01+00:00",
+   "outlets": 1,
+   "score": 0.944
+  },
+  {
+   "id": "avengers-director-tells-fans-to-form-your-own-opinions-follo",
+   "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+   "link": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
+   "topic": "Entertainment",
+   "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+   "published": "2026-12-17T12:17:37+00:00",
+   "outlets": 1,
+   "score": 0.911
+  },
+  {
+   "id": "how-to-stop-trying-to-fix-yourself-and-unlock-contentment",
+   "title": "How to stop trying to fix yourself and unlock contentment",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+   "published": "2026-12-17T12:00:00+00:00",
+   "outlets": 1,
+   "score": 0.898
+  },
+  {
+   "id": "museveni-s-son-calls-for-repeal-of-uganda-s-draconian-anti-g",
+   "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+   "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+   "source": "The Guardian",
+   "topic": "World",
+   "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised…",
+   "published": "2026-12-17T09:45:09+00:00",
+   "outlets": 1,
+   "score": 0.883
+  },
+  {
+   "id": "what-s-in-the-prime-minister-s-10-year-plan",
+   "title": "What's in the prime minister's 10-year plan?",
+   "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+   "published": "2026-12-17T13:49:10+00:00",
+   "outlets": 1,
+   "score": 0.882
+  },
+  {
+   "id": "what-happens-after-you-flush-inside-the-hidden-second-life-o",
+   "title": "What Happens After You Flush? Inside the Hidden Second Life of Bay Area Wastewater",
+   "link": "https://ww2.kqed.org/news/2026/12/17/what-happens-after-you-flush-inside-the-hidden-second-life-of-bay-area-wastewater/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Most local wastewater gets treated and dumped into the bay or ocean. As droughts worsen, water agencies are exploring how to clean it enough to drink.",
+   "published": "2026-12-17T11:00:00+00:00",
+   "outlets": 1,
+   "score": 0.854
+  },
+  {
+   "id": "mcilroy-goes-close-to-hole-in-one-with-putter",
+   "title": "McIlroy goes close to hole-in-one with putter",
+   "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+   "published": "2026-12-17T10:44:15+00:00",
+   "outlets": 1,
+   "score": 0.843
+  },
+  {
+   "id": "walking-soccer-keeps-athletes-on-the-field-into-old-age",
+   "title": "'Walking soccer' keeps athletes on the field into old age",
+   "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+   "published": "2026-12-17T10:06:00+00:00",
+   "outlets": 1,
+   "score": 0.816
+  },
+  {
+   "id": "trump-expected-to-meet-with-new-israeli-prime-minister-sourc",
+   "title": "Trump expected to meet with new Israeli prime minister, sources say",
+   "link": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+   "published": "2026-12-17T13:45:39+00:00",
+   "outlets": 1,
+   "score": 0.811
+  },
+  {
+   "id": "uconn-vs-florida-atlantic-college-football-odds-parlay-offen",
+   "title": "UConn vs. Florida Atlantic college football odds, parlay: Offenses should dominate in Boca Raton Bowl",
+   "link": "https://www.cbssports.com/betting/news/uconn-vs-florida-atlantic-college-football-odds-parlay-offenses-should-dominate-in-boca-raton-bowl/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "College football's postseason gets an early start Friday with UConn facing Florida Atlantic in the Boca Raton Bowl",
+   "published": "2026-12-17T14:04:05+00:00",
+   "outlets": 1,
+   "score": 0.687
+  },
+  {
+   "id": "nocturne-renewed-for-season-2-at-apple-tv",
+   "title": "‘Nocturne’ Renewed for Season 2 at Apple TV",
+   "link": "https://variety.com/2026/tv/news/nocturne-renewed-season-2-apple-tv-1236977246/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "“Nocturne” has been renewed for Season 2 at Apple TV ahead of the drama’s Season 1 finale. Based on the crime novel “The Sandman” by Lars Kepler, the series follows an ex-soldier turned…",
+   "published": "2026-12-17T14:00:00+00:00",
+   "outlets": 1,
+   "score": 0.684
+  },
+  {
+   "id": "live-aid-promoter-harvey-goldsmith-dies-aged-80",
+   "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
+   "link": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
+   "topic": "Entertainment",
+   "summary": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
+   "published": "2026-12-17T13:59:53+00:00",
+   "outlets": 1,
+   "score": 0.684
+  },
+  {
+   "id": "nuggets-trading-gordon-to-clippers-for-hachimura-jones-dunn",
+   "title": "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+   "link": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
+   "published": "2026-12-17T13:57:16+00:00",
+   "outlets": 1,
+   "score": 0.683
+  },
+  {
+   "id": "talksport-apologises-for-nicholas-suicide-remark",
+   "title": "Talksport apologises for Nicholas' suicide remark",
+   "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+   "published": "2026-12-17T13:17:53+00:00",
+   "outlets": 1,
+   "score": 0.661
+  },
+  {
+   "id": "bbc-presses-pm-following-plan-announcement",
+   "title": "BBC presses PM following plan announcement",
+   "link": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The prime minister announced a raft of plans his government aims to achieve within 10 years.",
+   "published": "2026-12-17T13:16:22+00:00",
+   "outlets": 1,
+   "score": 0.655
+  },
+  {
+   "id": "interest-rates-held-at-4-in-knife-edge-vote-but-february-ris",
+   "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "topic": "Economy",
-   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-   "published": "2026-12-17T00:07:29+00:00",
+   "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+   "published": "2026-12-17T12:18:37+00:00",
    "outlets": 1,
-   "score": 0.707
-  },
-  {
-   "id": "house-passes-aviation-safety-bill-nearly-2-years-after-midai",
-   "title": "House passes aviation safety bill nearly 2 years after midair crash",
-   "link": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "The ROTOR Act aims to address systemic aviation safety issues that were spotlighted as a result of the 2025 midair collision between an Army helicopter and American Airlines jet.",
-   "published": "2026-12-17T03:47:00+00:00",
-   "outlets": 1,
-   "score": 0.703
-  },
-  {
-   "id": "special-nyoni-impresses-as-youngsters-bring-excitement-back",
-   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-   "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-   "published": "2026-12-16T23:56:54+00:00",
-   "outlets": 1,
-   "score": 0.701
-  },
-  {
-   "id": "cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-   "source": "NPR World",
-   "topic": "World",
-   "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-   "published": "2026-12-16T23:35:16+00:00",
-   "outlets": 1,
-   "score": 0.689
-  },
-  {
-   "id": "adivi-sesh-s-agent-gopi-look-in-spy-sequel-g2-unveiled-by-em",
-   "title": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
-   "link": "https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Bollywood star Emraan Hashmi and actor Wamiqa Gabbi have joined the producers of Indian spy thriller “G2” in releasing a new poster of their co-star Adivi Sesh as intelligence operative…",
-   "published": "2026-12-17T06:39:07+00:00",
-   "outlets": 1,
-   "score": 0.676
-  },
-  {
-   "id": "how-is-russia-punching-above-its-economic-weight",
-   "title": "How is Russia punching above its economic weight?",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
-   "source": "NPR Economy",
-   "topic": "Economy",
-   "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
-   "published": "2026-12-16T22:54:29+00:00",
-   "outlets": 1,
-   "score": 0.666
-  },
-  {
-   "id": "i-ve-always-been-called-slow-now-i-know-why-joyce",
-   "title": "I've always been called slow & now I know why - Joyce",
-   "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
-   "published": "2026-12-17T06:20:18+00:00",
-   "outlets": 1,
-   "score": 0.666
-  },
-  {
-   "id": "q-was-deported-before-she-could-apply-for-asylum-months-late",
-   "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.",
-   "published": "2026-12-16T22:38:59+00:00",
-   "outlets": 1,
-   "score": 0.657
-  },
-  {
-   "id": "oakland-approves-a-13-million-police-technology-contract-wit",
-   "title": "Oakland Approves a $13 Million Police Technology Contract With Axon Enterprise",
-   "link": "https://ww2.kqed.org/news/2026/12/16/oakland-approves-a-13-million-police-technology-contract-with-axon-enterprise/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "The surveillance company will supply the Oakland Police Department with seven new drones and AI assistant services, in addition to TASER and body camera devices.",
-   "published": "2026-12-17T00:17:54+00:00",
-   "outlets": 1,
-   "score": 0.64
-  },
-  {
-   "id": "this-compact-45w-power-bank-with-two-built-in-cables-is-down",
-   "title": "This compact 45W power bank with two built-in cables is down to $30",
-   "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through…",
-   "published": "2026-12-16T21:57:51+00:00",
-   "outlets": 1,
-   "score": 0.635
-  },
-  {
-   "id": "four-un-peacekeepers-killed-by-israeli-artillery-in-southern",
-   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-   "published": "2026-12-17T04:43:02+00:00",
-   "outlets": 1,
-   "score": 0.614
-  },
-  {
-   "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "published": "2026-12-17T04:01:34+00:00",
-   "outlets": 1,
-   "score": 0.593
-  },
-  {
-   "id": "lg-tv-firmware-suggests-performance-tuned-for-reviews-site-n",
-   "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-   "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-   "published": "2026-12-16T19:46:55+00:00",
-   "outlets": 1,
-   "score": 0.569
-  },
-  {
-   "id": "the-key-questions-us-commerce-secretary-lutnick-could-face-o",
-   "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-   "published": "2026-12-17T02:23:09+00:00",
-   "outlets": 1,
-   "score": 0.546
-  },
-  {
-   "id": "house-renews-controversial-spy-authority-for-6-months",
-   "title": "House renews controversial spy authority for 6 months",
-   "link": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "The authority, known as FISA Section 702, lapsed this summer. National security officials are urging its immediate renewal to allow time for a judicial review before a March deadline.",
-   "published": "2026-12-17T03:38:54+00:00",
-   "outlets": 1,
-   "score": 0.533
-  },
-  {
-   "id": "uk-diplomats-call-for-release-of-un-report-on-uae-s-role-in",
-   "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-   "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-   "source": "The Guardian",
-   "topic": "World",
-   "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent…",
-   "published": "2026-12-16T16:31:39+00:00",
-   "outlets": 1,
-   "score": 0.532
+   "score": 0.629
   }
  ],
  "topics": {
+  "U.S.": [
+   {
+    "id": "congress-to-vote-on-overriding-trump-after-he-vetoes-new-eps",
+    "title": "Congress to vote on overriding Trump after he vetoes new Epstein bill",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The president blocked the bill at the last minute, but lawmakers look poised to defy him on Thursday.",
+    "published": "2026-12-17T14:05:07+00:00",
+    "outlets": 2,
+    "score": 2.094
+   },
+   {
+    "id": "walking-soccer-keeps-athletes-on-the-field-into-old-age",
+    "title": "'Walking soccer' keeps athletes on the field into old age",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "The sport, which has now caught on worldwide, is designed to reap all the benefits of soccer (the exercise, social connections, and fun) while minimizing the risk of injury.",
+    "published": "2026-12-17T10:06:00+00:00",
+    "outlets": 1,
+    "score": 0.816
+   },
+   {
+    "id": "the-china-shock-led-to-mass-layoffs-in-the-2000s-how-can-the",
+    "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "Offshoring jobs to China led to mass layoffs in the 2000s and helped trigger a decade of political upheaval. How can the U.S. better prepare today's workforce for potential AI job shocks?",
+    "published": "2026-12-17T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.56
+   },
+   {
+    "id": "watch-moment-trump-s-last-minute-veto-of-epstein-bill-is-rea",
+    "title": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
+    "link": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The veto was announced 20 minutes before the bill was set to become law on Wednesday in a letter from the president.",
+    "published": "2026-12-17T07:52:54+00:00",
+    "outlets": 1,
+    "score": 0.504
+   },
+   {
+    "id": "kids-who-migrate-alone-are-entitled-to-protection-the-u-s-de",
+    "title": "Kids who migrate alone are entitled to protection. The U.S. deported 30,000 in 2026",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6012813/kids-who-migrate-alone-are-entitled-to-protection-the-u-s-deported-30-000-in-2026",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "The system to protect children who enter the U.S. alone crumbled this summer. Since then, children have been deported at unprecedented rates, lawyers say.",
+    "published": "2026-12-17T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.428
+   },
+   {
+    "id": "why-you-should-increase-your-life-insurance-coverage-for-202",
+    "title": "Why you should increase your life insurance coverage for 2027",
+    "link": "https://www.cbsnews.com/moneywatch/insurance/why-increase-life-insurance-coverage-2027/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Increasing your life insurance coverage for 2027 may make sense. Here's why.",
+    "published": "2026-12-17T13:29:00+00:00",
+    "outlets": 1,
+    "score": 0.357
+   }
+  ],
+  "Politics": [
+   {
+    "id": "watch-live-commerce-secretary-howard-lutnick-testifies-to-se",
+    "title": "WATCH LIVE: Commerce Secretary Howard Lutnick testifies to Senate amid Nvidia scandal",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6071882/commerce-howard-lutnick-senate-hearing-nvidia",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Lutnick will be questioned about how the Trump administration enforced export controls and what senior officials knew about chip smuggling to China, amid the ongoing scandal surrounding…",
+    "published": "2026-12-17T14:08:04+00:00",
+    "outlets": 3,
+    "score": 1.995
+   },
+   {
+    "id": "trump-expected-to-meet-with-new-israeli-prime-minister-sourc",
+    "title": "Trump expected to meet with new Israeli prime minister, sources say",
+    "link": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
+    "published": "2026-12-17T13:45:39+00:00",
+    "outlets": 1,
+    "score": 0.811
+   },
+   {
+    "id": "eye-opener-epstein-bill-vetoed",
+    "title": "Eye Opener: Epstein bill vetoed",
+    "link": "https://www.cbsnews.com/video/eye-opener-epstein-bill-vetoed/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "President Trump vetoes a bipartisan bill to force more transparency in the Jeffrey Epstein case. All that and all that matters in today's Eye Opener.",
+    "published": "2026-12-17T13:32:55+00:00",
+    "outlets": 1,
+    "score": 0.495
+   },
+   {
+    "id": "federal-prisons-are-at-a-breaking-point-the-head-of-the-syst",
+    "title": "Federal prisons are at a breaking point. The head of the system says he has a plan",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6062490/federal-prison-staff-shortage-crisis-bop-director",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Staff shortages at federal prisons are at what the employee union calls \"a catastrophic point.\" NPR toured a prison with the head of the Bureau of Prisons, who laid out plans for improving…",
+    "published": "2026-12-17T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.428
+   },
+   {
+    "id": "swing-voters-weigh-in-on-nvidia-scandal",
+    "title": "Swing voters weigh in on Nvidia scandal",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078654/swing-voters-weigh-in-on-nvidia-scandal",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "As Commerce Secretary Howard Lutnick takes questions about the Nvidia scandal in the U.S. Senate, NPR checks in with swing voters to see what they think of it all.",
+    "published": "2026-12-17T09:25:16+00:00",
+    "outlets": 1,
+    "score": 0.336
+   },
+   {
+    "id": "former-u-s-trade-official-discusses-lutnick-s-role-in-nvidia",
+    "title": "Former U.S.trade official discusses Lutnick's role in Nvidia and export controls",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6081313/former-u-s-trade-official-discusses-lutnicks-role-in-nvidia-and-export-controls",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "NPR's Michel Martin speaks with former Deputy Assistant U.S. Trade Representative Emily Kilcrease about Commerce Secretary Howard Lutnick and Nvidia AI chips that wound up in China.",
+    "published": "2026-12-17T09:20:14+00:00",
+    "outlets": 1,
+    "score": 0.281
+   }
+  ],
   "World": [
    {
-    "id": "trump-vetoes-epstein-files-bill-minutes-before-deadline",
-    "title": "Trump vetoes Epstein files bill minutes before deadline",
-    "link": "https://www.bbc.co.uk/news/articles/c6x2wvzz2ez1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The bill would have become a law compelling his administration to release more files connected to the late sex offender.",
-    "published": "2026-12-17T06:10:50+00:00",
-    "outlets": 3,
-    "score": 3.289
-   },
-   {
-    "id": "uk-had-its-warmest-year-in-2026-met-office-says-data-will-sh",
-    "title": "UK had its warmest year in 2026, Met Office says data will show",
-    "link": "https://www.bbc.co.uk/news/articles/cmvg269xzpppo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "This year is expected to beat the record average annual temperature for the second year in a row.",
-    "published": "2026-12-17T00:51:09+00:00",
-    "outlets": 1,
-    "score": 0.954
-   },
-   {
-    "id": "cuba-frees-700-prisoners-as-trump-turns-up-pressure",
-    "title": "Cuba frees 700 prisoners as Trump turns up pressure",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+    "id": "trump-vetoes-epstein-bill-and-scotus-to-hear-doj-s-appeal-of",
+    "title": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
+    "link": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
     "source": "NPR World",
     "topic": "World",
-    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
-    "published": "2026-12-16T23:35:16+00:00",
-    "outlets": 1,
-    "score": 0.689
+    "summary": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements…",
+    "published": "2026-12-17T13:31:22+00:00",
+    "outlets": 2,
+    "score": 1.595
    },
    {
-    "id": "four-un-peacekeepers-killed-by-israeli-artillery-in-southern",
-    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
-    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
-    "published": "2026-12-17T04:43:02+00:00",
-    "outlets": 1,
-    "score": 0.614
-   },
-   {
-    "id": "uk-diplomats-call-for-release-of-un-report-on-uae-s-role-in",
-    "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-    "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent…",
-    "published": "2026-12-16T16:31:39+00:00",
-    "outlets": 1,
-    "score": 0.532
-   },
-   {
-    "id": "britain-s-tap-water-is-overwhelmingly-safe-so-why-are-some-p",
-    "title": "Britain's tap water is overwhelmingly safe. So why are some people worried?",
-    "link": "https://www.bbc.co.uk/news/articles/cke89rm31487o?at_medium=RSS&at_campaign=rss",
+    "id": "analysis-burnham-s-plan-felt-like-the-launch-of-a-personal-m",
+    "title": "Analysis: Burnham's plan felt like the launch of a personal manifesto",
+    "link": "https://www.bbc.co.uk/news/articles/cmx200le009lo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "topic": "World",
-    "summary": "Concerns about tap water are believed to be fuelling Britain's thirst for bottled. Are they justified?",
-    "published": "2026-12-17T01:02:16+00:00",
+    "summary": "The plan includes an eye-catching pledge to abolish the Lords but little detail on how powers will be devolved from Westminster.",
+    "published": "2026-12-17T13:23:16+00:00",
     "outlets": 1,
-    "score": 0.507
+    "score": 1.251
+   },
+   {
+    "id": "museveni-s-son-calls-for-repeal-of-uganda-s-draconian-anti-g",
+    "title": "Museveni’s son calls for repeal of Uganda’s draconian anti-gay laws",
+    "link": "https://www.theguardian.com/global-development/2026/dec/17/musevenis-son-calls-for-repeal-of-ugandas-draconian-anti-gay-laws",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Gen Muhoozi Kainerugaba says Jesus told him to remove legislation but critics say it reflects presidential ambitions Uganda’s army chief and potential presidential candidate has surprised…",
+    "published": "2026-12-17T09:45:09+00:00",
+    "outlets": 1,
+    "score": 0.883
+   },
+   {
+    "id": "what-s-in-the-prime-minister-s-10-year-plan",
+    "title": "What's in the prime minister's 10-year plan?",
+    "link": "https://www.bbc.co.uk/news/articles/cry866qv85q1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The prime minister's plan claims to create a \"clear vision\" for the UK, with announcements on housing, transport and water.",
+    "published": "2026-12-17T13:49:10+00:00",
+    "outlets": 1,
+    "score": 0.882
+   },
+   {
+    "id": "bbc-presses-pm-following-plan-announcement",
+    "title": "BBC presses PM following plan announcement",
+    "link": "https://www.bbc.co.uk/news/videos/cm20vv157qxeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The prime minister announced a raft of plans his government aims to achieve within 10 years.",
+    "published": "2026-12-17T13:16:22+00:00",
+    "outlets": 1,
+    "score": 0.655
+   },
+   {
+    "id": "what-s-in-the-new-epstein-bill-and-why-is-trump-trying-to-bl",
+    "title": "What's in the new Epstein bill and why is Trump trying to block it?",
+    "link": "https://www.bbc.co.uk/news/articles/cme399v0xq9ro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "US lawmakers are battling to compel the release of more files related to Epstein, the late convicted sex offender.",
+    "published": "2026-12-17T10:59:20+00:00",
+    "outlets": 1,
+    "score": 0.589
+   }
+  ],
+  "Sports": [
+   {
+    "id": "grades-for-the-nuggets-clippers-trade-how-much-does-aaron-go",
+    "title": "Grades for the Nuggets-Clippers trade: How much does Aaron Gordon have left?",
+    "link": "https://www.espn.com/nba/story/_/id/50423627/2026-27-nba-trade-grades-contracts-new-deals-rosters-teams",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "We're grading the biggest NBA trades of the season, including the deal that sent Gordon, Nnaji and picks to the Clippers for Hachimura, Jones and Dunn.",
+    "published": "2026-12-17T13:22:05+00:00",
+    "outlets": 1,
+    "score": 1.25
+   },
+   {
+    "id": "chargers-vs-49ers-odds-prediction-betting-preview-start-time",
+    "title": "Chargers vs. 49ers odds, prediction, betting preview, start time: Thursday Night Football picks, best bets",
+    "link": "https://www.cbssports.com/betting/news/chargers-vs-49ers-odds-prediction-betting-preview-start-time-thursday-night-football-picks-best-bets/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Best bets and betting preview for Los Angeles Chargers vs. San Francisco 49ers on Thursday Night Football",
+    "published": "2026-12-17T14:03:20+00:00",
+    "outlets": 1,
+    "score": 0.995
+   },
+   {
+    "id": "mcilroy-goes-close-to-hole-in-one-with-putter",
+    "title": "McIlroy goes close to hole-in-one with putter",
+    "link": "https://www.bbc.co.uk/sport/golf/articles/cm0l33n1pwk6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Rory McIlroy almost holes a wonder shot from 150 yards with a putter at the Optum Golf Channel Games in Jupiter, Florida.",
+    "published": "2026-12-17T10:44:15+00:00",
+    "outlets": 1,
+    "score": 0.843
+   },
+   {
+    "id": "uconn-vs-florida-atlantic-college-football-odds-parlay-offen",
+    "title": "UConn vs. Florida Atlantic college football odds, parlay: Offenses should dominate in Boca Raton Bowl",
+    "link": "https://www.cbssports.com/betting/news/uconn-vs-florida-atlantic-college-football-odds-parlay-offenses-should-dominate-in-boca-raton-bowl/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "College football's postseason gets an early start Friday with UConn facing Florida Atlantic in the Boca Raton Bowl",
+    "published": "2026-12-17T14:04:05+00:00",
+    "outlets": 1,
+    "score": 0.687
+   },
+   {
+    "id": "nuggets-trading-gordon-to-clippers-for-hachimura-jones-dunn",
+    "title": "Nuggets trading Gordon to Clippers for Hachimura, Jones, Dunn",
+    "link": "https://www.espn.com/nba/story/_/id/50805584/sources-nuggets-trading-gordon-clippers-three-players",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "The Nuggets are trading Aaron Gordon, Zeke Nnaji, a 2031 first-round pick and a 2032 second-round pick to the Clippers for Rui Hachimura, Derrick Jones Jr. and Kris Dunn.",
+    "published": "2026-12-17T13:57:16+00:00",
+    "outlets": 1,
+    "score": 0.683
+   },
+   {
+    "id": "talksport-apologises-for-nicholas-suicide-remark",
+    "title": "Talksport apologises for Nicholas' suicide remark",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c9m2jjklrxe6o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Talksport apologises after commentator Mark Nicholas makes a reference to suicide on the opening day of England's first Test in South Africa.",
+    "published": "2026-12-17T13:17:53+00:00",
+    "outlets": 1,
+    "score": 0.661
+   }
+  ],
+  "Economy": [
+   {
+    "id": "poundland-rescued-in-last-minute-deal-that-will-save-more-th",
+    "title": "Poundland rescued in last-minute deal that will save more than 10,000 jobs",
+    "link": "https://www.bbc.co.uk/news/articles/cwkgrxjz08gmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The deal comes after weeks of uncertainty for the discount retailer, which has about 600 stores in the UK and Ireland.",
+    "published": "2026-12-17T14:04:59+00:00",
+    "outlets": 1,
+    "score": 0.996
+   },
+   {
+    "id": "interest-rates-held-at-4-in-knife-edge-vote-but-february-ris",
+    "title": "Interest rates held at 4% in knife-edge vote but February rise possible",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The decision to hold was against the expectations of most analysts, who had predicted a rate rise to try to curb rising prices.",
+    "published": "2026-12-17T12:18:37+00:00",
+    "outlets": 1,
+    "score": 0.629
+   },
+   {
+    "id": "my-83-a-year-pension-forecast-was-a-shock-it-s-never-too-lat",
+    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+    "published": "2026-12-17T12:02:26+00:00",
+    "outlets": 1,
+    "score": 0.473
+   },
+   {
+    "id": "how-is-russia-punching-above-its-economic-weight",
+    "title": "How is Russia punching above its economic weight?",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
+    "published": "2026-12-16T22:54:29+00:00",
+    "outlets": 1,
+    "score": 0.467
+   },
+   {
+    "id": "what-s-happening-to-uk-interest-rates-and-what-does-it-mean",
+    "title": "What's happening to UK interest rates and what does it mean for mortgages?",
+    "link": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
+    "published": "2026-12-17T13:43:08+00:00",
+    "outlets": 1,
+    "score": 0.264
+   },
+   {
+    "id": "a-company-has-been-hacked-and-my-data-has-been-stolen-what-s",
+    "title": "A company has been hacked and my data has been stolen - what should I do?",
+    "link": "https://www.bbc.co.uk/news/articles/cmwy599l73edo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "As more firms fall victim to data breaches, here's what you can do to protect yourself.",
+    "published": "2026-12-17T10:07:16+00:00",
+    "outlets": 1,
+    "score": 0.251
    }
   ],
   "Entertainment": [
    {
-    "id": "shinkai-makoto-reveals-suzume-follow-up-is-titled-window-bet",
-    "title": "Shinkai Makoto Reveals ‘Suzume’ Follow-Up Is Titled ‘Window Between Us,’ Sets 2027 Japan Release",
-    "link": "https://variety.com/2026/film/news/shinkai-makoto-suzume-follow-up-title-window-between-us-1236977683/",
+    "id": "don-johnson-and-alice-krige-join-supernatural-family-drama-k",
+    "title": "Don Johnson and Alice Krige Join Supernatural Family Drama ‘Kindred Spirits’ (EXCLUSIVE)",
+    "link": "https://variety.com/2026/film/global/don-johnson-alice-krige-supernatural-drama-kindred-spirits-1236977790/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Shinkai Makoto’s follow-up to “Suzume” is titled “Window Between Us,” and the Japanese animation filmmaker’s new feature will reach cinemas in 2027. Crunchyroll, Toho Co., CoMix Wave Films…",
-    "published": "2026-12-17T06:59:20+00:00",
+    "summary": "Veteran actors Don Johnson and Alice Krige are the latest names to be added to the cast of upcoming supernatural family drama “Kindred Spirits.” Now shooting in the U.K., the independent…",
+    "published": "2026-12-17T14:00:00+00:00",
     "outlets": 1,
-    "score": 0.997
+    "score": 0.992
+   },
+   {
+    "id": "avengers-director-tells-fans-to-form-your-own-opinions-follo",
+    "title": "Avengers director tells fans to 'form your own opinions' following poor reviews",
+    "link": "https://www.bbc.co.uk/news/articles/cwj3kkrr60l1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "Joe Russo tells fans the hotly anticipated Avengers: Doomsday was not intended to be a \"safe movie\".",
+    "published": "2026-12-17T12:17:37+00:00",
+    "outlets": 1,
+    "score": 0.911
+   },
+   {
+    "id": "nocturne-renewed-for-season-2-at-apple-tv",
+    "title": "‘Nocturne’ Renewed for Season 2 at Apple TV",
+    "link": "https://variety.com/2026/tv/news/nocturne-renewed-season-2-apple-tv-1236977246/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "“Nocturne” has been renewed for Season 2 at Apple TV ahead of the drama’s Season 1 finale. Based on the crime novel “The Sandman” by Lars Kepler, the series follows an ex-soldier turned…",
+    "published": "2026-12-17T14:00:00+00:00",
+    "outlets": 1,
+    "score": 0.684
+   },
+   {
+    "id": "live-aid-promoter-harvey-goldsmith-dies-aged-80",
+    "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
+    "link": "https://www.bbc.co.uk/news/articles/cme3ddj71l04o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "One of the UK's leading gig promoters, he also worked with the Rolling Stones and Led Zeppelin.",
+    "published": "2026-12-17T13:59:53+00:00",
+    "outlets": 1,
+    "score": 0.684
+   },
+   {
+    "id": "leonardo-dicaprio-narrating-doc-about-chief-raoni-with-angel",
+    "title": "Leonardo DiCaprio Narrating Doc About Chief Raoni With Angelina Jolie on Board as Executive Producer",
+    "link": "https://variety.com/2026/film/news/leonardo-dicaprio-doc-chief-raoni-angelina-jolie-1236977704/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Leonardo DiCaprio is narrating a doc about Chief Raoni Metukire, the iconic Kayapó indigenous leader and Amazon conservation advocate who died on Dec. 14 in Peixoto de Azevedo, Mato…",
+    "published": "2026-12-17T13:38:42+00:00",
+    "outlets": 1,
+    "score": 0.513
    },
    {
     "id": "robert-pattinson-will-be-a-rock-star-james-bond-director-say",
@@ -366,124 +682,23 @@
     "source": "BBC Entertainment",
     "topic": "Entertainment",
     "summary": "Denis Villeneuve said one reason he chose the actor as Bond was his \"ability to bring humour and unexpected moments\".",
-    "published": "2026-12-17T01:07:04+00:00",
-    "outlets": 1,
-    "score": 0.743
-   },
-   {
-    "id": "adivi-sesh-s-agent-gopi-look-in-spy-sequel-g2-unveiled-by-em",
-    "title": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
-    "link": "https://variety.com/2026/film/news/adivi-sesh-g2-spy-poster-emraan-hashmi-wamiqa-gabbi-1236977674/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Bollywood star Emraan Hashmi and actor Wamiqa Gabbi have joined the producers of Indian spy thriller “G2” in releasing a new poster of their co-star Adivi Sesh as intelligence operative…",
-    "published": "2026-12-17T06:39:07+00:00",
-    "outlets": 1,
-    "score": 0.676
-   },
-   {
-    "id": "meryl-streep-s-aslan-is-astonishing-says-narnia-director-gre",
-    "title": "Meryl Streep’s Aslan Is ‘Astonishing,’ Says ‘Narnia’ Director Greta Gerwig as Trailer Ignites Casting Backlash: That Voice Is ‘the Source of Everything’",
-    "link": "https://variety.com/2026/tv/news/meryl-streep-aslan-controversy-greta-gerwig-narnia-movie-1236977658/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "The first full trailer for Greta Gerwig’s “Narnia: The Magician’s Nephew” hit the internet on Tuesday, and no other part of the technicolored preview is drawing more opinions than the…",
-    "published": "2026-12-17T06:07:35+00:00",
-    "outlets": 1,
-    "score": 0.503
-   },
-   {
-    "id": "new-bbc-150-licence-fee-plan-for-every-household-set-out-by",
-    "title": "New BBC £150 licence fee plan for every household set out by culture secretary",
-    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
-    "published": "2026-12-16T21:27:42+00:00",
-    "outlets": 1,
-    "score": 0.424
-   },
-   {
-    "id": "robin-williams-and-dustin-hoffman-told-hook-child-actor-to-g",
-    "title": "Robin Williams and Dustin Hoffman Told ‘Hook’ Child Actor to ‘Get Out’ of Hollywood ‘While You Still Can,’ He Says: ‘I Ended Up Taking Their Advice’",
-    "link": "https://variety.com/2026/film/news/robin-williams-dustin-hoffman-hook-child-actor-hollywood-1236977653/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "“Hook” child actor Charlie Korsmo is reflecting on his time working with the legendary Robin Williams. The two both appeared in the 1991 Steven Spielberg film, which saw an adult Peter…",
-    "published": "2026-12-17T05:02:48+00:00",
-    "outlets": 1,
-    "score": 0.385
-   }
-  ],
-  "Sports": [
-   {
-    "id": "aaron-gordon-trade-grades-nuggets-go-all-in-on-this-season-w",
-    "title": "Aaron Gordon trade grades: Nuggets go all-in on this season with no exit strategy; Clippers add valuable asset",
-    "link": "https://www.cbssports.com/nba/news/aaron-gordon-trade-grades-nuggets-clippers-rui-hachimura-derrick-jones-kris-dunn/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Denver shipped out a franchise mainstay as it looks to contend in a loaded West with Nikola Jokić's possible free agency looming",
-    "published": "2026-12-17T05:25:31+00:00",
-    "outlets": 1,
-    "score": 0.922
-   },
-   {
-    "id": "special-nyoni-impresses-as-youngsters-bring-excitement-back",
-    "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
-    "published": "2026-12-16T23:56:54+00:00",
-    "outlets": 1,
-    "score": 0.701
-   },
-   {
-    "id": "i-ve-always-been-called-slow-now-i-know-why-joyce",
-    "title": "I've always been called slow & now I know why - Joyce",
-    "link": "https://www.bbc.co.uk/sport/boxing/articles/cme3d0g0wglno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Joe Joyce reveals how a neurodivergence diagnosis has changed his outlook after spending 40 years living in \"hard mode\".",
-    "published": "2026-12-17T06:20:18+00:00",
-    "outlets": 1,
-    "score": 0.666
-   },
-   {
-    "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
-    "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "The full schedule for the 2026-27 college football bowl season",
-    "published": "2026-12-17T04:01:34+00:00",
-    "outlets": 1,
-    "score": 0.593
-   },
-   {
-    "id": "fantasy-football-week-15-start-em-sit-em-anthony-richardson",
-    "title": "Fantasy football Week 15 Start 'Em & Sit 'Em: Anthony Richardson gets the playoff nod, Saquon Barkley slips",
-    "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-15-start-em-sit-em/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Anthony Richardson and Chase Brown offer playoff upside, while Saquon Barkley and DeVonta Smith face daunting matchups",
-    "published": "2026-12-17T02:30:56+00:00",
-    "outlets": 1,
-    "score": 0.42
-   },
-   {
-    "id": "why-arsenal-man-city-enter-play-offs-without-fear",
-    "title": "Why Arsenal & Man City enter play-offs without fear",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
-    "published": "2026-12-17T00:20:59+00:00",
-    "outlets": 1,
-    "score": 0.377
+    "published": "2026-12-17T10:24:49+00:00",
+    "outlets": 2,
+    "score": 0.498
    }
   ],
   "Finance": [
+   {
+    "id": "up-and-coming-cybersecurity-companies-may-get-edge-in-battle",
+    "title": "Up-and-coming cybersecurity companies may get edge in battle against AI-driven cyberattacks. Here's why",
+    "link": "https://www.cnbc.com/2026/12/17/ai-cyberattacks-up-and-coming-cybersecurity-firms-may-help-win-fight.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
+    "published": "2026-12-17T13:51:23+00:00",
+    "outlets": 1,
+    "score": 0.985
+   },
    {
     "id": "small-businesses-are-betting-against-their-own-losses-here-s",
     "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
@@ -493,7 +708,7 @@
     "summary": "Small businesses are increasingly using prediction markets to hedge operating risks, but low liquidity, wide spreads and basis risk can limit the upsides.",
     "published": "2026-12-17T05:07:40+00:00",
     "outlets": 1,
-    "score": 0.908
+    "score": 0.571
    },
    {
     "id": "the-santa-claus-rally-looks-in-doubt-here-s-how-to-hedge",
@@ -504,40 +719,7 @@
     "summary": "Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.",
     "published": "2026-12-16T18:19:10+00:00",
     "outlets": 1,
-    "score": 0.529
-   },
-   {
-    "id": "charles-schwab-s-thinkorswim-trading-platform-experiencing-o",
-    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
-    "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
-    "published": "2026-12-16T22:11:21+00:00",
-    "outlets": 1,
-    "score": 0.443
-   },
-   {
-    "id": "pirro-slams-jpmorgan-chase-capital-one-for-debanking-trump-b",
-    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
-    "published": "2026-12-16T23:48:39+00:00",
-    "outlets": 1,
-    "score": 0.367
-   },
-   {
-    "id": "banks-record-losing-streak-plunges-sector-into-bear-market-t",
-    "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-    "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-    "published": "2026-12-16T22:44:02+00:00",
-    "outlets": 1,
-    "score": 0.281
+    "score": 0.371
    },
    {
     "id": "coinbase-launches-stock-perpetual-futures-for-u-s-customers",
@@ -549,77 +731,145 @@
     "published": "2026-12-15T20:25:57+00:00",
     "outlets": 1,
     "score": 0.241
+   },
+   {
+    "id": "charles-schwab-s-thinkorswim-trading-platform-experiencing-o",
+    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+    "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+    "published": "2026-12-16T22:11:21+00:00",
+    "outlets": 1,
+    "score": 0.237
+   },
+   {
+    "id": "pirro-slams-jpmorgan-chase-capital-one-for-debanking-trump-b",
+    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+    "published": "2026-12-16T23:48:39+00:00",
+    "outlets": 1,
+    "score": 0.208
    }
   ],
-  "Politics": [
+  "Tech": [
    {
-    "id": "a-trump-order-led-to-an-english-only-federal-voter-registrat",
-    "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20…",
-    "published": "2026-12-16T22:57:06+00:00",
+    "id": "science-corp-is-making-a-living-brain-implant",
+    "title": "Science Corp. is making a \"living\" brain implant",
+    "link": "https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Company is working on device to treat Parkinson’s with living brain cells, electronic components.",
+    "published": "2026-12-17T13:00:01+00:00",
     "outlets": 1,
-    "score": 0.777
+    "score": 0.944
    },
    {
-    "id": "supreme-court-to-hear-trump-s-appeal-of-e-jean-carroll-defam",
-    "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
-    "published": "2026-12-16T21:52:47+00:00",
-    "outlets": 2,
-    "score": 0.494
+    "id": "esa-member-states-approve-1-of-funding-required-for-human-sp",
+    "title": "ESA member states approve 1% of funding required for human spaceflight program",
+    "link": "https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.",
+    "published": "2026-12-17T12:15:24+00:00",
+    "outlets": 1,
+    "score": 0.627
    },
    {
-    "id": "rep-henry-cuellar-who-trump-pardoned-may-now-be-facing-a-cen",
-    "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
-    "published": "2026-12-16T22:52:15+00:00",
+    "id": "gta-vi-has-made-me-obsessed-with-virtual-photography",
+    "title": "GTA VI has made me obsessed with virtual photography",
+    "link": "https://www.theverge.com/entertainment/1056276/gta-6-photography-photo-mode",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Grand Theft Auto VI is like some buried monolith peeking out from the sands of the current zeitgeist, one where players keep on uncovering new things. A popular refrain has been \"everyone…",
+    "published": "2026-12-17T02:55:17+00:00",
     "outlets": 1,
-    "score": 0.455
+    "score": 0.57
    },
    {
-    "id": "trump-remark-that-ukraine-doesn-t-want-peace-deal-nonsense-z",
-    "title": "Trump remark that Ukraine doesn't want peace deal 'nonsense', Zelensky says",
-    "link": "https://www.bbc.co.uk/news/articles/ckj0552m0816o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Politics",
-    "summary": "The Ukrainian president said Trump's remarks at the G20 summit in Miami showed he was \"taking Russia's side\".",
-    "published": "2026-12-17T05:13:55+00:00",
+    "id": "tiktok-hit-with-record-1-6-billion-eu-fine-over-addictive-de",
+    "title": "TikTok hit with record $1.6 billion EU fine over ‘addictive’ design",
+    "link": "https://www.theverge.com/tech/1058002/tiktok-eu-dsa-fine-addictive-design-features",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "TikTok has been fined €1.91 billion (about $1.6 billion) under the European Union's online protection laws for \"neglecting the harmful impact of its addictive design\" on its users. The…",
+    "published": "2026-12-17T13:07:21+00:00",
     "outlets": 1,
-    "score": 0.235
+    "score": 0.5
    },
    {
-    "id": "u-s-envoys-meet-russian-ukrainian-officials-during-prisoner",
-    "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
-    "link": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
-    "published": "2026-12-17T00:37:15+00:00",
+    "id": "open-models-had-a-moment-this-year-here-s-what-you-need-to-k",
+    "title": "Open models had a moment this year: Here's what you need to know about them.",
+    "link": "https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Experts explain why open models don’t work quite like open source software.",
+    "published": "2026-12-17T12:00:05+00:00",
     "outlets": 1,
-    "score": 0.19
+    "score": 0.473
    },
    {
-    "id": "beijing-distorting-us-position-on-taiwan-after-trump-xi-meet",
-    "title": "Beijing ‘distorting’ US position on Taiwan after Trump-Xi meeting, Taipei claims",
-    "link": "https://www.theguardian.com/world/2026/dec/17/beijing-distorting-us-position-on-taiwan-after-trump-xi-meeting-taipei-claims",
-    "source": "The Guardian",
-    "topic": "Politics",
-    "summary": "Comments come after China claimed the US ‘does not support the views and actions of the leader of the Taiwan region’ Taiwan has accused Beijing of “deliberately distorting the facts”…",
-    "published": "2026-12-17T04:40:14+00:00",
+    "id": "who-s-responsible-for-what-an-ai-agent-does-with-your-money",
+    "title": "Who’s responsible for what an AI agent does with your money? No one’s sure",
+    "link": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Over the past few months, financial institutions including Citibank, Bank of America, and JPMorgan Chase have all warned their customers: If you give an AI agent access to your account…",
+    "published": "2026-12-16T22:15:17+00:00",
     "outlets": 1,
-    "score": 0.178
+    "score": 0.311
+   }
+  ],
+  "Health": [
+   {
+    "id": "how-to-stop-trying-to-fix-yourself-and-unlock-contentment",
+    "title": "How to stop trying to fix yourself and unlock contentment",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "This New Year's instead of trying to optimize your life, learn what it means to \"rest in what you already have.\" Here's advice for shifting your mindset from a psychiatrist and Zen priest.",
+    "published": "2026-12-17T12:00:00+00:00",
+    "outlets": 1,
+    "score": 0.898
+   },
+   {
+    "id": "u-s-life-expectancy-hits-another-all-time-high",
+    "title": "U.S. life expectancy hits another all-time high",
+    "link": "https://www.npr.org/2026/12/17/nx-s1-6078156/u-s-life-expectancy-hits-another-all-time-high",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "After falling during the COVID pandemic, life expectancy of the average American has continued to rebound and has now reached an all-time high, according to the latest federal statistics.",
+    "published": "2026-12-17T09:24:27+00:00",
+    "outlets": 1,
+    "score": 0.415
+   },
+   {
+    "id": "a-new-maternity-billing-system-starts-jan-1-and-it-s-no-bund",
+    "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
+    "published": "2026-12-16T16:32:04+00:00",
+    "outlets": 1,
+    "score": 0.149
    }
   ],
   "Local": [
+   {
+    "id": "what-happens-after-you-flush-inside-the-hidden-second-life-o",
+    "title": "What Happens After You Flush? Inside the Hidden Second Life of Bay Area Wastewater",
+    "link": "https://ww2.kqed.org/news/2026/12/17/what-happens-after-you-flush-inside-the-hidden-second-life-of-bay-area-wastewater/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Most local wastewater gets treated and dumped into the bay or ocean. As droughts worsen, water agencies are exploring how to clean it enough to drink.",
+    "published": "2026-12-17T11:00:00+00:00",
+    "outlets": 1,
+    "score": 0.854
+   },
    {
     "id": "san-francisco-ice-director-admits-officers-conducted-warrant",
     "title": "San Francisco ICE Director Admits Officers Conducted Warrantless Arrests",
@@ -629,7 +879,7 @@
     "summary": "The director of ICE’s San Francisco field office said he became aware of the issue after the fact and that he directed a supervisor to change the practice.",
     "published": "2026-12-17T00:59:03+00:00",
     "outlets": 1,
-    "score": 0.738
+    "score": 0.357
    },
    {
     "id": "oakland-approves-a-13-million-police-technology-contract-wit",
@@ -640,7 +890,7 @@
     "summary": "The surveillance company will supply the Oakland Police Department with seven new drones and AI assistant services, in addition to TASER and body camera devices.",
     "published": "2026-12-17T00:17:54+00:00",
     "outlets": 1,
-    "score": 0.64
+    "score": 0.263
    },
    {
     "id": "so-you-want-to-get-married-on-bart-here-s-how",
@@ -651,7 +901,7 @@
     "summary": "Following BART’s viral announcement inviting couples to get married on a train on Valentine’s Day 2027, KQED spoke with the transit agency to learn what couples need to do to secure a spot…",
     "published": "2026-12-17T00:04:54+00:00",
     "outlets": 1,
-    "score": 0.371
+    "score": 0.211
    },
    {
     "id": "it-s-official-golden-gate-fields-will-become-a-public-waterf",
@@ -662,7 +912,7 @@
     "summary": "Work has long been underway to purchase the shuttered 160-acre racetrack to make it a public park — and funding has now been secured.",
     "published": "2026-12-17T00:00:57+00:00",
     "outlets": 1,
-    "score": 0.299
+    "score": 0.176
    },
    {
     "id": "rob-bonta-says-independent-investigation-into-olivia-kim-qui",
@@ -673,268 +923,7 @@
     "summary": "The California AG also said he didn’t think there was a conflict of interest in SFPD’s investigation into the fatal shooting by an off-duty federal agent, who is related to a former officer.",
     "published": "2026-12-16T23:05:25+00:00",
     "outlets": 1,
-    "score": 0.24
-   },
-   {
-    "id": "trump-administration-moves-to-restrict-states-power-over-coa",
-    "title": "Trump Administration Moves to Restrict States’ Power Over Coastlines",
-    "link": "https://ww2.kqed.org/news/2026/12/16/trump-administration-moves-to-restrict-states-power-over-coastlines/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "San Francisco Bay projects could be affected if the federal push to weaken states’ coastal authority goes through.",
-    "published": "2026-12-16T21:55:58+00:00",
-    "outlets": 1,
-    "score": 0.195
-   }
-  ],
-  "U.S.": [
-   {
-    "id": "nvidia-boss-huang-admitted-more-sexual-encounters-with-forei",
-    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
-    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
-    "published": "2026-12-17T00:18:13+00:00",
-    "outlets": 1,
-    "score": 0.714
-   },
-   {
-    "id": "house-passes-aviation-safety-bill-nearly-2-years-after-midai",
-    "title": "House passes aviation safety bill nearly 2 years after midair crash",
-    "link": "https://www.cbsnews.com/news/house-aviation-safety-bill-rotor-act-dca-crash/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The ROTOR Act aims to address systemic aviation safety issues that were spotlighted as a result of the 2025 midair collision between an Army helicopter and American Airlines jet.",
-    "published": "2026-12-17T03:47:00+00:00",
-    "outlets": 1,
-    "score": 0.703
-   },
-   {
-    "id": "q-was-deported-before-she-could-apply-for-asylum-months-late",
-    "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.",
-    "published": "2026-12-16T22:38:59+00:00",
-    "outlets": 1,
-    "score": 0.657
-   },
-   {
-    "id": "the-key-questions-us-commerce-secretary-lutnick-could-face-o",
-    "title": "The key questions US Commerce Secretary Lutnick could face over Nvidia scandal",
-    "link": "https://www.bbc.co.uk/news/articles/cm742kd8j9qyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Senators are expected to press Lutnick, a close Trump ally, on when his department first became aware that Nvidia's advanced chips were reaching China.",
-    "published": "2026-12-17T02:23:09+00:00",
-    "outlets": 1,
-    "score": 0.546
-   },
-   {
-    "id": "house-renews-controversial-spy-authority-for-6-months",
-    "title": "House renews controversial spy authority for 6 months",
-    "link": "https://www.cbsnews.com/news/house-fisa-section-702-reauthorization-vote-surveillance-warrant-senate/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The authority, known as FISA Section 702, lapsed this summer. National security officials are urging its immediate renewal to allow time for a judicial review before a March deadline.",
-    "published": "2026-12-17T03:38:54+00:00",
-    "outlets": 1,
-    "score": 0.533
-   },
-   {
-    "id": "how-a-1-billion-dollar-gift-will-transform-food-banks",
-    "title": "How a $1 billion dollar gift will transform food banks",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081323/how-a-1-billion-dollar-gift-will-transform-food-banks",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "NPR's Ailsa Chang talks with Christie Jordan, CEO of the Food Bank of Northeast Arkansas, about how a new gift from philanthropist MacKenzie Scott will affect their operations.",
-    "published": "2026-12-16T21:46:35+00:00",
-    "outlets": 1,
-    "score": 0.434
-   }
-  ],
-  "Economy": [
-   {
-    "id": "interest-rate-vote-on-knife-edge-ahead-of-decision",
-    "title": "Interest rate vote on knife-edge ahead of decision",
-    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
-    "published": "2026-12-17T00:07:29+00:00",
-    "outlets": 1,
-    "score": 0.707
-   },
-   {
-    "id": "how-is-russia-punching-above-its-economic-weight",
-    "title": "How is Russia punching above its economic weight?",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
-    "published": "2026-12-16T22:54:29+00:00",
-    "outlets": 1,
-    "score": 0.666
-   },
-   {
-    "id": "burnham-to-unveil-10-year-plan-to-put-power-back-into-people",
-    "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
-    "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
-    "published": "2026-12-16T22:31:12+00:00",
-    "outlets": 1,
-    "score": 0.45
-   },
-   {
-    "id": "india-and-eu-sign-mother-of-all-deals-as-trump-reshapes-glob",
-    "title": "India and EU sign 'mother of all deals' as Trump reshapes global trade",
-    "link": "https://www.bbc.co.uk/news/articles/c61wrrqwve1do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "India and EU sign landmark trade deal, opening markets and reshaping ties amid Trump's global tariff wars.",
-    "published": "2026-12-17T06:22:05+00:00",
-    "outlets": 1,
-    "score": 0.411
-   },
-   {
-    "id": "my-83-a-year-pension-forecast-was-a-shock-it-s-never-too-lat",
-    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-    "published": "2026-12-17T00:10:30+00:00",
-    "outlets": 1,
-    "score": 0.373
-   },
-   {
-    "id": "microsoft-and-amazon-join-trump-s-ai-pact-as-tech-boss-warns",
-    "title": "Microsoft and Amazon join Trump's AI pact as tech boss warns of mounting cyber-attacks",
-    "link": "https://www.bbc.co.uk/news/articles/cq98xxl48wy6o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Microsoft President Brad Smith told the BBC that the tech industry is \"struggling with cyber-attacks\".",
-    "published": "2026-12-17T03:28:01+00:00",
-    "outlets": 1,
-    "score": 0.299
-   }
-  ],
-  "Tech": [
-   {
-    "id": "this-compact-45w-power-bank-with-two-built-in-cables-is-down",
-    "title": "This compact 45W power bank with two built-in cables is down to $30",
-    "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through…",
-    "published": "2026-12-16T21:57:51+00:00",
-    "outlets": 1,
-    "score": 0.635
-   },
-   {
-    "id": "lg-tv-firmware-suggests-performance-tuned-for-reviews-site-n",
-    "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
-    "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
-    "published": "2026-12-16T19:46:55+00:00",
-    "outlets": 1,
-    "score": 0.569
-   },
-   {
-    "id": "apple-vision-pro-availability-has-reportedly-dried-up-at-mos",
-    "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-    "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses…",
-    "published": "2026-12-16T22:59:38+00:00",
-    "outlets": 1,
-    "score": 0.461
-   },
-   {
-    "id": "russia-lured-foreigners-to-fight-in-ukraine-using-silicon-va",
-    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
-    "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-    "published": "2026-12-16T18:47:34+00:00",
-    "outlets": 1,
-    "score": 0.374
-   },
-   {
-    "id": "alexa-is-coming-to-the-amazon-photos-app",
-    "title": "Alexa is coming to the Amazon Photos app",
-    "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually…",
-    "published": "2026-12-16T20:06:29+00:00",
-    "outlets": 1,
-    "score": 0.305
-   },
-   {
-    "id": "google-says-it-will-let-schools-turn-off-its-ai-features-fol",
-    "title": "Google says it will let schools turn off its AI features following a $1B settlement",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
-    "source": "NPR",
-    "topic": "Tech",
-    "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into…",
-    "published": "2026-12-16T22:01:42+00:00",
-    "outlets": 1,
-    "score": 0.296
-   }
-  ],
-  "Health": [
-   {
-    "id": "a-new-maternity-billing-system-starts-jan-1-and-it-s-no-bund",
-    "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-    "published": "2026-12-16T16:32:04+00:00",
-    "outlets": 1,
-    "score": 0.484
-   },
-   {
-    "id": "how-indiana-businesses-got-republicans-and-democrats-to-tack",
-    "title": "How Indiana businesses got Republicans and Democrats to tackle hospital prices",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6068285/health-care-cost-control-indiana",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Pushed by business leaders struggling with healthcare costs, Indiana enacted a law that threatens the tax-exempt status of large hospital systems that don't meet price limits set by the…",
-    "published": "2026-12-15T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "vikings-star-justin-jefferson-hosts-fashion-show-at-minneapo",
-    "title": "Vikings star Justin Jefferson hosts fashion show at Minneapolis children’s hospital",
-    "link": "https://www.cbsnews.com/video/vikings-star-justin-jefferson-hosts-fashion-show-at-minneapolis-childrens-hospital/",
-    "source": "CBS News",
-    "topic": "Health",
-    "summary": "Minnesota Vikings wide receiver Justin Jefferson hosted a fashion show at the Fairview Masonic Children’s University Hospital in Minneapolis. Tony Dokoupil has the story.",
-    "published": "2026-12-17T00:59:58+00:00",
-    "outlets": 1,
-    "score": 0.193
-   },
-   {
-    "id": "a-look-back-at-the-biggest-health-news-of-2026",
-    "title": "A look back at the biggest health news of 2026",
-    "link": "https://www.cbsnews.com/video/a-look-back-at-the-biggest-health-news-of-2026/",
-    "source": "CBS News",
-    "topic": "Health",
-    "summary": "2026 brought major health-related news, from the U.S. losing its measles elimination status to the infamous Cyclospora outbreak tied to contaminated lettuce. CBS News medical correspondent…",
-    "published": "2026-12-17T00:51:06+00:00",
-    "outlets": 1,
-    "score": 0.174
+    "score": 0.145
    }
   ],
   "Science": [
@@ -958,18 +947,7 @@
     "summary": "Four claimants who could lose their homes from a melting glacier hope to build on landmark litigation precedent Four Peruvians at risk of losing their homes because of a glacier melting…",
     "published": "2026-12-17T05:00:05+00:00",
     "outlets": 1,
-    "score": 0.306
-   },
-   {
-    "id": "very-random-trump-s-truth-social-venture-is-merging-with-a",
-    "title": "'Very random': Trump's Truth Social venture is merging with a nuclear fusion company",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6078608/truth-social-trump-media-tmtg-merger-tae-technologies-nuclear-fusion",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "Trump Media, which runs Truth Social, is merging with a nuclear fusion company called TAE Technologies. It's a deal that not many – in Wall Street or in nuclear fusion – seem to understand.",
-    "published": "2026-12-15T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.241
+    "score": 0.168
    }
   ]
  }
