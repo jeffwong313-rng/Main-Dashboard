@@ -1,39 +1,237 @@
 {
- "generated": "2026-12-16T18:49:42+00:00",
- "generatedLocal": "2026-12-16 10:49",
+ "generated": "2026-12-17T00:51:05+00:00",
+ "generatedLocal": "2026-12-16 16:51",
  "top": [
   {
-   "id": "us-states-sue-openai-anthropic-and-google-to-stop-ultrahazar",
-   "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-   "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-   "published": "2026-12-16T18:25:15+00:00",
-   "outlets": 2,
-   "score": 1.327
+   "id": "u-s-envoys-meet-russian-ukrainian-officials-during-prisoner",
+   "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+   "link": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
+   "published": "2026-12-17T00:37:15+00:00",
+   "outlets": 1,
+   "score": 1.186
   },
   {
-   "id": "a-blue-5-gallon-bucket-went-viral-over-the-weekend-yep-a-buc",
-   "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+   "id": "a-trump-order-led-to-an-english-only-federal-voter-registrat",
+   "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20…",
+   "published": "2026-12-16T22:57:06+00:00",
+   "outlets": 1,
+   "score": 1.182
+  },
+  {
+   "id": "new-bbc-licence-fee-plan-for-every-household-set-out-by-cult",
+   "title": "New BBC licence fee plan for every household set out by culture secretary",
+   "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
+   "topic": "Entertainment",
+   "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+   "published": "2026-12-16T21:27:42+00:00",
+   "outlets": 1,
+   "score": 1.097
+  },
+  {
+   "id": "clark-gable-resurrected-by-ai-to-star-in-microdrama-actor-s",
+   "title": "Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’",
+   "link": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Clark Gable, the actor known as the “King of Hollywood” who died in 1960, will posthumously star in a new microdrama thanks to AI — a decision his son, John Clark Gable, believes will let…",
+   "published": "2026-12-17T00:48:10+00:00",
+   "outlets": 1,
+   "score": 0.998
+  },
+  {
+   "id": "oakland-approves-a-13-million-police-technology-contract-wit",
+   "title": "Oakland Approves a $13 Million Police Technology Contract With Axon Enterprise",
+   "link": "https://ww2.kqed.org/news/2026/12/16/oakland-approves-a-13-million-police-technology-contract-with-axon-enterprise/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "The surveillance company will supply the Oakland Police Department with seven new drones and AI assistant services, in addition to TASER and body camera devices.",
+   "published": "2026-12-17T00:17:54+00:00",
+   "outlets": 1,
+   "score": 0.973
+  },
+  {
+   "id": "interest-rate-vote-on-knife-edge-ahead-of-decision",
+   "title": "Interest rate vote on knife-edge ahead of decision",
+   "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+   "published": "2026-12-17T00:07:29+00:00",
+   "outlets": 1,
+   "score": 0.964
+  },
+  {
+   "id": "indiana-vs-byu-prediction-pick-odds-spread-defending-champs",
+   "title": "Indiana vs. BYU prediction, pick, odds, spread: Defending champs carry a grievance into CFP opener",
+   "link": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
+   "published": "2026-12-17T00:04:30+00:00",
+   "outlets": 1,
+   "score": 0.962
+  },
+  {
+   "id": "special-nyoni-impresses-as-youngsters-bring-excitement-back",
+   "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+   "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+   "published": "2026-12-16T23:56:54+00:00",
+   "outlets": 1,
+   "score": 0.956
+  },
+  {
+   "id": "cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+   "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+   "published": "2026-12-16T23:35:16+00:00",
+   "outlets": 1,
+   "score": 0.939
+  },
+  {
+   "id": "us-envoys-kushner-and-witkoff-attend-largest-ukraine-russia",
+   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+   "published": "2026-12-17T00:32:31+00:00",
+   "outlets": 2,
+   "score": 0.911
+  },
+  {
+   "id": "how-is-russia-punching-above-its-economic-weight",
+   "title": "How is Russia punching above its economic weight?",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+   "source": "NPR Economy",
+   "topic": "Economy",
+   "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
+   "published": "2026-12-16T22:54:29+00:00",
+   "outlets": 1,
+   "score": 0.907
+  },
+  {
+   "id": "supreme-court-to-hear-trump-s-appeal-of-e-jean-carroll-defam",
+   "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
+   "published": "2026-12-16T21:52:47+00:00",
+   "outlets": 2,
+   "score": 0.906
+  },
+  {
+   "id": "q-was-deported-before-she-could-apply-for-asylum-months-late",
+   "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
    "source": "NPR National",
    "topic": "U.S.",
-   "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media…",
-   "published": "2026-12-16T18:37:36+00:00",
+   "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.",
+   "published": "2026-12-16T22:38:59+00:00",
    "outlets": 1,
-   "score": 1.287
+   "score": 0.896
   },
   {
-   "id": "google-to-pay-1-billion-over-kids-privacy-offer-ai-free-sear",
-   "title": "Google to pay $1 billion over kids' privacy, offer AI-free search",
-   "link": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
-   "source": "CBS News",
-   "topic": "Tech",
-   "summary": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
-   "published": "2026-12-16T18:32:56+00:00",
+   "id": "charles-schwab-s-thinkorswim-trading-platform-experiencing-o",
+   "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+   "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+   "source": "CNBC Finance",
+   "topic": "Finance",
+   "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+   "published": "2026-12-16T22:11:21+00:00",
    "outlets": 1,
-   "score": 1.183
+   "score": 0.875
+  },
+  {
+   "id": "this-compact-45w-power-bank-with-two-built-in-cables-is-down",
+   "title": "This compact 45W power bank with two built-in cables is down to $30",
+   "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through…",
+   "published": "2026-12-16T21:57:51+00:00",
+   "outlets": 1,
+   "score": 0.866
+  },
+  {
+   "id": "north-carolina-road-rage-incident-caught-on-camera",
+   "title": "North Carolina road rage incident caught on camera",
+   "link": "https://www.cbsnews.com/video/north-carolina-road-rage-incident-caught-on-camera/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "The driver of an SUV in North Carolina has been accused of assault with a deadly weapon after he was caught on camera repeatedly ramming another vehicle on the highway. Skyler Henry reports.",
+   "published": "2026-12-17T00:34:38+00:00",
+   "outlets": 1,
+   "score": 0.816
+  },
+  {
+   "id": "four-un-peacekeepers-killed-by-israeli-artillery-in-southern",
+   "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+   "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+   "published": "2026-12-16T20:46:34+00:00",
+   "outlets": 1,
+   "score": 0.816
+  },
+  {
+   "id": "rep-henry-cuellar-who-trump-pardoned-may-now-be-facing-a-cen",
+   "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
+   "published": "2026-12-16T22:52:15+00:00",
+   "outlets": 1,
+   "score": 0.812
+  },
+  {
+   "id": "lg-tv-firmware-suggests-performance-tuned-for-reviews-site-n",
+   "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+   "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+   "source": "Ars Technica",
+   "topic": "Tech",
+   "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+   "published": "2026-12-16T19:46:55+00:00",
+   "outlets": 1,
+   "score": 0.776
+  },
+  {
+   "id": "google-says-it-will-let-schools-turn-off-its-ai-features-fol",
+   "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+   "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+   "source": "NPR",
+   "topic": "Tech",
+   "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into…",
+   "published": "2026-12-17T00:27:00+00:00",
+   "outlets": 2,
+   "score": 0.764
+  },
+  {
+   "id": "us-immigration-agent-charged-in-alex-pretti-s-death-continue",
+   "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+   "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+   "published": "2026-12-16T19:26:16+00:00",
+   "outlets": 1,
+   "score": 0.763
   },
   {
    "id": "what-does-the-new-bbc-funding-plan-mean-for-you",
@@ -44,51 +242,7 @@
    "summary": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
    "published": "2026-12-16T16:00:47+00:00",
    "outlets": 1,
-   "score": 1.129
-  },
-  {
-   "id": "russia-used-anthropic-openai-and-meta-tools-to-recruit-forei",
-   "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
-   "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-   "published": "2026-12-16T18:47:34+00:00",
-   "outlets": 1,
-   "score": 0.998
-  },
-  {
-   "id": "google-to-pay-record-1-billion-to-settle-federal-case-over-v",
-   "title": "Google to Pay Record $1 Billion to Settle Federal Case Over Violating Child Privacy Rule with AI Chatbot",
-   "link": "https://variety.com/2026/digital/news/google-to-pay-1-billion-ftc-child-privacy-ai-gemini-1236976882/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Google will pay $1 billion to settle a Federal Trade Commission case that claimed the tech giant forced its AI chatbot Gemini onto children without their parents’ consent, marking the…",
-   "published": "2026-12-16T18:46:14+00:00",
-   "outlets": 1,
-   "score": 0.997
-  },
-  {
-   "id": "i-tested-several-cases-for-the-switch-2-and-these-are-the-be",
-   "title": "I tested several cases for the Switch 2 and these are the best",
-   "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of…",
-   "published": "2026-12-16T18:31:40+00:00",
-   "outlets": 1,
-   "score": 0.985
-  },
-  {
-   "id": "welsh-teams-not-a-serious-option-to-join-prem",
-   "title": "Welsh teams 'not a serious option' to join Prem",
-   "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
-   "published": "2026-12-16T18:28:51+00:00",
-   "outlets": 1,
-   "score": 0.983
+   "score": 0.749
   },
   {
    "id": "uk-diplomats-call-for-release-of-un-report-on-uae-s-role-in",
@@ -99,18 +253,7 @@
    "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent…",
    "published": "2026-12-16T16:31:39+00:00",
    "outlets": 1,
-   "score": 0.98
-  },
-  {
-   "id": "memphis-vs-texas-prediction-odds-time-2026-college-basketbal",
-   "title": "Memphis vs. Texas prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 16",
-   "link": "https://www.cbssports.com/betting/news/memphis-texas-prediction-odds-time-2026-college-basketball-picks-wednesday-december-16/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "SportsLine's model reveals its college basketball picks for Memphis vs. No. 2 Texas matchup on Wednesday",
-   "published": "2026-12-16T18:24:35+00:00",
-   "outlets": 1,
-   "score": 0.979
+   "score": 0.725
   },
   {
    "id": "the-santa-claus-rally-looks-in-doubt-here-s-how-to-hedge",
@@ -121,401 +264,122 @@
    "summary": "Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.",
    "published": "2026-12-16T18:19:10+00:00",
    "outlets": 1,
-   "score": 0.975
+   "score": 0.721
   },
   {
-   "id": "banks-record-losing-streak-plunges-sector-into-bear-market-t",
-   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
-   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
-   "source": "CNBC Finance",
-   "topic": "Finance",
-   "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-   "published": "2026-12-16T18:09:56+00:00",
-   "outlets": 1,
-   "score": 0.967
-  },
-  {
-   "id": "don-t-want-to-shell-out-for-skiing-this-holiday-go-sledding",
-   "title": "Don’t Want to Shell Out for Skiing This Holiday? Go Sledding Instead",
-   "link": "https://ww2.kqed.org/news/2026/12/16/dont-want-to-shell-out-for-skiing-this-holidays-go-sledding-instead/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "Everything you need to know to find the best sledding spot in Tahoe.",
-   "published": "2026-12-16T17:07:45+00:00",
-   "outlets": 1,
-   "score": 0.919
-  },
-  {
-   "id": "what-can-a-democrat-controlled-congress-do-with-trump-in-the",
-   "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy…",
-   "published": "2026-12-16T16:45:02+00:00",
-   "outlets": 1,
-   "score": 0.901
-  },
-  {
-   "id": "man-who-plotted-terror-attacks-jailed-for-20-years",
-   "title": "Man who plotted terror attacks jailed for 20 years",
-   "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
-   "published": "2026-12-16T18:44:57+00:00",
-   "outlets": 1,
-   "score": 0.893
-  },
-  {
-   "id": "a-new-maternity-billing-system-starts-jan-1-and-it-s-no-bund",
-   "title": "A new maternity billing system starts Jan. 1 and it's no bundle of joy",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6072178/health-insurance-pregnancy-birth-costs-affordability",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
-   "published": "2026-12-16T16:32:04+00:00",
-   "outlets": 1,
-   "score": 0.892
-  },
-  {
-   "id": "banksy-reveals-he-s-behind-smiley-yellow-balloon-artwork-in",
-   "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
-   "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
-   "published": "2026-12-16T15:33:19+00:00",
-   "outlets": 1,
-   "score": 0.849
-  },
-  {
-   "id": "a-timeline-of-the-karen-read-case",
-   "title": "A timeline of the Karen Read case",
-   "link": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Here's a look at how events have unfolded in the Karen Read case.",
-   "published": "2026-12-16T18:28:14+00:00",
-   "outlets": 1,
-   "score": 0.813
-  },
-  {
-   "id": "us-supreme-court-agrees-to-hear-trump-s-appeal-in-e-jean-car",
-   "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-   "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-   "published": "2026-12-16T16:54:50+00:00",
-   "outlets": 2,
-   "score": 0.804
-  },
-  {
-   "id": "us-envoys-kushner-and-witkoff-attend-largest-ukraine-russia",
-   "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-   "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-   "published": "2026-12-16T14:22:58+00:00",
-   "outlets": 1,
-   "score": 0.801
-  },
-  {
-   "id": "greetings-from-india-s-himalayan-village-dotted-with-ghost-h",
-   "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-   "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-   "source": "NPR World",
-   "topic": "World",
-   "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
-   "published": "2026-12-16T13:58:16+00:00",
-   "outlets": 1,
-   "score": 0.784
-  },
-  {
-   "id": "xbox-s-halo-studios-boss-pierre-hintze-to-exit-bungie-vet-cj",
-   "title": "Xbox’s Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New ‘Halo’ Game Studio Methodical as Narrative Lead (EXCLUSIVE)",
-   "link": "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/",
+   "id": "film-independent-will-not-be-programming-screenings-at-lacma",
+   "title": "Film Independent Will ‘Not Be Programming’ Screenings at LACMA’s New Steve Tisch Theater Amid Epstein Connection",
+   "link": "https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/",
    "source": "Variety",
    "topic": "Entertainment",
-   "summary": "Halo Studios boss Pierre Hintze is exiting the Xbox-owned studio as it continues work on existing “Halo” titles while the newly acquired studio Methodical develops the franchise’s next…",
-   "published": "2026-12-16T18:35:00+00:00",
-   "outlets": 1,
-   "score": 0.681
-  },
-  {
-   "id": "what-creates-a-successful-entrepreneur-early-work-experience",
-   "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-   "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-   "source": "NPR Economy",
-   "topic": "Economy",
-   "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-   "published": "2026-12-16T11:00:00+00:00",
-   "outlets": 1,
-   "score": 0.676
-  },
-  {
-   "id": "utah-qb-devon-dampier-announces-return-heisman-runner-up-com",
-   "title": "Utah QB Devon Dampier announces return: Heisman runner-up coming back to Utes in 2027",
-   "link": "https://www.cbssports.com/college-football/news/utah-devon-dampier-return-2027-heisman-runner-up/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "As the unbeaten Utes gear up for a College Football Playoff run, their Heisman finalist has plans for an encore next season",
-   "published": "2026-12-16T18:24:25+00:00",
+   "summary": "Film Independent will not be programming the new Steve Tisch Theater at the Los Angeles Museum of Art “as previously planned,” the organization confirmed Wednesday. The change in plans…",
+   "published": "2026-12-17T00:24:43+00:00",
    "outlets": 1,
    "score": 0.675
-  },
-  {
-   "id": "you-can-talk-to-muse-on-meta-s-ai-smart-glasses-now",
-   "title": "You can talk to Muse on Meta’s AI smart glasses now",
-   "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible…",
-   "published": "2026-12-16T18:00:15+00:00",
-   "outlets": 1,
-   "score": 0.662
   }
  ],
  "topics": {
-  "U.S.": [
+  "Politics": [
    {
-    "id": "us-states-sue-openai-anthropic-and-google-to-stop-ultrahazar",
-    "title": "US states sue OpenAI, Anthropic and Google to stop 'ultrahazardous' AI",
-    "link": "https://www.bbc.co.uk/news/articles/c3pw4glkp202o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "They want a slew of safety measures to be mandated, such as for AI firms to be liable for harms their models cause.",
-    "published": "2026-12-16T18:25:15+00:00",
+    "id": "u-s-envoys-meet-russian-ukrainian-officials-during-prisoner",
+    "title": "U.S. envoys meet Russian, Ukrainian officials during prisoner swap",
+    "link": "https://www.cbsnews.com/news/russia-ukraine-war-kushner-witkoff-prisoner-swap-second-day/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "President Trump's envoys Jared Kushner and Steve Witkoff met with Russian and Ukrainian officials during a massive prisoner exchange between the warring nations.",
+    "published": "2026-12-17T00:37:15+00:00",
+    "outlets": 1,
+    "score": 1.186
+   },
+   {
+    "id": "a-trump-order-led-to-an-english-only-federal-voter-registrat",
+    "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Civil rights groups argue Trump officials discriminated against naturalized U.S. citizens by removing links to translations of federal voter registration forms and other resources in 20…",
+    "published": "2026-12-16T22:57:06+00:00",
+    "outlets": 1,
+    "score": 1.182
+   },
+   {
+    "id": "supreme-court-to-hear-trump-s-appeal-of-e-jean-carroll-defam",
+    "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "The Supreme Court revived President Trump's challenge to a multi-million dollar jury award won by writer E. Jean Carroll.",
+    "published": "2026-12-16T21:52:47+00:00",
     "outlets": 2,
-    "score": 1.327
+    "score": 0.906
    },
    {
-    "id": "a-blue-5-gallon-bucket-went-viral-over-the-weekend-yep-a-buc",
-    "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media…",
-    "published": "2026-12-16T18:37:36+00:00",
+    "id": "rep-henry-cuellar-who-trump-pardoned-may-now-be-facing-a-cen",
+    "title": "Rep. Henry Cuellar, who Trump pardoned, may now be facing a censure in the House",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081614/henry-cuellar-house-ethics-committee",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "The House ethics committee has recommended the Texas Democrat face a censure vote after concluding he took hundreds of thousands of dollars in \"impermissible payments\" from foreign entities.",
+    "published": "2026-12-16T22:52:15+00:00",
     "outlets": 1,
-    "score": 1.287
+    "score": 0.812
    },
    {
-    "id": "a-timeline-of-the-karen-read-case",
-    "title": "A timeline of the Karen Read case",
-    "link": "https://www.cbsnews.com/news/karen-read-trial-timeline-john-okeefe/",
+    "id": "what-can-a-democrat-controlled-congress-do-with-trump-in-the",
+    "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy…",
+    "published": "2026-12-16T16:45:02+00:00",
+    "outlets": 1,
+    "score": 0.284
+   },
+   {
+    "id": "what-we-know-about-trump-s-conversation-with-china-s-xi-jinp",
+    "title": "What we know about Trump's conversation with China's Xi Jinping on AI safety",
+    "link": "https://www.cbsnews.com/video/what-we-know-about-trumps-conversation-with-chinas-xi-on-ai-safety/",
     "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Here's a look at how events have unfolded in the Karen Read case.",
-    "published": "2026-12-16T18:28:14+00:00",
+    "topic": "Politics",
+    "summary": "President Trump told Reuters on Wednesday that Chinese President Xi Jinping appears \"inclined to do something\" on AI guardrails. CBS News' Ed O'Keefe has more.",
+    "published": "2026-12-17T00:15:42+00:00",
     "outlets": 1,
-    "score": 0.813
-   },
-   {
-    "id": "two-us-air-traffic-controllers-fired-for-leaving-early-befor",
-    "title": "Two US air traffic controllers fired for leaving early before deadly LaGuardia crash",
-    "link": "https://www.bbc.co.uk/news/articles/cw8r7zzyzd43o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "The US transportation department said that they had left work early on the night an Air Canada flight collided with a firefighting truck, killing the two pilots.",
-    "published": "2026-12-16T17:44:39+00:00",
-    "outlets": 1,
-    "score": 0.653
-   },
-   {
-    "id": "ny-attorney-general-probing-nvidia-over-jensen-huang-megaspe",
-    "title": "NY attorney general probing Nvidia over Jensen Huang, Megaspeed",
-    "link": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The AG's office subpoenaed Nvidia in November for documents that could help determine what the company knew about Huang's actions.",
-    "published": "2026-12-16T18:16:49+00:00",
-    "outlets": 1,
-    "score": 0.615
-   },
-   {
-    "id": "supreme-court-won-t-intervene-in-fight-over-transgender-athl",
-    "title": "Supreme Court won't intervene in fight over transgender athlete policy",
-    "link": "https://www.cbsnews.com/news/supreme-court-declines-intervene-washington-transgender-athlete-policy/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Justices Samuel Alito and Clarence Thomas dissented from the Supreme Court's decision.",
-    "published": "2026-12-16T17:53:05+00:00",
-    "outlets": 1,
-    "score": 0.487
-   }
-  ],
-  "Tech": [
-   {
-    "id": "google-to-pay-1-billion-over-kids-privacy-offer-ai-free-sear",
-    "title": "Google to pay $1 billion over kids' privacy, offer AI-free search",
-    "link": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
-    "source": "CBS News",
-    "topic": "Tech",
-    "summary": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
-    "published": "2026-12-16T18:32:56+00:00",
-    "outlets": 1,
-    "score": 1.183
-   },
-   {
-    "id": "russia-used-anthropic-openai-and-meta-tools-to-recruit-forei",
-    "title": "Russia used Anthropic, OpenAI, and Meta tools to recruit foreigners for Putin's war",
-    "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
-    "published": "2026-12-16T18:47:34+00:00",
-    "outlets": 1,
-    "score": 0.998
-   },
-   {
-    "id": "i-tested-several-cases-for-the-switch-2-and-these-are-the-be",
-    "title": "I tested several cases for the Switch 2 and these are the best",
-    "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of…",
-    "published": "2026-12-16T18:31:40+00:00",
-    "outlets": 1,
-    "score": 0.985
-   },
-   {
-    "id": "you-can-talk-to-muse-on-meta-s-ai-smart-glasses-now",
-    "title": "You can talk to Muse on Meta’s AI smart glasses now",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible…",
-    "published": "2026-12-16T18:00:15+00:00",
-    "outlets": 1,
-    "score": 0.662
-   },
-   {
-    "id": "google-s-hard-stance-on-ai-search-in-schools-just-cost-it-1",
-    "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
-    "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "FTC gets Google to cave to parents’ demands on AI search in schools.",
-    "published": "2026-12-16T17:49:10+00:00",
-    "outlets": 1,
-    "score": 0.656
-   },
-   {
-    "id": "google-scraps-plan-to-force-schools-to-allow-ai-summaries-to",
-    "title": "Google scraps plan to force schools to allow AI summaries to use search",
-    "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and…",
-    "published": "2026-12-16T18:37:02+00:00",
-    "outlets": 1,
-    "score": 0.521
-   }
-  ],
-  "World": [
-   {
-    "id": "what-does-the-new-bbc-funding-plan-mean-for-you",
-    "title": "What does the new BBC funding plan mean for you?",
-    "link": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
-    "published": "2026-12-16T16:00:47+00:00",
-    "outlets": 1,
-    "score": 1.129
-   },
-   {
-    "id": "uk-diplomats-call-for-release-of-un-report-on-uae-s-role-in",
-    "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
-    "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent…",
-    "published": "2026-12-16T16:31:39+00:00",
-    "outlets": 1,
-    "score": 0.98
-   },
-   {
-    "id": "man-who-plotted-terror-attacks-jailed-for-20-years",
-    "title": "Man who plotted terror attacks jailed for 20 years",
-    "link": "https://www.bbc.co.uk/news/articles/cmzx9l2w4920o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Ilyas Akhtar's preparations had \"reached an advanced stage and were near completion\", a court hears.",
-    "published": "2026-12-16T18:44:57+00:00",
-    "outlets": 1,
-    "score": 0.893
-   },
-   {
-    "id": "us-supreme-court-agrees-to-hear-trump-s-appeal-in-e-jean-car",
-    "title": "US Supreme Court agrees to hear Trump's appeal in E Jean Carroll case",
-    "link": "https://www.bbc.co.uk/news/articles/c52e8997z3zwo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The US president was ordered in 2024 to pay $83m (£66m) to writer E Jean Carroll for defaming her.",
-    "published": "2026-12-16T16:54:50+00:00",
-    "outlets": 2,
-    "score": 0.804
-   },
-   {
-    "id": "us-envoys-kushner-and-witkoff-attend-largest-ukraine-russia",
-    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
-    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
-    "published": "2026-12-16T14:22:58+00:00",
-    "outlets": 1,
-    "score": 0.801
-   },
-   {
-    "id": "greetings-from-india-s-himalayan-village-dotted-with-ghost-h",
-    "title": "Greetings from India's Himalayan village dotted with 'ghost houses'",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079928/india-ghost-houses",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "In the Himalayas near India's border with China, clusters of concrete structures have sprung up that nobody lives in. The locals call them \"ghost houses.\"",
-    "published": "2026-12-16T13:58:16+00:00",
-    "outlets": 1,
-    "score": 0.784
+    "score": 0.212
    }
   ],
   "Entertainment": [
    {
-    "id": "google-to-pay-record-1-billion-to-settle-federal-case-over-v",
-    "title": "Google to Pay Record $1 Billion to Settle Federal Case Over Violating Child Privacy Rule with AI Chatbot",
-    "link": "https://variety.com/2026/digital/news/google-to-pay-1-billion-ftc-child-privacy-ai-gemini-1236976882/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Google will pay $1 billion to settle a Federal Trade Commission case that claimed the tech giant forced its AI chatbot Gemini onto children without their parents’ consent, marking the…",
-    "published": "2026-12-16T18:46:14+00:00",
-    "outlets": 1,
-    "score": 0.997
-   },
-   {
-    "id": "banksy-reveals-he-s-behind-smiley-yellow-balloon-artwork-in",
-    "title": "Banksy reveals he's behind smiley yellow balloon artwork in Wales",
-    "link": "https://www.bbc.co.uk/news/articles/cw8dvznpd19yo?at_medium=RSS&at_campaign=rss",
+    "id": "new-bbc-licence-fee-plan-for-every-household-set-out-by-cult",
+    "title": "New BBC licence fee plan for every household set out by culture secretary",
+    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
     "source": "BBC Entertainment",
     "topic": "Entertainment",
-    "summary": "The artwork, which Banksy has named \"the office party\", has appeared in Skinner Street in Newport.",
-    "published": "2026-12-16T15:33:19+00:00",
+    "summary": "BBC director general Matt Brittin welcomed the plan saying the BBC now needed to \"reinvent\" how it delivered for the public.",
+    "published": "2026-12-16T21:27:42+00:00",
     "outlets": 1,
-    "score": 0.849
+    "score": 1.097
    },
    {
-    "id": "xbox-s-halo-studios-boss-pierre-hintze-to-exit-bungie-vet-cj",
-    "title": "Xbox’s Halo Studios Boss Pierre Hintze to Exit, Bungie Vet CJ Cowan Joins New ‘Halo’ Game Studio Methodical as Narrative Lead (EXCLUSIVE)",
-    "link": "https://variety.com/2026/gaming/news/halo-studios-pierre-hintze-exits-new-game-bungie-cj-cowan-1236976097/",
+    "id": "clark-gable-resurrected-by-ai-to-star-in-microdrama-actor-s",
+    "title": "Clark Gable Resurrected by AI to Star in Microdrama; Actor’s Son Defends the Choice: ‘A Great Way to Keep My Father’s Legacy Alive’",
+    "link": "https://variety.com/2026/film/news/clarke-gable-resurrected-ai-microdrama-son-defends-choice-1236977414/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Halo Studios boss Pierre Hintze is exiting the Xbox-owned studio as it continues work on existing “Halo” titles while the newly acquired studio Methodical develops the franchise’s next…",
-    "published": "2026-12-16T18:35:00+00:00",
+    "summary": "Clark Gable, the actor known as the “King of Hollywood” who died in 1960, will posthumously star in a new microdrama thanks to AI — a decision his son, John Clark Gable, believes will let…",
+    "published": "2026-12-17T00:48:10+00:00",
     "outlets": 1,
-    "score": 0.681
+    "score": 0.998
+   },
+   {
+    "id": "film-independent-will-not-be-programming-screenings-at-lacma",
+    "title": "Film Independent Will ‘Not Be Programming’ Screenings at LACMA’s New Steve Tisch Theater Amid Epstein Connection",
+    "link": "https://variety.com/2026/film/news/film-independent-lacma-steve-tisch-theater-epstein-1236977322/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Film Independent will not be programming the new Steve Tisch Theater at the Los Angeles Museum of Art “as previously planned,” the organization confirmed Wednesday. The change in plans…",
+    "published": "2026-12-17T00:24:43+00:00",
+    "outlets": 1,
+    "score": 0.675
    },
    {
     "id": "katie-razzall-the-new-150-fee-for-the-bbc-will-be-a-tough-se",
@@ -526,64 +390,222 @@
     "summary": "Why the government and the BBC have a mountain to climb to sell the overhauled TV licence fee to the public.",
     "published": "2026-12-16T15:19:45+00:00",
     "outlets": 1,
-    "score": 0.579
+    "score": 0.621
    },
    {
-    "id": "the-best-songs-of-2026",
-    "title": "The Best Songs of 2026",
-    "link": "https://variety.com/lists/best-songs-of-2026/",
+    "id": "caa-promotes-29-to-agent-and-executive-roles",
+    "title": "CAA Promotes 29 to Agent and Executive Roles",
+    "link": "https://variety.com/2026/film/news/caa-agent-executive-promotions-1236977332/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Not for the first or last time, music was the cure for what ailed us in 2026 — and we’ve compiled 70 songs that aren’t even all called “The Cure” that fit the bill. Following the…",
-    "published": "2026-12-16T18:34:11+00:00",
+    "summary": "Creative Artists Agency has promoted 29 Elevate trainees to agent or executive roles. CAA Elevate is the agency’s next-generation training and practical development curriculum. Those…",
+    "published": "2026-12-17T00:00:36+00:00",
     "outlets": 1,
-    "score": 0.52
+    "score": 0.505
    },
    {
-    "id": "why-the-lucas-museum-leaned-into-rarities-like-star-wars-det",
-    "title": "Why the Lucas Museum Leaned Into Rarities Like ‘Star Wars Detours’ Along with Experimental Films and Docs to Program Its Two Movie Theaters",
-    "link": "https://variety.com/2026/film/features/lucas-museum-star-wars-detours-film-program-theaters-1236975776/",
-    "source": "Variety",
+    "id": "we-had-a-great-chat-new-harry-potter-on-meeting-daniel-radc",
+    "title": "'We had a great chat': New Harry Potter on meeting Daniel Radcliffe",
+    "link": "https://www.bbc.co.uk/news/videos/cqn83d823z4no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
     "topic": "Entertainment",
-    "summary": "George Lucas and movies are practically synonymous. But his new Lucas Museum of Narrative Art in Los Angeles tells a bigger story, featuring priceless Star Wars props and vehicles…",
-    "published": "2026-12-16T18:30:00+00:00",
+    "summary": "The first two episodes of the new Harry Potter adaptation are being released on Christmas Day.",
+    "published": "2026-12-16T19:41:08+00:00",
     "outlets": 1,
-    "score": 0.419
+    "score": 0.407
+   }
+  ],
+  "Local": [
+   {
+    "id": "oakland-approves-a-13-million-police-technology-contract-wit",
+    "title": "Oakland Approves a $13 Million Police Technology Contract With Axon Enterprise",
+    "link": "https://ww2.kqed.org/news/2026/12/16/oakland-approves-a-13-million-police-technology-contract-with-axon-enterprise/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The surveillance company will supply the Oakland Police Department with seven new drones and AI assistant services, in addition to TASER and body camera devices.",
+    "published": "2026-12-17T00:17:54+00:00",
+    "outlets": 1,
+    "score": 0.973
+   },
+   {
+    "id": "so-you-want-to-get-married-on-bart-here-s-how",
+    "title": "So You Want to Get Married on BART — Here’s How",
+    "link": "https://ww2.kqed.org/news/2026/12/16/so-you-want-to-get-married-on-bart-heres-how/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Following BART’s viral announcement inviting couples to get married on a train on Valentine’s Day 2027, KQED spoke with the transit agency to learn what couples need to do to secure a spot…",
+    "published": "2026-12-17T00:04:54+00:00",
+    "outlets": 1,
+    "score": 0.664
+   },
+   {
+    "id": "it-s-official-golden-gate-fields-will-become-a-public-waterf",
+    "title": "It’s Official: Golden Gate Fields Will Become a Public Waterfront Park",
+    "link": "https://ww2.kqed.org/news/2026/12/16/its-official-golden-gate-fields-will-become-a-public-waterfront-park/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Work has long been underway to purchase the shuttered 160-acre racetrack to make it a public park — and funding has now been secured.",
+    "published": "2026-12-17T00:00:57+00:00",
+    "outlets": 1,
+    "score": 0.505
+   },
+   {
+    "id": "rob-bonta-says-independent-investigation-into-olivia-kim-qui",
+    "title": "Rob Bonta Says Independent Investigation Into Olivia Kim Quinn Killing Would Be ‘Premature’",
+    "link": "https://ww2.kqed.org/news/2026/12/16/rob-bonta-says-independent-investigation-into-olivia-kim-quinn-killing-would-be-premature/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The California AG also said he didn’t think there was a conflict of interest in SFPD’s investigation into the fatal shooting by an off-duty federal agent, who is related to a former officer.",
+    "published": "2026-12-16T23:05:25+00:00",
+    "outlets": 1,
+    "score": 0.39
+   },
+   {
+    "id": "trump-administration-moves-to-restrict-states-power-over-coa",
+    "title": "Trump Administration Moves to Restrict States’ Power Over Coastlines",
+    "link": "https://ww2.kqed.org/news/2026/12/16/trump-administration-moves-to-restrict-states-power-over-coastlines/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "San Francisco Bay projects could be affected if the federal push to weaken states’ coastal authority goes through.",
+    "published": "2026-12-16T21:55:58+00:00",
+    "outlets": 1,
+    "score": 0.309
+   },
+   {
+    "id": "6-bay-area-new-year-s-eve-ideas-that-aren-t-the-club-but-als",
+    "title": "6 Bay Area New Year’s Eve Ideas That Aren’t ‘the Club’ (but Also Aren’t ‘Staying Home’)",
+    "link": "https://ww2.kqed.org/news/2026/12/16/new-years-eve-events-2026-san-francisco-bay-area-unexpected/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Spend the last few hours of 2026 at a Prince double feature, meditating in the North Bay or just at home with friends.",
+    "published": "2026-12-16T21:11:23+00:00",
+    "outlets": 1,
+    "score": 0.256
+   }
+  ],
+  "Economy": [
+   {
+    "id": "interest-rate-vote-on-knife-edge-ahead-of-decision",
+    "title": "Interest rate vote on knife-edge ahead of decision",
+    "link": "https://www.bbc.co.uk/news/articles/c6ly7lr2zzr1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Most analysts expect rates to be raised from 4% to 4.25% on Thursday but a rise is not nailed on.",
+    "published": "2026-12-17T00:07:29+00:00",
+    "outlets": 1,
+    "score": 0.964
+   },
+   {
+    "id": "how-is-russia-punching-above-its-economic-weight",
+    "title": "How is Russia punching above its economic weight?",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6079992/how-is-russia-punching-above-its-economic-weight",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "The European Commission has proposed another package of sanctions against Russia over its invasion of Ukraine. So why does Russia with its relatively small economy not seem that bothered?",
+    "published": "2026-12-16T22:54:29+00:00",
+    "outlets": 1,
+    "score": 0.907
+   },
+   {
+    "id": "burnham-to-unveil-10-year-plan-to-put-power-back-into-people",
+    "title": "Burnham to unveil 10-year plan to 'put power back into people's hands'",
+    "link": "https://www.bbc.co.uk/news/articles/cwjd7m7kyke9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The prime minister says the blueprint would be \"the biggest change to running Britain in our lifetimes\".",
+    "published": "2026-12-16T22:31:12+00:00",
+    "outlets": 1,
+    "score": 0.614
+   },
+   {
+    "id": "my-83-a-year-pension-forecast-was-a-shock-it-s-never-too-lat",
+    "title": "My £83 a year pension forecast was a shock - it's never too late to start saving",
+    "link": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
+    "published": "2026-12-17T00:10:30+00:00",
+    "outlets": 1,
+    "score": 0.509
+   },
+   {
+    "id": "what-creates-a-successful-entrepreneur-early-work-experience",
+    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
+    "published": "2026-12-16T11:00:00+00:00",
+    "outlets": 1,
+    "score": 0.345
+   },
+   {
+    "id": "despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+    "title": "Despite near-record taxpayer subsidies, farmers scrape by",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's…",
+    "published": "2026-12-16T09:07:57+00:00",
+    "outlets": 1,
+    "score": 0.24
    }
   ],
   "Sports": [
    {
-    "id": "welsh-teams-not-a-serious-option-to-join-prem",
-    "title": "Welsh teams 'not a serious option' to join Prem",
-    "link": "https://www.bbc.co.uk/sport/rugby-union/articles/c3zxvjvp80yxo?at_medium=RSS&at_campaign=rss",
+    "id": "indiana-vs-byu-prediction-pick-odds-spread-defending-champs",
+    "title": "Indiana vs. BYU prediction, pick, odds, spread: Defending champs carry a grievance into CFP opener",
+    "link": "https://www.cbssports.com/college-football/news/indiana-byu-prediction-picks-cfp-first-round-2026/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The 2026-27 College Football Playoff kicks off Friday night with an intriguing first-round matchup",
+    "published": "2026-12-17T00:04:30+00:00",
+    "outlets": 1,
+    "score": 0.962
+   },
+   {
+    "id": "special-nyoni-impresses-as-youngsters-bring-excitement-back",
+    "title": "'Special' Nyoni impresses as youngsters bring excitement back to Anfield",
+    "link": "https://www.bbc.co.uk/sport/football/articles/ckp800ld82mpo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Sport",
     "topic": "Sports",
-    "summary": "Welsh teams joining the English Prem is \"not a serious option\", says the top flight's chief executive Simon Massie-Taylor.",
-    "published": "2026-12-16T18:28:51+00:00",
+    "summary": "Teenager Trey Nyoni's breakout season continues as he scores a special individual goal to put Liverpool into the EFL Cup semi-finals.",
+    "published": "2026-12-16T23:56:54+00:00",
     "outlets": 1,
-    "score": 0.983
+    "score": 0.956
+   },
+   {
+    "id": "women-s-champions-league-power-rankings-bayern-stun-reigning",
+    "title": "Women's Champions League Power Rankings: Bayern stun reigning champs Barcelona; Chelsea sneak to No. 4",
+    "link": "https://www.cbssports.com/soccer/news/womens-champions-league-power-rankings-bayern-stun-reigning-champs-barcelona-chelsea-sneak-to-no-4/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Here's how the Women's Champions League teams rank after Matchday 6 as we look ahead to the knockout phase",
+    "published": "2026-12-16T23:32:49+00:00",
+    "outlets": 1,
+    "score": 0.646
+   },
+   {
+    "id": "why-arsenal-man-city-enter-play-offs-without-fear",
+    "title": "Why Arsenal & Man City enter play-offs without fear",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c8p3vv946kdvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Manchester City and Arsenal will have expected better campaigns in the Women's Champions League, but they will go into the knockout play-offs confident of progressing further.",
+    "published": "2026-12-17T00:20:59+00:00",
+    "outlets": 1,
+    "score": 0.513
    },
    {
     "id": "memphis-vs-texas-prediction-odds-time-2026-college-basketbal",
     "title": "Memphis vs. Texas prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 16",
-    "link": "https://www.cbssports.com/betting/news/memphis-texas-prediction-odds-time-2026-college-basketball-picks-wednesday-december-16/",
+    "link": "https://www.cbssports.com/betting/news/memphis-texas-prediction-odds-time-2026-college-basketball-picks-best-bets-wednesday-december-16/",
     "source": "CBS Sports",
     "topic": "Sports",
     "summary": "SportsLine's model reveals its college basketball picks for Memphis vs. No. 2 Texas matchup on Wednesday",
-    "published": "2026-12-16T18:24:35+00:00",
+    "published": "2026-12-16T23:30:21+00:00",
     "outlets": 1,
-    "score": 0.979
-   },
-   {
-    "id": "utah-qb-devon-dampier-announces-return-heisman-runner-up-com",
-    "title": "Utah QB Devon Dampier announces return: Heisman runner-up coming back to Utes in 2027",
-    "link": "https://www.cbssports.com/college-football/news/utah-devon-dampier-return-2027-heisman-runner-up/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "As the unbeaten Utes gear up for a College Football Playoff run, their Heisman finalist has plans for an encore next season",
-    "published": "2026-12-16T18:24:25+00:00",
-    "outlets": 1,
-    "score": 0.675
+    "score": 0.492
    },
    {
     "id": "after-slow-revolution-england-run-the-bullring",
@@ -594,32 +616,157 @@
     "summary": "A year in the making, England's new era could not face a tougher start than reigning world champions South Africa at the intimidating Wanderers, writes Stephan Shemilt.",
     "published": "2026-12-16T17:30:54+00:00",
     "outlets": 1,
-    "score": 0.646
+    "score": 0.478
+   }
+  ],
+  "World": [
+   {
+    "id": "cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+    "title": "Cuba frees 700 prisoners as Trump turns up pressure",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081167/cuba-frees-700-prisoners-as-trump-turns-up-pressure",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "Cuba has pardoned over 700 prisoners, including political detainees, in a major government clemency move amid increasing US political pressure and military threats",
+    "published": "2026-12-16T23:35:16+00:00",
+    "outlets": 1,
+    "score": 0.939
    },
    {
-    "id": "thursday-night-football-prediction-odds-time-49ers-vs-charg",
-    "title": "'Thursday Night Football' prediction, odds, time: 49ers vs. Chargers picks by expert who's on 23-7 roll",
-    "link": "https://www.cbssports.com/betting/news/thursday-night-football-prediction-odds-time-49ers-chargers-expert-picks/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Micah Roberts reveals his picks for San Francisco 49ers vs. Los Angeles Chargers in the 2026 Week 15 'Thursday Night Football' matchup",
-    "published": "2026-12-16T18:22:32+00:00",
-    "outlets": 1,
-    "score": 0.515
+    "id": "us-envoys-kushner-and-witkoff-attend-largest-ukraine-russia",
+    "title": "US envoys Kushner and Witkoff attend largest Ukraine-Russia prisoner swap",
+    "link": "https://www.bbc.co.uk/news/articles/cwdr18prkzj2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Over 2,000 prisoners-of-war were swapped between Tuesday and Wednesday in Belarus - the largest exchange of its kind since the start of Russia's war.",
+    "published": "2026-12-17T00:32:31+00:00",
+    "outlets": 2,
+    "score": 0.911
    },
    {
-    "id": "fifa-to-revamp-peace-prize-after-trump-controversy",
-    "title": "Fifa to revamp Peace Prize after Trump controversy",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm0ev00gwz47o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "The Fifa Peace Prize will not be awarded this year and it is to be reimagined after being controversially given to US President Donald Trump 12 months ago.",
-    "published": "2026-12-16T16:06:39+00:00",
+    "id": "four-un-peacekeepers-killed-by-israeli-artillery-in-southern",
+    "title": "Four UN peacekeepers killed by Israeli artillery in southern Syria, agency says",
+    "link": "https://www.bbc.co.uk/news/articles/c6j9mkke711no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "The Israeli military says the Nepalese peacekeepers were killed when artillery fire “inadvertently” hit a UN position in the Golan Heights.",
+    "published": "2026-12-16T20:46:34+00:00",
     "outlets": 1,
-    "score": 0.459
+    "score": 0.816
+   },
+   {
+    "id": "what-does-the-new-bbc-funding-plan-mean-for-you",
+    "title": "What does the new BBC funding plan mean for you?",
+    "link": "https://www.bbc.co.uk/news/videos/cq33gxxmyev2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The proposed changes will come into force at the start of 2028, when the BBC's new Royal Charter begins.",
+    "published": "2026-12-16T16:00:47+00:00",
+    "outlets": 1,
+    "score": 0.749
+   },
+   {
+    "id": "uk-diplomats-call-for-release-of-un-report-on-uae-s-role-in",
+    "title": "UK diplomats call for release of UN report on UAE’s role in Sudan civil war",
+    "link": "https://www.theguardian.com/world/2026/dec/16/uk-diplomats-united-nations-report-uae-sudan-civil-war",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Delayed report claims United Arab Emirates armed factions and mercenaries in defiance of UN arms embargo The UK mission at the United Nations in New York is pressing for the urgent…",
+    "published": "2026-12-16T16:31:39+00:00",
+    "outlets": 1,
+    "score": 0.725
+   },
+   {
+    "id": "morning-edition-hosts-revisit-their-favorite-interviews-of",
+    "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
+    "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "Curious what we talked about this year beyond the headlines? Here are eight Morning Edition interviews worth a second listen.",
+    "published": "2026-12-16T20:51:51+00:00",
+    "outlets": 1,
+    "score": 0.565
+   }
+  ],
+  "U.S.": [
+   {
+    "id": "q-was-deported-before-she-could-apply-for-asylum-months-late",
+    "title": "Q was deported before she could apply for asylum. Months later, she was fatally beaten",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6072462/q-was-deported-before-she-could-apply-for-asylum-months-later-she-was-fatally-beaten",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "A trans woman was killed just months after she was deported from the U.S. to her native Venezuela.",
+    "published": "2026-12-16T22:38:59+00:00",
+    "outlets": 1,
+    "score": 0.896
+   },
+   {
+    "id": "north-carolina-road-rage-incident-caught-on-camera",
+    "title": "North Carolina road rage incident caught on camera",
+    "link": "https://www.cbsnews.com/video/north-carolina-road-rage-incident-caught-on-camera/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "The driver of an SUV in North Carolina has been accused of assault with a deadly weapon after he was caught on camera repeatedly ramming another vehicle on the highway. Skyler Henry reports.",
+    "published": "2026-12-17T00:34:38+00:00",
+    "outlets": 1,
+    "score": 0.816
+   },
+   {
+    "id": "us-immigration-agent-charged-in-alex-pretti-s-death-continue",
+    "title": "US immigration agent charged in Alex Pretti's death continues to avoid arrest",
+    "link": "https://www.bbc.co.uk/news/articles/c8wy599yl94no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "A nationwide arrest warrant has been issued for Jesus Ochoa, who has been charged with murder over the killing of the US citizen.",
+    "published": "2026-12-16T19:26:16+00:00",
+    "outlets": 1,
+    "score": 0.763
+   },
+   {
+    "id": "nvidia-boss-huang-admitted-more-sexual-encounters-with-forei",
+    "title": "Nvidia boss Huang admitted more sexual encounters with foreigners to members of US Congress",
+    "link": "https://www.bbc.co.uk/news/articles/crly5ke0gx7eo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "It is likely to intensify scrutiny of Huang just weeks after he was reinstated as the AI giant's chief executive.",
+    "published": "2026-12-17T00:18:13+00:00",
+    "outlets": 1,
+    "score": 0.671
+   },
+   {
+    "id": "how-a-1-billion-dollar-gift-will-transform-food-banks",
+    "title": "How a $1 billion dollar gift will transform food banks",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081323/how-a-1-billion-dollar-gift-will-transform-food-banks",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "NPR's Ailsa Chang talks with Christie Jordan, CEO of the Food Bank of Northeast Arkansas, about how a new gift from philanthropist MacKenzie Scott will affect their operations.",
+    "published": "2026-12-16T21:46:35+00:00",
+    "outlets": 1,
+    "score": 0.591
+   },
+   {
+    "id": "a-blue-5-gallon-bucket-went-viral-over-the-weekend-yep-a-buc",
+    "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "When 26-year-old Carter Nelson's dad saw a problem with the classic 5-gallon bucket, Nelson, an entrepreneur in Minneapolis, got to work. He designed a new one — and now, social media…",
+    "published": "2026-12-16T18:37:36+00:00",
+    "outlets": 1,
+    "score": 0.501
    }
   ],
   "Finance": [
+   {
+    "id": "charles-schwab-s-thinkorswim-trading-platform-experiencing-o",
+    "title": "Charles Schwab's Thinkorswim trading platform experiencing outage",
+    "link": "https://www.cnbc.com/2026/12/16/charles-schwab-thinkorswim-trading-platform-issue.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "Users of the online trading platform's desktop version reported issues Wednesday morning. The company confirmed it was aware of the issues in the afternoon.",
+    "published": "2026-12-16T22:11:21+00:00",
+    "outlets": 1,
+    "score": 0.875
+   },
    {
     "id": "the-santa-claus-rally-looks-in-doubt-here-s-how-to-hedge",
     "title": "The 'Santa Claus' rally looks in doubt. Here's how to hedge",
@@ -629,7 +776,18 @@
     "summary": "Mike Khouw shows how a January put spread on QQQ could cushion a further tech sell-off, with protection capped below the lower strike.",
     "published": "2026-12-16T18:19:10+00:00",
     "outlets": 1,
-    "score": 0.975
+    "score": 0.721
+   },
+   {
+    "id": "pirro-slams-jpmorgan-chase-capital-one-for-debanking-trump-b",
+    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
+    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "U.S. Attorney Jeanine Pirro accused JPMorgan Chase and Capital One of debanking Trump and other customers over political and religious beliefs.",
+    "published": "2026-12-16T23:48:39+00:00",
+    "outlets": 1,
+    "score": 0.655
    },
    {
     "id": "banks-record-losing-streak-plunges-sector-into-bear-market-t",
@@ -638,20 +796,9 @@
     "source": "CNBC Finance",
     "topic": "Finance",
     "summary": "Two bank ETFs fell for 12 straight sessions through Tuesday’s close as investors weighed a flattening Treasury yield curve and cybersecurity risks.",
-    "published": "2026-12-16T18:09:56+00:00",
+    "published": "2026-12-16T22:44:02+00:00",
     "outlets": 1,
-    "score": 0.967
-   },
-   {
-    "id": "prediction-markets-see-a-lower-likelihood-of-the-s-p-500-end",
-    "title": "Prediction markets see a lower likelihood of the S&P 500 ending the year in positive territory",
-    "link": "https://www.cnbc.com/2026/12/15/prediction-markets-sp-500-year-end-performance.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "There is a seven-in-10 chance that the S&P 500 ends the year in the green, but that's down from more than 90% odds earlier this month.",
-    "published": "2026-12-15T19:25:23+00:00",
-    "outlets": 1,
-    "score": 0.241
+    "score": 0.473
    },
    {
     "id": "coinbase-launches-stock-perpetual-futures-for-u-s-customers",
@@ -665,17 +812,6 @@
     "score": 0.241
    },
    {
-    "id": "new-york-fed-president-williams-points-to-more-rate-hikes-ci",
-    "title": "New York Fed President Williams points to more rate hikes, cites AI's impact",
-    "link": "https://www.cnbc.com/2026/12/15/rate-hikes-ai-new-york-fed-williams.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "Williams expressed confidence that inflation will continue to drift lower, but sees the central bank needing to continue to hike.",
-    "published": "2026-12-15T20:34:26+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
     "id": "as-the-ai-trade-cracks-apple-s-options-are-doing-something-u",
     "title": "As the AI trade cracks, Apple's options are doing something unusual. Here's one way to play it",
     "link": "https://www.cnbc.com/2026/12/15/as-the-ai-trade-cracks-apples-options-are-doing-something-unusual-heres-one-way-to-play-it.html",
@@ -687,140 +823,72 @@
     "score": 0.184
    }
   ],
-  "Local": [
+  "Tech": [
    {
-    "id": "don-t-want-to-shell-out-for-skiing-this-holiday-go-sledding",
-    "title": "Don’t Want to Shell Out for Skiing This Holiday? Go Sledding Instead",
-    "link": "https://ww2.kqed.org/news/2026/12/16/dont-want-to-shell-out-for-skiing-this-holidays-go-sledding-instead/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Everything you need to know to find the best sledding spot in Tahoe.",
-    "published": "2026-12-16T17:07:45+00:00",
+    "id": "this-compact-45w-power-bank-with-two-built-in-cables-is-down",
+    "title": "This compact 45W power bank with two built-in cables is down to $30",
+    "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through…",
+    "published": "2026-12-16T21:57:51+00:00",
     "outlets": 1,
-    "score": 0.919
+    "score": 0.866
    },
    {
-    "id": "6-bay-area-new-year-s-eve-ideas-that-aren-t-the-club-but-als",
-    "title": "6 Bay Area New Year’s Eve Ideas That Aren’t ‘the Club’ (but Also Aren’t ‘Staying Home’)",
-    "link": "https://ww2.kqed.org/news/2026/12/16/new-years-eve-events-2026-san-francisco-bay-area-unexpected/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Spend the last few hours of 2026 at a Prince double feature, meditating in the North Bay or just at home with friends.",
-    "published": "2026-12-16T15:00:00+00:00",
+    "id": "lg-tv-firmware-suggests-performance-tuned-for-reviews-site-n",
+    "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+    "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+    "published": "2026-12-16T19:46:55+00:00",
     "outlets": 1,
-    "score": 0.57
+    "score": 0.776
    },
    {
-    "id": "best-of-2026-san-francisco-quietly-pulls-back-911-peer-respo",
-    "title": "Best of 2026: San Francisco Quietly Pulls Back 911 Peer Responders",
-    "link": "https://ww2.kqed.org/news/2026/12/16/best-of-2026-san-francisco-quietly-pulls-back-911-peer-responders/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "All week, we're bringing you the best of The Bay's episodes in 2026.",
-    "published": "2026-12-16T11:00:00+00:00",
-    "outlets": 1,
-    "score": 0.356
-   },
-   {
-    "id": "nvidia-and-ramageddon-why-gamers-are-beefing-with-ai",
-    "title": "Nvidia and RAMageddon: Why Gamers Are Beefing With AI",
-    "link": "https://ww2.kqed.org/news/2026/12/16/nvidia-and-ramageddon-why-gamers-are-beefing-with-ai/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "There’s a global memory chip shortage right now, thanks to AI. We dive into the growing rift between video game fans and the AI industry – and what’s fueling RAMmageddon.",
-    "published": "2026-12-16T11:00:00+00:00",
-    "outlets": 1,
-    "score": 0.288
-   },
-   {
-    "id": "san-francisco-educators-demand-independent-investigation-int",
-    "title": "San Francisco Educators Demand Independent Investigation Into Olivia Kim Quinn Shooting",
-    "link": "https://ww2.kqed.org/news/2026/12/15/san-francisco-educators-demand-independent-investigation-into-olivia-kim-quinn-shooting/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Teachers union, along with local and state representatives, rally to demand state attorney general’s office launch investigation.",
-    "published": "2026-12-16T05:22:53+00:00",
-    "outlets": 1,
-    "score": 0.182
-   },
-   {
-    "id": "san-francisco-ice-chief-to-testify-in-federal-court-over-all",
-    "title": "San Francisco ICE Chief to Testify in Federal Court Over Alleged Illegal Arrests",
-    "link": "https://ww2.kqed.org/news/2026/12/15/san-francisco-ice-chief-to-testify-in-federal-court-over-alleged-illegal-arrests/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The hearing probes a recent surge of immigration-related arrests in the Bay Area.",
-    "published": "2026-12-16T00:52:24+00:00",
-    "outlets": 1,
-    "score": 0.125
-   }
-  ],
-  "Politics": [
-   {
-    "id": "what-can-a-democrat-controlled-congress-do-with-trump-in-the",
-    "title": "What can a Democrat-controlled Congress do with Trump in the White House?",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6080365/what-can-a-democrat-controlled-congress-do-with-trump-in-the-white-house",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "The New York Times Chief Congressional Correspondent Carl Hulse takes stock of the dramatic changes coming to Washington in January, as Democrats control the House and Senate with healthy…",
-    "published": "2026-12-16T16:45:02+00:00",
-    "outlets": 1,
-    "score": 0.901
-   },
-   {
-    "id": "democrats-want-to-tax-ai-data-centers-as-utility-bills-climb",
-    "title": "Democrats want to tax AI data centers as utility bills climb",
-    "link": "https://www.cbsnews.com/news/democrats-ai-data-center-tax-utility-bills/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "New legislation would tax data centers based on their energy use, potentially raising hundreds of millions of dollars.",
-    "published": "2026-12-16T17:51:25+00:00",
-    "outlets": 1,
-    "score": 0.408
-   },
-   {
-    "id": "top-prosecutor-accuses-big-banks-of-debanking-trump-supporte",
-    "title": "Top prosecutor accuses big banks of \"debanking\" Trump supporters",
-    "link": "https://www.cbsnews.com/news/debanking-report-jeanine-pirro-big-banks-trump/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "The top federal prosecutor in Washington, D.C., accused some of the nation's largest banks of discriminating against right-leaning businesses, nonprofits and individuals.",
-    "published": "2026-12-16T17:24:03+00:00",
-    "outlets": 1,
-    "score": 0.344
-   },
-   {
-    "id": "screwed-up-situation-firm-tied-to-lutnick-has-secretive-pen",
-    "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6050906/rare-earth-lutnick-commerce-mine",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "With funding from Lutnick's Department of Commerce, and money raised by his former firm on Wall Street, USA Rare Earth vaulted to the top.",
-    "published": "2026-12-16T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.338
-   },
-   {
-    "id": "speaker-mike-johnson-delivers-farewell-speech",
-    "title": "Speaker Mike Johnson delivers farewell speech",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6079912/speaker-mike-johnson-delivers-farewell-speech",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Mike Johnson delivered his final floor speech as speaker of the House, using the occasion to reflect on an extraordinary three years in which he held the role.",
-    "published": "2026-12-16T09:04:12+00:00",
-    "outlets": 1,
-    "score": 0.261
-   },
-   {
-    "id": "bbc-lawyers-to-question-trump-under-oath-next-month-in-defam",
-    "title": "BBC lawyers to question Trump under oath next month in defamation case",
-    "link": "https://www.npr.org/2026/12/15/nx-s1-6080124/trump-bbc-deposition-defamation-lawsuit",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "While he has testified in lawsuits numerous times, it will be the first time Trump has been deposed for any litigation while serving in office.",
-    "published": "2026-12-15T22:37:17+00:00",
+    "id": "google-says-it-will-let-schools-turn-off-its-ai-features-fol",
+    "title": "Google says it will let schools turn off its AI features following a $1B settlement",
+    "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement",
+    "source": "NPR",
+    "topic": "Tech",
+    "summary": "Google said it will let schools turn off AI features in its search engine following a $1 billion settlement with the FTC, which accused the tech giant of deceptively integrating AI into…",
+    "published": "2026-12-17T00:27:00+00:00",
     "outlets": 2,
-    "score": 0.176
+    "score": 0.764
+   },
+   {
+    "id": "apple-vision-pro-availability-has-reportedly-dried-up-at-mos",
+    "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+    "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses…",
+    "published": "2026-12-16T22:59:38+00:00",
+    "outlets": 1,
+    "score": 0.628
+   },
+   {
+    "id": "state-department-officials-sounded-alarm-about-chip-smugglin",
+    "title": "State Department officials sounded alarm about chip smuggling to China, cable reveals",
+    "link": "https://www.cbsnews.com/video/state-department-officials-sounded-alarm-about-chip-smuggling-to-china-cable-reveals/",
+    "source": "CBS News",
+    "topic": "Tech",
+    "summary": "Officials from the State Department in Taiwan sounded the alarm six months ago over \"industrial-scale\" smuggling of AI chips to China, a cable reviewed by CBS News reveals. Josh Boswell…",
+    "published": "2026-12-17T00:32:38+00:00",
+    "outlets": 1,
+    "score": 0.622
+   },
+   {
+    "id": "russia-lured-foreigners-to-fight-in-ukraine-using-silicon-va",
+    "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+    "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "US tech firms found Russian recruiters using their AI and social media tools.",
+    "published": "2026-12-16T18:47:34+00:00",
+    "outlets": 1,
+    "score": 0.509
    }
   ],
   "Health": [
@@ -833,7 +901,7 @@
     "summary": "For patients who are expecting a baby, the scheduled Jan. 1 switch to à la carte maternity care billing may result in more copayments and higher out-of-pocket costs.",
     "published": "2026-12-16T16:32:04+00:00",
     "outlets": 1,
-    "score": 0.892
+    "score": 0.66
    },
    {
     "id": "how-indiana-businesses-got-republicans-and-democrats-to-tack",
@@ -847,74 +915,6 @@
     "score": 0.241
    }
   ],
-  "Economy": [
-   {
-    "id": "what-creates-a-successful-entrepreneur-early-work-experience",
-    "title": "What creates a successful entrepreneur? Early work experience may matter more than startup money",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/16/g-s1-158956/what-creates-a-successful-entrepreneur-early-work-experience-may-matter-more-than-startup-money",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "A sweeping study of nearly 10 million American founders suggests early-career experience may matter more than financing in determining who starts a successful business.",
-    "published": "2026-12-16T11:00:00+00:00",
-    "outlets": 1,
-    "score": 0.676
-   },
-   {
-    "id": "uk-inflation-rate-holds-steady-as-cheaper-fuel-offsets-highe",
-    "title": "UK inflation rate holds steady as cheaper fuel offsets higher food costs",
-    "link": "https://www.bbc.co.uk/news/articles/ck1ewx698w3qo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Lower prices for diesel and petrol have helped offset higher inflation in food and clothing, the Office for National Statistics said.",
-    "published": "2026-12-16T09:11:30+00:00",
-    "outlets": 1,
-    "score": 0.618
-   },
-   {
-    "id": "new-bbc-licence-fee-plan-for-every-household-set-out-by-nand",
-    "title": "New BBC licence fee plan for every household set out by Nandy",
-    "link": "https://www.bbc.co.uk/news/articles/cq782p35yp4ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "BBC director general Matt Brittin said the announcement brought \"clarity\" and welcomed the move to expand payments to all households.",
-    "published": "2026-12-16T18:20:26+00:00",
-    "outlets": 1,
-    "score": 0.514
-   },
-   {
-    "id": "what-is-happening-to-uk-prices",
-    "title": "What is happening to UK prices?",
-    "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
-    "published": "2026-12-16T12:28:25+00:00",
-    "outlets": 1,
-    "score": 0.502
-   },
-   {
-    "id": "despite-near-record-taxpayer-subsidies-farmers-scrape-by",
-    "title": "Despite near-record taxpayer subsidies, farmers scrape by",
-    "link": "https://www.npr.org/2026/12/16/nx-s1-6058040/despite-near-record-taxpayer-subsidies-farmers-scrape-by",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "Federal farm subsidies hit near-record levels this year, accounting for more than a third of farm income. Farmers say the payments didn't make up for money lost over President Trump's…",
-    "published": "2026-12-16T09:07:57+00:00",
-    "outlets": 1,
-    "score": 0.425
-   },
-   {
-    "id": "travelodge-criticised-for-ending-bookings-for-rough-sleepers",
-    "title": "Travelodge criticised for ending bookings for rough sleepers",
-    "link": "https://www.bbc.co.uk/news/articles/c91436106dleo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "The budget chain said their hotels were not suitable places to house people brought in from the streets who often had \"complex needs\".",
-    "published": "2026-12-16T14:12:01+00:00",
-    "outlets": 1,
-    "score": 0.338
-   }
-  ],
   "Science": [
    {
     "id": "science-has-debunked-the-so-called-curse-of-the-drummer",
@@ -925,7 +925,7 @@
     "summary": "In the 1984 movie This Is Spinal Tap , the band's drummers die mysterious, premature deaths. Scientists took a look at whether the \"curse of the drummer\" holds up in real-world metal bands.",
     "published": "2026-12-16T00:01:38+00:00",
     "outlets": 1,
-    "score": 0.391
+    "score": 0.35
    },
    {
     "id": "very-random-trump-s-truth-social-venture-is-merging-with-a",
@@ -937,28 +937,6 @@
     "published": "2026-12-15T10:00:00+00:00",
     "outlets": 1,
     "score": 0.241
-   },
-   {
-    "id": "a-north-carolina-county-uses-a-dog-to-smell-for-water-pollut",
-    "title": "A North Carolina county uses a dog to smell for water pollution",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-6068176/a-dog-is-used-to-smell-for-water-pollution-by-a-north-carolina-county",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "Waste water pollution can be hard to detect. In one North Carolina county, a dog is helping out.",
-    "published": "2026-12-14T21:57:08+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
-    "id": "brazil-s-chief-raoni-who-took-the-fight-for-the-amazon-globa",
-    "title": "Brazil's Chief Raoni, who took the fight for the Amazon global, dies at 94",
-    "link": "https://www.npr.org/2026/12/14/nx-s1-5884852/brazil-chief-raoni-dies",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "Chief Raoni Metuktire became a global symbol of the fight to protect the Amazon and Indigenous rights over decades of advocacy.",
-    "published": "2026-12-14T19:04:49+00:00",
-    "outlets": 1,
-    "score": 0.149
    }
   ]
  }
