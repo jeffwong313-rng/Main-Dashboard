@@ -1,61 +1,182 @@
 {
- "generated": "2026-12-19T14:30:42+00:00",
- "generatedLocal": "2026-12-19 06:30",
+ "generated": "2026-12-19T21:58:43+00:00",
+ "generatedLocal": "2026-12-19 13:58",
  "top": [
   {
-   "id": "the-missing-fianc-e-post-mortem",
-   "title": "The Missing Fiancée | Post Mortem",
-   "link": "https://www.cbsnews.com/video/121926-48-hours-post-mortem-episode-9/",
+   "id": "mlb-commissioner-tells-clubs-that-special-pride-night-unifor",
+   "title": "MLB Commissioner Tells Clubs That Special Pride Night Uniforms No Longer Allowed",
+   "link": "https://ww2.kqed.org/news/2026/12/19/mlb-commissioner-tells-clubs-that-special-pride-night-uniforms-no-longer-allowed/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "The direction from Commissioner Rob Manfred comes months after some players on the San Francisco Giants sparked backlash when they wrote Bible verses on Pride-themed caps.",
+   "published": "2026-12-19T20:50:49+00:00",
+   "outlets": 3,
+   "score": 1.53
+  },
+  {
+   "id": "rubio-says-somali-refugees-are-a-threat-moves-to-deport-thou",
+   "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+   "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for…",
+   "published": "2026-12-19T21:00:36+00:00",
+   "outlets": 1,
+   "score": 1.239
+  },
+  {
+   "id": "diplomats-sounded-alarms-before-firm-added-to-chip-smuggling",
+   "title": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+   "link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
    "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "\"48 Hours\" correspondents Anne-Marie Green and Natalie Morales discuss the case of Laura Costa, who went missing while on vacation with her fiancé, Luis Akay. Police discovered…",
-   "published": "2026-12-20T00:00:00+00:00",
+   "topic": "Tech",
+   "summary": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of…",
+   "published": "2026-12-19T21:52:31+00:00",
    "outlets": 1,
-   "score": 1.2
+   "score": 1.194
   },
   {
-   "id": "these-widows-lost-nearly-everything-they-want-to-ensure-that",
-   "title": "These widows lost nearly everything. They want to ensure that never happens to others",
-   "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-   "source": "NPR World",
+   "id": "romania-accuses-russia-of-attacking-three-cargo-ships-in-nat",
+   "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+   "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
    "topic": "World",
-   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-   "published": "2026-12-19T11:58:09+00:00",
+   "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+   "published": "2026-12-19T17:22:40+00:00",
    "outlets": 1,
-   "score": 1.145
+   "score": 1.033
   },
   {
-   "id": "cambridge-chancellor-denies-misconduct-towards-students-afte",
-   "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-   "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-   "published": "2026-12-19T10:25:40+00:00",
-   "outlets": 1,
-   "score": 1.06
-  },
-  {
-   "id": "where-to-watch-miami-vs-texas-tech-college-football-playoff",
-   "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-   "link": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
+   "id": "what-s-next-for-tennessee-josh-heupel-must-reckon-with-costl",
+   "title": "What's next for Tennessee? Josh Heupel must reckon with costly decision, roll with George MacIntyre at QB",
+   "link": "https://www.cbssports.com/college-football/news/tennessee-josh-heupel-costly-decision-george-macintyre-qb/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
-   "published": "2026-12-19T14:23:59+00:00",
+   "summary": "A gut-wrenching loss sends Tennessee into offseason mode with plenty of questions, but the quarterback shouldn't be one of them",
+   "published": "2026-12-19T21:53:09+00:00",
    "outlets": 1,
-   "score": 0.994
+   "score": 0.995
   },
   {
-   "id": "funeral-home-worker-sevada-aiming-to-shock-littler",
-   "title": "Funeral home worker Sevada aiming to shock Littler",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss",
+   "id": "strictly-come-dancing-crowns-its-latest-winner",
+   "title": "Strictly Come Dancing crowns its latest winner",
+   "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
+   "topic": "Entertainment",
+   "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+   "published": "2026-12-19T21:49:01+00:00",
+   "outlets": 1,
+   "score": 0.992
+  },
+  {
+   "id": "review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-a",
+   "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+   "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+   "source": "Ars Technica",
+   "topic": "Tech",
+   "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+   "published": "2026-12-19T21:46:30+00:00",
+   "outlets": 1,
+   "score": 0.99
+  },
+  {
+   "id": "iowa-moves-on-in-cfp-after-late-drop-dooms-tennessee",
+   "title": "Iowa moves on in CFP after late drop dooms Tennessee",
+   "link": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
+   "published": "2026-12-19T21:15:56+00:00",
+   "outlets": 1,
+   "score": 0.965
+  },
+  {
+   "id": "scarlett-johansson-signed-on-for-batman-2-because-she-d-been",
+   "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+   "link": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was…",
+   "published": "2026-12-19T20:39:04+00:00",
+   "outlets": 1,
+   "score": 0.936
+  },
+  {
+   "id": "gakpo-nets-twice-as-liverpool-beat-spurs-to-keep-pressure-on",
+   "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "topic": "Sports",
-   "summary": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
-   "published": "2026-12-19T13:30:33+00:00",
+   "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+   "published": "2026-12-19T20:17:15+00:00",
    "outlets": 1,
-   "score": 0.951
+   "score": 0.919
+  },
+  {
+   "id": "top-democrat-outraged-by-us-plan-to-ship-6bn-in-arms-to-isra",
+   "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+   "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+   "published": "2026-12-19T19:12:38+00:00",
+   "outlets": 1,
+   "score": 0.871
+  },
+  {
+   "id": "first-lady-melania-trump-calls-anti-trump-republican-s-epste",
+   "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+   "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+   "published": "2026-12-19T20:38:17+00:00",
+   "outlets": 1,
+   "score": 0.838
+  },
+  {
+   "id": "potential-cross-country-storm-threatens-holiday-travel-ahead",
+   "title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+   "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country",
+   "published": "2026-12-19T21:50:38+00:00",
+   "outlets": 1,
+   "score": 0.822
+  },
+  {
+   "id": "these-are-our-favorite-on-sale-gifts-you-can-still-grab-ahea",
+   "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+   "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of…",
+   "published": "2026-12-19T18:00:18+00:00",
+   "outlets": 1,
+   "score": 0.82
+  },
+  {
+   "id": "michigan-state-vs-gonzaga-prediction-pick-odds-spread-sparta",
+   "title": "Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup",
+   "link": "https://www.cbssports.com/college-basketball/news/michigan-state-gonzaga-prediction-pick-odds-spread-acrisure/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "The No. 4-ranked Spartans carry a six-game winning streak into Palm Springs, while an unranked Mark Few squad searches for a signature upset to turn around its season",
+   "published": "2026-12-19T21:50:15+00:00",
+   "outlets": 1,
+   "score": 0.685
+  },
+  {
+   "id": "injury-ravaged-thunder-lose-mitchell-for-year-with-torn-acl",
+   "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
+   "link": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
+   "published": "2026-12-19T21:15:56+00:00",
+   "outlets": 1,
+   "score": 0.665
   },
   {
    "id": "congress-passes-first-farm-bill-in-eight-years-updating-subs",
@@ -66,424 +187,189 @@
    "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
    "published": "2026-12-19T12:37:34+00:00",
    "outlets": 1,
-   "score": 0.91
+   "score": 0.626
   },
   {
-   "id": "howard-lutnick-had-a-rough-week-before-congress-what-did-his",
-   "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6085202/howard-lutnick-had-a-rough-week-before-congress-what-did-his-testimony-reveal",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?",
-   "published": "2026-12-19T12:37:34+00:00",
+   "id": "haaland-scores-twice-as-man-city-beat-hull-to-keep-pressure",
+   "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+   "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to…",
+   "published": "2026-12-19T20:00:18+00:00",
    "outlets": 1,
-   "score": 0.91
+   "score": 0.625
   },
   {
-   "id": "trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
-   "title": "Trump aims to cement lax methane rules for oil and gas",
-   "link": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
-   "published": "2026-12-19T12:15:32+00:00",
-   "outlets": 1,
-   "score": 0.893
-  },
-  {
-   "id": "lowell-high-school-honors-olivia-kim-quinn-one-week-after-fa",
-   "title": "Lowell High School Honors Olivia Kim Quinn One Week After Fatal Shooting By CBP Officer",
-   "link": "https://ww2.kqed.org/news/2026/12/19/lowell-high-school-honors-olivia-kim-quinn-one-week-after-fatal-shooting-by-cbp-officer/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "Co-workers and students described the San Francisco woman at a vigil Friday as a patient and caring educator and a supplier of endless snacks.",
-   "published": "2026-12-19T12:00:00+00:00",
-   "outlets": 1,
-   "score": 0.882
-  },
-  {
-   "id": "luigi-mangione-sentenced-to-more-than-35-years-in-prison-for",
-   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-   "published": "2026-12-19T04:22:42+00:00",
-   "outlets": 2,
-   "score": 0.853
-  },
-  {
-   "id": "19-migrants-including-9-children-dead-in-shipwreck-off-itali",
-   "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
-   "link": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
+   "id": "waltz-if-u-s-intervenes-in-cuba-its-people-will-be-far-bette",
+   "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+   "link": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
    "source": "CBS News",
    "topic": "U.S.",
-   "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-   "published": "2026-12-19T14:06:46+00:00",
+   "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+   "published": "2026-12-19T21:42:20+00:00",
    "outlets": 1,
-   "score": 0.811
+   "score": 0.623
   },
   {
-   "id": "jujutsu-kaisen-season-4-trailer-leads-toho-s-jump-festa-sla",
-   "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
-   "link": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the…",
-   "published": "2026-12-19T09:52:09+00:00",
-   "outlets": 1,
-   "score": 0.793
-  },
-  {
-   "id": "high-fuel-costs-are-eating-into-city-budgets-which-has-a-dom",
-   "title": "High fuel costs are eating into city budgets, which has a domino effect",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-   "published": "2026-12-19T11:00:00+00:00",
-   "outlets": 1,
-   "score": 0.752
-  },
-  {
-   "id": "sir-ranulph-fiennes-s-stepson-says-countless-are-desperate-t",
-   "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-   "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
+   "id": "as-in-laws-take-their-property-these-widows-have-no-time-to",
+   "title": "As in-laws take their property, these widows have no time to mourn",
+   "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+   "source": "NPR World",
    "topic": "World",
-   "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
-   "published": "2026-12-19T10:21:20+00:00",
-   "outlets": 1,
-   "score": 0.728
-  },
-  {
-   "id": "week-in-politics-congress-overrides-trump-epstein-veto-lutni",
-   "title": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough…",
-   "published": "2026-12-19T12:37:24+00:00",
-   "outlets": 2,
-   "score": 0.691
-  },
-  {
-   "id": "miami-vs-texas-tech-prediction-pick-spread-odds-controversy",
-   "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
-   "link": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage",
-   "published": "2026-12-19T14:22:58+00:00",
-   "outlets": 1,
-   "score": 0.685
-  },
-  {
-   "id": "u-s-soldier-convicted-of-wire-fraud-in-polymarket-bets-case",
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "source": "CNBC Finance",
-   "topic": "Finance",
-   "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
-   "published": "2026-12-19T04:28:46+00:00",
+   "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+   "published": "2026-12-19T11:58:09+00:00",
    "outlets": 1,
    "score": 0.606
   },
   {
-   "id": "door-even-more-closed-on-endrick-exit-mourinho",
-   "title": "Door 'even more closed' on Endrick exit - Mourinho",
-   "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-   "published": "2026-12-19T11:42:40+00:00",
-   "outlets": 1,
-   "score": 0.6
-  },
-  {
-   "id": "trump-vetoes-epstein-files-bill-minutes-before-midnight-dead",
-   "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-   "link": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
-   "source": "CBS News",
-   "topic": "Politics",
-   "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey…",
-   "published": "2026-12-19T13:18:24+00:00",
-   "outlets": 1,
-   "score": 0.595
-  },
-  {
-   "id": "former-employees-say-openai-and-anthropic-prioritized-winnin",
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "source": "NPR",
-   "topic": "Tech",
-   "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
-   "published": "2026-12-19T10:00:00+00:00",
-   "outlets": 1,
-   "score": 0.546
-  },
-  {
-   "id": "my-hero-academia-sets-new-post-finale-movie-with-creator-ho",
-   "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
-   "link": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
+   "id": "justin-timberlake-didn-t-have-final-cut-of-his-documentary-a",
+   "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
+   "link": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
    "source": "Variety",
    "topic": "Entertainment",
-   "summary": "Toho has unveiled a fifth “My Hero Academia” theatrical feature, an original story set after the end of the superhero franchise, with manga creator Horikoshi Kohei on board as chief…",
-   "published": "2026-12-19T09:32:30+00:00",
+   "summary": "From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making…",
+   "published": "2026-12-19T19:00:30+00:00",
    "outlets": 1,
-   "score": 0.538
+   "score": 0.594
   },
   {
-   "id": "dune-distributor-apologises-for-costume-designer-s-comments",
-   "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-   "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-   "published": "2026-12-19T12:37:58+00:00",
+   "id": "lawyer-for-detained-usf-nursing-professor-says-ice-skipped-r",
+   "title": "Lawyer for Detained USF Nursing Professor Says ICE Skipped Required Review",
+   "link": "https://ww2.kqed.org/news/2026/12/19/lawyer-for-detained-usf-nursing-professor-says-ice-skipped-required-review/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "An immigration attorney said Ann Lawani must be released immediately after the government failed to follow its own policy.",
+   "published": "2026-12-19T18:37:07+00:00",
    "outlets": 1,
-   "score": 0.504
+   "score": 0.583
   },
   {
-   "id": "of-course-ai-can-t-make-gta-vi",
-   "title": "Of course AI can’t make GTA VI",
-   "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
+   "id": "bears-vs-bills-prediction-odds-time-2026-week-15-nfl-saturda",
+   "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
+   "link": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-spread-game-time-2026-week-15-nfl-saturday-picks-best-bets/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "SportsLine's model reveals its Buffalo vs. Chicago best bets for Saturday's matchup on CBS and Paramount+",
+   "published": "2026-12-19T21:43:38+00:00",
+   "outlets": 1,
+   "score": 0.52
+  },
+  {
+   "id": "love-and-basketball-a-ja-wilson-bam-adebayo-are-engaged-expe",
+   "title": "Love and basketball: A'ja Wilson, Bam Adebayo are engaged, expecting first child",
+   "link": "https://www.espn.com/wnba/story/_/id/50828013/aja-wilson-bam-adebayo-pregnant-engaged",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "The sports power couple announced the addition of two new titles to their already stacked resume: fiancés and parents-to-be.",
+   "published": "2026-12-19T21:15:56+00:00",
+   "outlets": 1,
+   "score": 0.508
+  },
+  {
+   "id": "the-verge-s-2026-holiday-gift-guide-for-kids",
+   "title": "The Verge’s 2026 holiday gift guide for kids",
+   "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
    "source": "The Verge",
    "topic": "Tech",
-   "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game…",
-   "published": "2026-12-19T00:45:16+00:00",
+   "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider…",
+   "published": "2026-12-19T15:22:04+00:00",
    "outlets": 1,
-   "score": 0.503
-  },
-  {
-   "id": "married-at-first-sight-uk-cast-members-urge-ofcom-to-investi",
-   "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-   "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
-   "published": "2026-12-19T00:27:37+00:00",
-   "outlets": 1,
-   "score": 0.495
-  },
-  {
-   "id": "blanche-says-doj-will-challenge-new-epstein-files-law-in-cou",
-   "title": "Blanche says DOJ will challenge new Epstein files law in court",
-   "link": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
-   "published": "2026-12-19T13:16:00+00:00",
-   "outlets": 1,
-   "score": 0.48
+   "score": 0.496
   }
  ],
  "topics": {
-  "U.S.": [
+  "Local": [
    {
-    "id": "the-missing-fianc-e-post-mortem",
-    "title": "The Missing Fiancée | Post Mortem",
-    "link": "https://www.cbsnews.com/video/121926-48-hours-post-mortem-episode-9/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "\"48 Hours\" correspondents Anne-Marie Green and Natalie Morales discuss the case of Laura Costa, who went missing while on vacation with her fiancé, Luis Akay. Police discovered…",
-    "published": "2026-12-20T00:00:00+00:00",
-    "outlets": 1,
-    "score": 1.2
+    "id": "mlb-commissioner-tells-clubs-that-special-pride-night-unifor",
+    "title": "MLB Commissioner Tells Clubs That Special Pride Night Uniforms No Longer Allowed",
+    "link": "https://ww2.kqed.org/news/2026/12/19/mlb-commissioner-tells-clubs-that-special-pride-night-uniforms-no-longer-allowed/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The direction from Commissioner Rob Manfred comes months after some players on the San Francisco Giants sparked backlash when they wrote Bible verses on Pride-themed caps.",
+    "published": "2026-12-19T20:50:49+00:00",
+    "outlets": 3,
+    "score": 1.53
    },
    {
-    "id": "congress-passes-first-farm-bill-in-eight-years-updating-subs",
-    "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
-    "published": "2026-12-19T12:37:34+00:00",
+    "id": "lawyer-for-detained-usf-nursing-professor-says-ice-skipped-r",
+    "title": "Lawyer for Detained USF Nursing Professor Says ICE Skipped Required Review",
+    "link": "https://ww2.kqed.org/news/2026/12/19/lawyer-for-detained-usf-nursing-professor-says-ice-skipped-required-review/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "An immigration attorney said Ann Lawani must be released immediately after the government failed to follow its own policy.",
+    "published": "2026-12-19T18:37:07+00:00",
     "outlets": 1,
-    "score": 0.91
+    "score": 0.583
    },
    {
-    "id": "luigi-mangione-sentenced-to-more-than-35-years-in-prison-for",
-    "title": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-    "link": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-    "published": "2026-12-19T04:22:42+00:00",
-    "outlets": 2,
-    "score": 0.853
+    "id": "lowell-high-school-honors-olivia-kim-quinn-one-week-after-fa",
+    "title": "Lowell High School Honors Olivia Kim Quinn One Week After Fatal Shooting By CBP Officer",
+    "link": "https://ww2.kqed.org/news/2026/12/19/lowell-high-school-honors-olivia-kim-quinn-one-week-after-fatal-shooting-by-cbp-officer/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Co-workers and students described the San Francisco woman at a vigil Friday as a patient and caring educator and a supplier of endless snacks.",
+    "published": "2026-12-19T12:00:00+00:00",
+    "outlets": 1,
+    "score": 0.32
    },
    {
-    "id": "19-migrants-including-9-children-dead-in-shipwreck-off-itali",
-    "title": "19 migrants, including 9 children, dead in shipwreck off Italian island",
-    "link": "https://www.cbsnews.com/news/migrants-dead-shipwreck-italy-lampedusa-island/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Lampedusa sits just 90 miles off the coast of Tunisia and is an entry point for migrants hoping to reach Europe.",
-    "published": "2026-12-19T14:06:46+00:00",
+    "id": "what-we-know-about-sfpd-s-new-details-in-olivia-kim-quinn-ca",
+    "title": "What We Know About SFPD’s New Details in Olivia Kim Quinn Case",
+    "link": "https://ww2.kqed.org/news/2026/12/18/what-we-know-about-sfpds-new-details-in-olivia-quinn-kim-case/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Officers revealed new analysis of dashboard camera footage from Quinn’s car. District Attorney Brooke Jenkins also stated that the case has not been submitted to her office.",
+    "published": "2026-12-19T00:04:23+00:00",
     "outlets": 1,
-    "score": 0.811
+    "score": 0.149
    },
    {
-    "id": "high-fuel-costs-are-eating-into-city-budgets-which-has-a-dom",
-    "title": "High fuel costs are eating into city budgets, which has a domino effect",
-    "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
-    "published": "2026-12-19T11:00:00+00:00",
+    "id": "2026-politics-wrapped-and-2027-predictions",
+    "title": "2026 Politics Wrapped and 2027 Predictions",
+    "link": "https://ww2.kqed.org/news/2026/12/18/2026-politics-wrapped-and-2027-predictions/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Politics reporters reflect on 2026 and look ahead to what’s coming in 2027.",
+    "published": "2026-12-19T00:00:00+00:00",
     "outlets": 1,
-    "score": 0.752
+    "score": 0.125
    },
    {
-    "id": "blanche-says-doj-will-challenge-new-epstein-files-law-in-cou",
-    "title": "Blanche says DOJ will challenge new Epstein files law in court",
-    "link": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
-    "published": "2026-12-19T13:16:00+00:00",
+    "id": "san-francisco-s-new-tenant-protections-you-need-to-know-abou",
+    "title": "San Francisco’s New Tenant Protections You Need to Know About in 2027",
+    "link": "https://ww2.kqed.org/news/2026/12/18/san-francisco-rent-new-laws-renters-landlords-2026-2027/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "In one of the country’s hottest rental markets, three recent pieces of legislation have changed when landlords can go ahead with evictions, along with requiring more price transparency in…",
+    "published": "2026-12-18T23:32:37+00:00",
     "outlets": 1,
-    "score": 0.48
-   }
-  ],
-  "World": [
-   {
-    "id": "these-widows-lost-nearly-everything-they-want-to-ensure-that",
-    "title": "These widows lost nearly everything. They want to ensure that never happens to others",
-    "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
-    "published": "2026-12-19T11:58:09+00:00",
-    "outlets": 1,
-    "score": 1.145
-   },
-   {
-    "id": "cambridge-chancellor-denies-misconduct-towards-students-afte",
-    "title": "Cambridge chancellor denies misconduct towards students after university investigation",
-    "link": "https://www.bbc.co.uk/news/articles/c60747znxpkro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "The university says it has investigated Labour peer Lord Chris Smith over \"inappropriate staff-student relationships\", claims he denies.",
-    "published": "2026-12-19T10:25:40+00:00",
-    "outlets": 1,
-    "score": 1.06
-   },
-   {
-    "id": "sir-ranulph-fiennes-s-stepson-says-countless-are-desperate-t",
-    "title": "Sir Ranulph Fiennes's stepson says countless are desperate to see him after court ruling",
-    "link": "https://www.bbc.co.uk/news/articles/cwj3k3xz4rjzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "The explorer's stepson tells the BBC that he expected any reunion to be \"emotionally overwhelming\".",
-    "published": "2026-12-19T10:21:20+00:00",
-    "outlets": 1,
-    "score": 0.728
-   },
-   {
-    "id": "equatorial-guinea-could-send-man-deported-by-us-back-to-erit",
-    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
-    "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to…",
-    "published": "2026-12-18T20:06:26+00:00",
-    "outlets": 1,
-    "score": 0.438
-   },
-   {
-    "id": "ukraine-strikes-russian-bridge-to-crimea-russia-says",
-    "title": "Ukraine strikes Russian bridge to Crimea, Russia says",
-    "link": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Train services were temporarily suspended, Russia's transport ministry said, but the extent of the damage is unclear.",
-    "published": "2026-12-19T05:13:33+00:00",
-    "outlets": 1,
-    "score": 0.433
-   },
-   {
-    "id": "sydney-to-host-william-s-environmental-earthshot-prize-in-20",
-    "title": "Sydney to host William's environmental Earthshot Prize in 2027",
-    "link": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The Prince of Wales says the region \"is on the frontline of so many of the challenges our planet faces\".",
-    "published": "2026-12-19T13:01:23+00:00",
-    "outlets": 1,
-    "score": 0.431
-   }
-  ],
-  "Sports": [
-   {
-    "id": "where-to-watch-miami-vs-texas-tech-college-football-playoff",
-    "title": "Where to watch Miami vs. Texas Tech: College Football Playoff first round live stream, TV, kickoff, prediction",
-    "link": "https://www.cbssports.com/college-football/news/miami-texas-tech-where-to-watch-cfp-2026/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "After a distracting week of court battles, the Hurricanes and Red Raiders will get a chance to settle their College Football Playoff first-round game on the field",
-    "published": "2026-12-19T14:23:59+00:00",
-    "outlets": 1,
-    "score": 0.994
-   },
-   {
-    "id": "funeral-home-worker-sevada-aiming-to-shock-littler",
-    "title": "Funeral home worker Sevada aiming to shock Littler",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/c6e9k9ynypgpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "American funeral home worker Adam Sevada says \"anyone can be beaten on the day\" as he prepares to take on Luke Littler in the second round of the PDC World Darts Championship on Sunday.",
-    "published": "2026-12-19T13:30:33+00:00",
-    "outlets": 1,
-    "score": 0.951
-   },
-   {
-    "id": "miami-vs-texas-tech-prediction-pick-spread-odds-controversy",
-    "title": "Miami vs. Texas Tech prediction, pick, spread, odds: Controversy clouds first-round CFP clash",
-    "link": "https://www.cbssports.com/college-football/news/miami-texas-tech-prediction-picks-cfp-first-round-2026/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "The Hurricanes and Red Raiders close out the first round Saturday night, with quarterback issues in Lubbock taking center stage",
-    "published": "2026-12-19T14:22:58+00:00",
-    "outlets": 1,
-    "score": 0.685
-   },
-   {
-    "id": "door-even-more-closed-on-endrick-exit-mourinho",
-    "title": "Door 'even more closed' on Endrick exit - Mourinho",
-    "link": "https://www.bbc.co.uk/sport/football/articles/c9vg2g8ejk0no?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Real Madrid manager Jose Mourinho says Endrick's chances of leaving the club have only got worse after the striker's public request to depart.",
-    "published": "2026-12-19T11:42:40+00:00",
-    "outlets": 1,
-    "score": 0.6
-   },
-   {
-    "id": "new-zealand-lead-despite-another-head-century",
-    "title": "New Zealand lead despite another Head century",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cwrkgkjkr12ko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Australia opener Travis Head hits another big hundred in Adelaide but New Zealand build a slender lead on day three of the second Test.",
-    "published": "2026-12-19T10:21:17+00:00",
-    "outlets": 1,
-    "score": 0.428
-   },
-   {
-    "id": "bears-vs-bills-prediction-odds-time-2026-week-15-nfl-saturda",
-    "title": "Bears vs. Bills prediction, odds, time: 2026 Week 15 NFL Saturday picks from proven model",
-    "link": "https://www.cbssports.com/betting/news/bears-bills-prediction-odds-time-2026-week-15-nfl-saturday-picks-best-bets/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "SportsLine's model reveals its Buffalo vs. Chicago best bets for Saturday's matchup on CBS and Paramount+",
-    "published": "2026-12-19T14:11:25+00:00",
-    "outlets": 1,
-    "score": 0.394
+    "score": 0.108
    }
   ],
   "Politics": [
+   {
+    "id": "rubio-says-somali-refugees-are-a-threat-moves-to-deport-thou",
+    "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for…",
+    "published": "2026-12-19T21:00:36+00:00",
+    "outlets": 1,
+    "score": 1.239
+   },
+   {
+    "id": "3-people-rescued-after-u-s-strike-on-alleged-drug-boat-near",
+    "title": "3 people rescued after U.S. strike on alleged drug boat near Colombia",
+    "link": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-near-colombia/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "The strike was the latest by the military since the Trump administration began targeting ships allegedly involved in the South American drug trade.",
+    "published": "2026-12-19T19:26:14+00:00",
+    "outlets": 1,
+    "score": 0.45
+   },
    {
     "id": "howard-lutnick-had-a-rough-week-before-congress-what-did-his",
     "title": "Howard Lutnick had a rough week before Congress. What did his testimony reveal?",
@@ -493,7 +379,7 @@
     "summary": "Commerce Secretary Howard Lutnick did himself few favors before Congress this week. But what did we actually learn from his testimony?",
     "published": "2026-12-19T12:37:34+00:00",
     "outlets": 1,
-    "score": 0.91
+    "score": 0.432
    },
    {
     "id": "week-in-politics-congress-overrides-trump-epstein-veto-lutni",
@@ -504,18 +390,7 @@
     "summary": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough…",
     "published": "2026-12-19T12:37:24+00:00",
     "outlets": 2,
-    "score": 0.691
-   },
-   {
-    "id": "trump-vetoes-epstein-files-bill-minutes-before-midnight-dead",
-    "title": "Trump vetoes Epstein files bill minutes before midnight deadline",
-    "link": "https://www.cbsnews.com/news/trump-vetoes-epstein-bill-ahead-of-midnight-deadline/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Minutes before a midnight deadline, President Trump vetoed legislation that would compel the release of the remaining Justice Department files related to the late sex offender Jeffrey…",
-    "published": "2026-12-19T13:18:24+00:00",
-    "outlets": 1,
-    "score": 0.595
+    "score": 0.389
    },
    {
     "id": "egypt-to-train-new-police-force-in-gaza-after-deal-with-trum",
@@ -537,21 +412,54 @@
     "summary": "In the weeks since the Nvidia scandal broke, we've seen widening consequences in political, business and national security spheres.",
     "published": "2026-12-18T23:07:39+00:00",
     "outlets": 1,
-    "score": 0.197
-   },
-   {
-    "id": "mike-waltz-says-if-u-s-decides-to-intervene-in-cuba-its-peop",
-    "title": "Mike Waltz says if U.S. decides to intervene in Cuba, its people \"will be far better for it\"",
-    "link": "https://www.cbsnews.com/video/mike-waltz-says-if-u-s-decides-to-intervene-in-cuba-its-people-will-be-far-better-for-it/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Incoming White House press secretary Mike Waltz said the Trump administration's plans for Cuba are \"ultimately [Mr. Trump's] choice,\" but pointed to the operation to remove Nicolas Maduro…",
-    "published": "2026-12-19T03:36:08+00:00",
-    "outlets": 1,
-    "score": 0.151
+    "score": 0.125
    }
   ],
   "Tech": [
+   {
+    "id": "diplomats-sounded-alarms-before-firm-added-to-chip-smuggling",
+    "title": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+    "link": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+    "source": "CBS News",
+    "topic": "Tech",
+    "summary": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of…",
+    "published": "2026-12-19T21:52:31+00:00",
+    "outlets": 1,
+    "score": 1.194
+   },
+   {
+    "id": "review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-a",
+    "title": "Review: With Dune Part III, we have a sci-fi trilogy for the ages",
+    "link": "https://arstechnica.com/culture/2026/12/review-with-dune-part-iii-we-have-a-sci-fi-trilogy-for-the-ages/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "The vibes are great. Just don't think too hard about the glaring inconsistencies in plot, Paul Atreides's arc",
+    "published": "2026-12-19T21:46:30+00:00",
+    "outlets": 1,
+    "score": 0.99
+   },
+   {
+    "id": "these-are-our-favorite-on-sale-gifts-you-can-still-grab-ahea",
+    "title": "These are our favorite on-sale gifts you can still grab ahead of Christmas",
+    "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of…",
+    "published": "2026-12-19T18:00:18+00:00",
+    "outlets": 1,
+    "score": 0.82
+   },
+   {
+    "id": "the-verge-s-2026-holiday-gift-guide-for-kids",
+    "title": "The Verge’s 2026 holiday gift guide for kids",
+    "link": "https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Buying a great gift for a friend or loved one can be tricky, but kids can be even harder. Toy and game trends change far too often, and with so many age ranges and play styles to consider…",
+    "published": "2026-12-19T15:22:04+00:00",
+    "outlets": 1,
+    "score": 0.496
+   },
    {
     "id": "trump-aims-to-cement-lax-methane-rules-for-oil-and-gas",
     "title": "Trump aims to cement lax methane rules for oil and gas",
@@ -561,7 +469,7 @@
     "summary": "The administration hopes to end a long battle over emissions from oilfield infrastructure.",
     "published": "2026-12-19T12:15:32+00:00",
     "outlets": 1,
-    "score": 0.893
+    "score": 0.424
    },
    {
     "id": "former-employees-say-openai-and-anthropic-prioritized-winnin",
@@ -572,187 +480,279 @@
     "summary": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
     "published": "2026-12-19T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.546
-   },
-   {
-    "id": "of-course-ai-can-t-make-gta-vi",
-    "title": "Of course AI can’t make GTA VI",
-    "link": "https://www.theverge.com/entertainment/1059453/gta-6-ai-epic-games",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "The biggest and most influential piece of culture from this year is notable in large part because it was made by people. Grand Theft Auto VI, which had the biggest launch of any video game…",
-    "published": "2026-12-19T00:45:16+00:00",
-    "outlets": 1,
-    "score": 0.503
-   },
-   {
-    "id": "chemists-turn-carbon-dioxide-from-the-air-into-recyclable-pl",
-    "title": "Chemists turn carbon dioxide from the air into recyclable plastic",
-    "link": "https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "During recycling, the carbon dioxide gets captured into a mineral.",
-    "published": "2026-12-18T23:23:02+00:00",
-    "outlets": 1,
-    "score": 0.421
-   },
-   {
-    "id": "it-sure-looks-like-lg-tried-to-cheat-on-tv-benchmarks-earlie",
-    "title": "It sure looks like LG tried to cheat on TV benchmarks earlier this year",
-    "link": "https://www.theverge.com/tech/1059729/tv-companies-naming-rtings-firmware",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "A video from product test site Rtings this week found something suspicious buried in the firmware of TVs from multiple companies, including Samsung, Hisense, TCL, and LG: multiple…",
-    "published": "2026-12-19T00:03:49+00:00",
-    "outlets": 1,
-    "score": 0.335
-   },
-   {
-    "id": "pbs-station-learned-important-lessons-after-losing-access-to",
-    "title": "PBS station learned “important lessons” after losing access to 50TB of data",
-    "link": "https://arstechnica.com/information-technology/2026/12/pbs-station-learned-important-lessons-after-losing-access-to-50tb-of-data/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Nine PBS couldn't access the data after its cloud service provider ghosted it.",
-    "published": "2026-12-18T22:55:08+00:00",
-    "outlets": 1,
-    "score": 0.241
+    "score": 0.304
    }
   ],
-  "Local": [
+  "World": [
    {
-    "id": "lowell-high-school-honors-olivia-kim-quinn-one-week-after-fa",
-    "title": "Lowell High School Honors Olivia Kim Quinn One Week After Fatal Shooting By CBP Officer",
-    "link": "https://ww2.kqed.org/news/2026/12/19/lowell-high-school-honors-olivia-kim-quinn-one-week-after-fatal-shooting-by-cbp-officer/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Co-workers and students described the San Francisco woman at a vigil Friday as a patient and caring educator and a supplier of endless snacks.",
-    "published": "2026-12-19T12:00:00+00:00",
+    "id": "romania-accuses-russia-of-attacking-three-cargo-ships-in-nat",
+    "title": "Romania accuses Russia of attacking three cargo ships in Nato country's waters",
+    "link": "https://www.bbc.co.uk/news/articles/ck1wrwzzd1vxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Concern has been growing across Europe over Russian moves against countries backing Ukraine.",
+    "published": "2026-12-19T17:22:40+00:00",
     "outlets": 1,
-    "score": 0.882
+    "score": 1.033
    },
    {
-    "id": "what-we-know-about-sfpd-s-new-details-in-olivia-kim-quinn-ca",
-    "title": "What We Know About SFPD’s New Details in Olivia Kim Quinn Case",
-    "link": "https://ww2.kqed.org/news/2026/12/18/what-we-know-about-sfpds-new-details-in-olivia-quinn-kim-case/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Officers revealed new analysis of dashboard camera footage from Quinn’s car. District Attorney Brooke Jenkins also stated that the case has not been submitted to her office.",
-    "published": "2026-12-19T00:04:23+00:00",
+    "id": "first-lady-melania-trump-calls-anti-trump-republican-s-epste",
+    "title": "First Lady Melania Trump calls anti-Trump Republican's Epstein allegations 'lies'",
+    "link": "https://www.bbc.co.uk/news/articles/c6wy4y2m19vdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Thomas Massie had accused Donald Trump of resisting allowing files relating to Jeffrey Epstein to become public because they contained embarrassing information about his wife.",
+    "published": "2026-12-19T20:38:17+00:00",
     "outlets": 1,
-    "score": 0.335
+    "score": 0.838
    },
    {
-    "id": "2026-politics-wrapped-and-2027-predictions",
-    "title": "2026 Politics Wrapped and 2027 Predictions",
-    "link": "https://ww2.kqed.org/news/2026/12/18/2026-politics-wrapped-and-2027-predictions/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Politics reporters reflect on 2026 and look ahead to what’s coming in 2027.",
-    "published": "2026-12-19T00:00:00+00:00",
+    "id": "as-in-laws-take-their-property-these-widows-have-no-time-to",
+    "title": "As in-laws take their property, these widows have no time to mourn",
+    "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "In many countries, including Kenya, a woman who loses her husband could also lose her property and face other injustices. Now there's a campaign to protect the rights of dispossessed widows.",
+    "published": "2026-12-19T11:58:09+00:00",
     "outlets": 1,
-    "score": 0.255
+    "score": 0.606
    },
    {
-    "id": "san-francisco-s-new-tenant-protections-you-need-to-know-abou",
-    "title": "San Francisco’s New Tenant Protections You Need to Know About in 2027",
-    "link": "https://ww2.kqed.org/news/2026/12/18/san-francisco-rent-new-laws-renters-landlords-2026-2027/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "In one of the country’s hottest rental markets, three recent pieces of legislation have changed when landlords can go ahead with evictions, along with requiring more price transparency in…",
-    "published": "2026-12-18T23:32:37+00:00",
+    "id": "glasgow-carnival-ride-accident-was-like-watching-a-car-crash",
+    "title": "Glasgow carnival ride accident 'was like watching a car crash'",
+    "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Irn-Bru Carnival is cancelled after a 44-year-old woman suffers life-threatening injuries in an accident on a ride.",
+    "published": "2026-12-19T17:16:57+00:00",
     "outlets": 1,
-    "score": 0.201
+    "score": 0.437
    },
    {
-    "id": "new-lawsuit-claims-8-4-billion-science-bond-voters-just-pass",
-    "title": "New Lawsuit Claims $8.4 Billion Science Bond Voters Just Passed Is Unconstitutional",
-    "link": "https://ww2.kqed.org/news/2026/12/18/new-lawsuit-claims-8-4-billion-science-bond-voters-just-passed-is-unconstitutional/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Plaintiffs say Proposition 38 violates the California Constitution because the $8.4 billion bond measure used such specific language that only one nonprofit could be eligible for half of…",
-    "published": "2026-12-18T23:31:19+00:00",
+    "id": "ukraine-says-it-has-identified-suspect-in-kyiv-car-bomb-that",
+    "title": "Ukraine says it has identified suspect in Kyiv car bomb that killed senior general",
+    "link": "https://www.bbc.co.uk/news/articles/cm62p2r1109wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Ukrainian officials have not released the name of the man they want to charge in absentia with terrorism offences.",
+    "published": "2026-12-19T15:59:59+00:00",
     "outlets": 1,
-    "score": 0.169
+    "score": 0.39
    },
    {
-    "id": "skipping-christmas-this-year-what-bay-area-events-are-still",
-    "title": "Skipping Christmas This Year? What Bay Area Events Are Still Happening on the Holiday",
-    "link": "https://ww2.kqed.org/news/2026/12/18/skipping-christmas-this-year-what-bay-area-events-are-still-happening-on-the-holiday/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Maybe you haven’t found your people yet. Or you don’t celebrate the holiday. Whatever your reason is, there’s still a lot happening across the Bay Area on Dec. 25 that’s different from the…",
-    "published": "2026-12-18T22:12:55+00:00",
+    "id": "equatorial-guinea-could-send-man-deported-by-us-back-to-erit",
+    "title": "Equatorial Guinea could send man deported by US back to Eritrea, UN warns",
+    "link": "https://www.theguardian.com/us-news/2026/dec/18/equatorial-guinea-eritrea-us-deportation",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Filimon Ghirmay had sought refuge in US and was deported despite being granted protection against removal An Eritrean man who sought safety in the United States but was deported to…",
+    "published": "2026-12-18T20:06:26+00:00",
     "outlets": 1,
-    "score": 0.136
+    "score": 0.385
+   }
+  ],
+  "Sports": [
+   {
+    "id": "what-s-next-for-tennessee-josh-heupel-must-reckon-with-costl",
+    "title": "What's next for Tennessee? Josh Heupel must reckon with costly decision, roll with George MacIntyre at QB",
+    "link": "https://www.cbssports.com/college-football/news/tennessee-josh-heupel-costly-decision-george-macintyre-qb/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "A gut-wrenching loss sends Tennessee into offseason mode with plenty of questions, but the quarterback shouldn't be one of them",
+    "published": "2026-12-19T21:53:09+00:00",
+    "outlets": 1,
+    "score": 0.995
+   },
+   {
+    "id": "iowa-moves-on-in-cfp-after-late-drop-dooms-tennessee",
+    "title": "Iowa moves on in CFP after late drop dooms Tennessee",
+    "link": "https://www.espn.com/college-football/story/_/id/50830042/iowa-moves-cfp-thriller-vs-tennessee",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "Iowa survived a late scare from Tennessee to advance in the College Football Playoff with a thrilling upset victory over the Volunteers.",
+    "published": "2026-12-19T21:15:56+00:00",
+    "outlets": 1,
+    "score": 0.965
+   },
+   {
+    "id": "gakpo-nets-twice-as-liverpool-beat-spurs-to-keep-pressure-on",
+    "title": "Gakpo nets twice as Liverpool beat Spurs to keep pressure on top two",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cx8dvllr906vo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Cody Gakpo's double gives Liverpool a 2-1 win over Tottenham in a tightly contested fixture, to move third in the Premier League.",
+    "published": "2026-12-19T20:17:15+00:00",
+    "outlets": 1,
+    "score": 0.919
+   },
+   {
+    "id": "michigan-state-vs-gonzaga-prediction-pick-odds-spread-sparta",
+    "title": "Michigan State vs. Gonzaga prediction, pick, odds, spread: Spartans meet Bulldogs in marquee matchup",
+    "link": "https://www.cbssports.com/college-basketball/news/michigan-state-gonzaga-prediction-pick-odds-spread-acrisure/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The No. 4-ranked Spartans carry a six-game winning streak into Palm Springs, while an unranked Mark Few squad searches for a signature upset to turn around its season",
+    "published": "2026-12-19T21:50:15+00:00",
+    "outlets": 1,
+    "score": 0.685
+   },
+   {
+    "id": "injury-ravaged-thunder-lose-mitchell-for-year-with-torn-acl",
+    "title": "Injury-ravaged Thunder lose Mitchell for year with torn ACL, MCL",
+    "link": "https://www.espn.com/nba/story/_/id/50829048/thunder-lose-ajay-mitchell-season-torn-acl-mcl",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "Thunder guard Ajay Mitchell is out for the rest of the season after tearing the ACL and MCL in his left knee.",
+    "published": "2026-12-19T21:15:56+00:00",
+    "outlets": 1,
+    "score": 0.665
+   },
+   {
+    "id": "haaland-scores-twice-as-man-city-beat-hull-to-keep-pressure",
+    "title": "Haaland scores twice as Man City beat Hull to keep pressure on Arsenal",
+    "link": "https://www.bbc.co.uk/sport/football/videos/ck868ee7wx5no?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Erling Haaland scores either side of half-time to give Manchester City just their second win in the Premier League in two months, with a 2-1 victory over Hull City at the Etihad to move to…",
+    "published": "2026-12-19T20:00:18+00:00",
+    "outlets": 1,
+    "score": 0.625
    }
   ],
   "Entertainment": [
    {
-    "id": "jujutsu-kaisen-season-4-trailer-leads-toho-s-jump-festa-sla",
-    "title": "‘Jujutsu Kaisen’ Season 4 Trailer Leads Toho’s Jump Festa Slate With Madhouse’s ‘Ultimate Exorcist Kiyoshi,’ ‘Phantom Busters’",
-    "link": "https://variety.com/2026/tv/news/jujutsu-kaisen-season-4-trailer-toho-jump-festa-anime-slate-1236979750/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Season 4 of “Jujutsu Kaisen” got a new trailer at Jump Festa, where Toho also showed the first footage from Madhouse’s “Ultimate Exorcist Kiyoshi” and gave fans their first listen to the…",
-    "published": "2026-12-19T09:52:09+00:00",
-    "outlets": 1,
-    "score": 0.793
-   },
-   {
-    "id": "my-hero-academia-sets-new-post-finale-movie-with-creator-ho",
-    "title": "‘My Hero Academia’ Sets New Post-Finale Movie With Creator Horikoshi Kohei as Chief Executive Producer",
-    "link": "https://variety.com/2026/film/news/my-hero-academia-post-finale-film-creator-horikoshi-kohei-1236979746/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Toho has unveiled a fifth “My Hero Academia” theatrical feature, an original story set after the end of the superhero franchise, with manga creator Horikoshi Kohei on board as chief…",
-    "published": "2026-12-19T09:32:30+00:00",
-    "outlets": 1,
-    "score": 0.538
-   },
-   {
-    "id": "dune-distributor-apologises-for-costume-designer-s-comments",
-    "title": "Dune distributor apologises for costume designer's comments after China premiere cancelled",
-    "link": "https://www.bbc.co.uk/news/articles/c6y80857zv9no?at_medium=RSS&at_campaign=rss",
+    "id": "strictly-come-dancing-crowns-its-latest-winner",
+    "title": "Strictly Come Dancing crowns its latest winner",
+    "link": "https://www.bbc.co.uk/news/articles/c6x2999jqdnzo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Entertainment",
     "topic": "Entertainment",
-    "summary": "Cinemas in several Chinese cities have also pulled advance screenings.",
-    "published": "2026-12-19T12:37:58+00:00",
+    "summary": "The three remaining couples took to the dance floor for the final of the BBC One show on Saturday.",
+    "published": "2026-12-19T21:49:01+00:00",
     "outlets": 1,
-    "score": 0.504
+    "score": 0.992
    },
    {
-    "id": "married-at-first-sight-uk-cast-members-urge-ofcom-to-investi",
-    "title": "Married at First Sight UK cast members urge Ofcom to investigate show",
-    "link": "https://www.bbc.co.uk/news/articles/cmlydvp4wdw5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "The hit Channel 4 show was cancelled after the BBC revealed rape allegations, which the men involved deny.",
-    "published": "2026-12-19T00:27:37+00:00",
-    "outlets": 1,
-    "score": 0.495
-   },
-   {
-    "id": "dune-part-three-china-premiere-with-denis-villeneuve-cancel",
-    "title": "‘Dune: Part Three’ China Premiere With Denis Villeneuve Canceled",
-    "link": "https://variety.com/2026/film/news/dune-part-three-china-premiere-denis-villeneuve-canceled-1236979734/",
+    "id": "scarlett-johansson-signed-on-for-batman-2-because-she-d-been",
+    "title": "Scarlett Johansson Signed on for ‘Batman 2’ Because She’d ‘Been Trying’ to Work With Robert Pattinson ‘For a Long Time’ and Said: ‘Maybe This Is Our Moment’",
+    "link": "https://variety.com/2026/film/news/scarlett-johansson-batman-2-robert-pattinson-1236979917/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "The China premiere of “Dune: Part Three,” which director Denis Villeneuve had been set to attend in Beijing on Dec. 21–22, has been canceled, a day after advance screenings were pulled…",
-    "published": "2026-12-19T08:50:38+00:00",
-    "outlets": 2,
-    "score": 0.467
+    "summary": "While Scarlett Johansson has been tight-lipped about her involvement in “The Batman Part II” thus far, she recently explained that part of the reason she wanted to join the film was…",
+    "published": "2026-12-19T20:39:04+00:00",
+    "outlets": 1,
+    "score": 0.936
    },
    {
-    "id": "spirit-just-fell-out-of-my-body-rihanna-details-crawling-on",
-    "title": "'Spirit just fell out of my body' - Rihanna details crawling on floor as gunfire hit LA home in new testimony",
-    "link": "https://www.bbc.co.uk/news/articles/cm8686wjj5z7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
+    "id": "justin-timberlake-didn-t-have-final-cut-of-his-documentary-a",
+    "title": "Justin Timberlake ‘Didn’t Have Final Cut’ of His Documentary and Wasn’t ‘Happy’ When He First Watched It, Says Director: ‘He Definitely Wanted Some Things Out’",
+    "link": "https://variety.com/2026/music/news/justin-timberlake-final-cut-documentary-wasnt-happy-1236979910/",
+    "source": "Variety",
     "topic": "Entertainment",
-    "summary": "The newly unsealed court records also detail the suspect's possible motive and evidence from authorities alleging she used ChatGPT to plan the attack.",
-    "published": "2026-12-19T00:33:50+00:00",
+    "summary": "From confessions about Britney Spears’ abortion to retreading his Super Bowl incident with Janet Jackson, Justin Timberlake’s buzzy new Apple TV docuseries, “Timberlake,” has been making…",
+    "published": "2026-12-19T19:00:30+00:00",
     "outlets": 1,
-    "score": 0.343
+    "score": 0.594
+   },
+   {
+    "id": "how-dune-3-used-a-pig-s-head-to-make-robert-pattinson-s-gros",
+    "title": "How ‘Dune 3’ Used a Pig’s Head to Make Robert Pattinson’s Gross, Shape-Shifting Sounds as Scytale",
+    "link": "https://variety.com/2026/artisans/news/dune-3-robert-pattinson-scytale-shape-shifting-pig-head-1236975917/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "In “Dune: Part Three,” Robert Pattinson plays Scytale, a shape-shifting assassin who conspires to overthrow Emperor Paul Atreides (Timothée Chalamet). He’s able to physically alter his…",
+    "published": "2026-12-19T18:30:00+00:00",
+    "outlets": 1,
+    "score": 0.442
+   },
+   {
+    "id": "avengers-doomsday-gets-b-cinemascore-tying-the-marvels-and",
+    "title": "‘Avengers: Doomsday’ Gets ‘B’ CinemaScore, Tying ‘The Marvels’ and ‘Ant-Man and the Wasp: Quantumania’",
+    "link": "https://variety.com/2026/film/news/avengers-doomsday-b-cinemascore-marvel-eternals-ant-man-1236979899/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "“Avengers: Doomsday” has earned a “B” CinemaScore, tying with “The Marvels,” “Eternals” and “Ant-Man and the Wasp: Quantumania” as the lowest-scoring Marvel film — and marking the first…",
+    "published": "2026-12-19T17:47:39+00:00",
+    "outlets": 1,
+    "score": 0.345
+   },
+   {
+    "id": "curry-barker-and-chris-rock-on-what-comedy-and-horror-have-i",
+    "title": "Curry Barker and Chris Rock on What Comedy and Horror Have in Common and Why ‘Movies Are Like Sex’",
+    "link": "https://variety.com/2026/film/features/curry-barker-chris-rock-obsession-movies-sex-1236976868/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Not many people can understand the whirlwind success that 27-year-old “Obsession” filmmaker Curry Barker is experiencing right now. But Chris Rock does — he was around the same age when he…",
+    "published": "2026-12-19T17:00:00+00:00",
+    "outlets": 1,
+    "score": 0.278
+   }
+  ],
+  "U.S.": [
+   {
+    "id": "top-democrat-outraged-by-us-plan-to-ship-6bn-in-arms-to-isra",
+    "title": "Top Democrat 'outraged' by US plan to ship $6bn in arms to Israel",
+    "link": "https://www.bbc.co.uk/news/articles/cqy7r713k6m4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The US Department of State says it will sell $7.8bn (£6.1bn) in weapons to four allies.",
+    "published": "2026-12-19T19:12:38+00:00",
+    "outlets": 1,
+    "score": 0.871
+   },
+   {
+    "id": "potential-cross-country-storm-threatens-holiday-travel-ahead",
+    "title": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+    "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country",
+    "published": "2026-12-19T21:50:38+00:00",
+    "outlets": 1,
+    "score": 0.822
+   },
+   {
+    "id": "congress-passes-first-farm-bill-in-eight-years-updating-subs",
+    "title": "Congress passes first farm bill in eight years, updating subsidies for farmers",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6085592/congress-passes-first-farm-bill-in-eight-years-updating-subsidies-for-farmers",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "Congress passed a Farm Bill for the first time in eight years. It updates farm subsidies and gives farmers some peace of mind.",
+    "published": "2026-12-19T12:37:34+00:00",
+    "outlets": 1,
+    "score": 0.626
+   },
+   {
+    "id": "waltz-if-u-s-intervenes-in-cuba-its-people-will-be-far-bette",
+    "title": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+    "link": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+    "published": "2026-12-19T21:42:20+00:00",
+    "outlets": 1,
+    "score": 0.623
+   },
+   {
+    "id": "high-fuel-costs-are-eating-into-city-budgets-which-has-a-dom",
+    "title": "High fuel costs are eating into city budgets, which has a domino effect",
+    "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "Gas prices are down, but cities are blowing through their fuel budgets. This is hurting their ability to fund other priorities.",
+    "published": "2026-12-19T11:00:00+00:00",
+    "outlets": 1,
+    "score": 0.398
+   },
+   {
+    "id": "rubio-says-somalis-without-permanent-residence-can-be-deport",
+    "title": "Rubio says Somalis without permanent residence can be deported",
+    "link": "https://www.cbsnews.com/news/marco-rubio-determines-somali-refugees-without-permanent-residence-national-security-risk-deported/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Secretary of State Marco Rubio has determined that thousands of Somalis admitted to the United States who have not acquired permanent residence status are a potential national security…",
+    "published": "2026-12-19T18:28:00+00:00",
+    "outlets": 1,
+    "score": 0.31
    }
   ],
   "Finance": [
@@ -765,7 +765,7 @@
     "summary": "Gannon Ken Van Dyke was acquitted of four other charges related to trades he was accused of placing.",
     "published": "2026-12-19T04:28:46+00:00",
     "outlets": 1,
-    "score": 0.606
+    "score": 0.417
    },
    {
     "id": "anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be",
@@ -787,7 +787,7 @@
     "summary": "Lawmakers questioned Commerce Secretary Howard Lutnick over U.S. chip export controls. President Donald Trump said Lutnick defended himself well.",
     "published": "2026-12-18T22:43:03+00:00",
     "outlets": 1,
-    "score": 0.313
+    "score": 0.241
    },
    {
     "id": "the-fed-is-rethinking-how-it-signals-interest-rates-what-cou",
@@ -809,18 +809,7 @@
     "summary": "Williams told CNBC in a live interview that AI is creating demand in the economy that is driving up prices.",
     "published": "2026-12-18T19:54:20+00:00",
     "outlets": 1,
-    "score": 0.168
-   },
-   {
-    "id": "chicago-fed-s-goolsbee-warns-ai-is-posing-dangerous-inflatio",
-    "title": "Chicago Fed's Goolsbee warns AI is posing 'dangerous' inflation threat",
-    "link": "https://www.cnbc.com/2026/12/17/ai-inflation-goolsbee-fed.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "The policymaker noted there are growing signs that price increases from energy and tariffs are beginning to wane.",
-    "published": "2026-12-17T19:40:59+00:00",
-    "outlets": 1,
-    "score": 0.108
+    "score": 0.149
    }
   ],
   "Economy": [
@@ -904,17 +893,6 @@
     "score": 0.241
    },
    {
-    "id": "glasgow-carnival-ride-accident-was-like-watching-a-car-crash",
-    "title": "Glasgow carnival ride accident 'was like watching a car crash'",
-    "link": "https://www.bbc.co.uk/news/articles/cq98x89164weo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Health",
-    "summary": "A 44-year-old woman remains in hospital with life-threatening injuries after an accident on a ride at the Irn-Bru Carnival in Glasgow.",
-    "published": "2026-12-19T12:59:24+00:00",
-    "outlets": 1,
-    "score": 0.202
-   },
-   {
     "id": "how-to-manage-stress-over-the-holidays",
     "title": "How to manage stress over the holidays?",
     "link": "https://www.npr.org/2026/12/18/nx-s1-6045762/how-to-manage-stress-over-the-holidays",
@@ -935,17 +913,6 @@
     "published": "2026-12-17T23:28:53+00:00",
     "outlets": 1,
     "score": 0.149
-   },
-   {
-    "id": "after-taking-abortion-pills-most-who-go-to-the-doctor-want-t",
-    "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-    "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "A new study challenges a key claim from anti-abortion rights advocates about follow-up care after telemedicine abortion access.",
-    "published": "2026-12-17T16:00:00+00:00",
-    "outlets": 1,
-    "score": 0.125
    }
   ]
  }
