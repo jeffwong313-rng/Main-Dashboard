@@ -1,7 +1,18 @@
 {
- "generated": "2026-12-21T22:55:08+00:00",
- "generatedLocal": "2026-12-21 14:55",
+ "generated": "2026-12-22T03:47:12+00:00",
+ "generatedLocal": "2026-12-21 19:47",
  "top": [
+  {
+   "id": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nv",
+   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+   "published": "2026-12-22T01:35:15+00:00",
+   "outlets": 2,
+   "score": 2.542
+  },
   {
    "id": "thousands-without-power-in-northwest-us-as-winter-storm-thre",
    "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -9,9 +20,9 @@
    "source": "BBC US & Canada",
    "topic": "U.S.",
    "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-   "published": "2026-12-21T22:39:07+00:00",
+   "published": "2026-12-22T03:36:05+00:00",
    "outlets": 2,
-   "score": 1.481
+   "score": 1.437
   },
   {
    "id": "congress-just-made-it-harder-to-sell-nvidia-chips-to-china-h",
@@ -22,7 +33,7 @@
    "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
    "published": "2026-12-21T22:29:58+00:00",
    "outlets": 1,
-   "score": 1.273
+   "score": 1.297
   },
   {
    "id": "four-seasons-singer-frankie-valli-dies-aged-92",
@@ -31,9 +42,75 @@
    "source": "BBC Entertainment",
    "topic": "Entertainment",
    "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-   "published": "2026-12-21T21:42:00+00:00",
+   "published": "2026-12-22T00:48:31+00:00",
    "outlets": 2,
-   "score": 1.163
+   "score": 0.998
+  },
+  {
+   "id": "jay-z-super-bowl-halftime-performance-teased-in-new-trailer",
+   "title": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+   "link": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Jay-Z’s forthcoming Super Bowl Halftime Show has gotten its first trailer, narrated by none other than he and Beyoncé’s 9-year-old daughter Rumi Carter. The black-and-white teaser, shot at…",
+   "published": "2026-12-22T03:38:18+00:00",
+   "outlets": 1,
+   "score": 0.993
+  },
+  {
+   "id": "ambassador-who-spied-for-cuba-agrees-to-be-stripped-of-u-s-c",
+   "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
+   "link": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Victor Manuel Rocha was arrested in 2023 and later sentenced to 15 years in federal prison after admitting he worked for decades as a covert agent for Cuba.",
+   "published": "2026-12-22T03:35:37+00:00",
+   "outlets": 1,
+   "score": 1.188
+  },
+  {
+   "id": "california-sues-draftkings-ramping-up-crackdown-on-alleged-i",
+   "title": "California Sues DraftKings, Ramping Up Crackdown on Alleged Illegal Sports Betting",
+   "link": "https://ww2.kqed.org/news/2026/12/21/california-sues-draftkings-ramping-up-crackdown-on-alleged-illegal-sports-betting/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Attorney General Rob Bonta’s lawsuits against Kalshi and now DraftKings allege the popular online platforms are illegally allowing Californians to place sports bets.",
+   "published": "2026-12-22T02:15:26+00:00",
+   "outlets": 1,
+   "score": 0.926
+  },
+  {
+   "id": "the-price-of-risk-insurers-2027-outlook-amid-hurricanes-war",
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "source": "CNBC Finance",
+   "topic": "Finance",
+   "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+   "published": "2026-12-22T01:14:14+00:00",
+   "outlets": 1,
+   "score": 0.88
+  },
+  {
+   "id": "chiefs-vs-patriots-odds-monday-night-football-prediction-use",
+   "title": "Chiefs vs. Patriots odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+   "link": "https://www.cbssports.com/prediction/news/chiefs-patriots-odds-monday-night-football-prediction-use-polymarket-promo-code-cbssports-25-bonus/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Make Monday Night Football predictions for Patriots vs. Chiefs in NFL Week 15 at Polymarket with promo code CBSSPORTS",
+   "published": "2026-12-22T00:55:42+00:00",
+   "outlets": 1,
+   "score": 0.867
+  },
+  {
+   "id": "one-rushed-and-one-overturned-aston-villa-s-red-card-chaos",
+   "title": "One rushed and one overturned - Aston Villa's red card chaos",
+   "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+   "published": "2026-12-22T00:06:14+00:00",
+   "outlets": 1,
+   "score": 0.832
   },
   {
    "id": "joanne-young-hero-of-our-time-says-judge-as-ex-husband-sente",
@@ -44,29 +121,7 @@
    "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
    "published": "2026-12-21T19:25:27+00:00",
    "outlets": 1,
-   "score": 1.092
-  },
-  {
-   "id": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nv",
-   "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-   "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-   "published": "2026-12-21T22:52:24+00:00",
-   "outlets": 1,
-   "score": 0.998
-  },
-  {
-   "id": "daniel-radcliffe-says-i-don-t-want-to-be-harry-potter-again",
-   "title": "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
-   "link": "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Several original “Harry Potter” cast members have reprised their on-screen roles in the Broadway production of “Harry Potter and the Cursed Child,” but the former Boy Who Lived, Daniel…",
-   "published": "2026-12-21T22:32:47+00:00",
-   "outlets": 1,
-   "score": 0.982
+   "score": 0.767
   },
   {
    "id": "social-ranking-may-shape-these-monkeys-immune-response-new-s",
@@ -77,18 +132,7 @@
    "summary": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines — a partial physiological explanation for social determinants…",
    "published": "2026-12-21T22:18:54+00:00",
    "outlets": 1,
-   "score": 0.97
-  },
-  {
-   "id": "best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patrio",
-   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Patriots vs. Chiefs Monday Night Football NFL Week 15",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patriots-vs-chiefs-monday-night-football-nfl-week-15/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
-   "published": "2026-12-21T22:12:57+00:00",
-   "outlets": 1,
-   "score": 0.965
+   "score": 0.761
   },
   {
    "id": "eff-s-new-browser-extension-strips-google-and-bing-down-to-j",
@@ -99,51 +143,7 @@
    "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
    "published": "2026-12-21T22:11:56+00:00",
    "outlets": 1,
-   "score": 0.965
-  },
-  {
-   "id": "driving-to-tahoe-for-christmas-your-sierra-travel-window-sta",
-   "title": "Driving to Tahoe for Christmas? Your Sierra Travel Window Starts Monday",
-   "link": "https://ww2.kqed.org/news/2026/12/21/driving-to-tahoe-for-christmas-your-sierra-travel-window-starts-monday/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "This weekend’s storm ends Monday night, but snow should resume on Thursday. Here’s when experts say to hit the road.",
-   "published": "2026-12-21T22:00:00+00:00",
-   "outlets": 1,
-   "score": 0.955
-  },
-  {
-   "id": "christmas-tree-indicator-points-to-cautious-consumer-spendin",
-   "title": "Christmas tree indicator points to cautious consumer spending",
-   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-   "source": "CNBC Finance",
-   "topic": "Finance",
-   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-   "published": "2026-12-21T21:47:30+00:00",
-   "outlets": 1,
-   "score": 0.945
-  },
-  {
-   "id": "linux-7-4-launches-with-hdmi-2-1-support-for-amd-graphics-ca",
-   "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-   "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU…",
-   "published": "2026-12-21T21:42:20+00:00",
-   "outlets": 1,
-   "score": 0.941
-  },
-  {
-   "id": "man-city-appeal-hearing-concludes-with-outcome-expected-in-j",
-   "title": "Man City appeal hearing concludes with outcome expected in January",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-   "published": "2026-12-21T21:09:37+00:00",
-   "outlets": 1,
-   "score": 0.916
+   "score": 0.756
   },
   {
    "id": "2026-the-images-that-stayed-with-us",
@@ -154,18 +154,29 @@
    "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
    "published": "2026-12-21T20:36:21+00:00",
    "outlets": 1,
-   "score": 0.891
+   "score": 0.698
   },
   {
-   "id": "at-least-25-kids-have-died-of-flu-this-season-cdc-reports",
-   "title": "At least 25 kids have died of flu this season, CDC reports",
-   "link": "https://www.cbsnews.com/video/at-least-25-kids-have-died-of-flu-this-season-cdc-reports/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "The CDC reports that 10 more children have died of the flu, bringing the total pediatric flu deaths to 25 this season. This comes as more school-aged kids are going to the emergency room…",
-   "published": "2026-12-21T22:24:46+00:00",
+   "id": "us-passes-bill-to-ban-prediction-market-bets-on-death-and-wa",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "published": "2026-12-22T02:55:57+00:00",
    "outlets": 1,
-   "score": 0.807
+   "score": 0.661
+  },
+  {
+   "id": "gene-jankowski-former-cbs-broadcast-group-president-who-cham",
+   "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
+   "link": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Gene Jankowski, who spent more than a decade as the president of the CBS Broadcast Group and nearly 30 years total at the Eye, died Dec. 15 at his home in Gulf Stream, Florida. He was 92.…",
+   "published": "2026-12-22T02:00:00+00:00",
+   "outlets": 1,
+   "score": 0.631
   },
   {
    "id": "king-of-egyptian-pop-mohamed-mounir-dies-aged-72",
@@ -176,7 +187,7 @@
    "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian…",
    "published": "2026-12-21T16:37:32+00:00",
    "outlets": 1,
-   "score": 0.803
+   "score": 0.63
   },
   {
    "id": "goldman-and-two-other-banks-see-a-solar-rebound-in-2027-here",
@@ -187,40 +198,51 @@
    "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
    "published": "2026-12-21T18:27:13+00:00",
    "outlets": 1,
-   "score": 0.8
+   "score": 0.627
   },
   {
-   "id": "china-vows-measures-against-us-laws-to-restrict-ai-chip-expo",
-   "title": "China vows measures against US laws to restrict AI chip exports",
-   "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
+   "id": "trump-accounts-elon-musk-s-spacex-gives-millions-of-shares-t",
+   "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+   "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "topic": "U.S.",
-   "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-   "published": "2026-12-21T15:54:41+00:00",
-   "outlets": 1,
-   "score": 0.704
+   "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+   "published": "2026-12-22T03:30:59+00:00",
+   "outlets": 2,
+   "score": 0.593
   },
   {
-   "id": "timoth-e-chalamet-s-anti-ai-snl-plea-suggests-hollywood-s-av",
-   "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027",
-   "link": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Hollywood started 2026 with fears about AI’s potential to replace human workers — and ended it with a three-time Oscar nominee pleading on national television for the country’s leaders to…",
-   "published": "2026-12-21T22:31:21+00:00",
+   "id": "judge-orders-release-of-woman-in-ice-arrest-video-at-seattle",
+   "title": "Judge orders release of woman in ICE arrest video at Seattle airport",
+   "link": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Sofia Larrondo Hernandez Mejia, 25, and her father were arrested in November while traveling with other immediate family members to a baptism in California.",
+   "published": "2026-12-22T02:10:28+00:00",
    "outlets": 1,
-   "score": 0.676
+   "score": 0.583
   },
   {
-   "id": "there-is-hope-and-there-is-a-life-after-this-watch-joanne-y",
-   "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
-   "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
-   "published": "2026-12-21T17:07:34+00:00",
+   "id": "san-francisco-s-fort-point-and-presidio-s-coastal-roads-to-c",
+   "title": "San Francisco’s Fort Point and Presidio’s Coastal Roads to Close for King Tides",
+   "link": "https://ww2.kqed.org/news/2026/12/21/san-franciscos-fort-point-and-presidios-coastal-roads-to-close-for-king-tides/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "The recreational area will be closed Dec. 22-26 due to powerful waves and El Niño-charged coastal flooding.",
+   "published": "2026-12-21T23:52:20+00:00",
    "outlets": 1,
-   "score": 0.671
+   "score": 0.567
+  },
+  {
+   "id": "congress-approves-warrantless-surveillance-but-swears-change",
+   "title": "Congress approves warrantless surveillance — but swears change is coming",
+   "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority…",
+   "published": "2026-12-21T22:41:50+00:00",
+   "outlets": 1,
+   "score": 0.535
   },
   {
    "id": "two-political-journalists-on-what-the-next-year-could-hold-f",
@@ -231,29 +253,18 @@
    "summary": "NPR's Scott Detrow talks with New Yorker writer Susan Glasser and Mark Liebovich of The Atlantic on whether President Trump has lost control of the GOP and what the coming year might look…",
    "published": "2026-12-21T21:57:12+00:00",
    "outlets": 1,
-   "score": 0.657
+   "score": 0.515
   },
   {
-   "id": "week-15-nfl-betting-promos-get-almost-4-000-in-bonuses-from",
-   "title": "Week 15 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Patriots-Chiefs",
-   "link": "https://www.cbssports.com/betting/news/week-15-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-patriots-chiefs/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "Top Week 15 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-   "published": "2026-12-21T21:50:13+00:00",
+   "id": "christmas-tree-indicator-points-to-cautious-consumer-spendin",
+   "title": "Christmas tree indicator points to cautious consumer spending",
+   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "source": "CNBC Finance",
+   "topic": "Finance",
+   "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+   "published": "2026-12-21T21:47:30+00:00",
    "outlets": 1,
-   "score": 0.653
-  },
-  {
-   "id": "self-17-wins-thriller-to-reach-round-three",
-   "title": "Self, 17, wins thriller to reach round three",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship.",
-   "published": "2026-12-21T21:47:23+00:00",
-   "outlets": 1,
-   "score": 0.652
+   "score": 0.511
   },
   {
    "id": "vibe-coders-take-on-strava-s-80-year-in-sport-paywall",
@@ -264,22 +275,22 @@
    "summary": "Developers are turning free data export into shareable cards.",
    "published": "2026-12-21T21:44:38+00:00",
    "outlets": 1,
-   "score": 0.65
-  },
-  {
-   "id": "the-final-images-from-nasa-s-mars-odyssey-orbiter-include-th",
-   "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-   "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter…",
-   "published": "2026-12-21T21:22:53+00:00",
-   "outlets": 1,
-   "score": 0.639
+   "score": 0.51
   }
  ],
  "topics": {
   "U.S.": [
+   {
+    "id": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nv",
+    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
+    "published": "2026-12-22T01:35:15+00:00",
+    "outlets": 2,
+    "score": 2.542
+   },
    {
     "id": "thousands-without-power-in-northwest-us-as-winter-storm-thre",
     "title": "Thousands without power in northwest US as winter storm threatens Christmas travel",
@@ -287,9 +298,20 @@
     "source": "BBC US & Canada",
     "topic": "U.S.",
     "summary": "More rain, snow, and powerful winds are on the horizon for the US this week as millions travel for Christmas.",
-    "published": "2026-12-21T22:39:07+00:00",
+    "published": "2026-12-22T03:36:05+00:00",
     "outlets": 2,
-    "score": 1.481
+    "score": 1.437
+   },
+   {
+    "id": "ambassador-who-spied-for-cuba-agrees-to-be-stripped-of-u-s-c",
+    "title": "Ambassador who spied for Cuba agrees to be stripped of U.S. citizenship",
+    "link": "https://www.cbsnews.com/news/victor-manuel-rocha-cuba-spy-us-citizenship/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Victor Manuel Rocha was arrested in 2023 and later sentenced to 15 years in federal prison after admitting he worked for decades as a covert agent for Cuba.",
+    "published": "2026-12-22T03:35:37+00:00",
+    "outlets": 1,
+    "score": 1.188
    },
    {
     "id": "2026-the-images-that-stayed-with-us",
@@ -300,51 +322,29 @@
     "summary": "From national headlines to intimate moments of everyday life, NPR member station photojournalists share their most meaningful images of 2026 and the stories behind them.",
     "published": "2026-12-21T20:36:21+00:00",
     "outlets": 1,
-    "score": 0.891
+    "score": 0.698
    },
    {
-    "id": "at-least-25-kids-have-died-of-flu-this-season-cdc-reports",
-    "title": "At least 25 kids have died of flu this season, CDC reports",
-    "link": "https://www.cbsnews.com/video/at-least-25-kids-have-died-of-flu-this-season-cdc-reports/",
+    "id": "trump-accounts-elon-musk-s-spacex-gives-millions-of-shares-t",
+    "title": "Trump Accounts: Elon Musk's SpaceX gives millions of shares to kids",
+    "link": "https://www.bbc.co.uk/news/articles/crlyy43184q7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "With the gift from CEO Elon Musk and his rocket company, some $13 billion has now been deposited into special accounts for children under the age of 18.",
+    "published": "2026-12-22T03:30:59+00:00",
+    "outlets": 2,
+    "score": 0.593
+   },
+   {
+    "id": "judge-orders-release-of-woman-in-ice-arrest-video-at-seattle",
+    "title": "Judge orders release of woman in ICE arrest video at Seattle airport",
+    "link": "https://www.cbsnews.com/news/sofia-mejia-seattle-airport-ice-arrest-release-order/",
     "source": "CBS News",
     "topic": "U.S.",
-    "summary": "The CDC reports that 10 more children have died of the flu, bringing the total pediatric flu deaths to 25 this season. This comes as more school-aged kids are going to the emergency room…",
-    "published": "2026-12-21T22:24:46+00:00",
+    "summary": "Sofia Larrondo Hernandez Mejia, 25, and her father were arrested in November while traveling with other immediate family members to a baptism in California.",
+    "published": "2026-12-22T02:10:28+00:00",
     "outlets": 1,
-    "score": 0.807
-   },
-   {
-    "id": "china-vows-measures-against-us-laws-to-restrict-ai-chip-expo",
-    "title": "China vows measures against US laws to restrict AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "It comes after Nvidia's Jensen Huang was grilled by Congress about whether he knew chips were being smuggled into China.",
-    "published": "2026-12-21T15:54:41+00:00",
-    "outlets": 1,
-    "score": 0.704
-   },
-   {
-    "id": "the-lawsuits-are-starting-when-could-we-see-more-epstein-fil",
-    "title": "The lawsuits are starting. When could we see more Epstein files?",
-    "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "Congress overrode Trump's veto to enact a second Epstein transparency law. That doesn't necessarily mean the Justice Department will disclose more Epstein files soon.",
-    "published": "2026-12-21T20:23:58+00:00",
-    "outlets": 1,
-    "score": 0.608
-   },
-   {
-    "id": "man-who-shot-dead-10-black-people-at-buffalo-supermarket-con",
-    "title": "Man who shot dead 10 black people at Buffalo supermarket convicted of hate crimes",
-    "link": "https://www.bbc.co.uk/news/articles/ckjrrdenepp5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "A federal jury will decide early next year whether Payton Gendron, 23, should be sentenced to death for the shooting in the state of New York in 2022.",
-    "published": "2026-12-21T21:30:34+00:00",
-    "outlets": 1,
-    "score": 0.49
+    "score": 0.583
    }
   ],
   "Politics": [
@@ -357,7 +357,7 @@
     "summary": "The legislation clamps down on selling advanced chips to U.S. adversaries, requires location trackers on those chips and restricts the sale of advanced chipmaking equipment.",
     "published": "2026-12-21T22:29:58+00:00",
     "outlets": 1,
-    "score": 1.273
+    "score": 1.297
    },
    {
     "id": "two-political-journalists-on-what-the-next-year-could-hold-f",
@@ -368,18 +368,7 @@
     "summary": "NPR's Scott Detrow talks with New Yorker writer Susan Glasser and Mark Liebovich of The Atlantic on whether President Trump has lost control of the GOP and what the coming year might look…",
     "published": "2026-12-21T21:57:12+00:00",
     "outlets": 1,
-    "score": 0.657
-   },
-   {
-    "id": "more-staffers-are-departing-the-white-house-as-stephen-mille",
-    "title": "More staffers are departing the White House as Stephen Miller makes his mark as chief of staff",
-    "link": "https://www.cbsnews.com/video/more-staffers-are-departing-the-white-house-as-stephen-miller-makes-his-mark-as-chief-of-staff/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Multiple staffers are leaving the White House as the new chief of staff, Stephen Miller, continues to put his thumbprint on internal operations, sources familiar with the matter told CBS…",
-    "published": "2026-12-21T22:20:08+00:00",
-    "outlets": 1,
-    "score": 0.613
+    "score": 0.515
    },
    {
     "id": "a-college-multicultural-center-was-shut-after-a-dei-ban-stud",
@@ -390,7 +379,7 @@
     "summary": "After Texas passed anti-DEI laws in 2023, its flagship public university closed a beloved student multicultural center. Students hope the changing political tides might help the fight to…",
     "published": "2026-12-21T21:49:46+00:00",
     "outlets": 1,
-    "score": 0.498
+    "score": 0.391
    },
    {
     "id": "gop-led-congress-tackles-its-last-priorities-and-israel-s-pr",
@@ -401,18 +390,29 @@
     "summary": "Senators burned the midnight oil this weekend to finish a slate of priorities before Democrats take control of Congress. And, some protests against Israel's new government turned violent.",
     "published": "2026-12-21T12:10:21+00:00",
     "outlets": 1,
-    "score": 0.271
+    "score": 0.213
    },
    {
-    "id": "congress-passes-package-aimed-at-tightening-ai-chip-exports",
-    "title": "Congress passes package aimed at tightening AI chip exports",
-    "link": "https://www.cbsnews.com/news/ai-export-controls-nvidia-congress/",
-    "source": "CBS News",
+    "id": "trump-faces-pushback-from-his-own-party-on-major-issues",
+    "title": "Trump faces pushback from his own party on major issues",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6087142/as-congressional-term-ended-trump-faced-pushback-from-his-own-party-on-major-issues",
+    "source": "NPR Politics",
     "topic": "Politics",
-    "summary": "A trio of bills had wide bipartisan support and passed both chambers in recent days as lawmakers wrapped up their work for the year.",
-    "published": "2026-12-21T21:41:57+00:00",
+    "summary": "The end of the congressional term came with unusual pushback on President Trump from members of his own party. Will it last?",
+    "published": "2026-12-21T12:10:20+00:00",
     "outlets": 1,
-    "score": 0.245
+    "score": 0.141
+   },
+   {
+    "id": "gop-strategist-on-how-trump-might-adjust-as-democrats-take-c",
+    "title": "GOP strategist on how Trump might adjust as Democrats take control of Congress",
+    "link": "https://www.npr.org/2026/12/21/nx-s1-6085238/gop-strategist-on-how-trump-might-adjust-as-democrats-take-control-of-congress",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "How will President Trump adjust his strategy and style of governance now that he has lost control of Congress? Leila Fadel asks GOP strategist Ron Bonjean.",
+    "published": "2026-12-21T12:10:08+00:00",
+    "outlets": 1,
+    "score": 0.124
    }
   ],
   "Entertainment": [
@@ -423,20 +423,31 @@
     "source": "BBC Entertainment",
     "topic": "Entertainment",
     "summary": "The American singer rose to fame in the 60s and 70s and was known for hits such as Oh What a Night and Can't Take My Eyes Off You.",
-    "published": "2026-12-21T21:42:00+00:00",
+    "published": "2026-12-22T00:48:31+00:00",
     "outlets": 2,
-    "score": 1.163
+    "score": 0.998
    },
    {
-    "id": "daniel-radcliffe-says-i-don-t-want-to-be-harry-potter-again",
-    "title": "Daniel Radcliffe Says ‘I Don’t Want to Be’ Harry Potter Again: ‘I Just Don’t Have the Desire’ to Return for ‘Cursed Child’",
-    "link": "https://variety.com/2026/film/news/daniel-radcliffe-rejects-harry-potter-return-cursed-child-1236981863/",
+    "id": "jay-z-super-bowl-halftime-performance-teased-in-new-trailer",
+    "title": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+    "link": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Several original “Harry Potter” cast members have reprised their on-screen roles in the Broadway production of “Harry Potter and the Cursed Child,” but the former Boy Who Lived, Daniel…",
-    "published": "2026-12-21T22:32:47+00:00",
+    "summary": "Jay-Z’s forthcoming Super Bowl Halftime Show has gotten its first trailer, narrated by none other than he and Beyoncé’s 9-year-old daughter Rumi Carter. The black-and-white teaser, shot at…",
+    "published": "2026-12-22T03:38:18+00:00",
     "outlets": 1,
-    "score": 0.982
+    "score": 0.993
+   },
+   {
+    "id": "gene-jankowski-former-cbs-broadcast-group-president-who-cham",
+    "title": "Gene Jankowski, Former CBS Broadcast Group President Who Championed Hits Like ‘Dallas,’ Dies at 92",
+    "link": "https://variety.com/2026/tv/news/gene-jankowski-dies-dead-cbs-broadcast-group-president-1236982083/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Gene Jankowski, who spent more than a decade as the president of the CBS Broadcast Group and nearly 30 years total at the Eye, died Dec. 15 at his home in Gulf Stream, Florida. He was 92.…",
+    "published": "2026-12-22T02:00:00+00:00",
+    "outlets": 1,
+    "score": 0.631
    },
    {
     "id": "king-of-egyptian-pop-mohamed-mounir-dies-aged-72",
@@ -447,40 +458,233 @@
     "summary": "Singer’s hits had a mix of Nubian melodies and rhythms influenced by pop, jazz, reggae and other genres The Egyptian singer Mohamed Mounir, whose distinctive voice and fusion of Nubian…",
     "published": "2026-12-21T16:37:32+00:00",
     "outlets": 1,
-    "score": 0.803
+    "score": 0.63
    },
    {
-    "id": "timoth-e-chalamet-s-anti-ai-snl-plea-suggests-hollywood-s-av",
-    "title": "Timothée Chalamet’s Anti-AI ‘SNL’ Plea Suggests Hollywood’s Aversion to the Tech Will Carry Into 2027",
-    "link": "https://variety.com/2026/digital/news/timothee-chalamet-anti-ai-snl-speech-hollywood-fears-1236981860/",
+    "id": "avengers-doomsday-post-credit-scene-added-to-all-showings-a",
+    "title": "‘Avengers: Doomsday’ Post-Credit Scene Added to All Showings After Infinity Vision Exclusivity",
+    "link": "https://variety.com/2026/film/news/avengers-doomsday-post-credit-scene-added-all-showings-1236982046/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Hollywood started 2026 with fears about AI’s potential to replace human workers — and ended it with a three-time Oscar nominee pleading on national television for the country’s leaders to…",
-    "published": "2026-12-21T22:31:21+00:00",
+    "summary": "The post-credit scene for “Avengers: Doomsday” has been added to all screenings of the Marvel epic after previously being exclusive to Disney’s PLF format, Infinity Vision. The move comes…",
+    "published": "2026-12-22T01:33:26+00:00",
     "outlets": 1,
-    "score": 0.676
+    "score": 0.471
    },
    {
-    "id": "sag-actor-awards-predictions-2027-the-odyssey-and-widow-s-ba",
-    "title": "SAG Actor Awards Predictions 2027: ‘The Odyssey’ and ‘Widow’s Bay’ Lead Early Projections as Penélope Cruz Competes Against Herself",
-    "link": "https://variety.com/lists/2027-sag-actor-awards-predictions/",
+    "id": "richard-portnow-the-sopranos-actor-dies-at-79",
+    "title": "Richard Portnow, ‘The Sopranos’ Actor, Dies at 79",
+    "link": "https://variety.com/2026/tv/people-news/richard-portnow-dead-sopranos-actor-1236982012/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Variety Awards Circuit section is the home for all awards news and related content throughout the year, featuring the following: the official predictions for the upcoming Oscars, Emmys…",
-    "published": "2026-12-21T22:05:00+00:00",
+    "summary": "Richard Portnow, who most notably appeared on “The Sopranos” as lawyer Harold “Mel” Melvoin, died Sunday in Los Angeles. He was 79. TMZ was first to report the news of Portnow’s death. His…",
+    "published": "2026-12-22T00:54:33+00:00",
     "outlets": 1,
-    "score": 0.505
+    "score": 0.369
+   }
+  ],
+  "Local": [
+   {
+    "id": "california-sues-draftkings-ramping-up-crackdown-on-alleged-i",
+    "title": "California Sues DraftKings, Ramping Up Crackdown on Alleged Illegal Sports Betting",
+    "link": "https://ww2.kqed.org/news/2026/12/21/california-sues-draftkings-ramping-up-crackdown-on-alleged-illegal-sports-betting/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Attorney General Rob Bonta’s lawsuits against Kalshi and now DraftKings allege the popular online platforms are illegally allowing Californians to place sports bets.",
+    "published": "2026-12-22T02:15:26+00:00",
+    "outlets": 1,
+    "score": 0.926
    },
    {
-    "id": "banksy-artwork-covered-by-wooden-box-with-portable-toilet-ne",
-    "title": "Banksy artwork covered by wooden box with portable toilet next to it",
-    "link": "https://www.bbc.co.uk/news/articles/c64ggqk4122wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "The wooden box with a rectangular window has received mixed reaction from locals in Newport.",
-    "published": "2026-12-21T19:33:03+00:00",
+    "id": "san-francisco-s-fort-point-and-presidio-s-coastal-roads-to-c",
+    "title": "San Francisco’s Fort Point and Presidio’s Coastal Roads to Close for King Tides",
+    "link": "https://ww2.kqed.org/news/2026/12/21/san-franciscos-fort-point-and-presidios-coastal-roads-to-close-for-king-tides/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The recreational area will be closed Dec. 22-26 due to powerful waves and El Niño-charged coastal flooding.",
+    "published": "2026-12-21T23:52:20+00:00",
     "outlets": 1,
-    "score": 0.445
+    "score": 0.567
+   },
+   {
+    "id": "driving-to-tahoe-for-christmas-your-sierra-travel-window-sta",
+    "title": "Driving to Tahoe for Christmas? Your Sierra Travel Window Starts Monday",
+    "link": "https://ww2.kqed.org/news/2026/12/21/driving-to-tahoe-for-christmas-your-sierra-travel-window-starts-monday/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "This weekend’s storm ends Monday night, but snow should resume on Thursday. Here’s when experts say to hit the road.",
+    "published": "2026-12-21T22:00:00+00:00",
+    "outlets": 1,
+    "score": 0.394
+   },
+   {
+    "id": "want-a-low-key-tahoe-snow-day-try-cross-country-skiing-or-sn",
+    "title": "Want a Low-Key Tahoe Snow Day? Try Cross-Country Skiing or Snowshoeing",
+    "link": "https://ww2.kqed.org/news/2026/12/21/want-a-low-key-tahoe-snow-day-try-cross-country-skiing-or-snowshoeing/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Cheaper, quieter and shorter. Here’s why it’s worth putting on some cross-country skis or snowshoes during your next Tahoe trip.",
+    "published": "2026-12-21T20:25:47+00:00",
+    "outlets": 1,
+    "score": 0.295
+   },
+   {
+    "id": "flying-for-the-holidays-what-to-do-if-your-flight-is-delayed",
+    "title": "Flying for the Holidays? What to Do if Your Flight Is Delayed or Cancelled",
+    "link": "https://ww2.kqed.org/news/2026/12/21/thanksgiving-travel-flight-delays-cancelations-flooding-sfo-oak-sjc-how-to-rebook-waiver/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "When you hear that your flight has been delayed, should you cancel or rebook? Who covers hotel costs if you need to stay near the airport another night? Industry experts shared tips with…",
+    "published": "2026-12-21T18:18:22+00:00",
+    "outlets": 1,
+    "score": 0.222
+   },
+   {
+    "id": "where-you-can-go-ice-skating-in-the-bay-area-plus-tips-for-n",
+    "title": "Where You Can Go Ice Skating in the Bay Area (Plus Tips for Novices)",
+    "link": "https://ww2.kqed.org/news/2026/12/21/where-you-can-go-ice-skating-in-the-bay-area-plus-tips-for-novices/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "There are plenty of ice rinks open for the winter holidays across the Bay Area. Here’s where to find them.",
+    "published": "2026-12-21T17:00:00+00:00",
+    "outlets": 1,
+    "score": 0.179
+   }
+  ],
+  "Finance": [
+   {
+    "id": "the-price-of-risk-insurers-2027-outlook-amid-hurricanes-war",
+    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
+    "published": "2026-12-22T01:14:14+00:00",
+    "outlets": 1,
+    "score": 0.88
+   },
+   {
+    "id": "goldman-and-two-other-banks-see-a-solar-rebound-in-2027-here",
+    "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+    "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+    "source": "CNBC Investing",
+    "topic": "Finance",
+    "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
+    "published": "2026-12-21T18:27:13+00:00",
+    "outlets": 1,
+    "score": 0.627
+   },
+   {
+    "id": "christmas-tree-indicator-points-to-cautious-consumer-spendin",
+    "title": "Christmas tree indicator points to cautious consumer spending",
+    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
+    "published": "2026-12-21T21:47:30+00:00",
+    "outlets": 1,
+    "score": 0.511
+   },
+   {
+    "id": "capital-one-to-buy-cars-com-for-about-993-million",
+    "title": "Capital One to buy Cars.com for about $993 million",
+    "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
+    "published": "2026-12-21T21:05:55+00:00",
+    "outlets": 1,
+    "score": 0.377
+   },
+   {
+    "id": "trader-who-made-300-million-timing-march-low-makes-new-bulli",
+    "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
+    "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
+    "source": "CNBC Investing",
+    "topic": "Finance",
+    "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
+    "published": "2026-12-21T15:09:00+00:00",
+    "outlets": 1,
+    "score": 0.367
+   },
+   {
+    "id": "dividend-investing-trounced-the-s-p-500-this-year-here-s-you",
+    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
+    "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
+    "source": "CNBC Investing",
+    "topic": "Finance",
+    "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
+    "published": "2026-12-20T12:45:45+00:00",
+    "outlets": 1,
+    "score": 0.184
+   }
+  ],
+  "Sports": [
+   {
+    "id": "chiefs-vs-patriots-odds-monday-night-football-prediction-use",
+    "title": "Chiefs vs. Patriots odds, Monday Night Football prediction: Use Polymarket promo code CBSSPORTS for $25 bonus",
+    "link": "https://www.cbssports.com/prediction/news/chiefs-patriots-odds-monday-night-football-prediction-use-polymarket-promo-code-cbssports-25-bonus/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Make Monday Night Football predictions for Patriots vs. Chiefs in NFL Week 15 at Polymarket with promo code CBSSPORTS",
+    "published": "2026-12-22T00:55:42+00:00",
+    "outlets": 1,
+    "score": 0.867
+   },
+   {
+    "id": "one-rushed-and-one-overturned-aston-villa-s-red-card-chaos",
+    "title": "One rushed and one overturned - Aston Villa's red card chaos",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cx7vv5vzr7reo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "They had one red card overturned - but were Aston Villa still unlucky to finish Monday's 2-0 win at Chelsea with 10 men?",
+    "published": "2026-12-22T00:06:14+00:00",
+    "outlets": 1,
+    "score": 0.832
+   },
+   {
+    "id": "man-city-appeal-hearing-concludes-with-outcome-expected-in-j",
+    "title": "Man City appeal hearing concludes with outcome expected in January",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
+    "published": "2026-12-21T21:09:37+00:00",
+    "outlets": 1,
+    "score": 0.495
+   },
+   {
+    "id": "self-17-wins-thriller-but-aspinall-out-of-worlds",
+    "title": "Self, 17, wins thriller but Aspinall out of Worlds",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship, but there was disappointment for Nathan Aspinall.",
+    "published": "2026-12-21T23:15:30+00:00",
+    "outlets": 1,
+    "score": 0.42
+   },
+   {
+    "id": "alysson-double-helps-10-man-villa-beat-chelsea-to-extend-unb",
+    "title": "Alysson double helps 10-man Villa beat Chelsea to extend unbeaten run",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cxj05vve9lr1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Alysson scores twice as 10-man Aston Villa extend their unbeaten run to 12 Premier League games with victory over Chelsea in a dramatic match at Stamford Bridge.",
+    "published": "2026-12-21T22:52:40+00:00",
+    "outlets": 1,
+    "score": 0.333
+   },
+   {
+    "id": "delaware-vs-miami-oh-odds-prediction-time-2026-puerto-rico-b",
+    "title": "Delaware vs. Miami (OH) odds, prediction, time: 2026 Puerto Rico Bowl picks from proven model",
+    "link": "https://www.cbssports.com/betting/news/delaware-miami-ohio-odds-prediction-time-2026-puerto-rico-bowl-picks/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "SportsLine's model has locked in its best bets for the Puerto Rico Bowl 2026 featuring Miami (Ohio) and Delaware",
+    "published": "2026-12-22T00:34:45+00:00",
+    "outlets": 1,
+    "score": 0.262
    }
   ],
   "World": [
@@ -493,40 +697,7 @@
     "summary": "Philip Young has been handed a minimum 25-year term for drugging and raping his ex-wife, and four other men have been jailed for their involvement.",
     "published": "2026-12-21T19:25:27+00:00",
     "outlets": 1,
-    "score": 1.092
-   },
-   {
-    "id": "us-congress-passes-ai-chip-export-restrictions-in-wake-of-nv",
-    "title": "US Congress passes AI chip export restrictions in wake of Nvidia scandal",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Lawmakers have been increasingly concerned in recent weeks about the US maintaining its edge over China in the battle for chip technology.",
-    "published": "2026-12-21T22:52:24+00:00",
-    "outlets": 1,
-    "score": 0.998
-   },
-   {
-    "id": "there-is-hope-and-there-is-a-life-after-this-watch-joanne-y",
-    "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
-    "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
-    "published": "2026-12-21T17:07:34+00:00",
-    "outlets": 1,
-    "score": 0.671
-   },
-   {
-    "id": "andrew-mountbatten-windsor-tells-court-man-who-ran-towards-c",
-    "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
-    "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
-    "published": "2026-12-21T21:13:41+00:00",
-    "outlets": 1,
-    "score": 0.629
+    "score": 0.767
    },
    {
     "id": "trump-calls-taiwan-chips-made-in-china-raising-u-s-policy-qu",
@@ -537,7 +708,7 @@
     "summary": "Chinese state media sees this as aligning with Beijing's view that Taiwan is part of China. Taiwan's Foreign Ministry insists \"Made in Taiwan is Made in Taiwan.\"",
     "published": "2026-12-21T12:00:25+00:00",
     "outlets": 1,
-    "score": 0.579
+    "score": 0.454
    },
    {
     "id": "ukrainians-in-tormented-city-see-life-upended-by-russian-str",
@@ -548,7 +719,40 @@
     "summary": "Zaporizhzhia is closer to the front line than any other major Ukrainian city, and has recently seen a sharp increase in deadly attacks.",
     "published": "2026-12-21T18:35:49+00:00",
     "outlets": 1,
-    "score": 0.556
+    "score": 0.436
+   },
+   {
+    "id": "there-is-hope-and-there-is-a-life-after-this-watch-joanne-y",
+    "title": "'There is hope and there is a life after this' : Watch Joanne Young speak after sentencing",
+    "link": "https://www.bbc.co.uk/news/videos/cmwyy3znn471o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Joanne Young speaks outside court after her husband and four other men were sentenced for the drugging and raping her.",
+    "published": "2026-12-21T17:07:34+00:00",
+    "outlets": 1,
+    "score": 0.402
+   },
+   {
+    "id": "andrew-mountbatten-windsor-tells-court-man-who-ran-towards-c",
+    "title": "Andrew Mountbatten-Windsor tells court man who ran towards car seemed like a 'hostile threat'",
+    "link": "https://www.bbc.co.uk/news/articles/cqwyy7vgjxkyo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Alex Jenkinson, 39, from Stowmarket, Suffolk, denies the charges against him.",
+    "published": "2026-12-21T21:13:41+00:00",
+    "outlets": 1,
+    "score": 0.334
+   },
+   {
+    "id": "israeli-strikes-in-gaza-kill-seven-health-officials-say-afte",
+    "title": "Israeli strikes in Gaza kill seven, health officials say, after Eisenkot meets Board of Peace",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy90dlxdvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Israel's military says it was targeting Hamas fighters in the strikes, one of which killed a child sheltering in a closed UN office building.",
+    "published": "2026-12-21T22:44:35+00:00",
+    "outlets": 1,
+    "score": 0.331
    }
   ],
   "Science": [
@@ -561,18 +765,7 @@
     "summary": "A study in Science Advances finds that macaques with higher social standing have stronger antibody responses to flu vaccines — a partial physiological explanation for social determinants…",
     "published": "2026-12-21T22:18:54+00:00",
     "outlets": 1,
-    "score": 0.97
-   },
-   {
-    "id": "spacex-launches-starship-to-orbit-in-latest-test",
-    "title": "SpaceX launches Starship to orbit in latest test",
-    "link": "https://www.cbsnews.com/news/spacex-launches-starship-to-orbit-in-latest-test-of-worlds-most-powerful-rocket/",
-    "source": "CBS News",
-    "topic": "Science",
-    "summary": "SpaceX engineers hope to recover the rocket's two stages in a first for orbit-class space vehicles.",
-    "published": "2026-12-21T21:58:00+00:00",
-    "outlets": 1,
-    "score": 0.309
+    "score": 0.761
    },
    {
     "id": "kenya-s-ogiek-people-accuse-scientists-of-robbery-over-study",
@@ -586,74 +779,6 @@
     "score": 0.203
    }
   ],
-  "Sports": [
-   {
-    "id": "best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patrio",
-    "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Patriots vs. Chiefs Monday Night Football NFL Week 15",
-    "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-patriots-vs-chiefs-monday-night-football-nfl-week-15/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
-    "published": "2026-12-21T22:12:57+00:00",
-    "outlets": 1,
-    "score": 0.965
-   },
-   {
-    "id": "man-city-appeal-hearing-concludes-with-outcome-expected-in-j",
-    "title": "Man City appeal hearing concludes with outcome expected in January",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwlyyn435g1xo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Manchester City's appeal hearing against an independent commission's verdict that they breached Premier League financial rules concludes, with the outcome expected by the end of January.",
-    "published": "2026-12-21T21:09:37+00:00",
-    "outlets": 1,
-    "score": 0.916
-   },
-   {
-    "id": "week-15-nfl-betting-promos-get-almost-4-000-in-bonuses-from",
-    "title": "Week 15 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Patriots-Chiefs",
-    "link": "https://www.cbssports.com/betting/news/week-15-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-patriots-chiefs/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Top Week 15 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
-    "published": "2026-12-21T21:50:13+00:00",
-    "outlets": 1,
-    "score": 0.653
-   },
-   {
-    "id": "self-17-wins-thriller-to-reach-round-three",
-    "title": "Self, 17, wins thriller to reach round three",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/ck4ggl3r5209o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Archie Self got the better of Joe Hunt as the 17-year-old marched on to round three of the PDC World Championship.",
-    "published": "2026-12-21T21:47:23+00:00",
-    "outlets": 1,
-    "score": 0.652
-   },
-   {
-    "id": "chiefs-vs-patriots-prediction-can-mahomes-bounce-back-agains",
-    "title": "Chiefs vs. Patriots prediction: Can Mahomes bounce back against Pats team looking for playoff spot??",
-    "link": "https://www.cbssports.com/nfl/news/chiefs-patriots-preview-prediction-how-to-watch-odds/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Mahomes and the Chiefs' offense have struggled over the last three weeks. Can they get right against the Patriots in time for a playoff push?",
-    "published": "2026-12-21T21:18:39+00:00",
-    "outlets": 1,
-    "score": 0.393
-   },
-   {
-    "id": "striker-centre-back-left-back-rock-bottom-man-utd-s-january",
-    "title": "Striker, centre-back, left-back - rock bottom Man Utd's January transfer plan",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cmvggxz6ve3wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Manchester United need to buy their way out of trouble at the bottom of the Premier League. It might not be easy",
-    "published": "2026-12-21T14:14:15+00:00",
-    "outlets": 1,
-    "score": 0.341
-   }
-  ],
   "Tech": [
    {
     "id": "eff-s-new-browser-extension-strips-google-and-bing-down-to-j",
@@ -664,18 +789,18 @@
     "summary": "A clever workaround strips AI summaries while preserving useful search tools.",
     "published": "2026-12-21T22:11:56+00:00",
     "outlets": 1,
-    "score": 0.965
+    "score": 0.756
    },
    {
-    "id": "linux-7-4-launches-with-hdmi-2-1-support-for-amd-graphics-ca",
-    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-    "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+    "id": "congress-approves-warrantless-surveillance-but-swears-change",
+    "title": "Congress approves warrantless surveillance — but swears change is coming",
+    "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
     "source": "The Verge",
     "topic": "Tech",
-    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU…",
-    "published": "2026-12-21T21:42:20+00:00",
+    "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority…",
+    "published": "2026-12-21T22:41:50+00:00",
     "outlets": 1,
-    "score": 0.941
+    "score": 0.535
    },
    {
     "id": "vibe-coders-take-on-strava-s-80-year-in-sport-paywall",
@@ -686,18 +811,18 @@
     "summary": "Developers are turning free data export into shareable cards.",
     "published": "2026-12-21T21:44:38+00:00",
     "outlets": 1,
-    "score": 0.65
+    "score": 0.51
    },
    {
-    "id": "the-final-images-from-nasa-s-mars-odyssey-orbiter-include-th",
-    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
-    "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+    "id": "linux-7-4-launches-with-hdmi-2-1-support-for-amd-graphics-ca",
+    "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
+    "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
     "source": "The Verge",
     "topic": "Tech",
-    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter…",
-    "published": "2026-12-21T21:22:53+00:00",
+    "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU…",
+    "published": "2026-12-21T21:42:20+00:00",
     "outlets": 1,
-    "score": 0.639
+    "score": 0.388
    },
    {
     "id": "avengers-doomsday-doesn-t-deserve-the-hate-it-s-also-not-rea",
@@ -708,167 +833,42 @@
     "summary": "There are some nice set pieces and poignant moments, but the parts never add up to a compelling whole.",
     "published": "2026-12-21T21:31:05+00:00",
     "outlets": 1,
-    "score": 0.491
+    "score": 0.385
    },
    {
-    "id": "anthropic-debuts-new-models-with-controversial-restrictions",
-    "title": "Anthropic debuts new models with controversial restrictions on AI research",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+    "id": "the-final-images-from-nasa-s-mars-odyssey-orbiter-include-th",
+    "title": "The final images from NASA’s Mars Odyssey orbiter include the crater Curiosity explored",
+    "link": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
     "source": "The Verge",
     "topic": "Tech",
-    "summary": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest…",
-    "published": "2026-12-21T20:35:21+00:00",
+    "summary": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter…",
+    "published": "2026-12-21T21:22:53+00:00",
     "outlets": 1,
-    "score": 0.468
-   }
-  ],
-  "Local": [
-   {
-    "id": "driving-to-tahoe-for-christmas-your-sierra-travel-window-sta",
-    "title": "Driving to Tahoe for Christmas? Your Sierra Travel Window Starts Monday",
-    "link": "https://ww2.kqed.org/news/2026/12/21/driving-to-tahoe-for-christmas-your-sierra-travel-window-starts-monday/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "This weekend’s storm ends Monday night, but snow should resume on Thursday. Here’s when experts say to hit the road.",
-    "published": "2026-12-21T22:00:00+00:00",
-    "outlets": 1,
-    "score": 0.955
-   },
-   {
-    "id": "want-a-low-key-tahoe-snow-day-try-cross-country-skiing-or-sn",
-    "title": "Want a Low-Key Tahoe Snow Day? Try Cross-Country Skiing or Snowshoeing",
-    "link": "https://ww2.kqed.org/news/2026/12/21/want-a-low-key-tahoe-snow-day-try-cross-country-skiing-or-snowshoeing/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Cheaper, quieter and shorter. Here’s why it’s worth putting on some cross-country skis or snowshoes during your next Tahoe trip.",
-    "published": "2026-12-21T20:25:47+00:00",
-    "outlets": 1,
-    "score": 0.609
-   },
-   {
-    "id": "flying-for-the-holidays-what-to-do-if-your-flight-is-delayed",
-    "title": "Flying for the Holidays? What to Do if Your Flight Is Delayed or Cancelled",
-    "link": "https://ww2.kqed.org/news/2026/12/21/thanksgiving-travel-flight-delays-cancelations-flooding-sfo-oak-sjc-how-to-rebook-waiver/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "When you hear that your flight has been delayed, should you cancel or rebook? Who covers hotel costs if you need to stay near the airport another night? Industry experts shared tips with…",
-    "published": "2026-12-21T18:18:22+00:00",
-    "outlets": 1,
-    "score": 0.418
-   },
-   {
-    "id": "where-you-can-go-ice-skating-in-the-bay-area-plus-tips-for-n",
-    "title": "Where You Can Go Ice Skating in the Bay Area (Plus Tips for Novices)",
-    "link": "https://ww2.kqed.org/news/2026/12/21/where-you-can-go-ice-skating-in-the-bay-area-plus-tips-for-novices/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "There are plenty of ice rinks open for the winter holidays across the Bay Area. Here’s where to find them.",
-    "published": "2026-12-21T17:00:00+00:00",
-    "outlets": 1,
-    "score": 0.317
-   },
-   {
-    "id": "a-mining-proposal-on-fresno-county-s-kings-river-raises-envi",
-    "title": "A Mining Proposal on Fresno County’s Kings River Raises Environmental Concerns",
-    "link": "https://ww2.kqed.org/news/2026/12/21/a-mining-proposal-on-fresno-countys-kings-river-raises-environmental-concerns/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Residents of Centerville worry changes to gravel aggregate mining will wreck habitats and water access",
-    "published": "2026-12-21T16:11:30+00:00",
-    "outlets": 1,
-    "score": 0.255
-   },
-   {
-    "id": "at-tom-steyer-s-pescadero-ranch-the-future-of-cattle-grazing",
-    "title": "At Tom Steyer’s Pescadero Ranch, the Future of Cattle Grazing Is Virtual",
-    "link": "https://ww2.kqed.org/news/2026/12/21/at-tom-steyers-pescadero-ranch-the-future-of-cattle-grazing-is-virtual/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "TomKat Ranch is adopting satellite-connected cattle collars in its latest experiment with regenerative agriculture.",
-    "published": "2026-12-21T15:00:00+00:00",
-    "outlets": 1,
-    "score": 0.207
-   }
-  ],
-  "Finance": [
-   {
-    "id": "christmas-tree-indicator-points-to-cautious-consumer-spendin",
-    "title": "Christmas tree indicator points to cautious consumer spending",
-    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-    "published": "2026-12-21T21:47:30+00:00",
-    "outlets": 1,
-    "score": 0.945
-   },
-   {
-    "id": "goldman-and-two-other-banks-see-a-solar-rebound-in-2027-here",
-    "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
-    "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "Goldman, JPMorgan and Deutsche Bank see a solar comeback as the political landscape shifts. We review their favorite stocks.",
-    "published": "2026-12-21T18:27:13+00:00",
-    "outlets": 1,
-    "score": 0.8
-   },
-   {
-    "id": "capital-one-to-buy-cars-com-for-about-993-million",
-    "title": "Capital One to buy Cars.com for about $993 million",
-    "link": "https://www.cnbc.com/2026/12/21/capital-one-cars-dot-com-acquisition.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "The acquisition will expand Capital One Auto's portfolio beyond Auto Navigator and Dealer Navigator.",
-    "published": "2026-12-21T21:05:55+00:00",
-    "outlets": 1,
-    "score": 0.63
-   },
-   {
-    "id": "trader-who-made-300-million-timing-march-low-makes-new-bulli",
-    "title": "Trader who made $300 million timing March low makes new bullish S&P 500 bet",
-    "link": "https://www.cnbc.com/2026/12/21/trader-who-made-300-million-timing-march-low-makes-sp-500-rally-bet.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "A trader who made $300 million timing the stock-market low in March is now sizing up another monster trade for a potential billion-dollar payoff.",
-    "published": "2026-12-21T15:09:00+00:00",
-    "outlets": 1,
-    "score": 0.468
-   },
-   {
-    "id": "dividend-investing-trounced-the-s-p-500-this-year-here-s-you",
-    "title": "Dividend investing trounced the S&P 500 this year. Here's your income shopping list for 2027",
-    "link": "https://www.cnbc.com/2026/12/20/dividend-stocks-to-watch-2027.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "Dividend-paying stocks can offer robust returns and solid portfolio income to cushion market bumps.",
-    "published": "2026-12-20T12:45:45+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
-    "id": "new-berkshire-buys-push-its-delta-stake-above-10",
-    "title": "New Berkshire buys push its Delta stake above 10%",
-    "link": "https://www.cnbc.com/2026/12/20/new-berkshire-buys-push-its-delta-stake-above-10percent.html",
-    "source": "CNBC Investing",
-    "topic": "Finance",
-    "summary": "Berkshire Hathaway revealed late Friday that it has added more than 5 million shares to its Delta Air Lines holding since the end of the third quarter on September 30.",
-    "published": "2026-12-20T12:30:21+00:00",
-    "outlets": 1,
-    "score": 0.149
+    "score": 0.309
    }
   ],
   "Economy": [
    {
-    "id": "microsoft-boss-calls-out-ever-increasing-tax-created-by-new",
-    "title": "Microsoft boss calls out 'ever-increasing tax' created by new AI models",
-    "link": "https://www.bbc.co.uk/news/articles/cwm22n3r0575o?at_medium=RSS&at_campaign=rss",
+    "id": "us-passes-bill-to-ban-prediction-market-bets-on-death-and-wa",
+    "title": "US passes bill to ban prediction market bets on death and war",
+    "link": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "Satya Nadella criticised major AI-focused companies for creating more cyber problems than the they fix.",
-    "published": "2026-12-21T20:46:23+00:00",
+    "summary": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+    "published": "2026-12-22T02:55:57+00:00",
     "outlets": 1,
-    "score": 0.619
+    "score": 0.661
+   },
+   {
+    "id": "they-could-end-up-being-your-boss-the-risks-and-rewards-of",
+    "title": "'They could end up being your boss': The risks and rewards of workplace romances",
+    "link": "https://www.bbc.co.uk/news/articles/cqlymmdy7djko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Many relationships start at work, despite there being a host of emotional and professional risks.",
+    "published": "2026-12-22T00:01:13+00:00",
+    "outlets": 1,
+    "score": 0.436
    },
    {
     "id": "openai-shuts-down-ai-model-after-it-created-virtual-world-fo",
@@ -879,7 +879,7 @@
     "summary": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
     "published": "2026-12-21T22:46:57+00:00",
     "outlets": 1,
-    "score": 0.423
+    "score": 0.24
    },
    {
     "id": "keep-the-labels-and-sell-it-straight-away-how-to-make-money",
@@ -889,28 +889,6 @@
     "topic": "Economy",
     "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
     "published": "2026-12-21T00:43:14+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
-    "id": "south-east-water-shareholders-exploring-possible-sale",
-    "title": "South East Water shareholders exploring possible sale",
-    "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
-    "published": "2026-12-21T10:50:14+00:00",
-    "outlets": 1,
-    "score": 0.148
-   },
-   {
-    "id": "dunesday-helps-smash-us-box-office-record-with-465m-weekend",
-    "title": "'Dunesday' helps smash US box office record with $465m weekend",
-    "link": "https://www.bbc.co.uk/news/articles/cr3eejvq1z2jo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Avengers: Doomsday and Dune: Part Three joins forces to drive a massive weekend in the US and Canada cinema ticket sales, despite the Disney movie's poor reviews.",
-    "published": "2026-12-20T20:05:13+00:00",
     "outlets": 1,
     "score": 0.125
    },
@@ -923,10 +901,32 @@
     "summary": "Some think the new administration will be good for the economy, but others say it is too right wing.",
     "published": "2026-12-21T00:27:51+00:00",
     "outlets": 1,
-    "score": 0.108
+    "score": 0.095
+   },
+   {
+    "id": "south-east-water-shareholders-exploring-possible-sale",
+    "title": "South East Water shareholders exploring possible sale",
+    "link": "https://www.bbc.co.uk/news/articles/c5j99l1rz8zmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "South East Water says shareholders are exploring options and \"discussions are at an early stage\".",
+    "published": "2026-12-21T10:50:14+00:00",
+    "outlets": 1,
+    "score": 0.093
    }
   ],
   "Health": [
+   {
+    "id": "routine-baby-checks-carried-out-by-less-qualified-staff-in-p",
+    "title": "Routine baby checks carried out by less qualified staff in parts of England, analysis finds",
+    "link": "https://www.bbc.co.uk/news/articles/cw1mm0y3rk24o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Health",
+    "summary": "Some areas are not using health visitors for vital checks on a huge scale in England, the BBC has found.",
+    "published": "2026-12-22T00:08:36+00:00",
+    "outlets": 1,
+    "score": 0.461
+   },
    {
     "id": "social-media-loves-facial-estrogen-cream-dermatologists-are",
     "title": "Social media loves facial estrogen cream. Dermatologists are more cautious",
@@ -936,7 +936,7 @@
     "summary": "Many health and beauty influencers have been advocating the off-label use of estrogen creams meant for other parts of the body. Doctors caution that strong evidence for safety and efficacy…",
     "published": "2026-12-21T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.524
+    "score": 0.411
    },
    {
     "id": "struggling-to-restart-an-old-habit-sign-up-for-life-kit-s-gu",
@@ -958,18 +958,7 @@
     "summary": "The Health and Safety Executive took enforcement action after \"concerns were identified\" with the Lifting Cyclone Twist and XS Miami rides.",
     "published": "2026-12-21T17:15:26+00:00",
     "outlets": 1,
-    "score": 0.178
-   },
-   {
-    "id": "china-confirms-first-mers-virus-cases-since-2015-including-o",
-    "title": "China confirms first Mers virus cases since 2015, including one death",
-    "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
-    "source": "The Guardian",
-    "topic": "Health",
-    "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV)…",
-    "published": "2026-12-21T05:58:56+00:00",
-    "outlets": 1,
-    "score": 0.086
+    "score": 0.14
    },
    {
     "id": "how-did-a-doctor-banned-from-practicing-medicine-in-canada-g",
@@ -981,6 +970,17 @@
     "published": "2026-12-20T14:09:17+00:00",
     "outlets": 1,
     "score": 0.084
+   },
+   {
+    "id": "china-confirms-first-mers-virus-cases-since-2015-including-o",
+    "title": "China confirms first Mers virus cases since 2015, including one death",
+    "link": "https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death",
+    "source": "The Guardian",
+    "topic": "Health",
+    "summary": "Virus infected three people over 50 with underlying medical conditions in Urumqi, the WHO says China has confirmed three cases of Middle East respiratory syndrome coronavirus (Mers-CoV)…",
+    "published": "2026-12-21T05:58:56+00:00",
+    "outlets": 1,
+    "score": 0.07
    }
   ]
  }
