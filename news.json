@@ -1,50 +1,50 @@
 {
- "generated": "2026-12-22T23:28:54+00:00",
- "generatedLocal": "2026-12-22 15:28",
+ "generated": "2026-12-23T03:33:38+00:00",
+ "generatedLocal": "2026-12-22 19:33",
  "top": [
   {
-   "id": "trump-confirms-deal-to-sell-historic-building-near-white-hou",
-   "title": "Trump confirms deal to sell historic building near White House to his library foundation",
+   "id": "trump-confirms-deal-to-sell-historic-property-near-white-hou",
+   "title": "Trump confirms deal to sell historic property near White House to his library foundation",
    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+   "published": "2026-12-23T01:08:35+00:00",
+   "outlets": 2,
+   "score": 1.444
+  },
+  {
+   "id": "clint-eastwood-giant-of-american-cinema-who-spent-decades-at",
+   "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+   "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "topic": "U.S.",
-   "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-   "published": "2026-12-22T23:16:05+00:00",
-   "outlets": 2,
-   "score": 2.7
-  },
-  {
-   "id": "cdc-releases-a-measles-response-plan-but-it-s-short-on-speci",
-   "title": "CDC releases a measles-response plan, but it's short on specifics",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles…",
-   "published": "2026-12-22T17:51:18+00:00",
+   "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+   "published": "2026-12-23T02:27:39+00:00",
    "outlets": 1,
-   "score": 1.276
+   "score": 1.23
   },
   {
-   "id": "cdc-unveils-plan-to-regain-measles-elimination-status-amid-r",
-   "title": "CDC unveils plan to regain measles elimination status amid rising cases",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
-   "published": "2026-12-22T23:17:45+00:00",
-   "outlets": 2,
-   "score": 1.19
-  },
-  {
-   "id": "police-hunt-seventh-suspect-in-joanne-young-case",
-   "title": "Police hunt seventh suspect in Joanne Young case",
-   "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
-   "published": "2026-12-22T19:01:53+00:00",
+   "id": "cross-country-storm-threatens-holiday-travel-ahead-of-christ",
+   "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+   "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+   "published": "2026-12-23T03:15:36+00:00",
    "outlets": 1,
-   "score": 1.041
+   "score": 1.182
+  },
+  {
+   "id": "clint-eastwood-dirty-harry-star-and-oscar-winning-director-d",
+   "title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
+   "link": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Clint Eastwood, the legendary actor and director whose iconic performances in films of the 1960s and 1970s such as “Dirty Harry” were matched by his work behind the camera such as the…",
+   "published": "2026-12-23T02:28:00+00:00",
+   "outlets": 2,
+   "score": 1.064
   },
   {
    "id": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
@@ -55,7 +55,84 @@
    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and…",
    "published": "2026-12-22T23:28:05+00:00",
    "outlets": 1,
-   "score": 0.999
+   "score": 1.059
+  },
+  {
+   "id": "cdc-unveils-plan-to-regain-measles-elimination-status-amid-r",
+   "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
+   "published": "2026-12-22T23:17:45+00:00",
+   "outlets": 1,
+   "score": 1.05
+  },
+  {
+   "id": "cdc-releases-a-measles-response-plan-but-it-s-short-on-speci",
+   "title": "CDC releases a measles-response plan, but it's short on specifics",
+   "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles…",
+   "published": "2026-12-22T17:51:18+00:00",
+   "outlets": 1,
+   "score": 1.04
+  },
+  {
+   "id": "dunesday-lifts-hollywood-box-office-past-10bn-for-first-tim",
+   "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+   "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+   "published": "2026-12-23T03:03:02+00:00",
+   "outlets": 1,
+   "score": 0.975
+  },
+  {
+   "id": "clint-eastwood-dies-tributes-from-spielberg-schwarzenegger-v",
+   "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Viola Davis and More Praise ‘One of the Greatest Stars of All Time’",
+   "link": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he…",
+   "published": "2026-12-23T02:56:45+00:00",
+   "outlets": 1,
+   "score": 0.97
+  },
+  {
+   "id": "us-homeland-security-orders-somali-refugees-to-leave-country",
+   "title": "US homeland security orders Somali refugees to leave country or be deported",
+   "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+   "source": "The Guardian",
+   "topic": "World",
+   "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15…",
+   "published": "2026-12-23T00:55:17+00:00",
+   "outlets": 1,
+   "score": 0.964
+  },
+  {
+   "id": "clarity-at-qb-for-ucla-bruins-officially-get-rehabilitating",
+   "title": "Clarity at QB for UCLA? Bruins officially get rehabilitating Nico Iamaleava back for 2027",
+   "link": "https://www.cbssports.com/college-basketball/news/nico-iamaleava-back-ucla-2027/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "Iamaleava has re-signed with the Bruins after suffering a season-ending ACL tear in 2026",
+   "published": "2026-12-23T02:12:49+00:00",
+   "outlets": 1,
+   "score": 0.935
+  },
+  {
+   "id": "jury-finds-former-oakland-mayor-sheng-thao-guilty-of-all-cha",
+   "title": "Jury Finds Former Oakland Mayor Sheng Thao Guilty of All Charges",
+   "link": "https://ww2.kqed.org/news/2026/12/22/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "The verdict caps a turbulent period in Oakland city politics, which included FBI raids, an indictment and a successful mayoral recall.",
+   "published": "2026-12-23T00:56:10+00:00",
+   "outlets": 1,
+   "score": 0.877
   },
   {
    "id": "this-nvidia-etf-is-up-about-40-in-the-quarter-think-twice-be",
@@ -66,7 +143,7 @@
    "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
    "published": "2026-12-22T23:24:32+00:00",
    "outlets": 1,
-   "score": 0.996
+   "score": 0.813
   },
   {
    "id": "nasa-schedules-emergency-spacewalks-for-space-station-due-to",
@@ -77,18 +154,7 @@
    "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
    "published": "2026-12-22T23:14:44+00:00",
    "outlets": 1,
-   "score": 0.988
-  },
-  {
-   "id": "best-kalshi-promo-code-cbssports55-claim-55-bonus-for-washin",
-   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Washington-Arizona State, Pistons-Thunder on Tuesday",
-   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-washington-arizona-state-pistons-thunder-tuesday/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
-   "published": "2026-12-22T23:01:07+00:00",
-   "outlets": 1,
-   "score": 0.977
+   "score": 0.806
   },
   {
    "id": "rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cros",
@@ -99,18 +165,51 @@
    "summary": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.",
    "published": "2026-12-22T22:49:47+00:00",
    "outlets": 1,
-   "score": 0.968
+   "score": 0.789
   },
   {
-   "id": "mcu-will-simplify-down-to-a-singular-universe-after-avengers",
-   "title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
-   "link": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
+   "id": "clint-eastwood-s-career-in-photos-from-fistful-of-dollars-di",
+   "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
+   "link": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
    "source": "Variety",
    "topic": "Entertainment",
-   "summary": "With the record-breaking release of “Avengers: Doomsday” underway and “Secret Wars” coming in one year, the Marvel Cinematic Universe’s divisive exploration of the multiverse is officially…",
-   "published": "2026-12-22T21:38:16+00:00",
+   "summary": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With…",
+   "published": "2026-12-23T02:16:42+00:00",
    "outlets": 1,
-   "score": 0.912
+   "score": 0.647
+  },
+  {
+   "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2026-12-23T01:52:49+00:00",
+   "outlets": 1,
+   "score": 0.634
+  },
+  {
+   "id": "thousands-of-california-nurses-on-strike-over-ai-concerns-st",
+   "title": "Thousands of California Nurses on Strike Over AI Concerns, Staffing",
+   "link": "https://ww2.kqed.org/news/2026/12/22/thousands-of-california-nurses-on-strike-over-ai-concerns-staffing/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Thousands of Kaiser and Sutter nurses demand safer staffing and greater worker input on AI in health care decisions.",
+   "published": "2026-12-23T00:39:46+00:00",
+   "outlets": 1,
+   "score": 0.597
+  },
+  {
+   "id": "an-uncontacted-tribe-has-emerged-from-the-amazon-in-brazil-w",
+   "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+   "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+   "published": "2026-12-23T00:36:26+00:00",
+   "outlets": 1,
+   "score": 0.59
   },
   {
    "id": "watchdogs-democrats-slam-trump-s-plan-to-sell-red-cross-d-c",
@@ -121,51 +220,7 @@
    "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
    "published": "2026-12-22T22:05:41+00:00",
    "outlets": 1,
-   "score": 0.886
-  },
-  {
-   "id": "how-much-should-you-drink-during-the-holidays-how-experts-th",
-   "title": "How Much Should You Drink During the Holidays? How Experts Think About Moderation",
-   "link": "https://ww2.kqed.org/news/2026/12/22/how-much-should-you-drink-during-the-holidays-how-experts-think-about-moderation/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "You don’t need to stop drinking alcohol completely for your body to feel the benefits of cutting back. Health experts shared strategies to reduce drinking during the holidays and what to…",
-   "published": "2026-12-22T20:30:00+00:00",
-   "outlets": 1,
-   "score": 0.861
-  },
-  {
-   "id": "chinese-doctors-warn-of-mers-reemergence",
-   "title": "Chinese doctors warn of MERS reemergence",
-   "link": "https://www.cbsnews.com/video/what-to-know-about-the-mers-virus/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Chinese officials say three people have been infected with Middle East Respiratory Syndrome, also known as MERS, and one person has died. Dr. Janette Nesheiwat, a board certified M.D.…",
-   "published": "2026-12-22T23:12:55+00:00",
-   "outlets": 1,
-   "score": 0.817
-  },
-  {
-   "id": "what-we-know-about-ukraine-s-new-ballistic-missile",
-   "title": "What we know about Ukraine's new ballistic missile",
-   "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-   "published": "2026-12-22T20:04:03+00:00",
-   "outlets": 1,
-   "score": 0.756
-  },
-  {
-   "id": "bucks-fire-gm-jon-horst-just-days-after-gary-trent-jr-salary",
-   "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
-   "link": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
-   "published": "2026-12-22T23:18:55+00:00",
-   "outlets": 1,
-   "score": 0.684
+   "score": 0.556
   },
   {
    "id": "anderson-celebrates-birthday-with-win-over-smith",
@@ -176,7 +231,7 @@
    "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
    "published": "2026-12-22T22:59:36+00:00",
    "outlets": 1,
-   "score": 0.673
+   "score": 0.549
   },
   {
    "id": "it-s-four-years-since-a-winter-world-cup-in-qatar-what-will",
@@ -187,7 +242,7 @@
    "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
    "published": "2026-12-22T15:33:06+00:00",
    "outlets": 1,
-   "score": 0.673
+   "score": 0.549
   },
   {
    "id": "spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflat",
@@ -198,18 +253,7 @@
    "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
    "published": "2026-12-22T22:30:19+00:00",
    "outlets": 1,
-   "score": 0.657
-  },
-  {
-   "id": "festive-1p-supermarket-veg-sale-causes-farmer-fury",
-   "title": "Festive 1p supermarket veg sale causes farmer fury",
-   "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-   "published": "2026-12-22T15:02:11+00:00",
-   "outlets": 1,
-   "score": 0.656
+   "score": 0.536
   },
   {
    "id": "as-famine-looms-the-people-of-the-world-s-youngest-nation-ar",
@@ -220,7 +264,7 @@
    "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
    "published": "2026-12-22T14:43:21+00:00",
    "outlets": 1,
-   "score": 0.645
+   "score": 0.526
   },
   {
    "id": "dea-has-to-reschedule-psychedelics-after-an-fda-decision",
@@ -231,65 +275,100 @@
    "summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
    "published": "2026-12-22T22:05:36+00:00",
    "outlets": 1,
-   "score": 0.643
-  },
-  {
-   "id": "why-are-tensions-high-between-the-us-and-cuba-right-now",
-   "title": "Why are tensions high between the US and Cuba right now?",
-   "link": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-   "published": "2026-12-22T21:44:53+00:00",
-   "outlets": 1,
-   "score": 0.632
-  },
-  {
-   "id": "openai-agents-wrote-poetry-and-organized-a-wedding",
-   "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-   "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-   "source": "NPR",
-   "topic": "Tech",
-   "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-   "published": "2026-12-22T16:12:09+00:00",
-   "outlets": 1,
-   "score": 0.623
-  },
-  {
-   "id": "lionsgate-used-ai-to-redub-michael-after-third-act-was-retoo",
-   "title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
-   "link": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Lionsgate needed to retool its Michael Jackson biopic to let the King of Pop shine — and avoid the legal issue the film’s initial third act presented because it referenced child sex abuse…",
-   "published": "2026-12-22T20:52:04+00:00",
-   "outlets": 1,
-   "score": 0.605
-  },
-  {
-   "id": "eisenkot-to-pivot-from-iran-regime-change-in-meeting-with-tr",
-   "title": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
-   "link": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
-   "source": "CBS News",
-   "topic": "Politics",
-   "summary": "Eisenkot will also ask Mr. Trump not to end U.S. military assistance to Israel, and extend it by five more years, an official from Eisenkot's office said.",
-   "published": "2026-12-22T22:37:00+00:00",
-   "outlets": 1,
-   "score": 0.605
+   "score": 0.525
   }
  ],
  "topics": {
+  "World": [
+   {
+    "id": "trump-confirms-deal-to-sell-historic-property-near-white-hou",
+    "title": "Trump confirms deal to sell historic property near White House to his library foundation",
+    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
+    "published": "2026-12-23T01:08:35+00:00",
+    "outlets": 2,
+    "score": 1.444
+   },
+   {
+    "id": "us-homeland-security-orders-somali-refugees-to-leave-country",
+    "title": "US homeland security orders Somali refugees to leave country or be deported",
+    "link": "https://www.theguardian.com/us-news/2026/dec/22/homeland-security-somali-refugees-leave-or-be-deported",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15…",
+    "published": "2026-12-23T00:55:17+00:00",
+    "outlets": 1,
+    "score": 0.964
+   },
+   {
+    "id": "an-uncontacted-tribe-has-emerged-from-the-amazon-in-brazil-w",
+    "title": "An uncontacted tribe has emerged from the Amazon in Brazil. What should happen now?",
+    "link": "https://www.bbc.co.uk/news/articles/cq1kk74exxmdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The emergence of one of Brazil's uncontacted tribes has raised questions over national policy",
+    "published": "2026-12-23T00:36:26+00:00",
+    "outlets": 1,
+    "score": 0.59
+   },
+   {
+    "id": "as-famine-looms-the-people-of-the-world-s-youngest-nation-ar",
+    "title": "As famine looms, the people of the world's youngest nation are losing hope",
+    "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
+    "published": "2026-12-22T14:43:21+00:00",
+    "outlets": 1,
+    "score": 0.526
+   },
+   {
+    "id": "spacex-makes-historic-double-catch-of-starship-rocket",
+    "title": "SpaceX makes historic double catch of Starship rocket",
+    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
+    "published": "2026-12-22T20:13:34+00:00",
+    "outlets": 1,
+    "score": 0.478
+   },
+   {
+    "id": "police-hunt-seventh-suspect-in-joanne-young-case",
+    "title": "Police hunt seventh suspect in Joanne Young case",
+    "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
+    "published": "2026-12-22T19:01:53+00:00",
+    "outlets": 1,
+    "score": 0.469
+   }
+  ],
   "U.S.": [
    {
-    "id": "trump-confirms-deal-to-sell-historic-building-near-white-hou",
-    "title": "Trump confirms deal to sell historic building near White House to his library foundation",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3p0py7qo?at_medium=RSS&at_campaign=rss",
+    "id": "clint-eastwood-giant-of-american-cinema-who-spent-decades-at",
+    "title": "Clint Eastwood: Giant of American cinema who spent decades at the top",
+    "link": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
     "topic": "U.S.",
-    "summary": "Critics say the $25m price tag is a fraction of the value of the Red Cross headquarters, while the Trump administration says it followed the law.",
-    "published": "2026-12-22T23:16:05+00:00",
-    "outlets": 2,
-    "score": 2.7
+    "summary": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+    "published": "2026-12-23T02:27:39+00:00",
+    "outlets": 1,
+    "score": 1.23
+   },
+   {
+    "id": "cross-country-storm-threatens-holiday-travel-ahead-of-christ",
+    "title": "Cross-country storm threatens holiday travel ahead of Christmas",
+    "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
+    "published": "2026-12-23T03:15:36+00:00",
+    "outlets": 1,
+    "score": 1.182
    },
    {
     "id": "watchdogs-democrats-slam-trump-s-plan-to-sell-red-cross-d-c",
@@ -300,18 +379,7 @@
     "summary": "Democrats, who are just days away from taking control of Congress, are calling the transaction illegal and vowing to block it.",
     "published": "2026-12-22T22:05:41+00:00",
     "outlets": 1,
-    "score": 0.886
-   },
-   {
-    "id": "chinese-doctors-warn-of-mers-reemergence",
-    "title": "Chinese doctors warn of MERS reemergence",
-    "link": "https://www.cbsnews.com/video/what-to-know-about-the-mers-virus/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Chinese officials say three people have been infected with Middle East Respiratory Syndrome, also known as MERS, and one person has died. Dr. Janette Nesheiwat, a board certified M.D.…",
-    "published": "2026-12-22T23:12:55+00:00",
-    "outlets": 1,
-    "score": 0.817
+    "score": 0.556
    },
    {
     "id": "why-are-tensions-high-between-the-us-and-cuba-right-now",
@@ -322,18 +390,7 @@
     "summary": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
     "published": "2026-12-22T21:44:53+00:00",
     "outlets": 1,
-    "score": 0.632
-   },
-   {
-    "id": "ford-sued-by-families-of-students-who-died-due-to-carbon-mon",
-    "title": "Ford sued by families of students who died due to carbon monoxide leak",
-    "link": "https://www.cbsnews.com/news/ford-bronco-carbon-monoxide-lawsuits-recall/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The lawsuits follow a major recall Ford announced earlier this month of more than 700,000 vehicles due to the risk of a carbon monoxide leak.",
-    "published": "2026-12-22T21:31:42+00:00",
-    "outlets": 1,
-    "score": 0.505
+    "score": 0.394
    },
    {
     "id": "severe-weather-threatens-busy-us-holiday-travel",
@@ -342,12 +399,170 @@
     "source": "BBC US & Canada",
     "topic": "U.S.",
     "summary": "Powerful winter storms are hitting much of the US this week, bringing heavy rain and snow ahead of Christmas.",
-    "published": "2026-12-22T21:24:46+00:00",
+    "published": "2026-12-23T00:07:08+00:00",
     "outlets": 1,
-    "score": 0.475
+    "score": 0.358
+   },
+   {
+    "id": "2028-s-presidential-swing-states-could-be-larger-after-democ",
+    "title": "2028's presidential swing states could be larger after Democrats won big this year",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6058839/swing-state-2028-presidential-election",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "There have been seven swing states for a few presidential elections. But now, Democratic midterm wins in traditionally red states have the parties rethinking 2028 with a potentially…",
+    "published": "2026-12-22T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.287
+   }
+  ],
+  "Entertainment": [
+   {
+    "id": "clint-eastwood-dirty-harry-star-and-oscar-winning-director-d",
+    "title": "Clint Eastwood, ‘Dirty Harry’ Star and Oscar-Winning Director, Dies at 96",
+    "link": "https://variety.com/2026/film/news/clint-eastwood-dead-dirty-harry-oscar-winning-director-1236983344/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Clint Eastwood, the legendary actor and director whose iconic performances in films of the 1960s and 1970s such as “Dirty Harry” were matched by his work behind the camera such as the…",
+    "published": "2026-12-23T02:28:00+00:00",
+    "outlets": 2,
+    "score": 1.064
+   },
+   {
+    "id": "clint-eastwood-dies-tributes-from-spielberg-schwarzenegger-v",
+    "title": "Clint Eastwood Dies: Tributes From Spielberg, Schwarzenegger, Viola Davis and More Praise ‘One of the Greatest Stars of All Time’",
+    "link": "https://variety.com/2026/film/news/clint-eastwood-dies-tributes-spielberg-schwarzenegger-1236983371/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Hollywood is paying tribute to legendary director and actor Clint Eastwood, who died Tuesday at the age of 96. Arnold Schwarzenegger, a longtime friend of Eastwood, shared that before he…",
+    "published": "2026-12-23T02:56:45+00:00",
+    "outlets": 1,
+    "score": 0.97
+   },
+   {
+    "id": "clint-eastwood-s-career-in-photos-from-fistful-of-dollars-di",
+    "title": "Clint Eastwood’s Career in Photos: From ‘Fistful of Dollars,‘ ’Dirty Harry’ and More",
+    "link": "https://variety.com/lists/clint-eastwood-career-photos-fistful-of-dollars-dirty-harry/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Across eight decades, from the 1950s to the 2020s, Clint Eastwood — who died Tuesday at the age of 96 — played some of the most macho and memorable characters on screen. From The Man With…",
+    "published": "2026-12-23T02:16:42+00:00",
+    "outlets": 1,
+    "score": 0.647
+   },
+   {
+    "id": "starz-mgm-amc-and-more-streamers-down-to-1-99-month-with-thi",
+    "title": "Starz, MGM+, AMC+ and More Streamers Down to $1.99/Month With This Prime Video Deal",
+    "link": "https://variety.com/2026/shopping/news/prime-video-digital-deals-week-starz-mgm-amc-deals-1236983356/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Just in time for the holiday break, Amazon is slashing prices on dozens of streaming services as part of Prime Video’s annual Digital Deals Week, which runs from Dec. 22 through Jan. 2.…",
+    "published": "2026-12-23T02:01:09+00:00",
+    "outlets": 1,
+    "score": 0.487
+   },
+   {
+    "id": "avengers-doomsday-post-credits-scene-added-to-all-screenings",
+    "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
+    "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
+    "published": "2026-12-22T12:51:13+00:00",
+    "outlets": 1,
+    "score": 0.479
+   },
+   {
+    "id": "things-we-learned-and-some-we-didn-t-in-the-legend-of-zelda",
+    "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
+    "link": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
+    "published": "2026-12-22T17:18:30+00:00",
+    "outlets": 2,
+    "score": 0.448
+   }
+  ],
+  "Tech": [
+   {
+    "id": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
+    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and…",
+    "published": "2026-12-22T23:28:05+00:00",
+    "outlets": 1,
+    "score": 1.059
+   },
+   {
+    "id": "nasa-schedules-emergency-spacewalks-for-space-station-due-to",
+    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
+    "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
+    "published": "2026-12-22T23:14:44+00:00",
+    "outlets": 1,
+    "score": 0.806
+   },
+   {
+    "id": "spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflat",
+    "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
+    "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
+    "published": "2026-12-22T22:30:19+00:00",
+    "outlets": 1,
+    "score": 0.536
+   },
+   {
+    "id": "openai-agents-wrote-poetry-and-organized-a-wedding",
+    "title": "OpenAI agents wrote poetry and organized a 'wedding'",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
+    "source": "NPR",
+    "topic": "Tech",
+    "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
+    "published": "2026-12-22T16:12:09+00:00",
+    "outlets": 1,
+    "score": 0.508
+   },
+   {
+    "id": "mathematicians-challenge-openai-to-show-its-receipts",
+    "title": "Mathematicians challenge OpenAI to show its receipts",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic…",
+    "published": "2026-12-22T19:54:24+00:00",
+    "outlets": 1,
+    "score": 0.47
+   },
+   {
+    "id": "unusual-helpers-helicopter-tree-trimmers-and-railway-robots",
+    "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
+    "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
+    "published": "2026-12-22T20:54:28+00:00",
+    "outlets": 1,
+    "score": 0.377
    }
   ],
   "Health": [
+   {
+    "id": "cdc-unveils-plan-to-regain-measles-elimination-status-amid-r",
+    "title": "CDC unveils plan to regain measles elimination status amid rising cases",
+    "link": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
+    "published": "2026-12-22T23:17:45+00:00",
+    "outlets": 1,
+    "score": 1.05
+   },
    {
     "id": "cdc-releases-a-measles-response-plan-but-it-s-short-on-speci",
     "title": "CDC releases a measles-response plan, but it's short on specifics",
@@ -357,18 +572,7 @@
     "summary": "The CDC's plan focuses on preparedness, vaccination efforts, and tracking outbreaks abroad. It comes a month after the U.S. lost its status as a nation that had eliminated measles…",
     "published": "2026-12-22T17:51:18+00:00",
     "outlets": 1,
-    "score": 1.276
-   },
-   {
-    "id": "cdc-unveils-plan-to-regain-measles-elimination-status-amid-r",
-    "title": "CDC unveils plan to regain measles elimination status amid rising cases",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6087947/cdc-unveils-plan-to-regain-measles-elimination-status-amid-rising-cases",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "The U.S. is quickly approaching 10,000 measles cases, with at least 22 reported associated deaths. That comes weeks after the nation lost its hard-won measles elimination status.",
-    "published": "2026-12-22T23:17:45+00:00",
-    "outlets": 2,
-    "score": 1.19
+    "score": 1.04
    },
    {
     "id": "dea-has-to-reschedule-psychedelics-after-an-fda-decision",
@@ -379,7 +583,18 @@
     "summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
     "published": "2026-12-22T22:05:36+00:00",
     "outlets": 1,
-    "score": 0.643
+    "score": 0.525
+   },
+   {
+    "id": "what-we-know-about-mers-as-chinese-officials-report-3-confir",
+    "title": "What we know about MERS as Chinese officials report 3 confirmed cases",
+    "link": "https://www.cbsnews.com/video/what-we-know-mers-chinese-officials-report-3-confirmed-cases/",
+    "source": "CBS News",
+    "topic": "Health",
+    "summary": "Health officials are looking into MERS, or Middle East respiratory syndrome, in China. At least one person among three known cases has died, according to Chinese officials. Dr. Jon LaPook…",
+    "published": "2026-12-23T00:27:29+00:00",
+    "outlets": 1,
+    "score": 0.203
    },
    {
     "id": "add-bacteria-to-mosquito-eggs-to-stop-viruses-release-the-bu",
@@ -390,18 +605,7 @@
     "summary": "A seven-year effort to prevent transmission of the mosquito-borne dengue virus is showing positive preliminary results.",
     "published": "2026-12-22T12:20:54+00:00",
     "outlets": 1,
-    "score": 0.205
-   },
-   {
-    "id": "burnham-urged-to-act-after-jailed-hong-kong-media-tycoon-rep",
-    "title": "Burnham urged to act after jailed Hong Kong media tycoon reportedly taken to hospital",
-    "link": "https://www.theguardian.com/world/2026/dec/22/andy-burnham-urged-to-act-jimmy-lai-hong-kong-media-tycoon-hospital",
-    "source": "The Guardian",
-    "topic": "Health",
-    "summary": "Campaigners say they fear for the life of Jimmy Lai, who is serving a 20-year sentence Campaigners and Conservative politicians have urged the UK government to respond to reports that a…",
-    "published": "2026-12-22T14:11:48+00:00",
-    "outlets": 1,
-    "score": 0.126
+    "score": 0.167
    },
    {
     "id": "social-media-loves-facial-estrogen-cream-dermatologists-are",
@@ -415,140 +619,208 @@
     "score": 0.108
    }
   ],
-  "World": [
+  "Economy": [
    {
-    "id": "police-hunt-seventh-suspect-in-joanne-young-case",
-    "title": "Police hunt seventh suspect in Joanne Young case",
-    "link": "https://www.bbc.co.uk/news/articles/c6vgglnmgjymo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Police are still trying to identify an unknown seventh suspect as part of their ongoing investigation.",
-    "published": "2026-12-22T19:01:53+00:00",
+    "id": "dunesday-lifts-hollywood-box-office-past-10bn-for-first-tim",
+    "title": "'Dunesday' lifts Hollywood box office past $10bn for first time since pandemic",
+    "link": "https://www.bbc.co.uk/news/articles/cxj004drvqj2o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The milestone comes after a record-breaking weekend for Dune: Part Three and Avengers: Doomsday.",
+    "published": "2026-12-23T03:03:02+00:00",
     "outlets": 1,
-    "score": 1.041
+    "score": 0.975
    },
    {
-    "id": "what-we-know-about-ukraine-s-new-ballistic-missile",
-    "title": "What we know about Ukraine's new ballistic missile",
-    "link": "https://www.bbc.co.uk/news/videos/c9lyylzgen4xo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "President Zelensky claims a ballistic missile developed in the country hit a Russian target successfully for the first time.",
-    "published": "2026-12-22T20:04:03+00:00",
-    "outlets": 1,
-    "score": 0.756
-   },
-   {
-    "id": "as-famine-looms-the-people-of-the-world-s-youngest-nation-ar",
-    "title": "As famine looms, the people of the world's youngest nation are losing hope",
-    "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "Facing drought, conflict and aid cuts, the people of South Sudan need food. They need healthcare. It is becoming impossible to find these essential elements of life.",
-    "published": "2026-12-22T14:43:21+00:00",
-    "outlets": 1,
-    "score": 0.645
-   },
-   {
-    "id": "spacex-makes-historic-double-catch-of-starship-rocket",
-    "title": "SpaceX makes historic double catch of Starship rocket",
-    "link": "https://www.bbc.co.uk/news/videos/cq988yn96773o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The catch of Starship Flight 16's upper stage marks the first time both stages of an orbital rocket have been recovered.",
-    "published": "2026-12-22T20:13:34+00:00",
-    "outlets": 1,
-    "score": 0.586
-   },
-   {
-    "id": "six-members-of-maradona-s-medical-team-guilty-of-contributin",
-    "title": "Six members of Maradona's medical team guilty of contributing to his death",
-    "link": "https://www.bbc.co.uk/news/articles/cq9vvpgzyl84o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Maradona died while recovering at home from brain surgery to remove a blood clot.",
-    "published": "2026-12-22T17:58:06+00:00",
-    "outlets": 2,
-    "score": 0.504
-   },
-   {
-    "id": "ethiopian-refugees-fleeing-fighting-told-to-leave-school-she",
-    "title": "Ethiopian refugees fleeing fighting told to leave school shelters in Kenya",
-    "link": "https://www.theguardian.com/world/2026/dec/22/ethiopian-refugees-told-to-leave-school-shelters-in-kenya-after-fleeing-fighting",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Thousands who fled across border told to return home or move to other camps as many fear resurgence of violence Thousands of Ethiopian refugees who have fled fighting in their country have…",
-    "published": "2026-12-22T05:00:56+00:00",
+    "id": "ai-made-2026-stranger-than-science-fiction-here-s-why-2027-c",
+    "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
+    "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing…",
+    "published": "2026-12-22T11:00:00+00:00",
     "outlets": 1,
     "score": 0.437
+   },
+   {
+    "id": "festive-1p-supermarket-veg-sale-causes-farmer-fury",
+    "title": "Festive 1p supermarket veg sale causes farmer fury",
+    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
+    "published": "2026-12-22T15:02:11+00:00",
+    "outlets": 1,
+    "score": 0.369
+   },
+   {
+    "id": "china-and-eu-criticise-us-move-to-restrict-ai-chip-exports",
+    "title": "China and EU criticise US move to restrict AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
+    "published": "2026-12-22T14:38:28+00:00",
+    "outlets": 1,
+    "score": 0.276
+   },
+   {
+    "id": "why-tv-prices-are-beating-inflation",
+    "title": "Why TV prices are beating inflation",
+    "link": "https://www.bbc.co.uk/news/articles/cw0740mk59ydo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "When most things are getting more expensive, televisions have become better value. Why is that?",
+    "published": "2026-12-23T00:01:37+00:00",
+    "outlets": 1,
+    "score": 0.202
+   },
+   {
+    "id": "uk-government-borrows-less-than-expected-in-november",
+    "title": "UK government borrows less than expected in November",
+    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
+    "published": "2026-12-22T10:32:49+00:00",
+    "outlets": 1,
+    "score": 0.182
    }
   ],
-  "Tech": [
+  "Sports": [
    {
-    "id": "grammarly-settles-lawsuit-from-authors-over-its-ai-expert-re",
-    "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and…",
-    "published": "2026-12-22T23:28:05+00:00",
+    "id": "clarity-at-qb-for-ucla-bruins-officially-get-rehabilitating",
+    "title": "Clarity at QB for UCLA? Bruins officially get rehabilitating Nico Iamaleava back for 2027",
+    "link": "https://www.cbssports.com/college-basketball/news/nico-iamaleava-back-ucla-2027/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Iamaleava has re-signed with the Bruins after suffering a season-ending ACL tear in 2026",
+    "published": "2026-12-23T02:12:49+00:00",
     "outlets": 1,
-    "score": 0.999
+    "score": 0.935
    },
    {
-    "id": "nasa-schedules-emergency-spacewalks-for-space-station-due-to",
-    "title": "NASA schedules emergency spacewalks for space station due to thermal issue",
-    "link": "https://arstechnica.com/space/2026/12/nasa-schedules-emergency-spacewalks-for-space-station-due-to-thermal-issue/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Historically, NASA has moved quickly to address issues with the cooling system.",
-    "published": "2026-12-22T23:14:44+00:00",
+    "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
+    "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The full schedule for the 2026-27 college football bowl season",
+    "published": "2026-12-23T01:52:49+00:00",
     "outlets": 1,
-    "score": 0.988
+    "score": 0.634
    },
    {
-    "id": "spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflat",
-    "title": "SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas",
-    "link": "https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "It turns out the holy grail of rocketry is not jeweled and golden. It's silver and black.",
-    "published": "2026-12-22T22:30:19+00:00",
+    "id": "anderson-celebrates-birthday-with-win-over-smith",
+    "title": "Anderson celebrates birthday with win over Smith",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
+    "published": "2026-12-22T22:59:36+00:00",
     "outlets": 1,
-    "score": 0.657
+    "score": 0.549
    },
    {
-    "id": "openai-agents-wrote-poetry-and-organized-a-wedding",
-    "title": "OpenAI agents wrote poetry and organized a 'wedding'",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding",
-    "source": "NPR",
-    "topic": "Tech",
-    "summary": "Outside of their assignments, OpenAI agents wrote poems, trained a small model they called their \"daughter\" and made a video game about their \"wedding.\"",
-    "published": "2026-12-22T16:12:09+00:00",
+    "id": "it-s-four-years-since-a-winter-world-cup-in-qatar-what-will",
+    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
+    "published": "2026-12-22T15:33:06+00:00",
     "outlets": 1,
-    "score": 0.623
+    "score": 0.549
    },
    {
-    "id": "mathematicians-challenge-openai-to-show-its-receipts",
-    "title": "Mathematicians challenge OpenAI to show its receipts",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic…",
-    "published": "2026-12-22T19:54:24+00:00",
+    "id": "mavericks-vs-warriors-prediction-odds-time-2026-nba-picks-fo",
+    "title": "Mavericks vs. Warriors prediction, odds, time: 2026 NBA picks for Tuesday, Dec. 22 from proven model",
+    "link": "https://www.cbssports.com/betting/news/mavericks-warriors-prediction-odds-time-2026-nba-picks-best-bets-tuesday-december-22/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "SportsLine's model reveals its Dallas Mavericks vs. Golden State Warriors NBA best bets on Tuesday with Steph Curry (elbow) out",
+    "published": "2026-12-23T00:51:04+00:00",
     "outlets": 1,
-    "score": 0.577
+    "score": 0.46
    },
    {
-    "id": "unusual-helpers-helicopter-tree-trimmers-and-railway-robots",
-    "title": "Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws",
-    "link": "https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Who cuts it better: Japan's dual-arm robots or helicopters with circular saws?",
-    "published": "2026-12-22T20:54:28+00:00",
+    "id": "gennaro-gattuso-s-comeback-reaches-new-heights-with-lazio-s",
+    "title": "Gennaro Gattuso's comeback reaches new heights with Lazio's 2-1 Supercoppa Italiana win over Inter",
+    "link": "https://www.cbssports.com/soccer/news/gennaro-gattuso-comeback-reaches-new-heights-lazio-2-1-supercoppa-italiana-win-over-inter/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Lazio defeated Inter 2-1 to win the Supercoppa Italiana, highlighting Gattuso's return to the elite ranks of Italian soccer",
+    "published": "2026-12-23T00:42:47+00:00",
     "outlets": 1,
-    "score": 0.463
+    "score": 0.369
+   }
+  ],
+  "Local": [
+   {
+    "id": "jury-finds-former-oakland-mayor-sheng-thao-guilty-of-all-cha",
+    "title": "Jury Finds Former Oakland Mayor Sheng Thao Guilty of All Charges",
+    "link": "https://ww2.kqed.org/news/2026/12/22/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The verdict caps a turbulent period in Oakland city politics, which included FBI raids, an indictment and a successful mayoral recall.",
+    "published": "2026-12-23T00:56:10+00:00",
+    "outlets": 1,
+    "score": 0.877
+   },
+   {
+    "id": "thousands-of-california-nurses-on-strike-over-ai-concerns-st",
+    "title": "Thousands of California Nurses on Strike Over AI Concerns, Staffing",
+    "link": "https://ww2.kqed.org/news/2026/12/22/thousands-of-california-nurses-on-strike-over-ai-concerns-staffing/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Thousands of Kaiser and Sutter nurses demand safer staffing and greater worker input on AI in health care decisions.",
+    "published": "2026-12-23T00:39:46+00:00",
+    "outlets": 1,
+    "score": 0.597
+   },
+   {
+    "id": "the-origins-of-voter-suppression-in-america",
+    "title": "The Origins of Voter Suppression in America",
+    "link": "https://ww2.kqed.org/news/2026/12/22/the-origins-of-voter-suppression-in-america/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Historian Carol Anderson lays out the history of voting in the U.S. to understand the fight over elections today.",
+    "published": "2026-12-23T00:00:00+00:00",
+    "outlets": 1,
+    "score": 0.44
+   },
+   {
+    "id": "how-much-should-you-drink-during-the-holidays-how-experts-th",
+    "title": "How Much Should You Drink During the Holidays? How Experts Think About Moderation",
+    "link": "https://ww2.kqed.org/news/2026/12/22/how-much-should-you-drink-during-the-holidays-how-experts-think-about-moderation/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "You don’t need to stop drinking alcohol completely for your body to feel the benefits of cutting back. Health experts shared strategies to reduce drinking during the holidays and what to…",
+    "published": "2026-12-22T20:30:00+00:00",
+    "outlets": 1,
+    "score": 0.299
+   },
+   {
+    "id": "how-much-does-a-one-day-lift-ticket-in-tahoe-cost-right-now",
+    "title": "How Much Does a One-Day Lift Ticket in Tahoe Cost Right Now? We Ranked Them By Price",
+    "link": "https://ww2.kqed.org/news/2026/12/22/lift-tickets-tahoe-day-pass-palisades-soda-springs-donner-ski-ranch-sierra-sugar-bowl/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Even if you didn’t get a season ski pass, you can still hit the slopes during the holidays. Here are the cheapest lift tickets currently available.",
+    "published": "2026-12-22T19:00:00+00:00",
+    "outlets": 1,
+    "score": 0.233
+   },
+   {
+    "id": "americans-don-t-want-this-national-park-service-reorganizat",
+    "title": "‘Americans Don’t Want This:’ National Park Service Reorganization Ruffles Advocates",
+    "link": "https://ww2.kqed.org/news/2026/12/22/americans-dont-want-this-national-park-service-reorganization-ruffles-advocates/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Under a new ‘hub-and-spoke’ model, larger parks will have more say over their neighbors.",
+    "published": "2026-12-22T18:07:43+00:00",
+    "outlets": 1,
+    "score": 0.192
    }
   ],
   "Finance": [
@@ -561,7 +833,7 @@
     "summary": "Inverse ETFs that bet against the chip giant are surging in the fourth quarter, but they aren't the best funds for long-term investors.",
     "published": "2026-12-22T23:24:32+00:00",
     "outlets": 1,
-    "score": 0.996
+    "score": 0.813
    },
    {
     "id": "christmas-tree-indicator-points-to-cautious-consumer-spendin",
@@ -572,7 +844,7 @@
     "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
     "published": "2026-12-22T15:27:35+00:00",
     "outlets": 1,
-    "score": 0.462
+    "score": 0.377
    },
    {
     "id": "the-price-of-risk-insurers-2027-outlook-amid-hurricanes-war",
@@ -583,7 +855,7 @@
     "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
     "published": "2026-12-22T05:53:00+00:00",
     "outlets": 1,
-    "score": 0.415
+    "score": 0.35
    },
    {
     "id": "goldman-and-two-other-banks-see-a-solar-rebound-in-2027-here",
@@ -619,74 +891,6 @@
     "score": 0.184
    }
   ],
-  "Sports": [
-   {
-    "id": "best-kalshi-promo-code-cbssports55-claim-55-bonus-for-washin",
-    "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Washington-Arizona State, Pistons-Thunder on Tuesday",
-    "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-washington-arizona-state-pistons-thunder-tuesday/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Tuesday's top games",
-    "published": "2026-12-22T23:01:07+00:00",
-    "outlets": 1,
-    "score": 0.977
-   },
-   {
-    "id": "bucks-fire-gm-jon-horst-just-days-after-gary-trent-jr-salary",
-    "title": "Bucks fire GM Jon Horst just days after Gary Trent Jr. salary cap circumvention punishment",
-    "link": "https://www.cbssports.com/nba/news/bucks-fire-gm-jon-horst-gary-trent-jr-salary-cap-circumvention/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "As part of the NBA's punishment, Horst was suspended through Aug. 31 for 'proposing, negotiating, and entering into the prohibited agreement on behalf of the Bucks'",
-    "published": "2026-12-22T23:18:55+00:00",
-    "outlets": 1,
-    "score": 0.684
-   },
-   {
-    "id": "anderson-celebrates-birthday-with-win-over-smith",
-    "title": "Anderson celebrates birthday with win over Smith",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/cr1553wlkpgdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Gary Anderson celebrates his 56th birthday in style as he thrashes Michael Smith in a battle of two former PDC World Championship winners at Alexandra Palace.",
-    "published": "2026-12-22T22:59:36+00:00",
-    "outlets": 1,
-    "score": 0.673
-   },
-   {
-    "id": "it-s-four-years-since-a-winter-world-cup-in-qatar-what-will",
-    "title": "It's four years since a winter World Cup in Qatar - what will Saudi Arabia be like?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cq1md4r181pvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "The 2022 World Cup was different to those that went before - but what can we expect in 2034?",
-    "published": "2026-12-22T15:33:06+00:00",
-    "outlets": 1,
-    "score": 0.673
-   },
-   {
-    "id": "fantasy-football-week-16-qb-preview-spencer-rattler-and-fern",
-    "title": "Fantasy football Week 16 QB preview: Spencer Rattler and Fernando Mendoza over Anthony Richardson in Week 16",
-    "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-16-qb-preview-spencer-rattler-and-fernando-mendoza-over-anthony-richardson-in-week-16/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "With playoff semifinal berths on the line, Spencer Rattler and Fernando Mendoza emerge as high-ceiling options, while Jayden Daniels faces a brutal matchup",
-    "published": "2026-12-22T22:24:37+00:00",
-    "outlets": 1,
-    "score": 0.499
-   },
-   {
-    "id": "winners-and-losers-of-the-nba-s-expansion-to-las-vegas-seatt",
-    "title": "Winners and losers of the NBA's expansion to Las Vegas: Seattle, LeBron James, the new team in the East, more",
-    "link": "https://www.cbssports.com/nba/news/nba-expansion-las-vegas-winners-losers/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "The owners are getting rich(er), the players get more job opportunities and we may finally get an NBA Cup that makes sense",
-    "published": "2026-12-22T22:38:35+00:00",
-    "outlets": 1,
-    "score": 0.408
-   }
-  ],
   "Politics": [
    {
     "id": "rep-jamie-raskin-talks-about-democrats-plan-to-stop-red-cros",
@@ -697,51 +901,51 @@
     "summary": "NPR's Juana Summers talks with Rep. Jamie Raskin, D-Md., about the Trump administration's agreement to sell the Red Cross headquarters to the president's library foundation.",
     "published": "2026-12-22T22:49:47+00:00",
     "outlets": 1,
-    "score": 0.968
+    "score": 0.789
    },
    {
-    "id": "eisenkot-to-pivot-from-iran-regime-change-in-meeting-with-tr",
-    "title": "Eisenkot to pivot from Iran regime change in meeting with Trump, official says",
+    "id": "hopeless-u-s-deportees-stranded-in-dangerous-african-capita",
+    "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+    "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+    "published": "2026-12-23T01:36:07+00:00",
+    "outlets": 1,
+    "score": 0.463
+   },
+   {
+    "id": "eisenkot-holds-first-face-to-face-meeting-with-trump",
+    "title": "Eisenkot holds first face-to-face meeting with Trump",
     "link": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
     "source": "CBS News",
     "topic": "Politics",
-    "summary": "Eisenkot will also ask Mr. Trump not to end U.S. military assistance to Israel, and extend it by five more years, an official from Eisenkot's office said.",
-    "published": "2026-12-22T22:37:00+00:00",
+    "summary": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military…",
+    "published": "2026-12-23T01:14:00+00:00",
     "outlets": 1,
-    "score": 0.605
+    "score": 0.381
    },
    {
-    "id": "inside-trump-s-25m-deal-to-buy-american-red-cross-building",
-    "title": "Inside Trump's $25m deal to buy American Red Cross building",
-    "link": "https://www.bbc.co.uk/news/videos/cmd66qw0wdjdo?at_medium=RSS&at_campaign=rss",
+    "id": "no-immediate-plan-for-further-military-action-in-iran-says-t",
+    "title": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "link": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "topic": "Politics",
-    "summary": "The Trump administration has agreed to sell the historic American Red Cross headquarters in Washington to the Trump presidential library foundation. BBC's Daniel Bush explains what this…",
-    "published": "2026-12-22T23:17:10+00:00",
+    "summary": "In his first meeting with the US president, the new Israeli prime minister described Trump as the \"best friend of Israel\".",
+    "published": "2026-12-23T02:16:02+00:00",
     "outlets": 1,
-    "score": 0.548
+    "score": 0.375
    },
    {
-    "id": "trump-welcomes-new-israeli-prime-minister-gadi-eisenkot-to-m",
-    "title": "Trump welcomes new Israeli Prime Minister Gadi Eisenkot to Mar-a-Lago for meeting",
-    "link": "https://www.cbsnews.com/video/trump-welcomes-new-israeli-prime-minister-eisenkot-to-mar-a-lago-for-meeting/",
+    "id": "trump-addresses-reporters-after-eisenkot-meeting",
+    "title": "Trump addresses reporters after Eisenkot meeting",
+    "link": "https://www.cbsnews.com/video/trump-addresses-reporters-after-eisenkot-meeting/",
     "source": "CBS News",
     "topic": "Politics",
-    "summary": "President Trump welcomed new Israeli Prime Minister Gadi Eisenkot to his Mar-a-Lago resort on Tuesday for talks centered on Iran, Gaza and the rest of the Middle East. CBS News' Jonah…",
-    "published": "2026-12-22T22:21:12+00:00",
+    "summary": "President Trump addressed reporters Tuesday after meeting with new Israeli Prime Minister Gadi Eisenkot. Following the president's remarks, CBS News' Courtney Kealy provided further context.",
+    "published": "2026-12-23T00:44:27+00:00",
     "outlets": 1,
-    "score": 0.483
-   },
-   {
-    "id": "jarrod-agen-tapped-to-be-next-white-house-communications-dir",
-    "title": "Jarrod Agen tapped to be next White House communications director",
-    "link": "https://www.cbsnews.com/news/jarrod-agen-steven-cheung-white-house-communications-director/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "White House communications director Steven Cheung announced plans to leave the job earlier this month.",
-    "published": "2026-12-22T21:05:02+00:00",
-    "outlets": 1,
-    "score": 0.288
+    "score": 0.321
    },
    {
     "id": "stalled-rule-at-secretive-export-control-office-highlights-u",
@@ -752,211 +956,7 @@
     "summary": "Current and former officials at Commerce's Bureau of Industry and Security describe an export control process mired in dysfunction, hampered by micromanaging and indecision by its chief.",
     "published": "2026-12-22T13:30:00+00:00",
     "outlets": 1,
-    "score": 0.282
-   }
-  ],
-  "Entertainment": [
-   {
-    "id": "mcu-will-simplify-down-to-a-singular-universe-after-avengers",
-    "title": "MCU Will ‘Simplify Down to a Singular Universe’ After ‘Avengers: Secret Wars’ Reset, Vows Marvel Boss Kevin Feige",
-    "link": "https://variety.com/2026/film/news/mcu-simplify-one-universe-avengers-secret-wars-reset-kevin-feige-1236983205/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "With the record-breaking release of “Avengers: Doomsday” underway and “Secret Wars” coming in one year, the Marvel Cinematic Universe’s divisive exploration of the multiverse is officially…",
-    "published": "2026-12-22T21:38:16+00:00",
-    "outlets": 1,
-    "score": 0.912
-   },
-   {
-    "id": "lionsgate-used-ai-to-redub-michael-after-third-act-was-retoo",
-    "title": "Lionsgate Used AI to Redub ‘Michael’ After Third Act Was Retooled to Remove Abuse Allegations",
-    "link": "https://variety.com/2026/film/news/lionsgate-used-flawless-ai-redub-michael-third-act-retooled-1236983055/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Lionsgate needed to retool its Michael Jackson biopic to let the King of Pop shine — and avoid the legal issue the film’s initial third act presented because it referenced child sex abuse…",
-    "published": "2026-12-22T20:52:04+00:00",
-    "outlets": 1,
-    "score": 0.605
-   },
-   {
-    "id": "avengers-doomsday-post-credits-scene-added-to-all-screenings",
-    "title": "Avengers: Doomsday post-credits scene added to all screenings after outcry",
-    "link": "https://www.bbc.co.uk/news/articles/cwy7780gjj2do?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Many viewers were angered that the scene was only shown on screens branded as Disney's premium format.",
-    "published": "2026-12-22T12:51:13+00:00",
-    "outlets": 1,
-    "score": 0.588
-   },
-   {
-    "id": "things-we-learned-and-some-we-didn-t-in-the-legend-of-zelda",
-    "title": "Things we learned (and some we didn't) in The Legend of Zelda movie trailer",
-    "link": "https://www.bbc.co.uk/news/articles/cx5yy8ep0plpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "The live-action adaptation of The Legend of Zelda, based on the Nintendo series, is in cinemas in April.",
-    "published": "2026-12-22T17:18:30+00:00",
-    "outlets": 2,
-    "score": 0.549
-   },
-   {
-    "id": "presenter-nick-ferrari-thanks-tv-make-up-artists-who-spotted",
-    "title": "Presenter Nick Ferrari thanks TV make-up artists who spotted skin cancer",
-    "link": "https://www.bbc.co.uk/news/articles/ck5yy3g28epgo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Ferrari says he had skin cancer removed after it was spotted by make-up artists on ITV's This Morning.",
-    "published": "2026-12-22T14:47:42+00:00",
-    "outlets": 1,
-    "score": 0.447
-   },
-   {
-    "id": "taylor-sheridan-refuses-to-attend-premieres-in-los-angeles-b",
-    "title": "Taylor Sheridan Refuses to Attend Premieres in Los Angeles Because of Hollywood’s ‘Corrupting, Superficial Nature’",
-    "link": "https://variety.com/2026/tv/news/taylor-sheridan-refuses-la-premieres-hollywood-1236983078/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "One of Hollywood’s biggest hitmakers would rather not step foot in Hollywood. Taylor Sheridan, the writer-producer-director behind “Yellowstone,” “Landman,” “Lioness” and a dozen other…",
-    "published": "2026-12-22T20:11:21+00:00",
-    "outlets": 1,
-    "score": 0.446
-   }
-  ],
-  "Local": [
-   {
-    "id": "how-much-should-you-drink-during-the-holidays-how-experts-th",
-    "title": "How Much Should You Drink During the Holidays? How Experts Think About Moderation",
-    "link": "https://ww2.kqed.org/news/2026/12/22/how-much-should-you-drink-during-the-holidays-how-experts-think-about-moderation/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "You don’t need to stop drinking alcohol completely for your body to feel the benefits of cutting back. Health experts shared strategies to reduce drinking during the holidays and what to…",
-    "published": "2026-12-22T20:30:00+00:00",
-    "outlets": 1,
-    "score": 0.861
-   },
-   {
-    "id": "how-much-does-a-one-day-lift-ticket-in-tahoe-cost-right-now",
-    "title": "How Much Does a One-Day Lift Ticket in Tahoe Cost Right Now? We Ranked Them By Price",
-    "link": "https://ww2.kqed.org/news/2026/12/22/lift-tickets-tahoe-day-pass-palisades-soda-springs-donner-ski-ranch-sierra-sugar-bowl/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Even if you didn’t get a season ski pass, you can still hit the slopes during the holidays. Here are the cheapest lift tickets currently available.",
-    "published": "2026-12-22T19:00:00+00:00",
-    "outlets": 1,
-    "score": 0.551
-   },
-   {
-    "id": "americans-don-t-want-this-national-park-service-reorganizat",
-    "title": "‘Americans Don’t Want This:’ National Park Service Reorganization Ruffles Advocates",
-    "link": "https://ww2.kqed.org/news/2026/12/22/americans-dont-want-this-national-park-service-reorganization-ruffles-advocates/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Under a new ‘hub-and-spoke’ model, larger parks will have more say over their neighbors.",
-    "published": "2026-12-22T18:07:43+00:00",
-    "outlets": 1,
-    "score": 0.524
-   },
-   {
-    "id": "three-spots-in-northern-california-to-see-elephant-seals-giv",
-    "title": "Three Spots in Northern California to See Elephant Seals Giving Birth Right Now",
-    "link": "https://ww2.kqed.org/news/2026/12/22/three-spots-in-northern-california-to-see-elephant-seals-giving-birth-right-now/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "There are three main beaches where you can watch the elephant seals for the next month.",
-    "published": "2026-12-22T17:00:00+00:00",
-    "outlets": 1,
-    "score": 0.308
-   },
-   {
-    "id": "this-sonoma-county-volunteer-network-is-acting-fast-after-ic",
-    "title": "This Sonoma County Volunteer Network is Acting Fast After ICE Detentions",
-    "link": "https://ww2.kqed.org/news/2026/12/22/this-sonoma-county-volunteer-network-is-acting-fast-after-ice-detentions/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "For North Bay Rapid Response, once a person is taken by ICE, a sort of community countdown clock begins.",
-    "published": "2026-12-22T16:11:38+00:00",
-    "outlets": 1,
-    "score": 0.248
-   },
-   {
-    "id": "newsom-oversaw-big-changes-to-housing-policy-what-does-calif",
-    "title": "Newsom Oversaw Big Changes to Housing Policy. What Does California Have to Show for It?",
-    "link": "https://ww2.kqed.org/news/2026/12/22/newsom-housing-homelessness-legacy/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "As governor, Newsom presided over dramatic changes to California’s approach to housing and homelessness. On the ground, the affordability crisis grinds on.",
-    "published": "2026-12-22T15:00:00+00:00",
-    "outlets": 1,
-    "score": 0.201
-   }
-  ],
-  "Economy": [
-   {
-    "id": "festive-1p-supermarket-veg-sale-causes-farmer-fury",
-    "title": "Festive 1p supermarket veg sale causes farmer fury",
-    "link": "https://www.bbc.co.uk/news/articles/cmdxxrky7xpeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Farmers are angry store vegetable bags are being sold for 1p while they struggle with rising costs.",
-    "published": "2026-12-22T15:02:11+00:00",
-    "outlets": 1,
-    "score": 0.656
-   },
-   {
-    "id": "ai-made-2026-stranger-than-science-fiction-here-s-why-2027-c",
-    "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing…",
-    "published": "2026-12-22T11:00:00+00:00",
-    "outlets": 1,
-    "score": 0.536
-   },
-   {
-    "id": "china-and-eu-criticise-us-move-to-restrict-ai-chip-exports",
-    "title": "China and EU criticise US move to restrict AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Beijing's Commerce Ministry has warned it will take countermeasures if the US presses ahead after passing new laws.",
-    "published": "2026-12-22T14:38:28+00:00",
-    "outlets": 1,
-    "score": 0.443
-   },
-   {
-    "id": "uk-government-borrows-less-than-expected-in-november",
-    "title": "UK government borrows less than expected in November",
-    "link": "https://www.bbc.co.uk/news/articles/ckg558lj0m70o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Official data show the government borrowed £8.7bn last month, while economic growth has been revised down.",
-    "published": "2026-12-22T10:32:49+00:00",
-    "outlets": 1,
-    "score": 0.276
-   },
-   {
-    "id": "roblox-sued-for-empty-promises-over-child-safety",
-    "title": "Roblox sued for 'empty promises' over child safety",
-    "link": "https://www.bbc.co.uk/news/articles/c6zxxg4n80wvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "The US federal agency is accusing the gaming platform of prioritising revenue over child safety.",
-    "published": "2026-12-22T11:56:42+00:00",
-    "outlets": 1,
-    "score": 0.239
-   },
-   {
-    "id": "britain-may-veto-argentina-joining-trade-deal-over-economic",
-    "title": "Britain may veto Argentina joining trade deal over ‘economic warfare’ against Falklands",
-    "link": "https://www.theguardian.com/uk-news/2026/dec/22/britain-may-veto-argentina-joining-trade-deal-over-economic-warfare-against-falklands",
-    "source": "The Guardian",
-    "topic": "Economy",
-    "summary": "Exclusive: UK is already member of Pacific partnership and wants Milei’s government to stop threats against islands’ economy and people Britain is poised to block Argentina’s bid to join a…",
-    "published": "2026-12-22T15:00:06+00:00",
-    "outlets": 1,
-    "score": 0.195
+    "score": 0.23
    }
   ],
   "Science": [
@@ -978,9 +978,9 @@
     "source": "CBS News",
     "topic": "Science",
     "summary": "SpaceX engineers successfully recovered the rocket's two stages in a first for orbit-class space vehicles.",
-    "published": "2026-12-22T21:08:00+00:00",
+    "published": "2026-12-23T00:34:43+00:00",
     "outlets": 1,
-    "score": 0.328
+    "score": 0.249
    }
   ]
  }
