@@ -1,829 +1,375 @@
 {
- "generated": "2026-12-24T03:07:07+00:00",
- "generatedLocal": "2026-12-23 19:07",
+ "generated": "2026-12-24T17:24:56+00:00",
+ "generatedLocal": "2026-12-24 09:24",
  "top": [
   {
-   "id": "snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday",
-   "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
-   "published": "2026-12-24T02:23:51+00:00",
-   "outlets": 2,
-   "score": 2.541
-  },
-  {
-   "id": "two-day-christmas-ceasefire-between-ukraine-and-russia-begin",
-   "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
-   "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
+   "id": "russia-and-ukraine-accuse-each-other-of-violating-christmas",
+   "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
+   "source": "NPR World",
    "topic": "World",
-   "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-   "published": "2026-12-24T01:04:46+00:00",
+   "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox…",
+   "published": "2026-12-24T15:27:00+00:00",
    "outlets": 2,
-   "score": 1.823
+   "score": 1.979
   },
   {
-   "id": "facing-congressional-inquiries-spacex-details-its-restrictio",
-   "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-   "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-   "published": "2026-12-24T01:50:06+00:00",
-   "outlets": 3,
-   "score": 1.549
-  },
-  {
-   "id": "russian-strikes-kill-at-least-14-in-ukraine-as-christmas-cea",
-   "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-   "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
+   "id": "zelensky-and-putin-say-truce-largely-holding-as-ukraine-and",
+   "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+   "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "topic": "World",
-   "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-   "published": "2026-12-24T01:21:04+00:00",
+   "summary": "Russian President Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".",
+   "published": "2026-12-24T17:14:35+00:00",
+   "outlets": 1,
+   "score": 1.289
+  },
+  {
+   "id": "investors-feel-holiday-cheer-but-how-long-will-the-good-time",
+   "title": "Investors feel holiday cheer, but how long will the good times last?",
+   "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
+   "source": "CBS News",
+   "topic": "Finance",
+   "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+   "published": "2026-12-24T16:44:02+00:00",
+   "outlets": 1,
+   "score": 1.16
+  },
+  {
+   "id": "cross-country-storm-threatens-holiday-travel-with-snow-heavy",
+   "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
+   "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+   "published": "2026-12-24T16:35:47+00:00",
+   "outlets": 1,
+   "score": 1.033
+  },
+  {
+   "id": "sale-of-meta-smart-glasses-banned-in-netherlands",
+   "title": "Sale of Meta smart glasses banned in Netherlands",
+   "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+   "published": "2026-12-24T16:40:54+00:00",
    "outlets": 2,
-   "score": 1.462
+   "score": 0.999
   },
   {
-   "id": "trump-administration-blocked-from-deporting-somali-immigrant",
-   "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-   "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-   "source": "The Guardian",
-   "topic": "Politics",
-   "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from…",
-   "published": "2026-12-23T20:55:41+00:00",
-   "outlets": 1,
-   "score": 1.049
-  },
-  {
-   "id": "hillary-clinton-had-her-own-home-alone-moment-when-she-and-b",
-   "title": "Hillary Clinton Had Her Own ‘Home Alone’ Moment When She and Bill ‘Forgot’ Chelsea in Moscow: ‘We Were Saying Goodbye’ and ‘Left Her’ at the Kremlin",
-   "link": "https://variety.com/2026/film/news/hillary-clinton-home-alone-forgot-chelsea-1236984127/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Ever wonder what Hillary Clinton’s favorite Christmas movie is? “Home Alone” is the answer, thanks, in part, to her own experience of forgetting a child. During a recent episode of “On…",
-   "published": "2026-12-24T02:15:00+00:00",
-   "outlets": 1,
-   "score": 0.957
-  },
-  {
-   "id": "college-football-score-predictions-for-cfp-and-bowls-in-2026",
-   "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
-   "link": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-bets-bowl-games-playoff-quarterfinals-2026-27/",
+   "id": "college-football-playoff-bracket-futures-picks-2026-27-cfp-p",
+   "title": "College Football Playoff bracket: Futures picks, 2026-27 CFP predictions from proven model",
+   "link": "https://www.cbssports.com/betting/news/college-football-playoff-picks-predictions-bracket-projections-2026-27-cfp-futures-bets/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
-   "published": "2026-12-24T02:10:08+00:00",
+   "summary": "SportsLine's model has revealed its college football picks for all seven remaining games in the 2026-27 CFP bracket",
+   "published": "2026-12-24T17:21:58+00:00",
    "outlets": 1,
-   "score": 0.954
+   "score": 0.998
   },
   {
-   "id": "severe-weather-sweeps-across-us-on-busiest-travel-day-before",
-   "title": "Severe weather sweeps across US on busiest travel day before Christmas",
+   "id": "glen-hansard-commemorated-in-christmas-eve-busk",
+   "title": "Glen Hansard commemorated in Christmas Eve busk",
+   "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Entertainment",
+   "topic": "Entertainment",
+   "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+   "published": "2026-12-24T17:21:08+00:00",
+   "outlets": 1,
+   "score": 0.997
+  },
+  {
+   "id": "at-least-19-people-killed-in-suicide-bombing-at-pakistan-fun",
+   "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+   "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+   "published": "2026-12-24T15:31:12+00:00",
+   "outlets": 2,
+   "score": 0.981
+  },
+  {
+   "id": "weaponized-ai-makes-cybersecurity-my-top-play-in-2027-says-e",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "source": "CNBC Finance",
+   "topic": "Finance",
+   "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+   "published": "2026-12-24T16:34:28+00:00",
+   "outlets": 1,
+   "score": 0.959
+  },
+  {
+   "id": "king-review-bollywood-s-emperor-shah-rukh-khan-has-no-cloth",
+   "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+   "link": "https://variety.com/2026/film/news/king-review-1236984165/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With…",
+   "published": "2026-12-24T16:33:50+00:00",
+   "outlets": 1,
+   "score": 0.958
+  },
+  {
+   "id": "tobacco-giant-imperial-brands-set-to-leave-uk-stock-market-i",
+   "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+   "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+   "published": "2026-12-24T15:28:06+00:00",
+   "outlets": 1,
+   "score": 0.907
+  },
+  {
+   "id": "us-china-trade-truce-extended-by-six-months",
+   "title": "US-China trade truce extended by six months",
+   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+   "published": "2026-12-24T14:25:11+00:00",
+   "outlets": 2,
+   "score": 0.899
+  },
+  {
+   "id": "aqara-s-feature-rich-smart-thermostat-is-25-percent-off-for",
+   "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+   "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+   "source": "The Verge",
+   "topic": "Tech",
+   "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is…",
+   "published": "2026-12-24T15:07:42+00:00",
+   "outlets": 1,
+   "score": 0.892
+  },
+  {
+   "id": "a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans",
+   "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+   "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+   "source": "Ars Technica",
+   "topic": "Tech",
+   "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+   "published": "2026-12-24T15:00:23+00:00",
+   "outlets": 1,
+   "score": 0.887
+  },
+  {
+   "id": "the-bay-area-gardens-that-are-extra-magical-in-winter-and-ho",
+   "title": "The Bay Area Gardens That Are Extra Magical in Winter — and How to Visit",
+   "link": "https://ww2.kqed.org/news/2026/12/24/the-bay-area-gardens-that-are-extra-magical-in-winter-and-how-to-visit/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Where to find butterflies and blooms — yes, even in December — around the Bay Area, from San Francisco to Oakland.",
+   "published": "2026-12-24T15:00:00+00:00",
+   "outlets": 1,
+   "score": 0.886
+  },
+  {
+   "id": "a-stormy-christmas-eve-and-more-travel-disruption-ahead-for",
+   "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
    "source": "BBC US & Canada",
    "topic": "U.S.",
-   "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-   "published": "2026-12-24T01:46:12+00:00",
+   "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+   "published": "2026-12-24T14:53:43+00:00",
    "outlets": 1,
-   "score": 0.935
+   "score": 0.882
   },
   {
-   "id": "us-and-china-agree-to-extend-trade-truce-by-six-months",
-   "title": "US and China agree to extend trade truce by six months",
-   "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-   "published": "2026-12-24T00:39:29+00:00",
+   "id": "holiday-travel-faces-major-chaos-and-temporary-ceasefire-beg",
+   "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+   "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched…",
+   "published": "2026-12-24T11:30:18+00:00",
    "outlets": 1,
-   "score": 0.884
+   "score": 0.867
   },
   {
-   "id": "red-cross-hq-deal-puts-trump-s-presidential-library-foundati",
-   "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for…",
-   "published": "2026-12-23T23:36:02+00:00",
-   "outlets": 1,
-   "score": 0.839
-  },
-  {
-   "id": "volunteers-in-georgia-help-parents-with-gifts-to-give",
-   "title": "Volunteers in Georgia help parents with gifts to give",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6077490/volunteers-in-georgia-help-parents-with-gifts-to-give",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "To help ease the stress of Christmas shopping, dozens of volunteers with one organization in Atlanta get together, every year, to create a version of Santa's Workshop for local families.",
-   "published": "2026-12-23T23:35:52+00:00",
-   "outlets": 1,
-   "score": 0.839
-  },
-  {
-   "id": "despite-higher-inflation-than-expected-experts-say-economy-i",
-   "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
-   "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
-   "source": "NPR Economy",
-   "topic": "Economy",
-   "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
-   "published": "2026-12-23T23:27:39+00:00",
-   "outlets": 1,
-   "score": 0.833
-  },
-  {
-   "id": "in-memoriam-clint-eastwood",
-   "title": "In Memoriam: Clint Eastwood",
-   "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-   "published": "2026-12-23T23:10:59+00:00",
-   "outlets": 1,
-   "score": 0.821
-  },
-  {
-   "id": "waymo-to-fight-2-5-million-fine-for-allegedly-transporting-u",
-   "title": "Waymo to Fight $2.5 Million Fine for Allegedly Transporting Unaccompanied Minors",
-   "link": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "The California Public Utilities Commission announced the penalty Tuesday for allegedly violating youth transport rules.",
-   "published": "2026-12-23T22:58:19+00:00",
-   "outlets": 1,
-   "score": 0.813
-  },
-  {
-   "id": "hopeless-u-s-deportees-stranded-in-dangerous-african-capita",
-   "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-   "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-   "source": "CBS News",
-   "topic": "Politics",
-   "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-   "published": "2026-12-24T02:00:02+00:00",
-   "outlets": 1,
-   "score": 0.783
-  },
-  {
-   "id": "van-gerwen-through-but-seeds-tumble-at-ally-pally",
-   "title": "Van Gerwen through but seeds tumble at Ally Pally",
-   "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
+   "id": "barry-to-remain-with-england-as-ipswich-move-off",
+   "title": "Barry to remain with England as Ipswich move off",
+   "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
    "source": "BBC Sport",
    "topic": "Sports",
-   "summary": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
-   "published": "2026-12-23T21:57:25+00:00",
+   "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+   "published": "2026-12-24T12:59:24+00:00",
    "outlets": 1,
-   "score": 0.773
+   "score": 0.801
   },
   {
-   "id": "drone-restrictions-introduced-at-over-150-uk-defence-sites",
-   "title": "Drone restrictions introduced at over 150 UK defence sites",
-   "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
+   "id": "watch-we-wish-it-could-last-longer-ukrainians-enjoy-calm-dur",
+   "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+   "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
    "source": "BBC News",
    "topic": "World",
-   "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-   "published": "2026-12-24T00:00:08+00:00",
+   "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+   "published": "2026-12-24T12:22:55+00:00",
    "outlets": 1,
-   "score": 0.767
+   "score": 0.697
   },
   {
-   "id": "spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-pr",
-   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-   "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine…",
-   "published": "2026-12-23T21:40:44+00:00",
+   "id": "the-night-sky-will-change-dramatically-if-spacex-launches-1",
+   "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+   "source": "NPR Science",
+   "topic": "Science",
+   "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers…",
+   "published": "2026-12-24T10:01:00+00:00",
    "outlets": 1,
-   "score": 0.762
+   "score": 0.691
   },
   {
-   "id": "fantasy-football-week-16-start-em-sit-em-bhayshul-tuten-is-t",
-   "title": "Fantasy football Week 16 Start 'Em & Sit 'Em: Bhayshul Tuten is the ticket to your finals matchup",
-   "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-16-start-em-sit-em-bhayshul-tuten/",
+   "id": "ai-threatens-security-online-but-these-secret-cold-war-broad",
+   "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+   "published": "2026-12-24T10:00:00+00:00",
+   "outlets": 1,
+   "score": 0.69
+  },
+  {
+   "id": "taliban-just-ousted-female-polio-vaccinators-one-woman-s-rea",
+   "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+   "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+   "published": "2026-12-24T10:00:00+00:00",
+   "outlets": 1,
+   "score": 0.69
+  },
+  {
+   "id": "bills-vs-broncos-prediction-odds-time-2026-nfl-christmas-day",
+   "title": "Bills vs. Broncos prediction, odds, time: 2026 NFL Christmas Day picks from proven model",
+   "link": "https://www.cbssports.com/betting/news/bills-broncos-prediction-odds-time-2026-nfl-christmas-day-picks/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "Plus crucial streaming defenses to target and roster adjustments to make as injuries shake up lineups ahead of the playoff semifinals.",
-   "published": "2026-12-24T02:06:45+00:00",
+   "summary": "SportsLine's model reveals its Denver vs. Buffalo best bets for their Week 16 NFL matchup on Christmas Day",
+   "published": "2026-12-24T17:14:48+00:00",
    "outlets": 1,
-   "score": 0.656
+   "score": 0.684
   },
   {
-   "id": "five-of-clint-eastwood-s-essential-films-and-how-to-watch-th",
-   "title": "Five of Clint Eastwood's essential films and how to watch them",
-   "link": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
-   "published": "2026-12-23T17:53:00+00:00",
+   "id": "a-deaf-santa-helps-deaf-children-feel-like-part-of-their-fam",
+   "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "Children who are Deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are Deaf professional Santas who make sure they get a dose of Christmas…",
+   "published": "2026-12-24T09:47:37+00:00",
    "outlets": 1,
-   "score": 0.63
+   "score": 0.683
   },
   {
-   "id": "heated-rivalry-movie-a-kingfisher-christmas-wraps-productio",
-   "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
-   "link": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Good news for “Heated Rivalry” fans — “A Kingfisher Christmas,” the show’s spinoff holiday special centered on Scott Hunter and Kip Grady, has officially wrapped production. François…",
-   "published": "2026-12-24T00:55:00+00:00",
+   "id": "how-this-year-s-spending-compares-to-previous-years-and-pred",
+   "title": "How this year's spending compares to previous years and predictions for the future",
+   "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+   "source": "NPR Economy",
+   "topic": "Economy",
+   "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+   "published": "2026-12-24T09:46:52+00:00",
    "outlets": 1,
-   "score": 0.618
-  },
-  {
-   "id": "this-consumer-stock-just-went-through-a-dramatic-momentum-sh",
-   "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
-   "link": "https://www.cnbc.com/2026/12/23/this-consumer-stocks-just-went-through-a-dramatic-momentum-shift-how-to-trade-it-from-here.html",
-   "source": "CNBC Investing",
-   "topic": "Finance",
-   "summary": "Mike Khouw breaks down an options trade in Chewy.",
-   "published": "2026-12-23T16:22:33+00:00",
-   "outlets": 1,
-   "score": 0.584
-  },
-  {
-   "id": "the-complicated-politics-of-clint-eastwood",
-   "title": "The complicated politics of Clint Eastwood",
-   "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "Entertainment",
-   "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-   "published": "2026-12-23T22:56:45+00:00",
-   "outlets": 1,
-   "score": 0.555
-  },
-  {
-   "id": "newsom-hopeful-that-state-supreme-court-will-approve-death-p",
-   "title": "Newsom ‘Hopeful’ That State Supreme Court Will Approve Death Penalty Commutations",
-   "link": "https://ww2.kqed.org/news/2026/12/23/newsom-hopeful-that-state-supreme-court-will-approve-death-penalty-commutations/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "In an interview with KQED, the governor defended his decision to leave a vacancy on the California Supreme Court for over a year.",
-   "published": "2026-12-23T22:17:03+00:00",
-   "outlets": 1,
-   "score": 0.542
-  },
-  {
-   "id": "tesla-delivers-first-steering-wheel-less-cybercab-to-private",
-   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-   "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-   "source": "The Verge",
-   "topic": "Tech",
-   "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private…",
-   "published": "2026-12-23T21:15:48+00:00",
-   "outlets": 1,
-   "score": 0.515
+   "score": 0.683
   }
  ],
  "topics": {
-  "U.S.": [
-   {
-    "id": "snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday",
-    "title": "Snow and heavy rains are making a mess of Christmas holiday travel",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6090353/snow-and-heavy-rains-are-making-a-mess-of-christmas-holiday-travel",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "More than 7,000 flights had been delayed nationwide by late afternoon Wednesday, with severe weather threatening holiday travel on what's expected to be the busiest travel day of the season.",
-    "published": "2026-12-24T02:23:51+00:00",
-    "outlets": 2,
-    "score": 2.541
-   },
-   {
-    "id": "severe-weather-sweeps-across-us-on-busiest-travel-day-before",
-    "title": "Severe weather sweeps across US on busiest travel day before Christmas",
-    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Blizzard warnings are in place across large parts of the central US, with the threat of flash flooding and tornadoes in the south.",
-    "published": "2026-12-24T01:46:12+00:00",
-    "outlets": 1,
-    "score": 0.935
-   },
-   {
-    "id": "volunteers-in-georgia-help-parents-with-gifts-to-give",
-    "title": "Volunteers in Georgia help parents with gifts to give",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6077490/volunteers-in-georgia-help-parents-with-gifts-to-give",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "To help ease the stress of Christmas shopping, dozens of volunteers with one organization in Atlanta get together, every year, to create a version of Santa's Workshop for local families.",
-    "published": "2026-12-23T23:35:52+00:00",
-    "outlets": 1,
-    "score": 0.839
-   },
-   {
-    "id": "how-hollywood-gunslinger-clint-eastwood-turned-his-sights-on",
-    "title": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-    "link": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.",
-    "published": "2026-12-23T21:08:04+00:00",
-    "outlets": 1,
-    "score": 0.39
-   },
-   {
-    "id": "novelist-william-kennedy-who-made-albany-his-muse-dies-at-98",
-    "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
-    "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead",
-    "source": "NPR",
-    "topic": "U.S.",
-    "summary": "In a career that spanned seven decades, William Kennedy put his hometown of Albany, N.Y., on the literary map. The author of Legs and Ironweed said the strength of his writing was rooted…",
-    "published": "2026-12-23T15:06:47+00:00",
-    "outlets": 1,
-    "score": 0.375
-   },
-   {
-    "id": "boy-organizes-toy-donations-for-other-children-at-his-former",
-    "title": "Boy organizes toy donations for other children at his former adoption agency",
-    "link": "https://www.cbsnews.com/video/boy-organizes-toy-donations-other-children-former-adoption-agency/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Twelve-year-old Jayden Wagaman was adopted about 10 years ago, and now he's helping kids from the very same adoption agency that once helped him. Tony Dokoupil has more on his toy donation…",
-    "published": "2026-12-24T00:43:23+00:00",
-    "outlets": 1,
-    "score": 0.328
-   }
-  ],
   "World": [
    {
-    "id": "two-day-christmas-ceasefire-between-ukraine-and-russia-begin",
-    "title": "Two-day Christmas ceasefire between Ukraine and Russia begins",
-    "link": "https://www.bbc.co.uk/news/articles/c9m228j70d4go?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Ukrainians are hoping the first nationwide truce since the spring will bring some relief at the end of another year of war.",
-    "published": "2026-12-24T01:04:46+00:00",
-    "outlets": 2,
-    "score": 1.823
-   },
-   {
-    "id": "russian-strikes-kill-at-least-14-in-ukraine-as-christmas-cea",
-    "title": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
-    "link": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Those killed include a mother and her two daughters in Zaporizhzhia, as a sustained attack on Kyiv cut power to thousands.",
-    "published": "2026-12-24T01:21:04+00:00",
-    "outlets": 2,
-    "score": 1.462
-   },
-   {
-    "id": "drone-restrictions-introduced-at-over-150-uk-defence-sites",
-    "title": "Drone restrictions introduced at over 150 UK defence sites",
-    "link": "https://www.bbc.co.uk/news/articles/c39wwrknqlg8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "The airspace restrictions follow a string of high-profile incidents at military bases in recent months.",
-    "published": "2026-12-24T00:00:08+00:00",
-    "outlets": 1,
-    "score": 0.767
-   },
-   {
-    "id": "who-died-in-2026-notable-deaths-of-the-year",
-    "title": "Who died in 2026? Notable deaths of the year",
-    "link": "https://www.bbc.co.uk/news/articles/cm1j6e1w00pko?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "A country music superstar, a British cinema icon and a US civil rights pioneer are among those who died in 2026.",
-    "published": "2026-12-24T00:09:06+00:00",
-    "outlets": 1,
-    "score": 0.477
-   },
-   {
-    "id": "trump-eisenkot-signal-new-approach-to-war-and-what-to-expect",
-    "title": "Trump, Eisenkot signal new approach to war. And, what to expect from holiday travel",
-    "link": "https://www.npr.org/2026/12/23/g-s1-160904/up-first-newsletter-trump-gadi-eisenkot-american-red-cross-holiday-travel",
+    "id": "russia-and-ukraine-accuse-each-other-of-violating-christmas",
+    "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire",
     "source": "NPR World",
     "topic": "World",
-    "summary": "Trump and Eisenkot say they don't plan to strike Iran any time soon. And, a major winter storm will complicate what FAA says may be the busiest Christmas travel week in decades.",
-    "published": "2026-12-23T12:14:37+00:00",
-    "outlets": 1,
-    "score": 0.475
+    "summary": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox…",
+    "published": "2026-12-24T15:27:00+00:00",
+    "outlets": 2,
+    "score": 1.979
    },
    {
-    "id": "final-and-biggest-supermoon-of-2026-brightens-night-sky-arou",
-    "title": "Final and biggest supermoon of 2026 brightens night sky around the world",
-    "link": "https://www.bbc.co.uk/news/articles/c84gg2ew9rdgo?at_medium=RSS&at_campaign=rss",
+    "id": "zelensky-and-putin-say-truce-largely-holding-as-ukraine-and",
+    "title": "Zelensky and Putin say truce largely holding as Ukraine and allies call for extension",
+    "link": "https://www.bbc.co.uk/news/articles/cmvggevxrdzno?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Russian President Vladimir Putin said there were \"some minor violations, but they are of no significant consequence\".",
+    "published": "2026-12-24T17:14:35+00:00",
+    "outlets": 1,
+    "score": 1.289
+   },
+   {
+    "id": "at-least-19-people-killed-in-suicide-bombing-at-pakistan-fun",
+    "title": "At least 19 people killed in suicide bombing at Pakistan funeral",
+    "link": "https://www.bbc.co.uk/news/articles/c3j44v14x8wzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Local media reports suggest the death toll from the explosion in the Khyber Pakhtunkhwa province may rise further.",
+    "published": "2026-12-24T15:31:12+00:00",
+    "outlets": 2,
+    "score": 0.981
+   },
+   {
+    "id": "holiday-travel-faces-major-chaos-and-temporary-ceasefire-beg",
+    "title": "Holiday travel faces major chaos. And, temporary ceasefire begins in Ukraine, Russia",
+    "link": "https://www.npr.org/2026/12/24/g-s1-161032/up-first-newsletter-holiday-travel-disruptions-economy-ukraine-russia-ceasefires",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "Thousands of flights have been delayed after a powerful winter storm arrived on the East Coast. And, the temporary ceasefire between Ukraine and Russia comes a day after Russia launched…",
+    "published": "2026-12-24T11:30:18+00:00",
+    "outlets": 1,
+    "score": 0.867
+   },
+   {
+    "id": "watch-we-wish-it-could-last-longer-ukrainians-enjoy-calm-dur",
+    "title": "Watch: 'We wish it could last longer' - Ukrainians enjoy calm during ceasefire",
+    "link": "https://www.bbc.co.uk/news/videos/c8e33y26x5ezo?at_medium=RSS&at_campaign=rss",
     "source": "BBC News",
     "topic": "World",
-    "summary": "December's supermoon, known as the Cold Moon, was the biggest of the year and the largest since 2018.",
-    "published": "2026-12-24T02:24:17+00:00",
+    "summary": "Authorities say a two-day Christmas ceasefire between Russia and Ukraine appears to be holding.",
+    "published": "2026-12-24T12:22:55+00:00",
     "outlets": 1,
-    "score": 0.339
-   }
-  ],
-  "Tech": [
-   {
-    "id": "facing-congressional-inquiries-spacex-details-its-restrictio",
-    "title": "Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine",
-    "link": "https://arstechnica.com/space/2026/12/facing-congressional-inquiries-spacex-details-its-restrictions-on-starlink-in-ukraine/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "SpaceX says Air Force agreed with its restrictions on Ukrainian drone communications.",
-    "published": "2026-12-24T01:50:06+00:00",
-    "outlets": 3,
-    "score": 1.549
+    "score": 0.697
    },
    {
-    "id": "in-memoriam-clint-eastwood",
-    "title": "In Memoriam: Clint Eastwood",
-    "link": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
-    "published": "2026-12-23T23:10:59+00:00",
+    "id": "musk-s-spacex-says-it-restricted-satellite-speeds-in-ukraine",
+    "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+    "link": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+    "published": "2026-12-24T12:52:12+00:00",
     "outlets": 1,
-    "score": 0.821
-   },
-   {
-    "id": "spacex-says-it-deliberately-slowed-starlink-in-ukraine-to-pr",
-    "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-    "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine…",
-    "published": "2026-12-23T21:40:44+00:00",
-    "outlets": 1,
-    "score": 0.762
-   },
-   {
-    "id": "tesla-delivers-first-steering-wheel-less-cybercab-to-private",
-    "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
-    "link": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private…",
-    "published": "2026-12-23T21:15:48+00:00",
-    "outlets": 1,
-    "score": 0.515
-   },
-   {
-    "id": "one-of-the-most-intricate-planetary-missions-ever-stung-by-i",
-    "title": "One of the most intricate planetary missions ever stung by its own complexity",
-    "link": "https://arstechnica.com/space/2026/12/europes-bepicolombo-spacecraft-finds-another-obstacle-on-rocky-ride-to-mercury/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "BepiColombo's failure to ditch its sunshield could have limited impacts on scientific return.",
-    "published": "2026-12-23T19:00:10+00:00",
-    "outlets": 1,
-    "score": 0.351
-   },
-   {
-    "id": "the-kobo-libra-colour-is-a-great-kindle-alternative-that-s-3",
-    "title": "The Kobo Libra Colour is a great Kindle alternative that’s $30 off today",
-    "link": "https://www.theverge.com/gadgets/1062176/kobo-libra-colour-e-reader-holiday-2026-deal-sale",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Whether you’re looking for something to keep you entertained on a long flight or you’re resolved to read more in the new year, the Kobo Libra Colour is one of the more versatile e-readers…",
-    "published": "2026-12-23T18:47:35+00:00",
-    "outlets": 1,
-    "score": 0.347
-   }
-  ],
-  "Politics": [
-   {
-    "id": "trump-administration-blocked-from-deporting-somali-immigrant",
-    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
-    "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
-    "source": "The Guardian",
-    "topic": "Politics",
-    "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from…",
-    "published": "2026-12-23T20:55:41+00:00",
-    "outlets": 1,
-    "score": 1.049
-   },
-   {
-    "id": "red-cross-hq-deal-puts-trump-s-presidential-library-foundati",
-    "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for…",
-    "published": "2026-12-23T23:36:02+00:00",
-    "outlets": 1,
-    "score": 0.839
-   },
-   {
-    "id": "hopeless-u-s-deportees-stranded-in-dangerous-african-capita",
-    "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-    "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-    "published": "2026-12-24T02:00:02+00:00",
-    "outlets": 1,
-    "score": 0.783
-   },
-   {
-    "id": "reporter-who-broke-the-epstein-story-discusses-the-epstein-f",
-    "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit…",
-    "published": "2026-12-23T15:15:40+00:00",
-    "outlets": 1,
-    "score": 0.496
-   },
-   {
-    "id": "trump-signs-sweeping-farm-bill",
-    "title": "Trump signs sweeping farm bill",
-    "link": "https://www.cbsnews.com/news/trump-signs-farm-bill/",
-    "source": "CBS News",
-    "topic": "Politics",
-    "summary": "It's the first farm bill to be signed into law since 2018.",
-    "published": "2026-12-24T01:20:20+00:00",
-    "outlets": 1,
-    "score": 0.392
-   },
-   {
-    "id": "rep-rick-larsen-on-whether-democrats-can-stop-trump-s-plan-t",
-    "title": "Rep. Rick Larsen on whether Democrats can stop Trump's plan to sell Red Cross HQ",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6088890/rep-rick-larsen-on-whether-democrats-can-stop-trumps-plan-to-sell-red-cross-hq",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Can Democrats stop the Trump administration from selling a prime piece of D.C. real estate to the president's library foundation? Leila Fadel asks Democratic Rep. Rick Larsen of Washington…",
-    "published": "2026-12-23T11:41:43+00:00",
-    "outlets": 1,
-    "score": 0.215
-   }
-  ],
-  "Entertainment": [
-   {
-    "id": "hillary-clinton-had-her-own-home-alone-moment-when-she-and-b",
-    "title": "Hillary Clinton Had Her Own ‘Home Alone’ Moment When She and Bill ‘Forgot’ Chelsea in Moscow: ‘We Were Saying Goodbye’ and ‘Left Her’ at the Kremlin",
-    "link": "https://variety.com/2026/film/news/hillary-clinton-home-alone-forgot-chelsea-1236984127/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Ever wonder what Hillary Clinton’s favorite Christmas movie is? “Home Alone” is the answer, thanks, in part, to her own experience of forgetting a child. During a recent episode of “On…",
-    "published": "2026-12-24T02:15:00+00:00",
-    "outlets": 1,
-    "score": 0.957
-   },
-   {
-    "id": "five-of-clint-eastwood-s-essential-films-and-how-to-watch-th",
-    "title": "Five of Clint Eastwood's essential films and how to watch them",
-    "link": "https://www.bbc.co.uk/news/articles/c64ggdnn21peo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Eastwood was responsible for a number of classic Hollywood movies as both an actor and director.",
-    "published": "2026-12-23T17:53:00+00:00",
-    "outlets": 1,
-    "score": 0.63
-   },
-   {
-    "id": "heated-rivalry-movie-a-kingfisher-christmas-wraps-productio",
-    "title": "‘Heated Rivalry’ Movie ‘A Kingfisher Christmas’ Wraps Production",
-    "link": "https://variety.com/2026/film/news/heated-rivalry-movie-kingfisher-christmas-wraps-production-1236984119/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Good news for “Heated Rivalry” fans — “A Kingfisher Christmas,” the show’s spinoff holiday special centered on Scott Hunter and Kip Grady, has officially wrapped production. François…",
-    "published": "2026-12-24T00:55:00+00:00",
-    "outlets": 1,
-    "score": 0.618
-   },
-   {
-    "id": "the-complicated-politics-of-clint-eastwood",
-    "title": "The complicated politics of Clint Eastwood",
-    "link": "https://www.bbc.co.uk/news/videos/crlyyg4q7xd2o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Entertainment",
-    "summary": "The BBC's Nada Tawfik examines the actor's political legacy and the split between his on-screen persona and his personal politics.",
-    "published": "2026-12-23T22:56:45+00:00",
-    "outlets": 1,
-    "score": 0.555
-   },
-   {
-    "id": "frisco-king-scores-no-4-biggest-paramount-launch-ever-with",
-    "title": "‘Frisco King’ Scores No. 4 Biggest Paramount+ Launch Ever With 4.8 Million Viewers in Three Days (EXCLUSIVE)",
-    "link": "https://variety.com/2026/tv/news/frisco-king-ratings-paramount-plus-1236984096/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "“Frisco King,” Taylor Sheridan’s new drama series starring Samuel L. Jackson, reached 4.8 million viewers across the globe in its first three days of streaming on Paramount+. Measured by…",
-    "published": "2026-12-23T23:00:00+00:00",
-    "outlets": 1,
-    "score": 0.428
-   },
-   {
-    "id": "hollywood-remembers-extraordinary-clint-eastwood-after-death",
-    "title": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
-    "link": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Arnold Schwarzenegger is among the stars paying tribute to the acclaimed actor and director.",
-    "published": "2026-12-23T16:02:19+00:00",
-    "outlets": 1,
-    "score": 0.396
-   }
-  ],
-  "Sports": [
-   {
-    "id": "college-football-score-predictions-for-cfp-and-bowls-in-2026",
-    "title": "College football score predictions for CFP and bowls in 2026-27: Model backs Northwestern, Oregon",
-    "link": "https://www.cbssports.com/betting/news/college-football-score-predictions-picks-bets-bowl-games-playoff-quarterfinals-2026-27/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "SportsLine's model has revealed its college football score predictions for every 2026-27 postseason game",
-    "published": "2026-12-24T02:10:08+00:00",
-    "outlets": 1,
-    "score": 0.954
-   },
-   {
-    "id": "van-gerwen-through-but-seeds-tumble-at-ally-pally",
-    "title": "Van Gerwen through but seeds tumble at Ally Pally",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/c6wyyevvn0weo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Three-time winner Michael van Gerwen produces a clinical display to move into the PDC World Championship last 32, but there are also major upsets.",
-    "published": "2026-12-23T21:57:25+00:00",
-    "outlets": 1,
-    "score": 0.773
-   },
-   {
-    "id": "fantasy-football-week-16-start-em-sit-em-bhayshul-tuten-is-t",
-    "title": "Fantasy football Week 16 Start 'Em & Sit 'Em: Bhayshul Tuten is the ticket to your finals matchup",
-    "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-week-16-start-em-sit-em-bhayshul-tuten/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Plus crucial streaming defenses to target and roster adjustments to make as injuries shake up lineups ahead of the playoff semifinals.",
-    "published": "2026-12-24T02:06:45+00:00",
-    "outlets": 1,
-    "score": 0.656
-   },
-   {
-    "id": "west-brom-great-escape-hero-hoult-dies-aged-54",
-    "title": "West Brom 'great escape' hero Hoult dies aged 54",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwm22zzy3yj8o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "West Bromwich Albion confirm that former goalkeeper Russell Hoult - who starred in their 'great escape' season - has died at the age of 54.",
-    "published": "2026-12-23T21:14:42+00:00",
-    "outlets": 1,
-    "score": 0.514
-   },
-   {
-    "id": "fantasy-football-week-16-ppr-cheat-sheet-sean-tucker-edges-b",
-    "title": "Fantasy football Week 16 PPR Cheat Sheet: Sean Tucker edges Bijan Robinson as Chuba Hubbard earns elite marks",
-    "link": "https://www.cbssports.com/fantasy/football/news/fantasy-football-2026-week-16-ppr-cheat-sheet/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Chuba Hubbard earns an elite confidence score, while Matthew Stafford and Jayden Daniels are difficult to trust in Week 16",
-    "published": "2026-12-24T01:46:17+00:00",
-    "outlets": 1,
-    "score": 0.492
-   },
-   {
-    "id": "woods-to-use-career-money-exemption-to-play-on-2027-tour",
-    "title": "Woods to use career money exemption to play on 2027 Tour",
-    "link": "https://www.bbc.co.uk/sport/golf/articles/c5n442ze87xdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Tiger Woods choses to activate his top-25 career money list exemption to compete on the 2027 PGA Tour before the deadline on Wednesday.",
-    "published": "2026-12-23T21:25:13+00:00",
-    "outlets": 1,
-    "score": 0.396
-   }
-  ],
-  "Economy": [
-   {
-    "id": "us-and-china-agree-to-extend-trade-truce-by-six-months",
-    "title": "US and China agree to extend trade truce by six months",
-    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
-    "published": "2026-12-24T00:39:29+00:00",
-    "outlets": 1,
-    "score": 0.884
-   },
-   {
-    "id": "despite-higher-inflation-than-expected-experts-say-economy-i",
-    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
-    "published": "2026-12-23T23:27:39+00:00",
-    "outlets": 1,
-    "score": 0.833
-   },
-   {
-    "id": "pet-owners-given-more-information-on-vet-costs-as-reforms-ki",
-    "title": "Pet owners given more information on vet costs as reforms kick in",
-    "link": "https://www.bbc.co.uk/news/articles/c6p33w0xkvw1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Large UK vets must now publish price lists for common treatments and clearer breakdowns of pet care plans",
-    "published": "2026-12-23T15:14:00+00:00",
-    "outlets": 1,
-    "score": 0.381
-   },
-   {
-    "id": "ai-made-2026-stranger-than-science-fiction-here-s-why-2027-c",
-    "title": "AI made 2026 stranger than science fiction. Here's why 2027 could be even weirder",
-    "link": "https://www.npr.org/sections/planet-money/2026/12/22/g-s1-160433/ai-made-2026-stranger-than-science-fiction-heres-why-2027-could-be-even-weirder",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "AI agents went rogue. Driverless cars created jobs for human door closers. But amid all the utopian and apocalyptic predictions coming out of Silicon Valley, perhaps the strangest thing…",
-    "published": "2026-12-22T11:00:00+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "why-new-us-chip-controls-will-be-all-but-impossible-to-enfor",
-    "title": "Why new US chip controls will be all but impossible to enforce",
-    "link": "https://www.bbc.co.uk/news/articles/cm200p74pq3eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Experts have warned existing loopholes and customs challenges will undermine the US drive to restrict chip sales to China.",
-    "published": "2026-12-23T09:57:01+00:00",
-    "outlets": 1,
-    "score": 0.223
-   },
-   {
-    "id": "anthropic-s-internal-ai-agents-could-cheat-safety-controls-r",
-    "title": "Anthropic's internal AI agents could cheat safety controls, report says",
-    "link": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Independent researchers say the vulnerability is theoretical - but if acted on could increase potential future \"catastrophic\" AI risks.",
-    "published": "2026-12-23T12:36:17+00:00",
-    "outlets": 1,
-    "score": 0.206
-   }
-  ],
-  "Local": [
-   {
-    "id": "waymo-to-fight-2-5-million-fine-for-allegedly-transporting-u",
-    "title": "Waymo to Fight $2.5 Million Fine for Allegedly Transporting Unaccompanied Minors",
-    "link": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The California Public Utilities Commission announced the penalty Tuesday for allegedly violating youth transport rules.",
-    "published": "2026-12-23T22:58:19+00:00",
-    "outlets": 1,
-    "score": 0.813
-   },
-   {
-    "id": "newsom-hopeful-that-state-supreme-court-will-approve-death-p",
-    "title": "Newsom ‘Hopeful’ That State Supreme Court Will Approve Death Penalty Commutations",
-    "link": "https://ww2.kqed.org/news/2026/12/23/newsom-hopeful-that-state-supreme-court-will-approve-death-penalty-commutations/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "In an interview with KQED, the governor defended his decision to leave a vacancy on the California Supreme Court for over a year.",
-    "published": "2026-12-23T22:17:03+00:00",
-    "outlets": 1,
-    "score": 0.542
-   },
-   {
-    "id": "hosting-for-the-holidays-crowd-pleasing-places-to-take-visit",
-    "title": "Hosting for the Holidays? Crowd-Pleasing Places to Take Visitors in the Bay Area",
-    "link": "https://ww2.kqed.org/news/2026/12/23/hosting-for-the-holidays-crowd-pleasing-places-to-take-visitors-in-the-bay-area/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "If you’re welcoming guests, here are the sure-fire spots to take them — whether it’s their first time in the Bay or their fifth.",
-    "published": "2026-12-23T19:00:31+00:00",
-    "outlets": 1,
-    "score": 0.351
-   },
-   {
-    "id": "clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96",
-    "title": "Clint Eastwood, San Francisco-Born Hollywood Icon, Dies at 96",
-    "link": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "From starring as Dirty Harry to an award-winning run as a director, the Carmel resident left an enduring mark on television, cinema and the Bay Area.",
-    "published": "2026-12-23T18:43:27+00:00",
-    "outlets": 1,
-    "score": 0.28
-   },
-   {
-    "id": "skipping-christmas-this-year-what-bay-area-events-are-still",
-    "title": "Skipping Christmas This Year? What Bay Area Events Are Still Happening on the Holiday",
-    "link": "https://ww2.kqed.org/news/2026/12/23/skipping-christmas-this-year-what-bay-area-events-are-still-happening-on-the-holiday/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Maybe you haven’t found your people yet. Or you don’t celebrate the holiday. Whatever your reason is, there’s still a lot happening across the Bay Area on Dec. 25 that’s different from the…",
-    "published": "2026-12-23T18:00:00+00:00",
-    "outlets": 1,
-    "score": 0.226
-   },
-   {
-    "id": "jury-finds-former-oakland-mayor-sheng-thao-guilty-of-all-cha",
-    "title": "Jury Finds Former Oakland Mayor Sheng Thao Guilty of All Charges",
-    "link": "https://ww2.kqed.org/news/2026/12/23/jury-finds-former-oakland-mayor-sheng-thao-guilty-of-bribery-conspiracy/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Thao was found guilty of bribery and fraud, capping a turbulent period in Oakland city politics, which included FBI raids, an indictment and a successful mayoral recall.",
-    "published": "2026-12-23T17:08:32+00:00",
-    "outlets": 1,
-    "score": 0.187
+    "score": 0.549
    }
   ],
   "Finance": [
+   {
+    "id": "investors-feel-holiday-cheer-but-how-long-will-the-good-time",
+    "title": "Investors feel holiday cheer, but how long will the good times last?",
+    "link": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
+    "source": "CBS News",
+    "topic": "Finance",
+    "summary": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+    "published": "2026-12-24T16:44:02+00:00",
+    "outlets": 1,
+    "score": 1.16
+   },
+   {
+    "id": "weaponized-ai-makes-cybersecurity-my-top-play-in-2027-says-e",
+    "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+    "link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "FirstMark Capital founder and partner Rick Heitzmann says he's aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks.",
+    "published": "2026-12-24T16:34:28+00:00",
+    "outlets": 1,
+    "score": 0.959
+   },
    {
     "id": "this-consumer-stock-just-went-through-a-dramatic-momentum-sh",
     "title": "This consumer stock just went through a dramatic momentum shift. How to trade it from here",
@@ -833,29 +379,7 @@
     "summary": "Mike Khouw breaks down an options trade in Chewy.",
     "published": "2026-12-23T16:22:33+00:00",
     "outlets": 1,
-    "score": 0.584
-   },
-   {
-    "id": "the-price-of-risk-insurers-2027-outlook-amid-hurricanes-war",
-    "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-    "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC.",
-    "published": "2026-12-22T05:53:00+00:00",
-    "outlets": 1,
     "score": 0.35
-   },
-   {
-    "id": "christmas-tree-indicator-points-to-cautious-consumer-spendin",
-    "title": "Christmas tree indicator points to cautious consumer spending",
-    "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
-    "source": "CNBC Finance",
-    "topic": "Finance",
-    "summary": "A late burst of tree-buying helped rescue a slow start, but signs of a cautious shopper are emerging as the year winds down.",
-    "published": "2026-12-22T15:27:35+00:00",
-    "outlets": 1,
-    "score": 0.241
    },
    {
     "id": "this-nvidia-etf-is-up-about-40-in-the-quarter-think-twice-be",
@@ -877,10 +401,543 @@
     "summary": "Smaller firms are developing solutions to prevent breaches that target business software instead of just infrastructure, says Threat Point's Zulfikar Ramzan.",
     "published": "2026-12-23T15:55:45+00:00",
     "outlets": 1,
-    "score": 0.113
+    "score": 0.064
+   }
+  ],
+  "U.S.": [
+   {
+    "id": "cross-country-storm-threatens-holiday-travel-with-snow-heavy",
+    "title": "Cross-country storm threatens holiday travel with snow, heavy rain",
+    "link": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+    "published": "2026-12-24T16:35:47+00:00",
+    "outlets": 1,
+    "score": 1.033
+   },
+   {
+    "id": "us-china-trade-truce-extended-by-six-months",
+    "title": "US-China trade truce extended by six months",
+    "link": "https://www.bbc.co.uk/news/articles/cwr55m6j35r9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
+    "published": "2026-12-24T14:25:11+00:00",
+    "outlets": 2,
+    "score": 0.899
+   },
+   {
+    "id": "a-stormy-christmas-eve-and-more-travel-disruption-ahead-for",
+    "title": "A stormy Christmas Eve and more travel disruption ahead for millions of Americans",
+    "link": "https://www.bbc.co.uk/news/articles/ckgjj77x61neo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The US North East and North West will wake up to heavy rain and flood warnings as hundreds more flights are delayed or cancelled.",
+    "published": "2026-12-24T14:53:43+00:00",
+    "outlets": 1,
+    "score": 0.882
+   },
+   {
+    "id": "a-deaf-santa-helps-deaf-children-feel-like-part-of-their-fam",
+    "title": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "Children who are Deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are Deaf professional Santas who make sure they get a dose of Christmas…",
+    "published": "2026-12-24T09:47:37+00:00",
+    "outlets": 1,
+    "score": 0.683
+   },
+   {
+    "id": "psychologist-discusses-the-science-behind-nostalgia",
+    "title": "Psychologist discusses the science behind nostalgia",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6080234/psychologist-discusses-the-science-behind-nostalgia",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "NPR's Leila Fadel speaks with existential psychologist Clay Routledge about nostalgia and the holidays.",
+    "published": "2026-12-24T09:45:52+00:00",
+    "outlets": 1,
+    "score": 0.47
+   },
+   {
+    "id": "diesel-falls-below-5-a-gallon-for-the-first-time-in-months",
+    "title": "Diesel falls below $5 a gallon for the first time in months",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
+    "published": "2026-12-24T08:43:50+00:00",
+    "outlets": 1,
+    "score": 0.341
+   }
+  ],
+  "Economy": [
+   {
+    "id": "sale-of-meta-smart-glasses-banned-in-netherlands",
+    "title": "Sale of Meta smart glasses banned in Netherlands",
+    "link": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+    "published": "2026-12-24T16:40:54+00:00",
+    "outlets": 2,
+    "score": 0.999
+   },
+   {
+    "id": "tobacco-giant-imperial-brands-set-to-leave-uk-stock-market-i",
+    "title": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
+    "link": "https://www.bbc.co.uk/news/articles/crpddvjpyx50o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Imperial Brands, which owns Davidoff cigarettes and Blu Vapes, would be the latest big UK company to leave the FTSE 100.",
+    "published": "2026-12-24T15:28:06+00:00",
+    "outlets": 1,
+    "score": 0.907
+   },
+   {
+    "id": "how-this-year-s-spending-compares-to-previous-years-and-pred",
+    "title": "How this year's spending compares to previous years and predictions for the future",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6088930/how-this-years-spending-compares-to-previous-years-and-predictions-for-the-future",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "As holiday spending wraps up for the holidays how does this year match up to recent years and what does it say about the months ahead?",
+    "published": "2026-12-24T09:46:52+00:00",
+    "outlets": 1,
+    "score": 0.683
+   },
+   {
+    "id": "economist-discusses-the-record-spending-expected-this-holida",
+    "title": "Economist discusses the record spending expected this holiday season",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6089972/economist-discusses-the-record-spending-expected-this-holiday-season",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "NPR's Leila Fadel speaks with economist Fergus McCormick of The Conference Board about the increase in holiday retail spending at a time when consumer confidence is low.",
+    "published": "2026-12-24T09:46:41+00:00",
+    "outlets": 1,
+    "score": 0.471
+   },
+   {
+    "id": "giant-airship-company-goes-into-administration",
+    "title": "Giant airship company goes into administration",
+    "link": "https://www.bbc.co.uk/news/articles/c5n442ll0mgmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "The company says it has been unable to secure the necessary funding to take it into production.",
+    "published": "2026-12-24T13:34:28+00:00",
+    "outlets": 1,
+    "score": 0.351
+   },
+   {
+    "id": "despite-higher-inflation-than-expected-experts-say-economy-i",
+    "title": "Despite higher inflation than expected, experts say economy is growing at healthy clip",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6089989/despite-higher-inflation-than-expected-experts-say-economy-is-growing-at-healthy-clip",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "A new report shows inflation in November was somewhat hotter than forecasters had expected. The Federal Reserve is expected to respond by raising interest rates again next month.",
+    "published": "2026-12-23T23:27:39+00:00",
+    "outlets": 1,
+    "score": 0.214
+   }
+  ],
+  "Sports": [
+   {
+    "id": "college-football-playoff-bracket-futures-picks-2026-27-cfp-p",
+    "title": "College Football Playoff bracket: Futures picks, 2026-27 CFP predictions from proven model",
+    "link": "https://www.cbssports.com/betting/news/college-football-playoff-picks-predictions-bracket-projections-2026-27-cfp-futures-bets/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "SportsLine's model has revealed its college football picks for all seven remaining games in the 2026-27 CFP bracket",
+    "published": "2026-12-24T17:21:58+00:00",
+    "outlets": 1,
+    "score": 0.998
+   },
+   {
+    "id": "barry-to-remain-with-england-as-ipswich-move-off",
+    "title": "Barry to remain with England as Ipswich move off",
+    "link": "https://www.bbc.co.uk/sport/football/articles/c674480gm220o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Anthony Barry will remain as England assistant manager after talks for him to become the new Ipswich Town head coach were ended.",
+    "published": "2026-12-24T12:59:24+00:00",
+    "outlets": 1,
+    "score": 0.801
+   },
+   {
+    "id": "bills-vs-broncos-prediction-odds-time-2026-nfl-christmas-day",
+    "title": "Bills vs. Broncos prediction, odds, time: 2026 NFL Christmas Day picks from proven model",
+    "link": "https://www.cbssports.com/betting/news/bills-broncos-prediction-odds-time-2026-nfl-christmas-day-picks/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "SportsLine's model reveals its Denver vs. Buffalo best bets for their Week 16 NFL matchup on Christmas Day",
+    "published": "2026-12-24T17:14:48+00:00",
+    "outlets": 1,
+    "score": 0.684
+   },
+   {
+    "id": "how-england-might-reshuffle-with-tribe-in-isolation-after-il",
+    "title": "How England might reshuffle with Tribe 'in isolation' after illness",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/ck0eenxq137jo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Asa Tribe misses England training on Thursday and is a doubt to play in the second Test against South Africa, beginning on Boxing Day.",
+    "published": "2026-12-24T13:26:21+00:00",
+    "outlets": 1,
+    "score": 0.565
+   },
+   {
+    "id": "liberty-gm-jonathan-kolb-arrested-after-allegedly-taking-ama",
+    "title": "Liberty GM Jonathan Kolb arrested after allegedly taking Amazon delivery driver's phone, per report",
+    "link": "https://www.cbssports.com/wnba/news/liberty-gm-jonathan-kolb-arrest-amazon-delivery-driver-phone/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The Liberty owners said Kolb has their 'full support and confidence'",
+    "published": "2026-12-24T17:23:02+00:00",
+    "outlets": 1,
+    "score": 0.525
+   },
+   {
+    "id": "four-years-of-highs-and-lows-richarlison-leaves-spurs-in-10",
+    "title": "'Four years of highs and lows' - Richarlison leaves Spurs in £10m deal",
+    "link": "https://www.bbc.co.uk/sport/football/articles/cwd00g71kdk4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Brazil striker Richarlison will join Trabzonspor from Tottenham in a deal worth up to £10m on 1 January.",
+    "published": "2026-12-24T16:25:39+00:00",
+    "outlets": 1,
+    "score": 0.501
+   }
+  ],
+  "Entertainment": [
+   {
+    "id": "glen-hansard-commemorated-in-christmas-eve-busk",
+    "title": "Glen Hansard commemorated in Christmas Eve busk",
+    "link": "https://www.bbc.co.uk/news/articles/ckwyy4d2d10zo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "The Irish singer and actor, who died in a crash in July, organised a charity fundraiser every year.",
+    "published": "2026-12-24T17:21:08+00:00",
+    "outlets": 1,
+    "score": 0.997
+   },
+   {
+    "id": "king-review-bollywood-s-emperor-shah-rukh-khan-has-no-cloth",
+    "title": "‘King’ Review: Bollywood’s Emperor Shah Rukh Khan Has No Clothes in A.I. Action Slog",
+    "link": "https://variety.com/2026/film/news/king-review-1236984165/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Hollywood might survive the one-two punch of Clint Eastwood’s passing and the release of “Avengers: Doomsday,” but its Hindi-language cousin needs to be pulled off life support. With…",
+    "published": "2026-12-24T16:33:50+00:00",
+    "outlets": 1,
+    "score": 0.958
+   },
+   {
+    "id": "charter-sues-l-a-lakers-over-200-million-spectrum-sportsnet",
+    "title": "Charter Sues L.A. Lakers Over $200 Million Spectrum SportsNet Deal",
+    "link": "https://variety.com/2026/tv/news/charter-sues-la-lakers-sportsnet-tv-deal-1236984269/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "The fight between cable giant Charter Communications and the Los Angeles Lakers just got litigious. Charter sued the NBA team Dec. 23 in the U.S. District Court for the Central District of…",
+    "published": "2026-12-24T16:19:54+00:00",
+    "outlets": 1,
+    "score": 0.653
+   },
+   {
+    "id": "mog-s-bad-thing-director-robin-shaw-on-swerving-cgi-for-cha",
+    "title": "‘Mog’s Bad Thing’ Director Robin Shaw on Swerving CGI for Channel 4 Animated Adaptation: It’s All Hand-Painted and Hand-Drawn’",
+    "link": "https://variety.com/2026/tv/global/mogs-bad-thing-robin-shaw-hand-drawn-painted-1236982753/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "While “Harry Potter” may be getting the lion’s share of attention on Christmas Day, there is another adaptation of a beloved children’s book that is also launching on the same day. “Mog’s…",
+    "published": "2026-12-24T16:15:00+00:00",
+    "outlets": 1,
+    "score": 0.497
+   },
+   {
+    "id": "how-a-small-audio-drama-studio-is-landing-big-names",
+    "title": "How a small audio drama studio is landing big names",
+    "link": "https://www.bbc.co.uk/news/articles/cmlydqkk7gdko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "Miriam Margolyes, Tom Baker and Alfred Molina are among the stars behind the mic at the Luton studio.",
+    "published": "2026-12-24T06:46:25+00:00",
+    "outlets": 1,
+    "score": 0.405
+   },
+   {
+    "id": "jake-paul-vs-cedric-doumbe-here-s-how-to-watch-the-pay-per-v",
+    "title": "Jake Paul vs. Cedric Doumbe: Here’s How to Watch the Pay-Per-View Boxing Match Live Online",
+    "link": "https://variety.com/2026/shopping/news/how-to-watch-jake-paul-vs-cedric-doumbe-ppv-boxing-dazn-online-1236978847/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "In a pay-per-view fight, American influencer Jake Paul takes on French boxer Cedric Doumbe in a scheduled for eight rounds of boxing on DAZN. On Thursday, Dec. 24, Paul (12-2-0) vs. Doumbe…",
+    "published": "2026-12-24T16:00:00+00:00",
+    "outlets": 1,
+    "score": 0.396
+   }
+  ],
+  "Tech": [
+   {
+    "id": "aqara-s-feature-rich-smart-thermostat-is-25-percent-off-for",
+    "title": "Aqara’s feature-rich smart thermostat is 25 percent off for today only",
+    "link": "https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "If your heating bills are already climbing this winter, a smart thermostat is one way to potentially keep energy costs in check without sacrificing comfort. Aqara’s Thermostat Hub W200 is…",
+    "published": "2026-12-24T15:07:42+00:00",
+    "outlets": 1,
+    "score": 0.892
+   },
+   {
+    "id": "a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans",
+    "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+    "link": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Watching Earth from spacecraft to understand what living planets look like.",
+    "published": "2026-12-24T15:00:23+00:00",
+    "outlets": 1,
+    "score": 0.887
+   },
+   {
+    "id": "meta-employees-knew-ai-answers-might-drive-traffic-away-from",
+    "title": "Meta employees knew AI answers might ‘drive traffic away from publishers’",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062683/meta-entrepreneur-lawsuit-unredacted-quotes",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "An unredacted filing in the copyright lawsuit between Entrepreneur magazine and Meta directly quotes Meta employees discussing the risk their AI models posed to the websites they were…",
+    "published": "2026-12-24T13:08:03+00:00",
+    "outlets": 1,
+    "score": 0.557
+   },
+   {
+    "id": "the-best-tech-of-2026-wasn-t-the-stuff-companies-wanted-me-t",
+    "title": "The best tech of 2026 wasn't the stuff companies wanted me to buy",
+    "link": "https://arstechnica.com/gadgets/2026/12/what-2026-taught-me-about-doing-more-with-less/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Cheap hardware, custom firmware, and the enduring joy of doing it yourself.",
+    "published": "2026-12-24T13:00:41+00:00",
+    "outlets": 1,
+    "score": 0.553
+   },
+   {
+    "id": "we-made-some-big-predictions-for-2026-in-spaceflight-how-did",
+    "title": "We made some big predictions for 2026 in spaceflight. How did we do?",
+    "link": "https://arstechnica.com/space/2026/12/we-made-some-big-predictions-for-2026-in-spaceflight-how-did-we-do/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "We're still waiting on 14 of the 20 things we thought might happen in 2026.",
+    "published": "2026-12-24T12:00:10+00:00",
+    "outlets": 1,
+    "score": 0.402
+   },
+   {
+    "id": "the-fcc-is-retroactively-banning-dji-white-label-products",
+    "title": "The FCC is retroactively banning ‘DJI white-label’ products",
+    "link": "https://www.theverge.com/gadgets/1062644/fcc-dji-white-label-ban",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "The FCC has followed through on this summer's threats to retroactively ban previously approved products from nine different companies it calls \"DJI white-label entities,\" including Xtra…",
+    "published": "2026-12-24T11:37:36+00:00",
+    "outlets": 1,
+    "score": 0.23
+   }
+  ],
+  "Local": [
+   {
+    "id": "the-bay-area-gardens-that-are-extra-magical-in-winter-and-ho",
+    "title": "The Bay Area Gardens That Are Extra Magical in Winter — and How to Visit",
+    "link": "https://ww2.kqed.org/news/2026/12/24/the-bay-area-gardens-that-are-extra-magical-in-winter-and-how-to-visit/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Where to find butterflies and blooms — yes, even in December — around the Bay Area, from San Francisco to Oakland.",
+    "published": "2026-12-24T15:00:00+00:00",
+    "outlets": 1,
+    "score": 0.886
+   },
+   {
+    "id": "waymo-to-fight-2-5-million-fine-for-allegedly-transporting-u",
+    "title": "Waymo to Fight $2.5 Million Fine for Allegedly Transporting Unaccompanied Minors",
+    "link": "https://ww2.kqed.org/news/2026/12/23/waymo-to-fight-2-5-million-fine-for-allegedly-transporting-unaccompanied-minors/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The California Public Utilities Commission announced the penalty Tuesday for allegedly violating youth transport rules.",
+    "published": "2026-12-23T22:58:19+00:00",
+    "outlets": 1,
+    "score": 0.274
+   },
+   {
+    "id": "newsom-hopeful-that-state-supreme-court-will-approve-death-p",
+    "title": "Newsom ‘Hopeful’ That State Supreme Court Will Approve Death Penalty Commutations",
+    "link": "https://ww2.kqed.org/news/2026/12/23/newsom-hopeful-that-state-supreme-court-will-approve-death-penalty-commutations/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "In an interview with KQED, the governor defended his decision to leave a vacancy on the California Supreme Court for over a year.",
+    "published": "2026-12-23T22:17:03+00:00",
+    "outlets": 1,
+    "score": 0.202
+   },
+   {
+    "id": "hosting-for-the-holidays-crowd-pleasing-places-to-take-visit",
+    "title": "Hosting for the Holidays? Crowd-Pleasing Places to Take Visitors in the Bay Area",
+    "link": "https://ww2.kqed.org/news/2026/12/23/hosting-for-the-holidays-crowd-pleasing-places-to-take-visitors-in-the-bay-area/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "If you’re welcoming guests, here are the sure-fire spots to take them — whether it’s their first time in the Bay or their fifth.",
+    "published": "2026-12-23T19:00:31+00:00",
+    "outlets": 1,
+    "score": 0.149
+   },
+   {
+    "id": "clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96",
+    "title": "Clint Eastwood, San Francisco-Born Hollywood Icon, Dies at 96",
+    "link": "https://ww2.kqed.org/news/2026/12/23/clint-eastwood-san-francisco-born-hollywood-icon-dies-at-96/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "From starring as Dirty Harry to an award-winning run as a director, the Carmel resident left an enduring mark on television, cinema and the Bay Area.",
+    "published": "2026-12-23T18:43:27+00:00",
+    "outlets": 1,
+    "score": 0.125
+   },
+   {
+    "id": "skipping-christmas-this-year-what-bay-area-events-are-still",
+    "title": "Skipping Christmas This Year? What Bay Area Events Are Still Happening on the Holiday",
+    "link": "https://ww2.kqed.org/news/2026/12/23/skipping-christmas-this-year-what-bay-area-events-are-still-happening-on-the-holiday/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Maybe you haven’t found your people yet. Or you don’t celebrate the holiday. Whatever your reason is, there’s still a lot happening across the Bay Area on Dec. 25 that’s different from the…",
+    "published": "2026-12-23T18:00:00+00:00",
+    "outlets": 1,
+    "score": 0.108
+   }
+  ],
+  "Science": [
+   {
+    "id": "the-night-sky-will-change-dramatically-if-spacex-launches-1",
+    "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6079809/astronomy-night-sky-ai-data-centers",
+    "source": "NPR Science",
+    "topic": "Science",
+    "summary": "With 17,000 satellites already in orbit, the streaks they leave in photographs from ground-based telescopes are already having an impact on astronomy. An exponential jump from data centers…",
+    "published": "2026-12-24T10:01:00+00:00",
+    "outlets": 1,
+    "score": 0.691
+   },
+   {
+    "id": "urgent-christmas-eve-spacewalk-begins-space-station-repair",
+    "title": "Urgent Christmas Eve spacewalk begins space station repair",
+    "link": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+    "source": "CBS News",
+    "topic": "Science",
+    "summary": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
+    "published": "2026-12-24T16:23:55+00:00",
+    "outlets": 1,
+    "score": 0.6
+   },
+   {
+    "id": "epa-sensors-likely-missed-iowa-lead-azide-plume-scientists-s",
+    "title": "EPA sensors likely missed Iowa lead azide plume, scientists say",
+    "link": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
+    "source": "CBS News",
+    "topic": "Science",
+    "summary": "Former federal government scientists believe EPA sensors likely missed the Iowa lead azide plume after munitions were detonated, especially since the plane built to track it was grounded.",
+    "published": "2026-12-24T15:48:14+00:00",
+    "outlets": 1,
+    "score": 0.471
+   }
+  ],
+  "Politics": [
+   {
+    "id": "ai-threatens-security-online-but-these-secret-cold-war-broad",
+    "title": "AI threatens security online, but these secret Cold War broadcasts remain uncrackable",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6080118/ai-encryption-security-buzzer-russia-uvb76-number-stations",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Number stations, which broadcast coded signals over short wave radio, cannot be broken, experts say.",
+    "published": "2026-12-24T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.69
+   },
+   {
+    "id": "trump-administration-blocked-from-deporting-somali-immigrant",
+    "title": "Trump administration blocked from deporting Somali immigrants admitted as refugees",
+    "link": "https://www.theguardian.com/us-news/2026/dec/23/judge-blocks-somali-refugee-deportations-trump",
+    "source": "The Guardian",
+    "topic": "Politics",
+    "summary": "Boston judge temporarily halts move until January while he considers legal challenge brought by advocacy groups A US federal ⁠judge has temporarily blocked the Trump administration from…",
+    "published": "2026-12-23T20:55:41+00:00",
+    "outlets": 1,
+    "score": 0.513
+   },
+   {
+    "id": "after-democrats-won-big-in-the-midterms-there-could-be-more",
+    "title": "After Democrats won big in the midterms, there could be more swing states in 2028",
+    "link": "https://www.npr.org/2026/12/24/nx-s1-6078525/after-democrats-won-big-in-the-midterms-there-could-be-more-swing-states-in-2028",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "With the presidential election kick-off looming and a significant midterm election shift toward Democrats in the rearview mirror, the map of swing states may be evolving.",
+    "published": "2026-12-24T09:48:04+00:00",
+    "outlets": 1,
+    "score": 0.471
+   },
+   {
+    "id": "hopeless-u-s-deportees-stranded-in-dangerous-african-capita",
+    "title": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+    "link": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+    "published": "2026-12-24T15:25:00+00:00",
+    "outlets": 1,
+    "score": 0.334
+   },
+   {
+    "id": "red-cross-hq-deal-puts-trump-s-presidential-library-foundati",
+    "title": "Red Cross HQ deal puts Trump's presidential library foundation in the spotlight",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6089965/red-cross-hq-deal-puts-trumps-presidential-library-foundation-in-the-spotlight",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Presidential library foundations do not have to disclose their donors. Democrats have many questions about Trump's foundation, and are poised to use their oversight powers to press for…",
+    "published": "2026-12-23T23:36:02+00:00",
+    "outlets": 1,
+    "score": 0.175
+   },
+   {
+    "id": "reporter-who-broke-the-epstein-story-discusses-the-epstein-f",
+    "title": "Reporter who broke the Epstein story discusses the Epstein Files Transparency Act II",
+    "link": "https://www.npr.org/2026/12/23/nx-s1-6088943/julie-k-brown-jeffrey-epstein-investigation",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Julie K. Brown's Miami Herald reporting led to Jeffrey Epstein's 2019 arrest for sex trafficking. She says Epstein's death in prison and new allegations against President Trump merit…",
+    "published": "2026-12-23T15:15:40+00:00",
+    "outlets": 1,
+    "score": 0.125
    }
   ],
   "Health": [
+   {
+    "id": "taliban-just-ousted-female-polio-vaccinators-one-woman-s-rea",
+    "title": "Taliban just ousted female polio vaccinators. One woman's reaction: 'I wept for days'",
+    "link": "https://www.npr.org/2026/12/24/g-s1-160403/polio-vaccinator-afghanistan-taliban",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "Women who are vaccinators are welcomed into homes when a man might not be. Now the Taliban have decreed that only men can be polio vaccinators. We interviewed one woman to hear her reaction.",
+    "published": "2026-12-24T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.69
+   },
+   {
+    "id": "flu-cases-in-hospital-ease-ahead-of-christmas-but-numbers-re",
+    "title": "Flu cases in hospital ease ahead of Christmas but numbers remain high",
+    "link": "https://www.bbc.co.uk/news/articles/c6lyy0lzdee0o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Health",
+    "summary": "Just over 5,300 people were in hospital with flu last week and another 2,000 admitted with Covid in England.",
+    "published": "2026-12-24T12:08:05+00:00",
+    "outlets": 1,
+    "score": 0.425
+   },
    {
     "id": "why-the-aca-marketplace-seems-to-have-fewer-sign-ups-during",
     "title": "Why the ACA marketplace seems to have fewer sign-ups during open enrollment",
@@ -890,7 +947,7 @@
     "summary": "High costs for health insurance mean fewer people are signing up on HealthCare.gov for 2027 plans. Cyberattacks and confusing new rules cause trouble, too.",
     "published": "2026-12-23T11:41:34+00:00",
     "outlets": 1,
-    "score": 0.462
+    "score": 0.241
    },
    {
     "id": "psychedelics-are-nearing-fda-approval-but-strict-limits-coul",
@@ -901,7 +958,7 @@
     "summary": "Psilocybin could soon come to market as an approved medical treatment, but many restrictions on the substance could remain.",
     "published": "2026-12-23T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.293
+    "score": 0.184
    },
    {
     "id": "women-are-becoming-grandmothers-later-what-that-means-for-fa",
@@ -912,7 +969,7 @@
     "summary": "New research finds older grandmotherhood can mean less time to help care for grandkids and share family history. It's happening as more families rely on grandparents to avoid expensive…",
     "published": "2026-12-23T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.224
+    "score": 0.149
    },
    {
     "id": "ai-toys-this-christmas-not-so-fast-santa-experts-say-they-re",
@@ -923,29 +980,7 @@
     "summary": "A new survey finds most parents are uncomfortable with AI toys claiming to be their child's friend and confidante. Meanwhile, New York and California have already suspended sales of such…",
     "published": "2026-12-23T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.181
-   },
-   {
-    "id": "cdc-unveils-plan-to-regain-measles-eliminations-status-in-th",
-    "title": "CDC unveils plan to regain measles eliminations status in the U.S.",
-    "link": "https://www.npr.org/2026/12/23/nx-s1-6089087/cdc-unveils-plan-to-regain-measles-eliminations-status-in-the-u-s",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "CDC announced a plan to regain measles elimination status in the U.S. Public health experts say the plan is encouraging but comes a little late in the resurgence of the virus.",
-    "published": "2026-12-23T09:41:55+00:00",
-    "outlets": 1,
-    "score": 0.149
-   },
-   {
-    "id": "dea-has-to-reschedule-psychedelics-after-an-fda-decision",
-    "title": "DEA has to reschedule psychedelics after an FDA decision",
-    "link": "https://www.npr.org/2026/12/22/nx-s1-6079926/dea-has-to-reschedule-psychedelics-after-an-fda-decision",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Psilocybin could soon come to market as an approved medical treatment, but restrictions on the substance may not change as much as some in the field would like.",
-    "published": "2026-12-22T22:05:36+00:00",
-    "outlets": 1,
-    "score": 0.095
+    "score": 0.125
    }
   ]
  }
