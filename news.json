@@ -1,7 +1,95 @@
 {
- "generated": "2026-12-26T20:01:17+00:00",
- "generatedLocal": "2026-12-26 12:01",
+ "generated": "2026-12-27T02:45:53+00:00",
+ "generatedLocal": "2026-12-26 18:45",
  "top": [
+  {
+   "id": "new-york-city-s-iconic-plaza-hotel-to-close-for-at-least-4-y",
+   "title": "New York City's iconic Plaza Hotel to close for at least 4 years for repairs",
+   "link": "https://www.cbsnews.com/video/new-york-citys-iconic-plaza-hotel-to-close-for-at-least-4-years-for-repairs/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs. Anna Schecter has more.",
+   "published": "2026-12-27T02:18:37+00:00",
+   "outlets": 1,
+   "score": 1.173
+  },
+  {
+   "id": "hezbollah-s-top-military-commander-targeted-in-air-strike-is",
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+   "published": "2026-12-27T00:38:41+00:00",
+   "outlets": 2,
+   "score": 1.133
+  },
+  {
+   "id": "nor-easter-could-disrupt-travel-as-millions-head-home-after",
+   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+   "published": "2026-12-26T23:30:51+00:00",
+   "outlets": 1,
+   "score": 1.105
+  },
+  {
+   "id": "photo-appears-to-show-bryant-s-left-knee-down-in-critical-pl",
+   "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+   "link": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, before a fumble…",
+   "published": "2026-12-27T02:15:48+00:00",
+   "outlets": 1,
+   "score": 0.975
+  },
+  {
+   "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2026-12-27T01:58:16+00:00",
+   "outlets": 1,
+   "score": 0.961
+  },
+  {
+   "id": "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activi",
+   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+   "published": "2026-12-27T02:07:06+00:00",
+   "outlets": 1,
+   "score": 0.968
+  },
+  {
+   "id": "harry-potter-divides-critics-hbo-s-series-is-both-a-reboot",
+   "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+   "link": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions…",
+   "published": "2026-12-27T00:48:40+00:00",
+   "outlets": 1,
+   "score": 0.907
+  },
+  {
+   "id": "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle",
+   "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for…",
+   "published": "2026-12-26T22:37:47+00:00",
+   "outlets": 1,
+   "score": 0.813
+  },
   {
    "id": "boko-haram-attack-kills-dozens-of-chadian-soldiers",
    "title": "Boko Haram attack kills dozens of Chadian soldiers",
@@ -11,29 +99,29 @@
    "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
    "published": "2026-12-26T15:19:58+00:00",
    "outlets": 3,
-   "score": 1.269
+   "score": 0.813
   },
   {
-   "id": "potential-nor-easter-could-cause-another-holiday-travel-head",
-   "title": "Potential nor'easter could cause another holiday travel headache",
-   "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+   "id": "holiday-sales-up-despite-inflation-worries",
+   "title": "Holiday sales up despite inflation worries",
+   "link": "https://www.cbsnews.com/video/holiday-sales-up-despite-inflation-worries/",
    "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-   "published": "2026-12-26T19:32:34+00:00",
+   "topic": "Economy",
+   "summary": "As inflation pushes prices higher, Visa estimates holiday sales grew 5% compared to the same time last year. Akiko Fujita reports.",
+   "published": "2026-12-27T02:11:11+00:00",
    "outlets": 1,
-   "score": 1.172
+   "score": 0.804
   },
   {
-   "id": "israeli-fire-kills-at-least-4-people-in-gaza-and-other-midea",
-   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "id": "a-temporary-secretary-general-to-lead-the-u-n-at-the-start-o",
+   "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
    "source": "NPR World",
    "topic": "World",
-   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in…",
-   "published": "2026-12-26T17:13:16+00:00",
+   "summary": "The UN names its first female Secretary-General — but only for two months.",
+   "published": "2026-12-26T22:21:34+00:00",
    "outlets": 1,
-   "score": 1.13
+   "score": 0.802
   },
   {
    "id": "from-flying-docs-to-studious-shepherds-12-of-our-favorite-gl",
@@ -44,40 +132,29 @@
    "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
    "published": "2026-12-26T15:10:21+00:00",
    "outlets": 1,
-   "score": 1.02
+   "score": 0.728
   },
   {
-   "id": "doja-cat-drops-surprise-girljunk-mixtape-featuring-leaks-and",
-   "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
-   "link": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and…",
-   "published": "2026-12-26T19:55:51+00:00",
+   "id": "israeli-fire-kills-at-least-4-people-in-gaza-and-other-midea",
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in…",
+   "published": "2026-12-26T17:13:16+00:00",
    "outlets": 1,
-   "score": 0.995
+   "score": 0.723
   },
   {
-   "id": "nfl-dfs-week-16-saturday-daily-fantasy-picks-lineups-for-col",
-   "title": "NFL DFS, Week 16 Saturday: Daily Fantasy picks, lineups for Colts-Bengals, Commanders-Vikings",
-   "link": "https://www.cbssports.com/betting/news/nfl-dfs-week-16-saturday-2026-daily-fantasy-football-picks-lineups-draftkings-fanduel-colts-bengals-commanders-vikings/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the Saturday slate in Week 16",
-   "published": "2026-12-26T19:52:50+00:00",
+   "id": "expected-flooding-begins-in-north-bay-as-first-storm-hits-ba",
+   "title": "Expected Flooding Begins in North Bay as First Storm Hits Bay Area",
+   "link": "https://ww2.kqed.org/news/2026/12/26/expected-flooding-begins-in-north-bay-as-first-storm-hits-bay-area/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "The National Weather Service has sent out flood and wind advisories for parts of the Bay Area.",
+   "published": "2026-12-26T20:09:18+00:00",
    "outlets": 1,
-   "score": 0.993
-  },
-  {
-   "id": "ngumoha-shines-but-isak-poor-player-ratings-for-hull-v-liver",
-   "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-   "published": "2026-12-26T19:34:43+00:00",
-   "outlets": 1,
-   "score": 0.978
+   "score": 0.719
   },
   {
    "id": "police-investigating-double-murderer-simon-levy-over-new-sex",
@@ -88,7 +165,18 @@
    "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
    "published": "2026-12-26T13:35:20+00:00",
    "outlets": 1,
-   "score": 0.942
+   "score": 0.673
+  },
+  {
+   "id": "family-affair-bielema-gets-mayo-bath-with-wife-kids-after-il",
+   "title": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
+   "link": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "Illinois defeated North Carolina 35-14 in the Duke's Mayo Bowl, earning head coach Bret Bielema and his family the game's traditional postgame mayonnaise bath.",
+   "published": "2026-12-27T02:15:48+00:00",
+   "outlets": 1,
+   "score": 0.673
   },
   {
    "id": "boxing-day-sales-footfall-down-11-year-on-year",
@@ -99,7 +187,51 @@
    "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
    "published": "2026-12-26T18:08:04+00:00",
    "outlets": 1,
-   "score": 0.91
+   "score": 0.65
+  },
+  {
+   "id": "nfl-week-16-odds-predictions-expert-picks-can-chiefs-beat-49",
+   "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs beat 49ers? Panthers over Steelers?",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
+   "published": "2026-12-27T01:31:43+00:00",
+   "outlets": 1,
+   "score": 0.648
+  },
+  {
+   "id": "russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+   "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+   "published": "2026-12-27T02:05:49+00:00",
+   "outlets": 2,
+   "score": 0.642
+  },
+  {
+   "id": "scores-injured-as-pro-netanyahu-protesters-clash-with-israel",
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Riot police use stun grenades as hundreds of demonstrators break through barricades onto Tel Aviv's main highway.",
+   "published": "2026-12-27T00:40:13+00:00",
+   "outlets": 1,
+   "score": 0.621
+  },
+  {
+   "id": "health-experts-warn-of-tripledemic-of-flu-covid-19-and-rsv",
+   "title": "Health experts warn of \"tripledemic\" of flu, COVID-19 and RSV",
+   "link": "https://www.cbsnews.com/video/health-experts-warn-of-tripledemic-of-flu-covid-19-and-rsv/",
+   "source": "CBS News",
+   "topic": "Health",
+   "summary": "The flu, a new variant of COVID-19 and the respiratory syncytial virus are all circulating simultaneously across the U.S. Katrina Kaufman has details.",
+   "published": "2026-12-27T02:06:06+00:00",
+   "outlets": 1,
+   "score": 0.611
   },
   {
    "id": "harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-as-christm",
@@ -110,176 +242,123 @@
    "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
    "published": "2026-12-26T16:34:51+00:00",
    "outlets": 1,
-   "score": 0.842
+   "score": 0.601
   },
   {
-   "id": "saturday-sessions-brandi-carlile-plays-you-without-me",
-   "title": "Saturday Sessions: Brandi Carlile plays \"You Without Me\"",
-   "link": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/",
-   "source": "CBS News",
+   "id": "contentious-hull-equaliser-earns-draw-with-liverpool",
+   "title": "Contentious Hull equaliser earns draw with Liverpool",
+   "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul…",
+   "published": "2026-12-26T22:37:30+00:00",
+   "outlets": 1,
+   "score": 0.561
+  },
+  {
+   "id": "jamie-dornan-had-dinner-with-robert-pattinson-before-fifty-s",
+   "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+   "link": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
+   "source": "Variety",
    "topic": "Entertainment",
-   "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among…",
-   "published": "2026-12-26T18:59:18+00:00",
+   "summary": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role —…",
+   "published": "2026-12-26T22:28:28+00:00",
    "outlets": 1,
-   "score": 0.786
+   "score": 0.557
   },
   {
-   "id": "us-storm-continues-to-disrupt-holiday-travel",
-   "title": "US storm continues to disrupt holiday travel",
-   "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-   "published": "2026-12-26T15:12:08+00:00",
-   "outlets": 1,
-   "score": 0.786
-  },
-  {
-   "id": "finland-accuses-russia-of-new-airspace-violation-days-after",
-   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-   "published": "2026-12-26T16:48:08+00:00",
-   "outlets": 1,
-   "score": 0.763
-  },
-  {
-   "id": "economic-hardship-bites-as-nigeria-s-president-t-pain-seeks",
-   "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-   "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-   "source": "The Guardian",
-   "topic": "Economy",
-   "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on…",
-   "published": "2026-12-26T12:00:22+00:00",
-   "outlets": 1,
-   "score": 0.737
-  },
-  {
-   "id": "buffett-s-children-remain-in-control-at-berkshire-for-now",
-   "title": "Buffett's children remain in control at Berkshire... for now",
-   "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-   "source": "CNBC Investing",
-   "topic": "Finance",
-   "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
-   "published": "2026-12-26T13:52:10+00:00",
-   "outlets": 1,
-   "score": 0.735
-  },
-  {
-   "id": "zelensky-warns-of-potential-massive-russian-strikes-ahead-of",
-   "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-   "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-   "published": "2026-12-26T13:05:14+00:00",
-   "outlets": 1,
-   "score": 0.707
-  },
-  {
-   "id": "post-midterms-jd-vance-shows-slivers-of-daylight-with-trump",
-   "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "",
-   "published": "2026-12-26T12:38:21+00:00",
-   "outlets": 1,
-   "score": 0.691
-  },
-  {
-   "id": "squeezed-by-tariffs-and-rising-costs-farmers-want-congress-t",
-   "title": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
-   "link": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump",
+   "id": "new-documentary-examines-meaning-of-friendship-and-justice-a",
+   "title": "New documentary examines meaning of friendship and justice after wrongful conviction",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6043046-e1/new-documentary-examines-meaning-of-friendship-and-justice-after-wrongful-conviction",
    "source": "NPR National",
    "topic": "U.S.",
-   "summary": "President Trump's tariffs and war with Iran have pushed up inflation as well as fertilizer and diesel prices. Many farmers want the new Congress to reign in some of Trump's authority on…",
-   "published": "2026-12-26T12:38:14+00:00",
+   "summary": "NPR's Juana Summers talks with Dawn Porter and Ransom Watkins about the new HBO documentary, When a Witness Recants , about how Watkins and two friends were exonerated after 36 years in…",
+   "published": "2026-12-26T22:21:29+00:00",
    "outlets": 1,
-   "score": 0.691
-  },
-  {
-   "id": "j-k-rowling-praises-paapa-essiedu-for-perfectly-embodying-se",
-   "title": "J.K. Rowling Praises Paapa Essiedu for ‘Perfectly’ Embodying Severus Snape and Defends His ‘Harry Potter’ Casting: I Only ‘Created the Character… but What Do I Know?’",
-   "link": "https://variety.com/2026/tv/news/j-k-rowling-praises-pappa-essiedu-snape-harry-potter-1236984567/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to praise…",
-   "published": "2026-12-26T19:19:34+00:00",
-   "outlets": 1,
-   "score": 0.666
-  },
-  {
-   "id": "this-week-on-sunday-morning-dec-27",
-   "title": "This week on \"Sunday Morning\" (Dec. 27)",
-   "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-   "published": "2026-12-26T18:07:36+00:00",
-   "outlets": 1,
-   "score": 0.574
-  },
-  {
-   "id": "bavuma-battles-before-england-dismiss-south-africa-for-247",
-   "title": "Bavuma battles before England dismiss South Africa for 247",
-   "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-   "published": "2026-12-26T16:04:16+00:00",
-   "outlets": 1,
-   "score": 0.566
-  },
-  {
-   "id": "the-nba-will-never-be-able-to-take-back-christmas-from-the-n",
-   "title": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
-   "link": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "Adam Silver can spice up the NBA on Christmas starting by bringing back the special jerseys",
-   "published": "2026-12-26T19:56:22+00:00",
-   "outlets": 1,
-   "score": 0.524
-  },
-  {
-   "id": "rooney-says-moyes-criticism-is-unfair-but-can-he-survive-lat",
-   "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-   "published": "2026-12-26T19:22:15+00:00",
-   "outlets": 1,
-   "score": 0.509
-  },
-  {
-   "id": "werwulf-composer-on-using-medieval-instruments-to-create-an",
-   "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
-   "link": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "“Werwulf” composer Robin Carolan and director Robert Eggers became fast friends over their mutual fascination with folklore and “obscure” medieval history long before it was “trendy.” “We…",
-   "published": "2026-12-26T19:15:00+00:00",
-   "outlets": 1,
-   "score": 0.506
-  },
-  {
-   "id": "turkey-put-hamas-chief-under-protection-over-israel-assassin",
-   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-   "published": "2026-12-26T19:03:59+00:00",
-   "outlets": 1,
-   "score": 0.502
+   "score": 0.553
   }
  ],
  "topics": {
+  "U.S.": [
+   {
+    "id": "new-york-city-s-iconic-plaza-hotel-to-close-for-at-least-4-y",
+    "title": "New York City's iconic Plaza Hotel to close for at least 4 years for repairs",
+    "link": "https://www.cbsnews.com/video/new-york-citys-iconic-plaza-hotel-to-close-for-at-least-4-years-for-repairs/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs. Anna Schecter has more.",
+    "published": "2026-12-27T02:18:37+00:00",
+    "outlets": 1,
+    "score": 1.173
+   },
+   {
+    "id": "nor-easter-could-disrupt-travel-as-millions-head-home-after",
+    "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "The storm is set to arrive nearly three days after storms brought heavy rain and blizzard-like conditions to parts of the country.",
+    "published": "2026-12-26T23:30:51+00:00",
+    "outlets": 1,
+    "score": 1.105
+   },
+   {
+    "id": "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activi",
+    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
+    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
+    "published": "2026-12-27T02:07:06+00:00",
+    "outlets": 1,
+    "score": 0.968
+   },
+   {
+    "id": "new-documentary-examines-meaning-of-friendship-and-justice-a",
+    "title": "New documentary examines meaning of friendship and justice after wrongful conviction",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6043046-e1/new-documentary-examines-meaning-of-friendship-and-justice-after-wrongful-conviction",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "NPR's Juana Summers talks with Dawn Porter and Ransom Watkins about the new HBO documentary, When a Witness Recants , about how Watkins and two friends were exonerated after 36 years in…",
+    "published": "2026-12-26T22:21:29+00:00",
+    "outlets": 1,
+    "score": 0.553
+   },
+   {
+    "id": "what-happens-when-half-of-the-perfect-innocent-couple-disapp",
+    "title": "What happens when half of the perfect innocent couple disappears without explanation?",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6081359/what-happens-when-half-of-the-perfect-innocent-couple-disappears-without-explanation",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "NPR's Felix Contreras speaks with Jason Moon, host of the true crime podcast Bear Brook from New Hampshire Public Radio, about the show's new season, A Private Matter .",
+    "published": "2026-12-26T22:21:28+00:00",
+    "outlets": 1,
+    "score": 0.422
+   },
+   {
+    "id": "russia-launches-fresh-strikes-on-ukraine-after-christmas-cea",
+    "title": "Russia launches fresh strikes on Ukraine after Christmas ceasefire ends",
+    "link": "https://www.cbsnews.com/video/russia-launches-fresh-strikes-on-ukraine-after-christmas-ceasefire-ends/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "At least one person was killed and more than a dozen wounded as Russia renewed its attacks on Ukraine following the expiration of a two-day Christmas ceasefire. Kamal Afzali has more.",
+    "published": "2026-12-27T02:00:57+00:00",
+    "outlets": 1,
+    "score": 0.413
+   }
+  ],
   "World": [
+   {
+    "id": "hezbollah-s-top-military-commander-targeted-in-air-strike-is",
+    "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
+    "published": "2026-12-27T00:38:41+00:00",
+    "outlets": 2,
+    "score": 1.133
+   },
    {
     "id": "boko-haram-attack-kills-dozens-of-chadian-soldiers",
     "title": "Boko Haram attack kills dozens of Chadian soldiers",
@@ -289,7 +368,18 @@
     "summary": "Chad is one of the countries facing a heavy threat from Nigeria-based armed groups carrying out transborder attacks.",
     "published": "2026-12-26T15:19:58+00:00",
     "outlets": 3,
-    "score": 1.269
+    "score": 0.813
+   },
+   {
+    "id": "a-temporary-secretary-general-to-lead-the-u-n-at-the-start-o",
+    "title": "A temporary Secretary-General to lead the U.N. at the start of 2027",
+    "link": "https://www.npr.org/2026/12/26/nx-s1-6088789-e1/a-temporary-secretary-general-to-lead-the-u-n-at-the-start-of-2027",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "The UN names its first female Secretary-General — but only for two months.",
+    "published": "2026-12-26T22:21:34+00:00",
+    "outlets": 1,
+    "score": 0.802
    },
    {
     "id": "israeli-fire-kills-at-least-4-people-in-gaza-and-other-midea",
@@ -300,7 +390,7 @@
     "summary": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in…",
     "published": "2026-12-26T17:13:16+00:00",
     "outlets": 1,
-    "score": 1.13
+    "score": 0.723
    },
    {
     "id": "police-investigating-double-murderer-simon-levy-over-new-sex",
@@ -311,156 +401,99 @@
     "summary": "Levy, who killed two women and raped a third while on bail for other offences, was sentenced to a whole life jail term in August.",
     "published": "2026-12-26T13:35:20+00:00",
     "outlets": 1,
-    "score": 0.942
+    "score": 0.673
    },
    {
-    "id": "finland-accuses-russia-of-new-airspace-violation-days-after",
-    "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
-    "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
+    "id": "russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+    "title": "Russia hits Kyiv with missiles after Christmas truce ends",
+    "link": "https://www.npr.org/2026/12/26/g-s1-161161/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+    "source": "NPR World",
     "topic": "World",
-    "summary": "Finland's defence minister said it took the \"suspected territorial violation\" seriously and an investigation has been launched.",
-    "published": "2026-12-26T16:48:08+00:00",
-    "outlets": 1,
-    "score": 0.763
-   },
-   {
-    "id": "zelensky-warns-of-potential-massive-russian-strikes-ahead-of",
-    "title": "Zelensky warns of potential 'massive' Russian strikes ahead of next ceasefire",
-    "link": "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "His warning comes after one person was killed and 13 others injured in a strike in Kyiv, with attacks also reported in Zaporizhzhia and Odesa.",
-    "published": "2026-12-26T13:05:14+00:00",
-    "outlets": 1,
-    "score": 0.707
-   },
-   {
-    "id": "turkey-put-hamas-chief-under-protection-over-israel-assassin",
-    "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The official claims Turkey told Khalil al-Hayya they had tracked secret messages indicating an Israeli plot to kill Hamas leaders there.",
-    "published": "2026-12-26T19:03:59+00:00",
-    "outlets": 1,
-    "score": 0.502
+    "summary": "Russia has struck Kyiv with missiles soon after a Christmas ceasefire ended, taking out the water supply in large parts of the city.",
+    "published": "2026-12-27T02:05:49+00:00",
+    "outlets": 2,
+    "score": 0.642
    }
   ],
-  "U.S.": [
+  "Sports": [
    {
-    "id": "potential-nor-easter-could-cause-another-holiday-travel-head",
-    "title": "Potential nor'easter could cause another holiday travel headache",
-    "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-    "published": "2026-12-26T19:32:34+00:00",
+    "id": "photo-appears-to-show-bryant-s-left-knee-down-in-critical-pl",
+    "title": "Photo appears to show Bryant's left knee down in critical play of Broncos' loss",
+    "link": "https://www.espn.com/nfl/story/_/id/50887067/photo-shows-bryant-knee-fumble-broncos-loss",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "A photo published by The Denver Post appears to show Broncos veteran Pat Bryant's left knee was down, as Buffalo Bills safety Cole Bishop grabbed the receiver's left arm, before a fumble…",
+    "published": "2026-12-27T02:15:48+00:00",
     "outlets": 1,
-    "score": 1.172
+    "score": 0.975
    },
    {
-    "id": "us-storm-continues-to-disrupt-holiday-travel",
-    "title": "US storm continues to disrupt holiday travel",
-    "link": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "The US northeast was hardest hit on Christmas, and flight delays and cancellations continue into Saturday morning.",
-    "published": "2026-12-26T15:12:08+00:00",
+    "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
+    "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The full schedule for the 2026-27 college football bowl season",
+    "published": "2026-12-27T01:58:16+00:00",
     "outlets": 1,
-    "score": 0.786
+    "score": 0.961
    },
    {
-    "id": "squeezed-by-tariffs-and-rising-costs-farmers-want-congress-t",
-    "title": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6065502/squeezed-by-tariffs-and-rising-costs-farmers-want-congress-to-rein-in-trump",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "President Trump's tariffs and war with Iran have pushed up inflation as well as fertilizer and diesel prices. Many farmers want the new Congress to reign in some of Trump's authority on…",
-    "published": "2026-12-26T12:38:14+00:00",
+    "id": "doku-spares-donnarumma-s-blushes-as-man-city-beat-newcastle",
+    "title": "Doku spares Donnarumma's blushes as Man City beat Newcastle",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cke89lll3pqzo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Jeremy Doku's brilliant curling effort cancels out another Gianluigi Donnarumma howler, as Manchester City defeat Newcastle United 2-1 to win back-to-back games in the Premier League for…",
+    "published": "2026-12-26T22:37:47+00:00",
     "outlets": 1,
-    "score": 0.691
+    "score": 0.813
    },
    {
-    "id": "this-week-on-sunday-morning-dec-27",
-    "title": "This week on \"Sunday Morning\" (Dec. 27)",
-    "link": "https://www.cbsnews.com/news/this-week-on-sunday-morning-dec-27-2026/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "A look at the features for this week's broadcast of the Emmy-winning program, hosted by Jane Pauley.",
-    "published": "2026-12-26T18:07:36+00:00",
+    "id": "family-affair-bielema-gets-mayo-bath-with-wife-kids-after-il",
+    "title": "Family affair: Bielema gets mayo bath with wife, kids after Illinois wins Duke's Bowl",
+    "link": "https://www.espn.com/college-football/story/_/id/50887552/illinois-tops-unc-duke-bowl-bielema-family-get-mayo-bath",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "Illinois defeated North Carolina 35-14 in the Duke's Mayo Bowl, earning head coach Bret Bielema and his family the game's traditional postgame mayonnaise bath.",
+    "published": "2026-12-27T02:15:48+00:00",
     "outlets": 1,
-    "score": 0.574
+    "score": 0.673
    },
    {
-    "id": "perspective-another-year-another-chat-with-the-man-in-the-bi",
-    "title": "Perspective: Another year, another chat with the man in the big red suit",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6077383/perspective-another-year-another-chat-with-the-man-in-the-big-red-suit",
-    "source": "NPR",
-    "topic": "U.S.",
-    "summary": "Santa comes in to Scott Simon's home like Frank Costanza, late to Festivus with the Airing of Grievances. What did Scott do wrong this year, and what's his Christmas wish?",
-    "published": "2026-12-26T13:00:00+00:00",
+    "id": "nfl-week-16-odds-predictions-expert-picks-can-chiefs-beat-49",
+    "title": "NFL Week 16 odds, predictions, expert picks: Can Chiefs beat 49ers? Panthers over Steelers?",
+    "link": "https://www.cbssports.com/nfl/news/nfl-week-16-odds-predictions-expert-picks-chiefs-upset-49ers-giants-clinch-nfc-east/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "CBSSports.com and SportsLine break down every single NFL game in Week 16",
+    "published": "2026-12-27T01:31:43+00:00",
     "outlets": 1,
-    "score": 0.482
+    "score": 0.648
    },
    {
-    "id": "how-one-family-went-from-auto-shop-owners-to-environmental-c",
-    "title": "How one family went from auto shop owners to environmental campaigners",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-5860973/virginia-rainwater-capture-climate",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "Owners of a local car shop in Southeastern Virginia have become fierce advocates for rainwater harvesting — even helping to change state law.",
-    "published": "2026-12-26T10:00:00+00:00",
+    "id": "contentious-hull-equaliser-earns-draw-with-liverpool",
+    "title": "Contentious Hull equaliser earns draw with Liverpool",
+    "link": "https://www.bbc.co.uk/sport/football/videos/cxr5g111v2dlo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Hull City come from behind to earn a 1-1 draw with Liverpool, with the equaliser coming as the visitors are momentarily forced to defend with ten men due to play being stopped for a foul…",
+    "published": "2026-12-26T22:37:30+00:00",
     "outlets": 1,
-    "score": 0.418
-   }
-  ],
-  "Health": [
-   {
-    "id": "from-flying-docs-to-studious-shepherds-12-of-our-favorite-gl",
-    "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-    "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-    "published": "2026-12-26T15:10:21+00:00",
-    "outlets": 1,
-    "score": 1.02
-   },
-   {
-    "id": "cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
-    "title": "Cases of flu, COVID and RSV are rising. What you need to know",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
-    "published": "2026-12-25T09:46:26+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "hospital-food-has-an-unsavory-reputation-chefs-at-this-child",
-    "title": "Hospital food has an unsavory reputation. Chefs at this children's hospital want to change that.",
-    "link": "https://www.cbsnews.com/video/hospital-food-has-an-unsavory-reputation-chefs-at-this-childrens-hospital-want-to-change-that/",
-    "source": "CBS News",
-    "topic": "Health",
-    "summary": "The kitchen team at Intermountain Health Primary Children's Hospital in Utah is working to serve young patients nutritious and delicious options in hopes of improving some of their hardest…",
-    "published": "2026-12-26T16:21:17+00:00",
-    "outlets": 1,
-    "score": 0.168
+    "score": 0.561
    }
   ],
   "Entertainment": [
    {
-    "id": "doja-cat-drops-surprise-girljunk-mixtape-featuring-leaks-and",
-    "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
-    "link": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
+    "id": "harry-potter-divides-critics-hbo-s-series-is-both-a-reboot",
+    "title": "‘Harry Potter’ Divides Critics: HBO’s Series Is Both a Reboot ‘Worth Embracing’ and an ‘Emotionally, Artistically Empty Void’ That ‘Never Once Justifies Its Existence’",
+    "link": "https://variety.com/2026/tv/news/harry-potter-divides-critics-hbo-series-reviews-1236984662/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and…",
-    "published": "2026-12-26T19:55:51+00:00",
+    "summary": "Christmas Day brought the unveiling of the first two episodes of HBO’s highly anticipated “Harry Potter” series, which, as one might expect, has also drawn a mixed bag of opinions…",
+    "published": "2026-12-27T00:48:40+00:00",
     "outlets": 1,
-    "score": 0.995
+    "score": 0.907
    },
    {
     "id": "harry-potter-hbo-show-streamed-by-2-7m-fans-in-uk-as-christm",
@@ -471,18 +504,40 @@
     "summary": "The King's Christmas message remained a focal point of the day and was watched by at least 5 million this year across several channels.",
     "published": "2026-12-26T16:34:51+00:00",
     "outlets": 1,
-    "score": 0.842
+    "score": 0.601
    },
    {
-    "id": "saturday-sessions-brandi-carlile-plays-you-without-me",
-    "title": "Saturday Sessions: Brandi Carlile plays \"You Without Me\"",
-    "link": "https://www.cbsnews.com/video/saturday-sessions-brandi-carlile-plays-you-without-me/",
-    "source": "CBS News",
+    "id": "jamie-dornan-had-dinner-with-robert-pattinson-before-fifty-s",
+    "title": "Jamie Dornan Had Dinner With Robert Pattinson Before ‘Fifty Shades of Grey’ Was Released and Asked Him: ‘Why Didn’t You Just Do It?’",
+    "link": "https://variety.com/2026/film/news/jamie-dornan-robert-pattinson-fifty-shades-of-grey-1236984634/",
+    "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Eleven-time Grammy Award winner Brandi Carlile has worked with everyone from Soundgarden to Dolly Parton. Her latest album, \"Returning to Myself,\" is up for Best Americana Album among…",
-    "published": "2026-12-26T18:59:18+00:00",
+    "summary": "A certain generation of fans might best know Jamie Dornan for his role as Christian Grey in the “50 Shades” trilogy, but the actor is opening up about feeling “bamboozled” by the role —…",
+    "published": "2026-12-26T22:28:28+00:00",
     "outlets": 1,
-    "score": 0.786
+    "score": 0.557
+   },
+   {
+    "id": "elizabeth-debicki-on-slapping-brad-pitt-in-the-further-mis-a",
+    "title": "Elizabeth Debicki on Slapping Brad Pitt in ‘The Further Mis-Adventures of Cliff Booth,’ the NSFW Moment She Improvised and Bonding With David Fincher Over ’70s Cinema Heroines",
+    "link": "https://variety.com/2026/film/features/elizabeth-debicki-brad-pitt-slap-cliff-booth-romance-ending-1236984605/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Two-thirds of the way through David Fincher’s “The Further Mis-Adventures of Cliff Booth,” Variety makes a cameo. Elizabeth Debicki’s ultrachic movie critic-turned-talent agent Karen…",
+    "published": "2026-12-26T21:47:25+00:00",
+    "outlets": 1,
+    "score": 0.41
+   },
+   {
+    "id": "doja-cat-drops-surprise-girljunk-mixtape-featuring-leaks-and",
+    "title": "Doja Cat Drops Surprise ‘Girljunk Mixtape’ Featuring Leaks and Unreleased Tracks",
+    "link": "https://variety.com/2026/music/news/doja-cat-surprise-girljunk-mixtape-leaks-unreleased-tracks-1236984596/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Doja Cat is sliding into the end of the year with the surprise release of “Girljunk Mixtape,” which arrived on Saturday. The pop star dropped the project on streaming platforms and…",
+    "published": "2026-12-26T19:55:51+00:00",
+    "outlets": 1,
+    "score": 0.393
    },
    {
     "id": "j-k-rowling-praises-paapa-essiedu-for-perfectly-embodying-se",
@@ -493,100 +548,21 @@
     "summary": "HBO’s new “Harry Potter” series has officially debuted, and J.K. Rowling has taken to social media to share her thoughts on the reimagining of her book series — and specifically to praise…",
     "published": "2026-12-26T19:19:34+00:00",
     "outlets": 1,
-    "score": 0.666
-   },
-   {
-    "id": "werwulf-composer-on-using-medieval-instruments-to-create-an",
-    "title": "‘Werwulf’ Composer on Using Medieval Instruments to Create an ‘Otherworldly’ Sound and Re-Teaming With Robert Eggers on ‘Romeo & Juliet’: ‘It’s Night and Day’",
-    "link": "https://variety.com/2026/artisans/features/werwulf-composer-on-robert-eggers-inspirations-next-project-1236982752/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "“Werwulf” composer Robin Carolan and director Robert Eggers became fast friends over their mutual fascination with folklore and “obscure” medieval history long before it was “trendy.” “We…",
-    "published": "2026-12-26T19:15:00+00:00",
-    "outlets": 1,
-    "score": 0.506
-   },
-   {
-    "id": "emily-in-paris-cast-on-the-happy-couples-futures-revisiting",
-    "title": "‘Emily in Paris’ Cast on the Happy Couples’ Futures, Revisiting ‘Touching’ Moments and Saying Au Revoir: ‘We Were Playful and Cheeky One Last Time’",
-    "link": "https://variety.com/2026/tv/news/emily-in-paris-series-finale-how-it-ends-1236977331/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "SPOILER ALERT: This article contains spoilers for the final season of “Emily in Paris,” now streaming on Netflix. “Emily in Paris” came to a close with its sixth and final season on…",
-    "published": "2026-12-26T19:00:00+00:00",
-    "outlets": 1,
-    "score": 0.404
-   }
-  ],
-  "Sports": [
-   {
-    "id": "nfl-dfs-week-16-saturday-daily-fantasy-picks-lineups-for-col",
-    "title": "NFL DFS, Week 16 Saturday: Daily Fantasy picks, lineups for Colts-Bengals, Commanders-Vikings",
-    "link": "https://www.cbssports.com/betting/news/nfl-dfs-week-16-saturday-2026-daily-fantasy-football-picks-lineups-draftkings-fanduel-colts-bengals-commanders-vikings/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "DFS millionaire Mike McClure shares his top daily Fantasy picks and advice for the Saturday slate in Week 16",
-    "published": "2026-12-26T19:52:50+00:00",
-    "outlets": 1,
-    "score": 0.993
-   },
-   {
-    "id": "ngumoha-shines-but-isak-poor-player-ratings-for-hull-v-liver",
-    "title": "Ngumoha shines but Isak poor - player ratings for Hull v Liverpool",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cm7886yxy2qpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "How Hull and Liverpool players rated after they played out a 1-1 draw in the Premier League.",
-    "published": "2026-12-26T19:34:43+00:00",
-    "outlets": 1,
-    "score": 0.978
-   },
-   {
-    "id": "bavuma-battles-before-england-dismiss-south-africa-for-247",
-    "title": "Bavuma battles before England dismiss South Africa for 247",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/cqkgg1wm9ry3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "England are held up by the grit of South Africa captain Temba Bavuma on a fluctuating first day of the Boxing Day Test at Centurion Park.",
-    "published": "2026-12-26T16:04:16+00:00",
-    "outlets": 1,
-    "score": 0.566
-   },
-   {
-    "id": "the-nba-will-never-be-able-to-take-back-christmas-from-the-n",
-    "title": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
-    "link": "https://www.cbssports.com/nba/news/nba-take-back-christmas-from-nfl-three-ways-adam-silver-can-try/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Adam Silver can spice up the NBA on Christmas starting by bringing back the special jerseys",
-    "published": "2026-12-26T19:56:22+00:00",
-    "outlets": 1,
-    "score": 0.524
-   },
-   {
-    "id": "rooney-says-moyes-criticism-is-unfair-but-can-he-survive-lat",
-    "title": "Rooney says Moyes criticism is unfair, but can he survive latest slump?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cw8rrj268mdpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Boos greeted the final whistle at Everton as they lost to Sunderland, extending their winless run to seven games, but can David Moyes turn things around?",
-    "published": "2026-12-26T19:22:15+00:00",
-    "outlets": 1,
-    "score": 0.509
-   },
-   {
-    "id": "best-kalshi-promo-code-cbssports55-get-55-bonus-for-unc-illi",
-    "title": "Best Kalshi promo code CBSSPORTS55: Get $55 bonus for UNC-Illinois, UCF-Minnesota, more college football",
-    "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-get-55-bonus-for-unc-illinois-ucf-minnesota-more-college-football/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Saturday's bowl games",
-    "published": "2026-12-26T19:44:22+00:00",
-    "outlets": 1,
-    "score": 0.42
+    "score": 0.246
    }
   ],
   "Economy": [
+   {
+    "id": "holiday-sales-up-despite-inflation-worries",
+    "title": "Holiday sales up despite inflation worries",
+    "link": "https://www.cbsnews.com/video/holiday-sales-up-despite-inflation-worries/",
+    "source": "CBS News",
+    "topic": "Economy",
+    "summary": "As inflation pushes prices higher, Visa estimates holiday sales grew 5% compared to the same time last year. Akiko Fujita reports.",
+    "published": "2026-12-27T02:11:11+00:00",
+    "outlets": 1,
+    "score": 0.804
+   },
    {
     "id": "boxing-day-sales-footfall-down-11-year-on-year",
     "title": "Boxing Day sales footfall down 11% year on year",
@@ -596,7 +572,7 @@
     "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
     "published": "2026-12-26T18:08:04+00:00",
     "outlets": 1,
-    "score": 0.91
+    "score": 0.65
    },
    {
     "id": "economic-hardship-bites-as-nigeria-s-president-t-pain-seeks",
@@ -607,18 +583,7 @@
     "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on…",
     "published": "2026-12-26T12:00:22+00:00",
     "outlets": 1,
-    "score": 0.737
-   },
-   {
-    "id": "keep-the-labels-and-sell-it-straight-away-how-to-make-money",
-    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-    "published": "2026-12-26T09:50:53+00:00",
-    "outlets": 1,
-    "score": 0.415
+    "score": 0.526
    },
    {
     "id": "how-ai-companies-can-avoid-paying-their-fair-share",
@@ -632,26 +597,85 @@
     "score": 0.35
    },
    {
-    "id": "china-warns-of-global-economic-chaos-over-us-chip-law",
-    "title": "China warns of global economic chaos over US chip law",
-    "link": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+    "id": "keep-the-labels-and-sell-it-straight-away-how-to-make-money",
+    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
+    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
     "source": "BBC Business",
     "topic": "Economy",
-    "summary": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
-    "published": "2026-12-25T14:01:20+00:00",
+    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
+    "published": "2026-12-26T09:50:53+00:00",
     "outlets": 1,
-    "score": 0.184
+    "score": 0.296
    },
    {
-    "id": "china-hopes-boosting-childcare-will-address-looming-demograp",
-    "title": "China hopes boosting childcare will address looming demographic crisis",
-    "link": "https://www.theguardian.com/world/2026/dec/26/china-targets-childcare-to-arrest-population-decline",
-    "source": "The Guardian",
+    "id": "party-people-nigerians-find-ways-to-enjoy-detty-december-des",
+    "title": "Party people - Nigerians find ways to enjoy 'Detty December' despite economic woes",
+    "link": "https://www.bbc.co.uk/news/articles/c98rrdk7p86yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
     "topic": "Economy",
-    "summary": "Birthrate halves to a record low, putting Beijing’s political and economic ambitions at risk On a rainy morning in the southern Chinese city of Shenzhen, 20 or so toddlers shriek…",
-    "published": "2026-12-26T10:00:18+00:00",
+    "summary": "How do Nigerians enjoy the month-long season of parties without spending money they cannot afford?",
+    "published": "2026-12-27T00:03:03+00:00",
     "outlets": 1,
-    "score": 0.121
+    "score": 0.225
+   }
+  ],
+  "Health": [
+   {
+    "id": "from-flying-docs-to-studious-shepherds-12-of-our-favorite-gl",
+    "title": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
+    "link": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
+    "published": "2026-12-26T15:10:21+00:00",
+    "outlets": 1,
+    "score": 0.728
+   },
+   {
+    "id": "health-experts-warn-of-tripledemic-of-flu-covid-19-and-rsv",
+    "title": "Health experts warn of \"tripledemic\" of flu, COVID-19 and RSV",
+    "link": "https://www.cbsnews.com/video/health-experts-warn-of-tripledemic-of-flu-covid-19-and-rsv/",
+    "source": "CBS News",
+    "topic": "Health",
+    "summary": "The flu, a new variant of COVID-19 and the respiratory syncytial virus are all circulating simultaneously across the U.S. Katrina Kaufman has details.",
+    "published": "2026-12-27T02:06:06+00:00",
+    "outlets": 1,
+    "score": 0.611
+   },
+   {
+    "id": "cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+    "title": "Cases of flu, COVID and RSV are rising. What you need to know",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6091298/cases-of-flu-covid-and-rsv-are-rising-what-you-need-to-know",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "It's that time of year again. Flu is raging, COVID and RSV are rising, and the usual soup of misery-causing cold viruses are circulating.",
+    "published": "2026-12-25T09:46:26+00:00",
+    "outlets": 1,
+    "score": 0.241
+   }
+  ],
+  "Local": [
+   {
+    "id": "expected-flooding-begins-in-north-bay-as-first-storm-hits-ba",
+    "title": "Expected Flooding Begins in North Bay as First Storm Hits Bay Area",
+    "link": "https://ww2.kqed.org/news/2026/12/26/expected-flooding-begins-in-north-bay-as-first-storm-hits-bay-area/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The National Weather Service has sent out flood and wind advisories for parts of the Bay Area.",
+    "published": "2026-12-26T20:09:18+00:00",
+    "outlets": 1,
+    "score": 0.719
+   },
+   {
+    "id": "encore-renowned-musician-finds-purpose-on-skid-row-silicon-v",
+    "title": "Encore: Renowned Musician Finds Purpose on Skid Row; Silicon Valley’s Forgotten Flower Farms",
+    "link": "https://ww2.kqed.org/news/2026/12/25/encore-renowned-musician-finds-purpose-on-skid-row-silicon-valleys-forgotten-flower-farms/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Listen to this and more in-depth storytelling by subscribing to The California Report Magazine podcast. What Skid Row Taught Acclaimed Violinist Vijay Gupta About Music When violinist…",
+    "published": "2026-12-25T19:00:00+00:00",
+    "outlets": 1,
+    "score": 0.241
    }
   ],
   "Finance": [
@@ -664,18 +688,7 @@
     "summary": "The Estate of Warren E. Buffett is now the official owner of Berkshire Hathaway shares representing nearly 30% of the shareholders' voting power.",
     "published": "2026-12-26T13:52:10+00:00",
     "outlets": 1,
-    "score": 0.735
-   },
-   {
-    "id": "decadent-holiday-dishes-with-chef-daniel-boulud",
-    "title": "Decadent holiday dishes with Chef Daniel Boulud",
-    "link": "https://www.cbsnews.com/video/decadent-holiday-dishes-with-chef-daniel-boulud/",
-    "source": "CBS News",
-    "topic": "Finance",
-    "summary": "Chef Daniel Boulud has won multiple James Beard Awards and runs several Michelin-starred restaurants. He shares his story over French favorites and nostalgic holiday treats at New York…",
-    "published": "2026-12-26T16:57:12+00:00",
-    "outlets": 1,
-    "score": 0.248
+    "score": 0.525
    }
   ],
   "Politics": [
@@ -688,7 +701,18 @@
     "summary": "",
     "published": "2026-12-26T12:38:21+00:00",
     "outlets": 1,
-    "score": 0.691
+    "score": 0.493
+   },
+   {
+    "id": "u-s-lawmakers-warn-trump-against-military-action-in-cuba",
+    "title": "U.S. lawmakers warn Trump against military action in Cuba",
+    "link": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress…",
+    "published": "2026-12-27T01:59:00+00:00",
+    "outlets": 1,
+    "score": 0.355
    },
    {
     "id": "week-in-politics-congress-passes-chips-export-bill-pelosi-an",
@@ -699,7 +723,18 @@
     "summary": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell…",
     "published": "2026-12-26T12:38:18+00:00",
     "outlets": 1,
-    "score": 0.477
+    "score": 0.34
+   },
+   {
+    "id": "tensions-between-u-s-cuba-continue-to-rise",
+    "title": "Tensions between U.S., Cuba continue to rise",
+    "link": "https://www.cbsnews.com/video/tensions-between-us-cuba-continue-to-rise/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "As President Trump weighs possible military action against Cuba, a U.S. Navy warship was spotted off Cuba's coast this week, stoking fears in the region. Olivia Rinaldi has the latest.",
+    "published": "2026-12-27T01:49:03+00:00",
+    "outlets": 1,
+    "score": 0.309
    },
    {
     "id": "ahead-of-2028-vance-navigates-the-vp-trap",
@@ -710,7 +745,7 @@
     "summary": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
     "published": "2026-12-26T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.319
+    "score": 0.228
    },
    {
     "id": "trump-says-he-will-sign-a-bill-curbing-china-s-access-to-adv",
@@ -722,65 +757,6 @@
     "published": "2026-12-25T10:56:42+00:00",
     "outlets": 1,
     "score": 0.149
-   }
-  ],
-  "Science": [
-   {
-    "id": "sound-may-someday-be-an-aspect-of-ice-skating-judging",
-    "title": "Sound may someday be an aspect of ice skating judging",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
-    "published": "2026-12-26T00:18:26+00:00",
-    "outlets": 1,
-    "score": 0.373
-   },
-   {
-    "id": "gravity-isn-t-enough-the-spotted-lanternfly-s-waste-disposal",
-    "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
-    "published": "2026-12-25T17:33:44+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-pu",
-    "title": "A new dinosaur discovery adds a piece to the evolutionary puzzle",
-    "link": "https://www.npr.org/2026/12/24/nx-s1-6083885/a-new-dinosaur-discovery-adds-a-piece-to-the-evolutionary-puzzle",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "Researchers at Johns Hopkins University have found a new dinosaur that sheds new light on the link between the prehistoric creatures and birds.",
-    "published": "2026-12-24T21:58:10+00:00",
-    "outlets": 1,
-    "score": 0.184
-   }
-  ],
-  "Local": [
-   {
-    "id": "encore-renowned-musician-finds-purpose-on-skid-row-silicon-v",
-    "title": "Encore: Renowned Musician Finds Purpose on Skid Row; Silicon Valley’s Forgotten Flower Farms",
-    "link": "https://ww2.kqed.org/news/2026/12/25/encore-renowned-musician-finds-purpose-on-skid-row-silicon-valleys-forgotten-flower-farms/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Listen to this and more in-depth storytelling by subscribing to The California Report Magazine podcast. What Skid Row Taught Acclaimed Violinist Vijay Gupta About Music When violinist…",
-    "published": "2026-12-25T19:00:00+00:00",
-    "outlets": 1,
-    "score": 0.35
-   },
-   {
-    "id": "the-wnba-has-a-politics-problem",
-    "title": "The WNBA Has a Politics Problem",
-    "link": "https://ww2.kqed.org/news/2026/12/24/the-wnba-has-a-politics-problem-2/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The WNBA has become a battleground for left versus right fighting, sparking culture wars over race, gender and sexual orientation.",
-    "published": "2026-12-25T00:00:00+00:00",
-    "outlets": 1,
-    "score": 0.241
    }
   ],
   "Tech": [
@@ -796,17 +772,6 @@
     "score": 0.35
    },
    {
-    "id": "i-tried-adam-mosseri-s-300-negroni-and-unfortunately-it-s-ve",
-    "title": "I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good",
-    "link": "https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "I was tapping idly through Instagram stories earlier this year when a Negroni recipe stopped me in my tracks. Adam Mosseri, Meta's head of Instagram, was the author of the post. He and his…",
-    "published": "2026-12-24T21:52:25+00:00",
-    "outlets": 1,
-    "score": 0.184
-   },
-   {
     "id": "jensen-huang-and-the-dark-side-of-the-founder-myth",
     "title": "Jensen Huang and the dark side of the founder myth",
     "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
@@ -815,7 +780,42 @@
     "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang…",
     "published": "2026-12-26T02:00:37+00:00",
     "outlets": 1,
-    "score": 0.173
+    "score": 0.149
+   }
+  ],
+  "Science": [
+   {
+    "id": "sound-may-someday-be-an-aspect-of-ice-skating-judging",
+    "title": "Sound may someday be an aspect of ice skating judging",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
+    "source": "NPR Science",
+    "topic": "Science",
+    "summary": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
+    "published": "2026-12-26T00:18:26+00:00",
+    "outlets": 1,
+    "score": 0.35
+   },
+   {
+    "id": "gravity-isn-t-enough-the-spotted-lanternfly-s-waste-disposal",
+    "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+    "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+    "source": "NPR Science",
+    "topic": "Science",
+    "summary": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+    "published": "2026-12-25T17:33:44+00:00",
+    "outlets": 1,
+    "score": 0.241
+   },
+   {
+    "id": "epa-sensors-may-have-missed-iowa-lead-azide-plume-scientists",
+    "title": "EPA sensors may have missed Iowa lead azide plume, scientists say",
+    "link": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
+    "source": "CBS News",
+    "topic": "Science",
+    "summary": "The U.S. Army and EPA say the Iowa detonation was not a \"'lead deposition event.\" Former federal government scientists believe EPA sensors may have missed a possible plume, and are…",
+    "published": "2026-12-26T21:39:48+00:00",
+    "outlets": 1,
+    "score": 0.184
    }
   ]
  }
