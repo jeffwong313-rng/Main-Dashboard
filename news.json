@@ -1,28 +1,83 @@
 {
- "generated": "2026-12-27T21:20:56+00:00",
- "generatedLocal": "2026-12-27 13:20",
+ "generated": "2026-12-28T08:46:50+00:00",
+ "generatedLocal": "2026-12-28 00:46",
  "top": [
   {
-   "id": "lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-mus",
-   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "id": "singapore-charges-megaspeed-over-alleged-illegal-transfers-o",
+   "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
    "source": "NPR Politics",
    "topic": "Politics",
-   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to…",
-   "published": "2026-12-27T21:12:10+00:00",
+   "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers…",
+   "published": "2026-12-28T06:47:46+00:00",
    "outlets": 2,
-   "score": 1.601
+   "score": 1.643
   },
   {
-   "id": "funeral-held-for-hezbollah-commander-killed-in-israeli-strik",
-   "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "id": "trump-says-u-s-launched-precision-strike-against-cuba",
+   "title": "Trump says U.S. launched 'precision strike' against Cuba",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
+   "source": "NPR World",
    "topic": "World",
-   "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-   "published": "2026-12-27T17:51:10+00:00",
+   "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were…",
+   "published": "2026-12-28T08:20:42+00:00",
    "outlets": 1,
-   "score": 1.419
+   "score": 1.272
+  },
+  {
+   "id": "u-s-launches-strikes-against-cuba-trump-announces",
+   "title": "U.S. launches strikes against Cuba, Trump announces",
+   "link": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
+   "published": "2026-12-28T08:29:00+00:00",
+   "outlets": 1,
+   "score": 1.182
+  },
+  {
+   "id": "alcohol-related-liver-disease-surges-in-over-60s-in-england",
+   "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+   "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "Health",
+   "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+   "published": "2026-12-28T05:25:21+00:00",
+   "outlets": 1,
+   "score": 1.099
+  },
+  {
+   "id": "trump-says-he-will-not-sign-bill-that-puts-tight-limits-on-a",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+   "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC US & Canada",
+   "topic": "U.S.",
+   "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+   "published": "2026-12-28T08:29:23+00:00",
+   "outlets": 1,
+   "score": 0.986
+  },
+  {
+   "id": "korea-box-office-avengers-doomsday-retains-lead-over-christm",
+   "title": "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
+   "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Marvel Studios’ tentpole “Avengers: Doomsday” retained the top spot at the South Korean box office over the Christmas weekend of Dec. 25–27, commanding 58.47% of nationwide ticket revenue…",
+   "published": "2026-12-28T07:37:24+00:00",
+   "outlets": 1,
+   "score": 0.944
+  },
+  {
+   "id": "controlled-chaos-the-south-african-spinners-looking-to-take",
+   "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+   "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+   "source": "The Guardian",
+   "topic": "World",
+   "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up…",
+   "published": "2026-12-28T05:00:10+00:00",
+   "outlets": 1,
+   "score": 0.911
   },
   {
    "id": "more-than-20-killed-in-crush-at-cameroon-stadium-before-tiak",
@@ -31,86 +86,163 @@
    "source": "BBC Entertainment",
    "topic": "Entertainment",
    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-   "published": "2026-12-27T16:48:23+00:00",
+   "published": "2026-12-28T01:13:42+00:00",
    "outlets": 2,
-   "score": 1.272
+   "score": 0.841
   },
   {
-   "id": "at-least-21-dead-in-stampede-ahead-of-french-rapper-s-concer",
-   "title": "At least 21 dead in stampede ahead of French rapper's concert",
-   "link": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
-   "published": "2026-12-27T20:43:18+00:00",
-   "outlets": 1,
-   "score": 1.163
-  },
-  {
-   "id": "disasi-defiant-tzolis-struggles-palace-v-arsenal-ratings",
-   "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
-   "published": "2026-12-27T21:09:17+00:00",
-   "outlets": 1,
-   "score": 0.99
-  },
-  {
-   "id": "norbert-putnam-bassist-for-elvis-presley-and-producer-of-car",
-   "title": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
-   "link": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Norbert Putnam, whose career as a musician ranged from playing bass on more than 120 Elvis Presley tracks to producing the career-establishing hits of Jimmy Buffett and Dan Fogelberg, has…",
-   "published": "2026-12-27T21:04:51+00:00",
-   "outlets": 1,
-   "score": 0.987
-  },
-  {
-   "id": "are-manchester-united-back-red-devils-climb-out-of-relegatio",
-   "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
-   "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win/",
+   "id": "nfl-week-16-grades-for-every-game-patriots-fail-embarrassing",
+   "title": "NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas",
+   "link": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "Mauricio Pochettino's Red Devils picked up their first clean sheet of the Premier League season with a 2-0 win at Old Trafford",
-   "published": "2026-12-27T20:54:51+00:00",
+   "summary": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+   "published": "2026-12-28T05:09:07+00:00",
    "outlets": 1,
-   "score": 0.978
+   "score": 0.834
   },
   {
-   "id": "rail-passengers-in-parts-of-uk-urged-not-to-travel-due-to-di",
-   "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+   "id": "the-federal-reserve-is-the-most-dangerous-enemy-of-the-u-s-t",
+   "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+   "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+   "source": "CNBC Finance",
+   "topic": "Finance",
+   "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+   "published": "2026-12-28T02:29:02+00:00",
+   "outlets": 1,
+   "score": 0.73
+  },
+  {
+   "id": "you-don-t-need-a-receipt-your-rights-to-return-christmas-pre",
+   "title": "You don't need a receipt - your rights to return Christmas presents",
+   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
    "source": "BBC Business",
    "topic": "Economy",
-   "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-   "published": "2026-12-27T19:16:26+00:00",
+   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+   "published": "2026-12-28T00:45:30+00:00",
    "outlets": 1,
-   "score": 0.901
+   "score": 0.67
+  },
+  {
+   "id": "greaves-makes-history-with-win-to-reach-last-16",
+   "title": "Greaves makes history with win to reach last 16",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+   "published": "2026-12-27T23:45:03+00:00",
+   "outlets": 1,
+   "score": 0.637
+  },
+  {
+   "id": "china-box-office-avengers-doomsday-nears-150-million-in-seco",
+   "title": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
+   "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Disney’s Marvel tentpole “Avengers: Doomsday” retained the top spot at the mainland China box office during the Dec. 25–27 weekend, grossing RMB116.2 million ($17.3 million) over the…",
+   "published": "2026-12-28T07:09:22+00:00",
+   "outlets": 1,
+   "score": 0.636
+  },
+  {
+   "id": "how-the-national-culture-is-being-shaped-by-hip-hop-podcaste",
+   "title": "How the national culture is being shaped by hip-hop podcasters",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6081701/how-the-national-culture-is-being-shaped-by-hip-hop-podcasters",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "Hip hop podcasting is becoming a digital version of the old school barbershop, just as unfiltered and raw. NPR's Rodney Carmichael talks about how the nation's culture is being shaped by…",
+   "published": "2026-12-27T22:01:19+00:00",
+   "outlets": 1,
+   "score": 0.584
+  },
+  {
+   "id": "nfl-playoff-picture-2026-updated-afc-nfc-standings-as-bears",
+   "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+   "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+   "published": "2026-12-28T04:58:02+00:00",
+   "outlets": 1,
+   "score": 0.57
+  },
+  {
+   "id": "6-people-injured-in-shooting-at-san-joaquin-county-sikh-temp",
+   "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
+   "link": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Six people were hospitalized Sunday after a shooting at Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple on Manthey Road, according to the San Joaquin County Sheriff's Office.",
+   "published": "2026-12-28T06:36:34+00:00",
+   "outlets": 1,
+   "score": 0.567
+  },
+  {
+   "id": "singapore-becomes-first-country-to-charge-megaspeed-in-nvidi",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "published": "2026-12-28T03:37:58+00:00",
+   "outlets": 1,
+   "score": 0.533
   },
   {
    "id": "the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-gov",
    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-   "source": "NPR World",
-   "topic": "World",
+   "source": "NPR Health",
+   "topic": "Health",
    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
    "published": "2026-12-27T19:07:38+00:00",
    "outlets": 1,
-   "score": 0.895
+   "score": 0.505
   },
   {
-   "id": "potential-nor-easter-could-cause-another-holiday-travel-head",
-   "title": "Potential nor'easter could cause another holiday travel headache",
-   "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-   "published": "2026-12-27T19:58:12+00:00",
+   "id": "lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-mus",
+   "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to…",
+   "published": "2026-12-27T21:12:10+00:00",
    "outlets": 1,
-   "score": 0.772
+   "score": 0.499
+  },
+  {
+   "id": "chiefs-bounce-back-against-49ers-as-jags-beat-cowboys-nfl-we",
+   "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+   "link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+   "published": "2026-12-28T07:15:18+00:00",
+   "outlets": 1,
+   "score": 0.488
+  },
+  {
+   "id": "taapsee-pannu-plays-boss-to-mother-in-law-sakshi-tanwar-in-t",
+   "title": "Taapsee Pannu Plays Boss to Mother-in-Law Sakshi Tanwar in Trailer for Prime Video Murder Mystery ‘Baawri’ (EXCLUSIVE)",
+   "link": "https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Variety has the exclusive first look at the trailer for “Baawri,” a Hindi-language murder mystery in which Taapsee Pannu plays a police sub-inspector whose junior constable, played by…",
+   "published": "2026-12-28T06:24:00+00:00",
+   "outlets": 1,
+   "score": 0.467
+  },
+  {
+   "id": "why-the-pressure-on-burnham-to-deliver-will-ratchet-up-in-20",
+   "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+   "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+   "published": "2026-12-28T03:49:15+00:00",
+   "outlets": 1,
+   "score": 0.432
   },
   {
    "id": "ruth-jones-rules-out-return-of-gavin-and-stacey-to-screens",
@@ -121,165 +253,55 @@
    "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
    "published": "2026-12-27T15:45:04+00:00",
    "outlets": 1,
-   "score": 0.756
+   "score": 0.427
   },
   {
-   "id": "rashford-ends-two-year-wait-for-man-utd-goal-but-no-corner-t",
-   "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-   "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Sport",
-   "topic": "Sports",
-   "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-   "published": "2026-12-27T21:11:37+00:00",
-   "outlets": 1,
-   "score": 0.684
-  },
-  {
-   "id": "serbia-s-student-led-movement-declares-victory-in-presidenti",
-   "title": "Serbia's student-led movement declares victory in presidential election",
-   "link": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+   "id": "zelensky-hails-strike-on-russia-using-only-ukrainian-ballist",
+   "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+   "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
    "source": "BBC World",
    "topic": "World",
-   "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-   "published": "2026-12-27T21:08:48+00:00",
+   "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+   "published": "2026-12-27T23:05:52+00:00",
    "outlets": 1,
-   "score": 0.683
+   "score": 0.422
   },
   {
-   "id": "jack-black-says-inde-navarrette-should-win-the-best-actress",
-   "title": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
-   "link": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Oscar nominations might not be announced for another month, but Jack Black is making his choice for best actress crystal clear. While guesting on Dana Carvey and David Spade’s “Fly on the…",
-   "published": "2026-12-27T20:53:30+00:00",
+   "id": "what-are-the-trump-administration-s-goals-with-cuba",
+   "title": "What are the Trump administration's goals with Cuba?",
+   "link": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in…",
+   "published": "2026-12-27T22:01:22+00:00",
    "outlets": 1,
-   "score": 0.674
-  },
-  {
-   "id": "army-vs-virginia-tech-odds-prediction-time-2026-military-bow",
-   "title": "Army vs. Virginia Tech odds, prediction, time: 2026 Military Bowl picks from proven model",
-   "link": "https://www.cbssports.com/betting/news/army-virginia-tech-odds-prediction-time-2026-military-bowl-picks/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "SportsLine's model has locked in best bets for the Military Bowl 2026 on Monday between the Army Black Knights and Virginia Tech Hokies",
-   "published": "2026-12-27T20:51:54+00:00",
-   "outlets": 1,
-   "score": 0.673
-  },
-  {
-   "id": "a-police-officer-er-nurse-and-water-production-specialist-on",
-   "title": "A police officer, ER nurse, and water production specialist on working the holidays",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6085629/a-police-officer-er-nurse-and-water-production-specialist-on-working-the-holidays",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "Illinois police officer Martin Webster, former Indiana emergency room nurse Sarah Gray, and Iowa water utility specialist Robert Wright speak about working the winter holidays.",
-   "published": "2026-12-27T13:09:50+00:00",
-   "outlets": 1,
-   "score": 0.664
-  },
-  {
-   "id": "the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
-   "title": "The price of oil and gas saw wild fluctuations in 2026",
-   "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
-   "source": "NPR Economy",
-   "topic": "Economy",
-   "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and…",
-   "published": "2026-12-27T13:09:44+00:00",
-   "outlets": 1,
-   "score": 0.664
-  },
-  {
-   "id": "israel-kills-hezbollah-military-chief-in-major-attack-in-leb",
-   "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-   "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-   "source": "NPR World",
-   "topic": "World",
-   "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-   "published": "2026-12-27T14:56:47+00:00",
-   "outlets": 1,
-   "score": 0.651
-  },
-  {
-   "id": "astronauts-complete-six-hour-spacewalk-to-fix-faulty-pump-on",
-   "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-   "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "Science",
-   "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-   "published": "2026-12-27T19:07:14+00:00",
-   "outlets": 1,
-   "score": 0.612
-  },
-  {
-   "id": "full-transcript-of-face-the-nation-with-margaret-brennan-dec",
-   "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
-   "link": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, CBS News political correspondents join Margaret Brennan.",
-   "published": "2026-12-27T19:46:44+00:00",
-   "outlets": 1,
-   "score": 0.584
-  },
-  {
-   "id": "us-northeast-braces-for-another-powerful-winter-storm",
-   "title": "US northeast braces for another powerful winter storm",
-   "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-   "published": "2026-12-27T17:48:06+00:00",
-   "outlets": 1,
-   "score": 0.578
-  },
-  {
-   "id": "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activi",
-   "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-   "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC US & Canada",
-   "topic": "U.S.",
-   "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-   "published": "2026-12-27T08:33:11+00:00",
-   "outlets": 1,
-   "score": 0.527
-  },
-  {
-   "id": "two-police-motorcyclists-seriously-injured-in-m40-crash",
-   "title": "Two police motorcyclists seriously injured in M40 crash",
-   "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-   "published": "2026-12-27T19:55:12+00:00",
-   "outlets": 1,
-   "score": 0.515
-  },
-  {
-   "id": "college-football-odds-picks-predictions-for-2026-27-bowl-sea",
-   "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes Auburn, LSU",
-   "link": "https://www.cbssports.com/betting/news/college-football-bowl-games-playoffs-2026-27-odds-lines-spread-picks-predictions/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game",
-   "published": "2026-12-27T20:28:55+00:00",
-   "outlets": 1,
-   "score": 0.504
-  },
-  {
-   "id": "denosh-bennett-making-the-band-contestant-and-backup-dancer",
-   "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
-   "link": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Denosh Bennett, a singer and dancer who competed on “Making the Band,” died Friday after a six-year battle with cancer. She was 50. Bennett’s husband, Greg Sieradzan, announced her death…",
-   "published": "2026-12-27T19:55:03+00:00",
-   "outlets": 1,
-   "score": 0.49
+   "score": 0.403
   }
  ],
  "topics": {
   "Politics": [
+   {
+    "id": "singapore-charges-megaspeed-over-alleged-illegal-transfers-o",
+    "title": "Singapore charges Megaspeed over alleged illegal transfers of Nvidia AI chips",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093808/singapore-megaspeed-nvidia-chips",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Megaspeed International, which is at the center of a U.S. investigation involving Nvidia, was charged Monday in Singapore with alleged fraudulent purchases and transfers of servers…",
+    "published": "2026-12-28T06:47:46+00:00",
+    "outlets": 2,
+    "score": 1.643
+   },
+   {
+    "id": "u-s-launches-strikes-against-cuba-trump-announces",
+    "title": "U.S. launches strikes against Cuba, Trump announces",
+    "link": "https://www.cbsnews.com/news/cuba-us-military-strikes/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "U.S. officials told CBS News the military operation hit four warehouse units and targeted Cuban drones.",
+    "published": "2026-12-28T08:29:00+00:00",
+    "outlets": 1,
+    "score": 1.182
+   },
    {
     "id": "lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-mus",
     "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
@@ -288,8 +310,30 @@
     "topic": "Politics",
     "summary": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to…",
     "published": "2026-12-27T21:12:10+00:00",
-    "outlets": 2,
-    "score": 1.601
+    "outlets": 1,
+    "score": 0.499
+   },
+   {
+    "id": "what-are-the-trump-administration-s-goals-with-cuba",
+    "title": "What are the Trump administration's goals with Cuba?",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in…",
+    "published": "2026-12-27T22:01:22+00:00",
+    "outlets": 1,
+    "score": 0.403
+   },
+   {
+    "id": "we-have-a-chance-to-free-cuba-trump-says-amid-warnings-from",
+    "title": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+    "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+    "source": "The Guardian",
+    "topic": "Politics",
+    "summary": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat…",
+    "published": "2026-12-27T21:47:29+00:00",
+    "outlets": 1,
+    "score": 0.195
    },
    {
     "id": "post-trump-we-could-see-the-most-wide-open-presidential-race",
@@ -300,75 +344,64 @@
     "summary": "NPR's Tamara Keith and Time Magazine Washington Bureau Chief Molly Ball discuss the wide-open fields for the 2028 presidential nominations.",
     "published": "2026-12-27T13:09:53+00:00",
     "outlets": 1,
-    "score": 0.458
-   },
-   {
-    "id": "rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of",
-    "title": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6092734/rep-jim-himes-discusses-the-possibility-of-a-u-s-invasion-of-cuba",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
-    "published": "2026-12-27T13:01:26+00:00",
-    "outlets": 1,
-    "score": 0.347
-   },
-   {
-    "id": "politics-chat-final-week-of-gop-controlled-congress-trump-tu",
-    "title": "Politics chat: Final week of GOP-controlled Congress; Trump turns to Cuba",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6091260/politics-chat-final-week-of-gop-controlled-congress-trump-turns-to-cuba",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Presidents tend to turn to foreign policy in their last years in office. Currently President Trump seems to be focusing on Cuba.",
-    "published": "2026-12-27T13:01:23+00:00",
-    "outlets": 1,
-    "score": 0.281
-   },
-   {
-    "id": "the-president-is-now-in-charge-of-picking-the-head-of-the-co",
-    "title": "The president is now in charge of picking the head of the Copyright Office",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6082775/the-president-is-now-in-charge-of-picking-the-head-of-the-copyright-office",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Some copyright insiders worry that the change might politicize the usually even-handed office, during a time when there are a number of legal questions and cases involving copyright and AI.",
-    "published": "2026-12-27T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.202
-   },
-   {
-    "id": "post-midterms-jd-vance-shows-slivers-of-daylight-with-trump",
-    "title": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
-    "link": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "",
-    "published": "2026-12-26T12:38:21+00:00",
-    "outlets": 1,
-    "score": 0.084
+    "score": 0.16
    }
   ],
   "World": [
    {
-    "id": "funeral-held-for-hezbollah-commander-killed-in-israeli-strik",
-    "title": "Funeral held for Hezbollah commander killed in Israeli strike",
-    "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "It marks the most significant Israeli attack on Hezbollah since Gadi Eisenkot became prime minister earlier this month.",
-    "published": "2026-12-27T17:51:10+00:00",
-    "outlets": 1,
-    "score": 1.419
-   },
-   {
-    "id": "the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-gov",
-    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "id": "trump-says-u-s-launched-precision-strike-against-cuba",
+    "title": "Trump says U.S. launched 'precision strike' against Cuba",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093249/trump-cuba-us-strike",
     "source": "NPR World",
     "topic": "World",
-    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-    "published": "2026-12-27T19:07:38+00:00",
+    "summary": "Trump said the U.S. struck the military facility and naval shipyard in the Port of Havana. He said the strike on Cuba \"was completely successful\" and that \"all offensive weapons\" were…",
+    "published": "2026-12-28T08:20:42+00:00",
     "outlets": 1,
-    "score": 0.895
+    "score": 1.272
+   },
+   {
+    "id": "controlled-chaos-the-south-african-spinners-looking-to-take",
+    "title": "‘Controlled chaos’: the South African spinners looking to take motorsport to new heights",
+    "link": "https://www.theguardian.com/world/2026/dec/28/south-africa-spinning-motorsport",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Spinning has evolved from gangland pursuit to family-friendly official motorsport and international attention Tyres screeched as souped-up cars careened around the gravel arena, sending up…",
+    "published": "2026-12-28T05:00:10+00:00",
+    "outlets": 1,
+    "score": 0.911
+   },
+   {
+    "id": "singapore-becomes-first-country-to-charge-megaspeed-in-nvidi",
+    "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+    "link": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+    "published": "2026-12-28T03:37:58+00:00",
+    "outlets": 1,
+    "score": 0.533
+   },
+   {
+    "id": "why-the-pressure-on-burnham-to-deliver-will-ratchet-up-in-20",
+    "title": "Why the pressure on Burnham to deliver will ratchet up in 2027",
+    "link": "https://www.bbc.co.uk/news/articles/c6702ldj0r45o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The prime minister has announced his plans for the next 10 years - but what about the next 12 months?",
+    "published": "2026-12-28T03:49:15+00:00",
+    "outlets": 1,
+    "score": 0.432
+   },
+   {
+    "id": "zelensky-hails-strike-on-russia-using-only-ukrainian-ballist",
+    "title": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "link": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Ukraine's leader says the country has achieved its goal of putting its home-made ballistic missiles into operational use before the end of the year.",
+    "published": "2026-12-27T23:05:52+00:00",
+    "outlets": 1,
+    "score": 0.422
    },
    {
     "id": "serbia-s-student-led-movement-declares-victory-in-presidenti",
@@ -377,341 +410,34 @@
     "source": "BBC World",
     "topic": "World",
     "summary": "Student List candidate Radomir Saičić secured 83.7% of the vote, according to preliminary data from pollster CRTA.",
-    "published": "2026-12-27T21:08:48+00:00",
+    "published": "2026-12-28T03:10:33+00:00",
     "outlets": 1,
-    "score": 0.683
-   },
-   {
-    "id": "israel-kills-hezbollah-military-chief-in-major-attack-in-leb",
-    "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
-    "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "The Israeli military hit a senior member of Hezbollah's military wing in the Mount Lebanon area near Beirut on Saturday, the closest Israeli attack to the Lebanese capital in several months.",
-    "published": "2026-12-27T14:56:47+00:00",
-    "outlets": 1,
-    "score": 0.651
-   },
-   {
-    "id": "two-police-motorcyclists-seriously-injured-in-m40-crash",
-    "title": "Two police motorcyclists seriously injured in M40 crash",
-    "link": "https://www.bbc.co.uk/news/articles/cm4gg7p8y42yo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Thames Valley Police says two of its motorcycle officers were seriously injured in the crash.",
-    "published": "2026-12-27T19:55:12+00:00",
-    "outlets": 1,
-    "score": 0.515
-   },
-   {
-    "id": "caribbean-countries-offer-to-mediate-talks-between-cuba-and",
-    "title": "Caribbean countries offer to mediate talks between Cuba and the US",
-    "link": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Caricom regional bloc says it ‘stands ready to engage’ with both governments amid tensions The Caribbean Community (Caricom) on Sunday offered to mediate talks between Cuba and the US, as…",
-    "published": "2026-12-27T19:52:14+00:00",
-    "outlets": 1,
-    "score": 0.314
-   }
-  ],
-  "Entertainment": [
-   {
-    "id": "more-than-20-killed-in-crush-at-cameroon-stadium-before-tiak",
-    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
-    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
-    "published": "2026-12-27T16:48:23+00:00",
-    "outlets": 2,
-    "score": 1.272
-   },
-   {
-    "id": "norbert-putnam-bassist-for-elvis-presley-and-producer-of-car",
-    "title": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
-    "link": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Norbert Putnam, whose career as a musician ranged from playing bass on more than 120 Elvis Presley tracks to producing the career-establishing hits of Jimmy Buffett and Dan Fogelberg, has…",
-    "published": "2026-12-27T21:04:51+00:00",
-    "outlets": 1,
-    "score": 0.987
-   },
-   {
-    "id": "ruth-jones-rules-out-return-of-gavin-and-stacey-to-screens",
-    "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
-    "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Entertainment",
-    "topic": "Entertainment",
-    "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
-    "published": "2026-12-27T15:45:04+00:00",
-    "outlets": 1,
-    "score": 0.756
-   },
-   {
-    "id": "jack-black-says-inde-navarrette-should-win-the-best-actress",
-    "title": "Jack Black Says Inde Navarrette Should Win the Best Actress Oscar for Her ‘Terrifying’ ‘Obsession’ Performance: ‘She Is the Engine of That Movie’",
-    "link": "https://variety.com/2026/film/news/jack-black-inde-navarrates-obsession-best-actress-oscar-1236984803/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Oscar nominations might not be announced for another month, but Jack Black is making his choice for best actress crystal clear. While guesting on Dana Carvey and David Spade’s “Fly on the…",
-    "published": "2026-12-27T20:53:30+00:00",
-    "outlets": 1,
-    "score": 0.674
-   },
-   {
-    "id": "denosh-bennett-making-the-band-contestant-and-backup-dancer",
-    "title": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
-    "link": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Denosh Bennett, a singer and dancer who competed on “Making the Band,” died Friday after a six-year battle with cancer. She was 50. Bennett’s husband, Greg Sieradzan, announced her death…",
-    "published": "2026-12-27T19:55:03+00:00",
-    "outlets": 1,
-    "score": 0.49
-   },
-   {
-    "id": "emma-watson-earns-master-s-degree-from-oxford-as-harry-potte",
-    "title": "Emma Watson Earns Master’s Degree From Oxford as ‘Harry Potter’ TV Series Premieres: This Experience ‘Was a Dream for Me’",
-    "link": "https://variety.com/2026/film/news/emma-watson-masters-degree-oxford-harry-potter-premieres-1236984775/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "Emma Watson is adding another degree to her resume. The “Harry Potter” actress shared that she’d earned her Master’s in Creative Writing from Oxford University on Thursday, the day before…",
-    "published": "2026-12-27T18:40:07+00:00",
-    "outlets": 1,
-    "score": 0.372
-   }
-  ],
-  "U.S.": [
-   {
-    "id": "at-least-21-dead-in-stampede-ahead-of-french-rapper-s-concer",
-    "title": "At least 21 dead in stampede ahead of French rapper's concert",
-    "link": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
-    "published": "2026-12-27T20:43:18+00:00",
-    "outlets": 1,
-    "score": 1.163
-   },
-   {
-    "id": "potential-nor-easter-could-cause-another-holiday-travel-head",
-    "title": "Potential nor'easter could cause another holiday travel headache",
-    "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-    "published": "2026-12-27T19:58:12+00:00",
-    "outlets": 1,
-    "score": 0.772
-   },
-   {
-    "id": "a-police-officer-er-nurse-and-water-production-specialist-on",
-    "title": "A police officer, ER nurse, and water production specialist on working the holidays",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6085629/a-police-officer-er-nurse-and-water-production-specialist-on-working-the-holidays",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "Illinois police officer Martin Webster, former Indiana emergency room nurse Sarah Gray, and Iowa water utility specialist Robert Wright speak about working the winter holidays.",
-    "published": "2026-12-27T13:09:50+00:00",
-    "outlets": 1,
-    "score": 0.664
-   },
-   {
-    "id": "full-transcript-of-face-the-nation-with-margaret-brennan-dec",
-    "title": "Full transcript of \"Face the Nation with Margaret Brennan,\" Dec. 20, 2026",
-    "link": "https://www.cbsnews.com/news/face-the-nation-full-transcript-12-27-2026/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "On this \"Face the Nation with Margaret Brennan\" broadcast, CBS News political correspondents join Margaret Brennan.",
-    "published": "2026-12-27T19:46:44+00:00",
-    "outlets": 1,
-    "score": 0.584
-   },
-   {
-    "id": "us-northeast-braces-for-another-powerful-winter-storm",
-    "title": "US northeast braces for another powerful winter storm",
-    "link": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-    "published": "2026-12-27T17:48:06+00:00",
-    "outlets": 1,
-    "score": 0.578
-   },
-   {
-    "id": "us-ambassador-says-cuba-s-regime-is-shaky-as-military-activi",
-    "title": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
-    "link": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-    "published": "2026-12-27T08:33:11+00:00",
-    "outlets": 1,
-    "score": 0.527
-   }
-  ],
-  "Sports": [
-   {
-    "id": "disasi-defiant-tzolis-struggles-palace-v-arsenal-ratings",
-    "title": "Disasi defiant, Tzolis struggles - Palace v Arsenal ratings",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cr744enppxeeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "How Crystal Palace and Arsenal's players rated following their Premier League draw at Selhurst Park.",
-    "published": "2026-12-27T21:09:17+00:00",
-    "outlets": 1,
-    "score": 0.99
-   },
-   {
-    "id": "are-manchester-united-back-red-devils-climb-out-of-relegatio",
-    "title": "Are Manchester United back? Red Devils climb out of relegation zone with Nottingham Forest win",
-    "link": "https://www.cbssports.com/soccer/news/are-manchester-united-back-red-devils-out-of-relegation-zone-nottingham-forest-win/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Mauricio Pochettino's Red Devils picked up their first clean sheet of the Premier League season with a 2-0 win at Old Trafford",
-    "published": "2026-12-27T20:54:51+00:00",
-    "outlets": 1,
-    "score": 0.978
-   },
-   {
-    "id": "rashford-ends-two-year-wait-for-man-utd-goal-but-no-corner-t",
-    "title": "Rashford ends two-year wait for Man Utd goal - but no corner turned yet",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cqn44m149vjro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Marcus Rashford ends his 756-day wait for a Manchester United goal - but no corners have been turned just yet, writes Simon Stone.",
-    "published": "2026-12-27T21:11:37+00:00",
-    "outlets": 1,
-    "score": 0.684
-   },
-   {
-    "id": "army-vs-virginia-tech-odds-prediction-time-2026-military-bow",
-    "title": "Army vs. Virginia Tech odds, prediction, time: 2026 Military Bowl picks from proven model",
-    "link": "https://www.cbssports.com/betting/news/army-virginia-tech-odds-prediction-time-2026-military-bowl-picks/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "SportsLine's model has locked in best bets for the Military Bowl 2026 on Monday between the Army Black Knights and Virginia Tech Hokies",
-    "published": "2026-12-27T20:51:54+00:00",
-    "outlets": 1,
-    "score": 0.673
-   },
-   {
-    "id": "college-football-odds-picks-predictions-for-2026-27-bowl-sea",
-    "title": "College football odds, picks, predictions for 2026-27 bowl season, playoffs: Computer likes Auburn, LSU",
-    "link": "https://www.cbssports.com/betting/news/college-football-bowl-games-playoffs-2026-27-odds-lines-spread-picks-predictions/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "SportsLine's model has revealed its college football bowl picks and CFP predictions after 10,000 simulations of every game",
-    "published": "2026-12-27T20:28:55+00:00",
-    "outlets": 1,
-    "score": 0.504
-   },
-   {
-    "id": "a-rare-win-but-who-rated-highest-for-man-utd-against-nottm-f",
-    "title": "A rare win - but who rated highest for Man Utd against Nottm Forest?",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cwyvv44ddpyqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Youri Tielemans and Marcus Rashford scored in Manchester United's win against Nottingham Forest - here's how the players rated at Old Trafford.",
-    "published": "2026-12-27T18:24:04+00:00",
-    "outlets": 1,
-    "score": 0.454
-   }
-  ],
-  "Economy": [
-   {
-    "id": "rail-passengers-in-parts-of-uk-urged-not-to-travel-due-to-di",
-    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-    "published": "2026-12-27T19:16:26+00:00",
-    "outlets": 1,
-    "score": 0.901
-   },
-   {
-    "id": "the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
-    "title": "The price of oil and gas saw wild fluctuations in 2026",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
-    "source": "NPR Economy",
-    "topic": "Economy",
-    "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and…",
-    "published": "2026-12-27T13:09:44+00:00",
-    "outlets": 1,
-    "score": 0.664
-   },
-   {
-    "id": "economic-hardship-bites-as-nigeria-s-president-t-pain-seeks",
-    "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
-    "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
-    "source": "The Guardian",
-    "topic": "Economy",
-    "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on…",
-    "published": "2026-12-27T11:27:19+00:00",
-    "outlets": 1,
-    "score": 0.463
-   },
-   {
-    "id": "historic-paris-bhv-department-store-closes-after-170-years",
-    "title": "Historic Paris BHV department store closes after 170 years",
-    "link": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "The closure of the famous store, which opened in 1856, follows years of difficulties and recent failed takeover bids.",
-    "published": "2026-12-27T16:09:39+00:00",
-    "outlets": 1,
-    "score": 0.328
-   },
-   {
-    "id": "boxing-day-sales-footfall-down-11-year-on-year",
-    "title": "Boxing Day sales footfall down 11% year on year",
-    "link": "https://www.bbc.co.uk/news/articles/cvy00939y8ydo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "Figures from MRI Software show footfall across all UK retail destinations was 11% below last year's level.",
-    "published": "2026-12-26T18:08:04+00:00",
-    "outlets": 1,
-    "score": 0.241
-   },
-   {
-    "id": "keep-the-labels-and-sell-it-straight-away-how-to-make-money",
-    "title": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-    "link": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Business",
-    "topic": "Economy",
-    "summary": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-    "published": "2026-12-26T09:50:53+00:00",
-    "outlets": 1,
-    "score": 0.184
-   }
-  ],
-  "Science": [
-   {
-    "id": "astronauts-complete-six-hour-spacewalk-to-fix-faulty-pump-on",
-    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
-    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Science",
-    "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
-    "published": "2026-12-27T19:07:14+00:00",
-    "outlets": 1,
-    "score": 0.612
-   },
-   {
-    "id": "sound-may-someday-be-an-aspect-of-ice-skating-judging",
-    "title": "Sound may someday be an aspect of ice skating judging",
-    "link": "https://www.npr.org/2026/12/25/nx-s1-6087921/sound-may-someday-be-an-aspect-of-ice-skating-judging",
-    "source": "NPR Science",
-    "topic": "Science",
-    "summary": "Figure skating is known for its grace, athleticism, and — evidently — its acoustics. New work suggests the sounds of the sport might one day help inform how it's judged.",
-    "published": "2026-12-26T00:18:26+00:00",
-    "outlets": 1,
-    "score": 0.35
+    "score": 0.322
    }
   ],
   "Health": [
+   {
+    "id": "alcohol-related-liver-disease-surges-in-over-60s-in-england",
+    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
+    "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Health",
+    "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
+    "published": "2026-12-28T05:25:21+00:00",
+    "outlets": 1,
+    "score": 1.099
+   },
+   {
+    "id": "the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-gov",
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "published": "2026-12-27T19:07:38+00:00",
+    "outlets": 1,
+    "score": 0.505
+   },
    {
     "id": "dementia-symptoms-can-cause-a-psychiatric-crisis-healthcare",
     "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
@@ -721,7 +447,7 @@
     "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
     "published": "2026-12-27T12:00:00+00:00",
     "outlets": 1,
-    "score": 0.432
+    "score": 0.244
    },
    {
     "id": "get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building",
@@ -732,7 +458,18 @@
     "summary": "Over the course of a week, we'll send you the essentials of gaining muscle and strength, based on the latest research and interviews with some of the leading experts in the world. Sign up…",
     "published": "2026-12-27T10:01:00+00:00",
     "outlets": 1,
-    "score": 0.299
+    "score": 0.184
+   },
+   {
+    "id": "quiz-it-s-our-good-news-in-global-health-exam-please-no-peek",
+    "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
+    "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "It was a tough year for global health: the Ebola outbreak, the measles resurgence, the impact of the foreign aid upheaval. But there was good news, too. We hope our quiz offers a measure…",
+    "published": "2026-12-27T10:00:00+00:00",
+    "outlets": 1,
+    "score": 0.149
    },
    {
     "id": "from-flying-docs-to-studious-shepherds-12-of-our-favorite-gl",
@@ -746,31 +483,222 @@
     "score": 0.125
    }
   ],
-  "Tech": [
+  "U.S.": [
    {
-    "id": "cbs-news-national-security-experts-on-the-current-state-of-t",
-    "title": "CBS News national security experts on the current state of the AI threat",
-    "link": "https://www.cbsnews.com/video/cbs-news-national-security-experts-on-the-current-state-of-the-ai-threat/",
-    "source": "CBS News",
-    "topic": "Tech",
-    "summary": "CBS News national security contributors Chris Krebs and Samantha Vinograd join our top national security correspondents, Nicole Sganga and Olivia Gazis, to discuss tech and AI as we look…",
-    "published": "2026-12-27T18:23:11+00:00",
+    "id": "trump-says-he-will-not-sign-bill-that-puts-tight-limits-on-a",
+    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
+    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
+    "published": "2026-12-28T08:29:23+00:00",
     "outlets": 1,
-    "score": 0.37
+    "score": 0.986
    },
    {
-    "id": "jensen-huang-and-the-dark-side-of-the-founder-myth",
-    "title": "Jensen Huang and the dark side of the founder myth",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang…",
-    "published": "2026-12-26T02:00:37+00:00",
+    "id": "how-the-national-culture-is-being-shaped-by-hip-hop-podcaste",
+    "title": "How the national culture is being shaped by hip-hop podcasters",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6081701/how-the-national-culture-is-being-shaped-by-hip-hop-podcasters",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "Hip hop podcasting is becoming a digital version of the old school barbershop, just as unfiltered and raw. NPR's Rodney Carmichael talks about how the nation's culture is being shaped by…",
+    "published": "2026-12-27T22:01:19+00:00",
     "outlets": 1,
-    "score": 0.108
+    "score": 0.584
+   },
+   {
+    "id": "6-people-injured-in-shooting-at-san-joaquin-county-sikh-temp",
+    "title": "6 people injured in shooting at San Joaquin County Sikh temple, officials say",
+    "link": "https://www.cbsnews.com/news/san-joaquin-county-sikh-temple-shooting/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Six people were hospitalized Sunday after a shooting at Gurdwara Sri Guru Hargobind Sahib ji, a Sikh temple on Manthey Road, according to the San Joaquin County Sheriff's Office.",
+    "published": "2026-12-28T06:36:34+00:00",
+    "outlets": 1,
+    "score": 0.567
+   },
+   {
+    "id": "trump-says-he-plans-to-ban-us-cash-transfers-to-somalia",
+    "title": "Trump says he plans to ban US cash transfers to Somalia",
+    "link": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The US president said he will sign an executive order to ban US remittances to Somalia, which receives an estimated $2bn a year in overseas funds from its diaspora.",
+    "published": "2026-12-27T21:44:15+00:00",
+    "outlets": 1,
+    "score": 0.397
+   },
+   {
+    "id": "potential-nor-easter-could-cause-another-holiday-travel-head",
+    "title": "Potential nor'easter could cause another holiday travel headache",
+    "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+    "published": "2026-12-28T03:01:26+00:00",
+    "outlets": 1,
+    "score": 0.383
+   },
+   {
+    "id": "why-100-teams-carry-on-catalonia-s-human-tower-tradition",
+    "title": "Why 100 teams carry on Catalonia's human tower tradition",
+    "link": "https://www.cbsnews.com/news/human-towers-catalonia-spain-60-minutes/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Building the human towers of Catalonia, Spain, takes strength, courage, engineering, patience, all body types, and a willingness to tolerate bare feet and packed-in bodies. It also takes…",
+    "published": "2026-12-28T00:30:20+00:00",
+    "outlets": 1,
+    "score": 0.283
+   }
+  ],
+  "Entertainment": [
+   {
+    "id": "korea-box-office-avengers-doomsday-retains-lead-over-christm",
+    "title": "Korea Box Office: ‘Avengers: Doomsday’ Retains Lead Over Christmas Weekend as ‘Dune: Part Three’ Rises",
+    "link": "https://variety.com/2026/film/box-office/korea-box-office-avengers-doomsday-dune-3-1236984891/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Marvel Studios’ tentpole “Avengers: Doomsday” retained the top spot at the South Korean box office over the Christmas weekend of Dec. 25–27, commanding 58.47% of nationwide ticket revenue…",
+    "published": "2026-12-28T07:37:24+00:00",
+    "outlets": 1,
+    "score": 0.944
+   },
+   {
+    "id": "more-than-20-killed-in-crush-at-cameroon-stadium-before-tiak",
+    "title": "More than 20 killed in crush at Cameroon stadium before Tiakola concert",
+    "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "People started pushing at the entrance of the venue, resulting in some falling and being trampled on, witnesses say.",
+    "published": "2026-12-28T01:13:42+00:00",
+    "outlets": 2,
+    "score": 0.841
+   },
+   {
+    "id": "china-box-office-avengers-doomsday-nears-150-million-in-seco",
+    "title": "China Box Office: ‘Avengers: Doomsday’ Nears $150 Million in Second Frame",
+    "link": "https://variety.com/2026/film/box-office/china-box-office-avengers-doomsday-150-million-1236984885/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Disney’s Marvel tentpole “Avengers: Doomsday” retained the top spot at the mainland China box office during the Dec. 25–27 weekend, grossing RMB116.2 million ($17.3 million) over the…",
+    "published": "2026-12-28T07:09:22+00:00",
+    "outlets": 1,
+    "score": 0.636
+   },
+   {
+    "id": "taapsee-pannu-plays-boss-to-mother-in-law-sakshi-tanwar-in-t",
+    "title": "Taapsee Pannu Plays Boss to Mother-in-Law Sakshi Tanwar in Trailer for Prime Video Murder Mystery ‘Baawri’ (EXCLUSIVE)",
+    "link": "https://variety.com/2026/tv/news/taapsee-pannu-boss-mother-in-law-sakshi-tanwar-baawri-1236984743/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Variety has the exclusive first look at the trailer for “Baawri,” a Hindi-language murder mystery in which Taapsee Pannu plays a police sub-inspector whose junior constable, played by…",
+    "published": "2026-12-28T06:24:00+00:00",
+    "outlets": 1,
+    "score": 0.467
+   },
+   {
+    "id": "ruth-jones-rules-out-return-of-gavin-and-stacey-to-screens",
+    "title": "Ruth Jones rules out return of Gavin and Stacey to screens",
+    "link": "https://www.bbc.co.uk/news/articles/cwd00jjkvlgpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Entertainment",
+    "topic": "Entertainment",
+    "summary": "Ruth Jones tells The Times her hit show Gavin and Stacey will not be returning to the TV screen.",
+    "published": "2026-12-27T15:45:04+00:00",
+    "outlets": 1,
+    "score": 0.427
+   },
+   {
+    "id": "bing-crosby-hits-no-1-on-billboard-album-chart-for-first-tim",
+    "title": "Bing Crosby Hits No. 1 on Billboard Album Chart for First Time in 69 Years With ‘Ultimate Christmas’",
+    "link": "https://variety.com/2026/music/news/bing-crosby-tops-billboard-album-chart-ultimate-christmas-1236984863/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "No holiday album had topped the Billboard 200 chart in a decade, but the man to break that dry spell has turned out to be — perhaps not surprisingly — Der Bingle. Bing Crosby’s “Ultimate…",
+    "published": "2026-12-28T03:19:46+00:00",
+    "outlets": 1,
+    "score": 0.324
+   }
+  ],
+  "Sports": [
+   {
+    "id": "nfl-week-16-grades-for-every-game-patriots-fail-embarrassing",
+    "title": "NFL Week 16 grades for every game: Patriots fail embarrassingly, Seahawks score 'A-' on Christmas",
+    "link": "https://www.cbssports.com/nfl/news/nfl-week-16-grades-2026-patriots-fail-seahawks-christmas/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The Patriots suffered a stunning 34-0 loss to the Jets, but they weren't the only AFC playoff hopefuls to squander a golden opportunity in Week 16",
+    "published": "2026-12-28T05:09:07+00:00",
+    "outlets": 1,
+    "score": 0.834
+   },
+   {
+    "id": "greaves-makes-history-with-win-to-reach-last-16",
+    "title": "Greaves makes history with win to reach last 16",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/cvj665rwz70wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Beau Greaves makes history as the first woman to reach the PDC World Championship last 16 with an impressive 4-2 win over Jack Drayton.",
+    "published": "2026-12-27T23:45:03+00:00",
+    "outlets": 1,
+    "score": 0.637
+   },
+   {
+    "id": "nfl-playoff-picture-2026-updated-afc-nfc-standings-as-bears",
+    "title": "NFL playoff picture 2026: Updated AFC, NFC standings as Bears, Broncos, Lions clinch postseason berths",
+    "link": "https://www.cbssports.com/nfl/news/nfl-playoff-picture-2026-updated-afc-nfc-standings-bears-broncos-lions/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "A comprehensive look at all seven seeds in the AFC and NFC and the teams on the outside looking in",
+    "published": "2026-12-28T04:58:02+00:00",
+    "outlets": 1,
+    "score": 0.57
+   },
+   {
+    "id": "chiefs-bounce-back-against-49ers-as-jags-beat-cowboys-nfl-we",
+    "title": "Chiefs bounce back against 49ers as Jags beat Cowboys - NFL week 16",
+    "link": "https://www.bbc.co.uk/sport/american-football/articles/cmlyyexgynqpo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "The Kansas City Chiefs give the rest of the NFL a timely reminder as a record run of games continues.",
+    "published": "2026-12-28T07:15:18+00:00",
+    "outlets": 1,
+    "score": 0.488
+   },
+   {
+    "id": "nfl-week-16-overreactions-are-the-chiefs-back-vikings-will-b",
+    "title": "NFL Week 16 overreactions: Are the Chiefs back? Vikings will be one-and-done in playoffs?",
+    "link": "https://www.cbssports.com/nfl/news/nfl-week-16-overreactions-2026-chiefs-afc-standings-vikings/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Kansas City made a statement against San Francisco, but is it enough to make the Chiefs AFC favorites? Plus, Brock Purdy's MVP case, Pittsburgh's coaching future",
+    "published": "2026-12-28T02:06:09+00:00",
+    "outlets": 1,
+    "score": 0.377
+   },
+   {
+    "id": "use-draftkings-promo-code-to-get-150-bonus-bets-for-cowboys",
+    "title": "Use DraftKings promo code to get $150 bonus bets for Cowboys-Jaguars, NFL Week 16 Sunday Night Football",
+    "link": "https://www.cbssports.com/betting/news/use-draftkings-promo-code-to-get-150-bonus-bets-cowboys-jaguars-nfl-week-16-sunday-night-football/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "DraftKings offers $150 in bonus bets, paid within 14 days, after your first $5 wager for NFL betting on Sunday",
+    "published": "2026-12-28T00:55:59+00:00",
+    "outlets": 1,
+    "score": 0.287
    }
   ],
   "Finance": [
+   {
+    "id": "the-federal-reserve-is-the-most-dangerous-enemy-of-the-u-s-t",
+    "title": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
+    "link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
+    "source": "CNBC Finance",
+    "topic": "Finance",
+    "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
+    "published": "2026-12-28T02:29:02+00:00",
+    "outlets": 1,
+    "score": 0.73
+   },
    {
     "id": "buffett-s-children-remain-in-control-at-berkshire-for-now",
     "title": "Buffett's children remain in control at Berkshire... for now",
@@ -781,6 +709,74 @@
     "published": "2026-12-26T13:52:10+00:00",
     "outlets": 1,
     "score": 0.35
+   }
+  ],
+  "Economy": [
+   {
+    "id": "you-don-t-need-a-receipt-your-rights-to-return-christmas-pre",
+    "title": "You don't need a receipt - your rights to return Christmas presents",
+    "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
+    "published": "2026-12-28T00:45:30+00:00",
+    "outlets": 1,
+    "score": 0.67
+   },
+   {
+    "id": "the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+    "title": "The price of oil and gas saw wild fluctuations in 2026",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6078224/the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
+    "source": "NPR Economy",
+    "topic": "Economy",
+    "summary": "The price of oil was one of the biggest stories of the year when gas prices shot up after the U.S. and Israel attacked Iran. We recap the consequences of this in 2026, both political and…",
+    "published": "2026-12-27T13:09:44+00:00",
+    "outlets": 1,
+    "score": 0.375
+   },
+   {
+    "id": "rail-passengers-in-parts-of-uk-urged-not-to-travel-due-to-di",
+    "title": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+    "link": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
+    "topic": "Economy",
+    "summary": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+    "published": "2026-12-27T19:16:26+00:00",
+    "outlets": 1,
+    "score": 0.217
+   },
+   {
+    "id": "economic-hardship-bites-as-nigeria-s-president-t-pain-seeks",
+    "title": "Economic hardship bites as Nigeria’s president ‘T-Pain’ seeks re-election",
+    "link": "https://www.theguardian.com/world/2026/dec/26/nigera-election-economic-hardship-bola-tinubu",
+    "source": "The Guardian",
+    "topic": "Economy",
+    "summary": "Cost of living, deteriorating security and power cuts among voters’ frustrations under Bola Tinubu’s administration On a recent Tuesday morning, Sgt Sunday flagged down a private car on…",
+    "published": "2026-12-27T11:27:19+00:00",
+    "outlets": 1,
+    "score": 0.203
+   },
+   {
+    "id": "60-minutes-transcript-the-rise-of-byd-s-chinese-electric-car",
+    "title": "60 Minutes Transcript: The rise of BYD's Chinese electric cars",
+    "link": "https://www.cbsnews.com/news/byd-worlds-top-ev-producer-has-automakers-outside-china-raising-alarms-60-minutes-transcript/",
+    "source": "CBS News",
+    "topic": "Economy",
+    "summary": "One of the most popular EVs in the world is unavailable in the United States because of tariffs and restrictions. 60 Minutes headed to China to find out what American drivers are missing.",
+    "published": "2026-12-28T00:30:14+00:00",
+    "outlets": 1,
+    "score": 0.191
+   },
+   {
+    "id": "inside-byd-the-chinese-ev-company-making-cars-you-can-t-buy",
+    "title": "Inside BYD: The Chinese EV company making cars you can't buy in America | 60 Minutes",
+    "link": "https://www.cbsnews.com/video/byd-china-ev-60-minutes-video-2026-12-27/",
+    "source": "CBS News",
+    "topic": "Economy",
+    "summary": "One of the most popular EVs in the world is unavailable in the United States because of tariffs and restrictions. 60 Minutes headed to China to find out what American drivers are missing.",
+    "published": "2026-12-28T00:30:00+00:00",
+    "outlets": 1,
+    "score": 0.144
    }
   ],
   "Local": [
@@ -794,6 +790,30 @@
     "published": "2026-12-26T20:09:18+00:00",
     "outlets": 1,
     "score": 0.35
+   }
+  ],
+  "Science": [
+   {
+    "id": "public-sector-workers-can-t-afford-pay-cuts-tuc-leader-warns",
+    "title": "Public sector workers can't afford pay cuts, TUC leader warns",
+    "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Science",
+    "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
+    "published": "2026-12-28T04:29:56+00:00",
+    "outlets": 1,
+    "score": 0.253
+   },
+   {
+    "id": "astronauts-complete-six-hour-spacewalk-to-fix-faulty-pump-on",
+    "title": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+    "link": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Science",
+    "summary": "Anil Menon and Joshua Kutryk spent several hours trying to fix a faulty pump on the International Space Station.",
+    "published": "2026-12-27T19:07:14+00:00",
+    "outlets": 1,
+    "score": 0.177
    }
   ]
  }
