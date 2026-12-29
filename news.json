@@ -1,17 +1,17 @@
 {
- "generated": "2026-12-28T19:56:24+00:00",
- "generatedLocal": "2026-12-28 11:56",
+ "generated": "2026-12-29T02:52:32+00:00",
+ "generatedLocal": "2026-12-28 18:52",
  "top": [
   {
-   "id": "trump-invokes-the-monroe-doctrine-to-justify-attacking-cuba",
-   "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
-   "source": "NPR National",
-   "topic": "U.S.",
-   "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new…",
-   "published": "2026-12-28T19:34:09+00:00",
-   "outlets": 1,
-   "score": 1.276
+   "id": "trump-claims-new-and-deadly-threat-led-to-u-s-strikes-on-cub",
+   "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+   "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+   "source": "CBS News",
+   "topic": "Politics",
+   "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+   "published": "2026-12-29T02:51:22+00:00",
+   "outlets": 2,
+   "score": 1.777
   },
   {
    "id": "trump-chose-a-limited-strike-on-cuba-but-what-comes-next-is",
@@ -20,64 +20,163 @@
    "source": "BBC US & Canada",
    "topic": "U.S.",
    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-   "published": "2026-12-28T18:15:46+00:00",
+   "published": "2026-12-29T02:51:30+00:00",
    "outlets": 1,
-   "score": 1.195
+   "score": 1.299
   },
   {
-   "id": "trump-claims-new-and-deadly-threat-led-to-u-s-strikes-on-cub",
-   "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-   "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
-   "source": "CBS News",
+   "id": "trump-said-cuba-s-drones-and-weapons-were-a-threat-what-do-a",
+   "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+   "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
    "topic": "Politics",
-   "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-   "published": "2026-12-28T19:51:30+00:00",
+   "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+   "published": "2026-12-29T02:49:28+00:00",
    "outlets": 1,
-   "score": 1.195
+   "score": 1.297
   },
   {
-   "id": "scientists-turned-fish-cells-into-lasers",
-   "title": "Scientists turned fish cells into lasers",
-   "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-   "published": "2026-12-28T19:35:02+00:00",
-   "outlets": 1,
-   "score": 0.982
+   "id": "craig-baldwin-san-francisco-s-beloved-underground-filmmaker",
+   "title": "Craig Baldwin, San Francisco’s Beloved Underground Filmmaker, Dies at 74",
+   "link": "https://ww2.kqed.org/news/2026/12/28/craig-baldwin-san-franciscos-beloved-underground-filmmaker-dies-at-74/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Baldwin was known for his eccentric, anti-capitalist collages, assembled out of archival clips.",
+   "published": "2026-12-28T23:40:48+00:00",
+   "outlets": 2,
+   "score": 1.14
   },
   {
-   "id": "sony-takes-down-demon-slayer-ai-generated-fan-movie-due-to-c",
-   "title": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
-   "link": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Sony Music Entertainment Japan pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which…",
-   "published": "2026-12-28T19:34:01+00:00",
+   "id": "cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S.…",
+   "published": "2026-12-28T23:12:47+00:00",
    "outlets": 1,
-   "score": 0.982
+   "score": 1.082
   },
   {
-   "id": "will-strikes-on-cuba-pressure-the-new-congress-to-reassert-i",
-   "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could…",
-   "published": "2026-12-28T19:30:58+00:00",
-   "outlets": 1,
-   "score": 0.979
-  },
-  {
-   "id": "college-football-transfer-portal-window-extended-in-2027-to",
-   "title": "College football transfer portal window extended in 2027 to comply with Protect College Sports Act",
-   "link": "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/",
+   "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "Prepare for the wild, wild west in college football's form of no-holds-barred free agency this cycle, with the window now extended by two weeks",
-   "published": "2026-12-28T19:25:45+00:00",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2026-12-29T01:39:57+00:00",
    "outlets": 1,
-   "score": 0.975
+   "score": 0.941
+  },
+  {
+   "id": "david-ellison-praises-record-breaking-harry-potter-hbo-premi",
+   "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+   "link": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day.…",
+   "published": "2026-12-29T01:33:36+00:00",
+   "outlets": 1,
+   "score": 0.936
+  },
+  {
+   "id": "meet-the-first-hmong-american-elected-to-statewide-office-in",
+   "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "Wisconsin's new state treasurer is the children of Hmong refugees who has quickly risen to manage billions of dollars in the state's trust funds.",
+   "published": "2026-12-29T00:45:06+00:00",
+   "outlets": 1,
+   "score": 0.899
+  },
+  {
+   "id": "how-berlin-is-trying-to-get-ahead-of-new-year-s-eve-firework",
+   "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about…",
+   "published": "2026-12-29T00:44:56+00:00",
+   "outlets": 1,
+   "score": 0.899
+  },
+  {
+   "id": "shooting-at-northern-california-sikh-temple-leaves-6-hospita",
+   "title": "Shooting at Northern California Sikh Temple Leaves 6 Hospitalized",
+   "link": "https://ww2.kqed.org/news/2026/12/28/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Authorities detained one person after the shooting near Stockton. The severity of the victims’ injuries was not immediately clear.",
+   "published": "2026-12-29T02:38:49+00:00",
+   "outlets": 2,
+   "score": 0.89
+  },
+  {
+   "id": "hasina-s-foiled-homecoming-tests-india-s-gamble-on-banglades",
+   "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+   "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+   "published": "2026-12-29T00:02:30+00:00",
+   "outlets": 1,
+   "score": 0.868
+  },
+  {
+   "id": "american-airlines-delta-cancel-cuba-flights-after-u-s-strike",
+   "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+   "link": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.",
+   "published": "2026-12-29T02:50:05+00:00",
+   "outlets": 1,
+   "score": 0.826
+  },
+  {
+   "id": "cuban-americans-react-to-u-s-airstrikes-on-cuba",
+   "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "NPR's Elissa Nadworny talks with Michael Bustamante of the University of Miami about how Cuban-Americans are reacting to U.S. military airstrikes on Cuba.",
+   "published": "2026-12-28T22:18:05+00:00",
+   "outlets": 1,
+   "score": 0.796
+  },
+  {
+   "id": "new-blood-test-can-detect-changes-associated-with-alzheimer",
+   "title": "New blood test can detect changes associated with Alzheimer's disease",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+   "source": "NPR Health",
+   "topic": "Health",
+   "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+   "published": "2026-12-28T22:04:32+00:00",
+   "outlets": 1,
+   "score": 0.787
+  },
+  {
+   "id": "trump-s-attempts-to-prop-up-coal-aren-t-working",
+   "title": "Trump's attempts to prop up coal aren't working",
+   "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "source": "Ars Technica",
+   "topic": "Tech",
+   "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+   "published": "2026-12-28T21:06:04+00:00",
+   "outlets": 1,
+   "score": 0.749
+  },
+  {
+   "id": "cuba-vows-defiance-after-u-s-military-strikes",
+   "title": "Cuba vows defiance after U.S. military strikes",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+   "source": "NPR World",
+   "topic": "World",
+   "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or…",
+   "published": "2026-12-28T21:59:07+00:00",
+   "outlets": 1,
+   "score": 0.702
   },
   {
    "id": "stokesian-sonny-shows-he-can-handle-the-heat",
@@ -88,18 +187,29 @@
    "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
    "published": "2026-12-28T19:06:37+00:00",
    "outlets": 1,
-   "score": 0.959
+   "score": 0.678
   },
   {
-   "id": "new-law-aims-to-protect-californians-from-an-ai-doom-loop-he",
-   "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How",
-   "link": "https://ww2.kqed.org/news/2026/12/28/new-law-aims-to-protect-californians-from-an-ai-doom-loop-heres-how/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "State regulators have been discussing special electrical rates and rules for data centers since April. A new law forces them to wrap it up.",
-   "published": "2026-12-28T19:00:00+00:00",
+   "id": "it-s-bombs-not-thunder-cubans-at-home-and-abroad-react",
+   "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+   "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+   "published": "2026-12-28T20:14:24+00:00",
    "outlets": 1,
-   "score": 0.954
+   "score": 0.643
+  },
+  {
+   "id": "neon-s-jeff-deutchman-to-exit-studio-after-nearly-a-decade",
+   "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+   "link": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has…",
+   "published": "2026-12-29T01:18:31+00:00",
+   "outlets": 1,
+   "score": 0.638
   },
   {
    "id": "from-ai-bets-to-oil-shocks-turbulent-2026-in-six-charts",
@@ -110,7 +220,29 @@
    "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
    "published": "2026-12-28T17:31:11+00:00",
    "outlets": 1,
-   "score": 0.886
+   "score": 0.626
+  },
+  {
+   "id": "scientists-turned-fish-cells-into-lasers",
+   "title": "Scientists turned fish cells into lasers",
+   "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+   "source": "Ars Technica",
+   "topic": "Tech",
+   "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+   "published": "2026-12-28T19:35:02+00:00",
+   "outlets": 1,
+   "score": 0.623
+  },
+  {
+   "id": "trump-invokes-the-monroe-doctrine-to-justify-attacking-cuba",
+   "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
+   "link": "https://www.npr.org/2026/12/28/nx-s1-6094127/trump-cuba-monroe-doctrine",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new…",
+   "published": "2026-12-28T19:34:09+00:00",
+   "outlets": 1,
+   "score": 0.622
   },
   {
    "id": "the-apple-watch-series-12-is-back-to-its-best-price-ahead-of",
@@ -121,165 +253,134 @@
    "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and…",
    "published": "2026-12-28T17:16:06+00:00",
    "outlets": 1,
-   "score": 0.875
+   "score": 0.619
   },
   {
-   "id": "stock-market-sinks-after-u-s-airstrikes-against-cuba",
-   "title": "Stock market sinks after U.S. airstrikes against Cuba",
-   "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
-   "source": "CBS News",
-   "topic": "Finance",
-   "summary": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
-   "published": "2026-12-28T19:31:14+00:00",
-   "outlets": 1,
-   "score": 0.81
-  },
-  {
-   "id": "it-never-ended-former-imperial-powers-accused-of-perpetuati",
-   "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-   "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-   "source": "The Guardian",
-   "topic": "World",
-   "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through…",
-   "published": "2026-12-28T13:00:20+00:00",
-   "outlets": 1,
-   "score": 0.778
-  },
-  {
-   "id": "it-s-bombs-not-thunder-cubans-at-home-and-abroad-react",
-   "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-   "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
-   "published": "2026-12-28T16:53:59+00:00",
-   "outlets": 1,
-   "score": 0.77
-  },
-  {
-   "id": "lions-vs-giants-prediction-can-new-york-s-banged-up-defense",
-   "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit",
-   "link": "https://www.cbssports.com/nfl/news/lions-vs-giants-prediction-odds-how-to-watch-mnf/",
+   "id": "best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants",
+   "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
+   "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "Detroit fights to stay in the NFC North hunt despite a rash of injuries, while New York puts its NFC East lead on the line at Ford Field",
-   "published": "2026-12-28T19:21:53+00:00",
+   "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+   "published": "2026-12-29T00:36:34+00:00",
    "outlets": 1,
-   "score": 0.67
+   "score": 0.616
   },
   {
-   "id": "mariah-carey-s-all-i-want-for-christmas-leads-a-record-49-ho",
-   "title": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
-   "link": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the Billboard Hot 100 are holiday-themed, led, of course, by…",
-   "published": "2026-12-28T18:50:12+00:00",
+   "id": "second-seed-van-veen-out-after-superb-gurney-comeback",
+   "title": "Second seed Van Veen out after superb Gurney comeback",
+   "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Sport",
+   "topic": "Sports",
+   "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+   "published": "2026-12-28T23:10:35+00:00",
    "outlets": 1,
-   "score": 0.653
-  },
-  {
-   "id": "ousted-pm-sheikh-hasina-vows-to-try-again-after-failed-attem",
-   "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-   "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-   "published": "2026-12-28T10:58:53+00:00",
-   "outlets": 1,
-   "score": 0.639
-  },
-  {
-   "id": "cuba-warns-u-s-it-will-respond-forcefully-to-further-attacks",
-   "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-   "link": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
-   "published": "2026-12-28T19:22:11+00:00",
-   "outlets": 1,
-   "score": 0.614
-  },
-  {
-   "id": "doctors-describe-their-own-distress-trying-to-treat-immigran",
-   "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-   "source": "NPR Health",
-   "topic": "Health",
-   "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and…",
-   "published": "2026-12-28T10:00:00+00:00",
-   "outlets": 1,
-   "score": 0.608
-  },
-  {
-   "id": "shooting-at-northern-california-sikh-temple-leaves-6-hospita",
-   "title": "Shooting at Northern California Sikh Temple Leaves 6 Hospitalized",
-   "link": "https://ww2.kqed.org/news/2026/12/28/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "Authorities detained one person after the shooting near Stockton. The severity of the victims’ injuries was not immediately clear.",
-   "published": "2026-12-28T17:25:06+00:00",
-   "outlets": 1,
-   "score": 0.608
-  },
-  {
-   "id": "brookings-institution-s-david-wessel-shares-predictions-for",
-   "title": "Brookings Institution's David Wessel shares predictions for the U.S. economy in 2027",
-   "link": "https://www.npr.org/2026/12/28/nx-s1-6091275/brookings-institutions-david-wessel-shares-predictions-for-the-u-s-economy-in-2027",
-   "source": "NPR Economy",
-   "topic": "Economy",
-   "summary": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
-   "published": "2026-12-28T09:50:07+00:00",
-   "outlets": 1,
-   "score": 0.603
-  },
-  {
-   "id": "why-zombie-ant-corpses-linger-longer",
-   "title": "Why zombie-ant corpses linger longer",
-   "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-   "published": "2026-12-28T17:05:07+00:00",
-   "outlets": 1,
-   "score": 0.598
-  },
-  {
-   "id": "i-m-not-a-size-10-your-rights-to-return-christmas-presents",
-   "title": "'I'm not a size 10!' - Your rights to return Christmas presents",
-   "link": "https://www.bbc.co.uk/news/articles/cj5y1z6kzzxro?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
-   "published": "2026-12-28T09:25:52+00:00",
-   "outlets": 1,
-   "score": 0.591
-  },
-  {
-   "id": "photos-see-the-aftermath-and-reaction-to-u-s-strikes-on-cuba",
-   "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-   "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-   "source": "NPR World",
-   "topic": "World",
-   "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-   "published": "2026-12-28T16:42:44+00:00",
-   "outlets": 1,
-   "score": 0.587
-  },
-  {
-   "id": "what-we-know-so-far-about-us-attack-on-cuba",
-   "title": "What we know so far about US attack on Cuba",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "Politics",
-   "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-   "published": "2026-12-28T16:36:02+00:00",
-   "outlets": 1,
-   "score": 0.579
+   "score": 0.573
   }
  ],
  "topics": {
+  "Politics": [
+   {
+    "id": "trump-claims-new-and-deadly-threat-led-to-u-s-strikes-on-cub",
+    "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
+    "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
+    "published": "2026-12-29T02:51:22+00:00",
+    "outlets": 2,
+    "score": 1.777
+   },
+   {
+    "id": "trump-said-cuba-s-drones-and-weapons-were-a-threat-what-do-a",
+    "title": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "Politics",
+    "summary": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+    "published": "2026-12-29T02:49:28+00:00",
+    "outlets": 1,
+    "score": 1.297
+   },
+   {
+    "id": "meet-the-first-hmong-american-elected-to-statewide-office-in",
+    "title": "Meet the first Hmong American elected to statewide office in the U.S.",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6089041/meet-the-first-hmong-american-elected-to-statewide-office-in-the-u-s",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "Wisconsin's new state treasurer is the children of Hmong refugees who has quickly risen to manage billions of dollars in the state's trust funds.",
+    "published": "2026-12-29T00:45:06+00:00",
+    "outlets": 1,
+    "score": 0.899
+   },
+   {
+    "id": "military-analyst-calls-u-s-strikes-on-cuba-reckless",
+    "title": "Military analyst calls U.S. strikes on Cuba 'reckless'",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094042/military-analyst-calls-u-s-strikes-on-cuba-reckless",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "NPR's Elissa Nadworny talks with Jennifer Kavanagh, senior fellow & director of military analysis at Defense Priorities, about the U.S. strikes on Cuba.",
+    "published": "2026-12-28T21:56:21+00:00",
+    "outlets": 1,
+    "score": 0.535
+   },
+   {
+    "id": "videos-show-u-s-strikes-on-cuba-and-pictures-reveal-aftermat",
+    "title": "Videos show U.S. strikes on Cuba and pictures reveal aftermath",
+    "link": "https://www.cbsnews.com/video/videos-show-us-strikes-cuba-pictures-reveal-aftermath/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "The U.S. struck Cuba on Monday, with President Trump saying it was due to a \"new and deadly threat.\" Videos captured the moments of explosions and pictures showed the extent of the damage.",
+    "published": "2026-12-29T02:09:00+00:00",
+    "outlets": 1,
+    "score": 0.492
+   },
+   {
+    "id": "trump-made-his-case-for-cuba-strikes-in-press-conference",
+    "title": "Trump made his case for Cuba strikes in press conference",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094076/trump-made-his-case-for-cuba-strikes-in-press-conference",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "In a press conference on Monday, President Trump said that Cuba's weapons arsenal made it an imminent threat, despite lawmakers' arguments to the contrary.",
+    "published": "2026-12-28T22:23:02+00:00",
+    "outlets": 1,
+    "score": 0.42
+   }
+  ],
   "U.S.": [
+   {
+    "id": "trump-chose-a-limited-strike-on-cuba-but-what-comes-next-is",
+    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
+    "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
+    "published": "2026-12-29T02:51:30+00:00",
+    "outlets": 1,
+    "score": 1.299
+   },
+   {
+    "id": "american-airlines-delta-cancel-cuba-flights-after-u-s-strike",
+    "title": "American Airlines, Delta cancel Cuba flights after U.S. strikes",
+    "link": "https://www.cbsnews.com/news/american-airlines-cuba-flights-canceled-faa-airspace-ban/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "The FAA banned U.S. airlines from Cuban airspace until Tuesday morning due to risks posed by the military operation.",
+    "published": "2026-12-29T02:50:05+00:00",
+    "outlets": 1,
+    "score": 0.826
+   },
+   {
+    "id": "cuban-americans-react-to-u-s-airstrikes-on-cuba",
+    "title": "Cuban-Americans react to U.S. airstrikes on Cuba",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094093/cuban-americans-react-to-u-s-airstrikes-on-cuba",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "NPR's Elissa Nadworny talks with Michael Bustamante of the University of Miami about how Cuban-Americans are reacting to U.S. military airstrikes on Cuba.",
+    "published": "2026-12-28T22:18:05+00:00",
+    "outlets": 1,
+    "score": 0.796
+   },
    {
     "id": "trump-invokes-the-monroe-doctrine-to-justify-attacking-cuba",
     "title": "Trump invokes the Monroe Doctrine to justify attacking Cuba. Here's its history",
@@ -289,233 +390,268 @@
     "summary": "Presidents James Monroe and Theodore Roosevelt helped shape the policy that rationalizes U.S. intervention in Latin America and elsewhere. But Trump has brought that idea to a whole new…",
     "published": "2026-12-28T19:34:09+00:00",
     "outlets": 1,
-    "score": 1.276
+    "score": 0.622
    },
    {
-    "id": "trump-chose-a-limited-strike-on-cuba-but-what-comes-next-is",
-    "title": "Trump chose a limited strike on Cuba - but what comes next is unclear",
-    "link": "https://www.bbc.co.uk/news/articles/c3lyyerrvewqo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "The US president's rationale for the attack will be tested in the weeks ahead, writes Washington correspondent Daniel Bush.",
-    "published": "2026-12-28T18:15:46+00:00",
-    "outlets": 1,
-    "score": 1.195
-   },
-   {
-    "id": "cuba-warns-u-s-it-will-respond-forcefully-to-further-attacks",
-    "title": "Cuba warns U.S. it \"will respond forcefully\" to further attacks",
-    "link": "https://www.cbsnews.com/news/cuba-us-strike-respond-forcefully-further-strikes/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Cuba's prime minister said Monday the country \"will respond forcefully\" to any further strikes after U.S. attack",
-    "published": "2026-12-28T19:22:11+00:00",
-    "outlets": 1,
-    "score": 0.614
-   },
-   {
-    "id": "freedom-people-in-miami-s-little-havana-celebrate-us-strike",
-    "title": "'Freedom': People in Miami's Little Havana celebrate US strike on Cuba",
-    "link": "https://www.bbc.co.uk/news/videos/cjg44596rw00o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Crowds gathered overnight in Miami's Little Havana neighbourhood.",
-    "published": "2026-12-28T14:45:48+00:00",
-    "outlets": 1,
-    "score": 0.532
-   },
-   {
-    "id": "minnesota-dhs-employee-sues-says-she-was-investigated-over-f",
-    "title": "Minnesota DHS employee sues, says she was investigated over fraud concerns",
-    "link": "https://www.cbsnews.com/news/minnesota-dhs-whistleblower-faye-bernstein-lawsuit-retaliation/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Faye Bernstein says she began raising concerns about fraud at the Minnesota Department of Human Services in 2019 and was retaliated against. Her lawsuit became public over the weekend.",
-    "published": "2026-12-28T19:09:39+00:00",
-    "outlets": 1,
-    "score": 0.491
-   },
-   {
-    "id": "democrat-schumer-and-other-leading-us-lawmakers-criticise-cu",
-    "title": "Democrat Schumer and other leading US lawmakers criticise Cuba strikes",
+    "id": "democrats-push-war-powers-measure-after-trump-s-strikes-on-c",
+    "title": "Democrats push war powers measure after Trump's strikes on Cuba",
     "link": "https://www.bbc.co.uk/news/articles/cwe99ne5gngdo?at_medium=RSS&at_campaign=rss",
     "source": "BBC US & Canada",
     "topic": "U.S.",
-    "summary": "Schumer, who will soon be Senate Majority Leader, said that lawmakers were not given a briefing on the plans for - and reasons behind - the attack.",
-    "published": "2026-12-28T18:31:32+00:00",
+    "summary": "Top Democrats say they are unsatisfied with the Trump administration's justification for the strikes and threatened to curb military funding.",
+    "published": "2026-12-29T01:41:10+00:00",
     "outlets": 1,
-    "score": 0.49
-   }
-  ],
-  "Politics": [
+    "score": 0.496
+   },
    {
-    "id": "trump-claims-new-and-deadly-threat-led-to-u-s-strikes-on-cub",
-    "title": "Trump claims \"new and deadly threat\" led to U.S. strikes on Cuba",
-    "link": "https://www.cbsnews.com/live-updates/cuba-trump-us-military-strikes-havana/",
+    "id": "maps-show-where-nor-easter-could-cause-holiday-travel-headac",
+    "title": "Maps show where nor'easter could cause holiday travel headache",
+    "link": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
     "source": "CBS News",
-    "topic": "Politics",
-    "summary": "President Trump announced Monday that predawn military airstrikes had been launched in Cuba, destroying a military facility and a naval shipyard.",
-    "published": "2026-12-28T19:51:30+00:00",
+    "topic": "U.S.",
+    "summary": "At least three people have been killed by downed trees in the mid-Atlantic and Northeast.",
+    "published": "2026-12-29T01:15:33+00:00",
     "outlets": 1,
-    "score": 1.195
-   },
-   {
-    "id": "will-strikes-on-cuba-pressure-the-new-congress-to-reassert-i",
-    "title": "Will strikes on Cuba pressure the new Congress to reassert its power over war?",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6094055/will-strikes-on-cuba-pressure-the-new-congress-to-reassert-its-power-over-war",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "The Constitution gives Congress the authority to declare war. But it has often been hesitant to rein in presidents who expand their powers as \"commander in chief.\" A new congress could…",
-    "published": "2026-12-28T19:30:58+00:00",
-    "outlets": 1,
-    "score": 0.979
-   },
-   {
-    "id": "what-we-know-so-far-about-us-attack-on-cuba",
-    "title": "What we know so far about US attack on Cuba",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66p2x3lzeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Politics",
-    "summary": "Trump says the US struck a naval facility in Havana after days of speculation that military action would be launched.",
-    "published": "2026-12-28T16:36:02+00:00",
-    "outlets": 1,
-    "score": 0.579
-   },
-   {
-    "id": "world-leaders-react-to-u-s-attack-on-cuba-predominantly-with",
-    "title": "World leaders react to U.S. attack on Cuba, predominantly with condemnation",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6093984/world-react-us-attack-cuba",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "From U.S. ally France, to regional powers Mexico and Brazil, international condemnation was swift after the U.S. launched \"a precision strike\" against Cuba overnight.",
-    "published": "2026-12-28T15:00:24+00:00",
-    "outlets": 1,
-    "score": 0.539
-   },
-   {
-    "id": "cuban-americans-in-miami-hail-trump-and-celebrate-us-strikes",
-    "title": "Cuban Americans in Miami hail Trump and celebrate US strikes on the island",
-    "link": "https://www.theguardian.com/us-news/2026/dec/28/cuban-americans-miami-strike-reaction",
-    "source": "The Guardian",
-    "topic": "Politics",
-    "summary": "Hundreds of Cuban Americans in Miami take to the streets with Trump banners and chants to celebrate the US attack Why has the US attacked Cuba, and what might happen next? US attacks Cuba…",
-    "published": "2026-12-28T18:20:10+00:00",
-    "outlets": 2,
-    "score": 0.487
-   },
-   {
-    "id": "singapore-charges-megaspeed-for-alleged-transfers-of-nvidia",
-    "title": "Singapore charges Megaspeed for alleged transfers of Nvidia AI chips",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6092782/singapore-charges-megaspeed-for-alleged-transfers-of-nvidia-ai-chips",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Singapore brings criminal charges against Megaspeed, a Singapore-based data center company at the center of the Nvidia scandal.",
-    "published": "2026-12-28T11:48:20+00:00",
-    "outlets": 1,
-    "score": 0.456
+    "score": 0.395
    }
   ],
-  "Tech": [
+  "Local": [
    {
-    "id": "scientists-turned-fish-cells-into-lasers",
-    "title": "Scientists turned fish cells into lasers",
-    "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
-    "published": "2026-12-28T19:35:02+00:00",
-    "outlets": 1,
-    "score": 0.982
+    "id": "craig-baldwin-san-francisco-s-beloved-underground-filmmaker",
+    "title": "Craig Baldwin, San Francisco’s Beloved Underground Filmmaker, Dies at 74",
+    "link": "https://ww2.kqed.org/news/2026/12/28/craig-baldwin-san-franciscos-beloved-underground-filmmaker-dies-at-74/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Baldwin was known for his eccentric, anti-capitalist collages, assembled out of archival clips.",
+    "published": "2026-12-28T23:40:48+00:00",
+    "outlets": 2,
+    "score": 1.14
    },
    {
-    "id": "the-apple-watch-series-12-is-back-to-its-best-price-ahead-of",
-    "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-    "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and…",
-    "published": "2026-12-28T17:16:06+00:00",
-    "outlets": 1,
-    "score": 0.875
+    "id": "shooting-at-northern-california-sikh-temple-leaves-6-hospita",
+    "title": "Shooting at Northern California Sikh Temple Leaves 6 Hospitalized",
+    "link": "https://ww2.kqed.org/news/2026/12/28/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Authorities detained one person after the shooting near Stockton. The severity of the victims’ injuries was not immediately clear.",
+    "published": "2026-12-29T02:38:49+00:00",
+    "outlets": 2,
+    "score": 0.89
    },
    {
-    "id": "why-zombie-ant-corpses-linger-longer",
-    "title": "Why zombie-ant corpses linger longer",
-    "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
-    "published": "2026-12-28T17:05:07+00:00",
+    "id": "bay-area-storms-bring-potentially-damaging-winds-heavy-rain",
+    "title": "Bay Area Storms Bring Potentially Damaging Winds, Heavy Rain and Tahoe Blizzard Warning",
+    "link": "https://ww2.kqed.org/news/2026/12/28/bay-area-storms-bring-potentially-damaging-winds-heavy-rain-and-tahoe-blizzard-warning/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Officials deploy emergency crews as power outages and hazardous mountain travel raise safety concerns.",
+    "published": "2026-12-28T20:52:55+00:00",
     "outlets": 1,
-    "score": 0.598
+    "score": 0.511
    },
    {
-    "id": "springer-nature-s-websites-have-been-offline-for-days-after",
-    "title": "Springer Nature’s websites have been offline for days after a cyberattack",
-    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports.…",
-    "published": "2026-12-28T16:19:35+00:00",
+    "id": "new-law-aims-to-protect-californians-from-an-ai-doom-loop-he",
+    "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How",
+    "link": "https://ww2.kqed.org/news/2026/12/28/new-law-aims-to-protect-californians-from-an-ai-doom-loop-heres-how/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "State regulators have been discussing special electrical rates and rules for data centers since April. A new law forces them to wrap it up.",
+    "published": "2026-12-28T19:00:00+00:00",
     "outlets": 1,
-    "score": 0.576
+    "score": 0.355
    },
    {
-    "id": "trump-refuses-to-sign-tougher-ai-export-control-bill-but-wil",
-    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
-    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
-    "source": "The Verge",
-    "topic": "Tech",
-    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth…",
-    "published": "2026-12-28T15:13:10+00:00",
+    "id": "us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomati",
+    "title": "US Strikes Cuba in a Major Escalation Leading to a Diplomatic Rupture",
+    "link": "https://ww2.kqed.org/news/2026/12/28/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The airstrikes launched Monday morning have caused the most dramatic rupture in relations between the two countries in decades.",
+    "published": "2026-12-28T16:53:43+00:00",
     "outlets": 1,
-    "score": 0.416
+    "score": 0.217
    },
    {
-    "id": "big-scientific-publisher-down-for-five-days-due-to-cybersecu",
-    "title": "Big scientific publisher down for five days due to cybersecurity incident",
-    "link": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
-    "source": "Ars Technica",
-    "topic": "Tech",
-    "summary": "So far, no details on what's gone wrong, or schedule for restoring access.",
-    "published": "2026-12-28T15:13:05+00:00",
+    "id": "us-launches-airstrikes-on-cuba-after-warnings-from-federal-l",
+    "title": "US Launches Airstrikes on Cuba After Warnings From Federal Lawmakers in California, Beyond",
+    "link": "https://ww2.kqed.org/news/2026/12/28/us-launches-airstrikes-on-cuba-after-warnings-from-federal-lawmakers-in-california-beyond/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "President Donald Trump wrote on social media that the airstrikes were to \"eliminate\" Cuba's offensive drone and missile program.",
+    "published": "2026-12-28T14:49:24+00:00",
     "outlets": 1,
-    "score": 0.416
+    "score": 0.168
+   }
+  ],
+  "World": [
+   {
+    "id": "cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+    "title": "Cubans in Florida rejoice, see glimmer of hope in US strike",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6094113/cubans-in-florida-rejoice-see-glimmer-of-hope-in-us-strike",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "Hundreds of Cubans gathered in the streets of Little Havana in Miami to celebrate the U.S. attack on a military installation in Cuba. Many in the diaspora have long despaired that the U.S.…",
+    "published": "2026-12-28T23:12:47+00:00",
+    "outlets": 1,
+    "score": 1.082
+   },
+   {
+    "id": "how-berlin-is-trying-to-get-ahead-of-new-year-s-eve-firework",
+    "title": "How Berlin is trying to get ahead of New Year's Eve fireworks accidents",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6087803/how-berlin-is-trying-to-get-ahead-of-new-years-eve-fireworks-accidents",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "New Year's Eve in Berlin descends into explosive chaos every year. Emergency responders are calling for a fireworks ban, and a hospital has launched a program to educate kids about…",
+    "published": "2026-12-29T00:44:56+00:00",
+    "outlets": 1,
+    "score": 0.899
+   },
+   {
+    "id": "hasina-s-foiled-homecoming-tests-india-s-gamble-on-banglades",
+    "title": "Hasina's foiled homecoming tests India's gamble on Bangladesh",
+    "link": "https://www.bbc.co.uk/news/articles/c68jj8vmkvpko?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "Hasina’s failed homecoming exposes India’s risky bet on the Awami League and strains ties with Dhaka.",
+    "published": "2026-12-29T00:02:30+00:00",
+    "outlets": 1,
+    "score": 0.868
+   },
+   {
+    "id": "cuba-vows-defiance-after-u-s-military-strikes",
+    "title": "Cuba vows defiance after U.S. military strikes",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6093887/cuba-vows-defiance-after-u-s-military-strikes",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "The U.S. military struck a Cuban navy shipyard in what President Trump has called \"precision strikes\" to destroy Cuba's offensive. Cuban denies it has any offensive military capability or…",
+    "published": "2026-12-28T21:59:07+00:00",
+    "outlets": 1,
+    "score": 0.702
+   },
+   {
+    "id": "it-s-bombs-not-thunder-cubans-at-home-and-abroad-react",
+    "title": "'It's bombs, not thunder': Cubans at home and abroad react",
+    "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
+    "published": "2026-12-28T20:14:24+00:00",
+    "outlets": 1,
+    "score": 0.643
+   },
+   {
+    "id": "it-never-ended-former-imperial-powers-accused-of-perpetuati",
+    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
+    "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
+    "source": "The Guardian",
+    "topic": "World",
+    "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through…",
+    "published": "2026-12-28T13:00:20+00:00",
+    "outlets": 1,
+    "score": 0.55
+   }
+  ],
+  "Sports": [
+   {
+    "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
+    "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "The full schedule for the 2026-27 college football bowl season",
+    "published": "2026-12-29T01:39:57+00:00",
+    "outlets": 1,
+    "score": 0.941
+   },
+   {
+    "id": "stokesian-sonny-shows-he-can-handle-the-heat",
+    "title": "Stokesian Sonny shows he can handle the heat",
+    "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
+    "published": "2026-12-28T19:06:37+00:00",
+    "outlets": 1,
+    "score": 0.678
+   },
+   {
+    "id": "best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants",
+    "title": "Best Kalshi promo code CBSSPORTS55: Claim $55 bonus for Giants vs. Lions, Monday Night Football NFL Week 16",
+    "link": "https://www.cbssports.com/prediction/news/best-kalshi-promo-code-cbssports55-claim-55-bonus-for-giants-vs-lions-monday-night-football-nfl-week-16/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "New Kalshi users can get a $55 bonus after making $25+ in trades on Monday Night Football",
+    "published": "2026-12-29T00:36:34+00:00",
+    "outlets": 1,
+    "score": 0.616
+   },
+   {
+    "id": "second-seed-van-veen-out-after-superb-gurney-comeback",
+    "title": "Second seed Van Veen out after superb Gurney comeback",
+    "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Sport",
+    "topic": "Sports",
+    "summary": "Second seed Gian van Veen is out of the PDC World Championship after a stunning comeback by 31st seed Daryl Gurney.",
+    "published": "2026-12-28T23:10:35+00:00",
+    "outlets": 1,
+    "score": 0.573
+   },
+   {
+    "id": "week-16-nfl-betting-promos-get-almost-4-000-in-bonuses-from",
+    "title": "Week 16 NFL betting promos: Get almost $4,000 in bonuses from betting apps, sportsbooks for Lions-Giants, MNF",
+    "link": "https://www.cbssports.com/betting/news/week-16-nfl-betting-promos-get-almost-4000-in-bonuses-from-betting-apps-sportsbooks-for-lions-giants-mnf/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "Top Week 16 NFL betting apps include DraftKings, FanDuel, BetMGM, bet365, Caesars, Fanatics Sportsbook and Hard Rock Bet",
+    "published": "2026-12-29T00:28:49+00:00",
+    "outlets": 1,
+    "score": 0.467
+   },
+   {
+    "id": "lions-vs-giants-props-monday-night-football-same-game-parlay",
+    "title": "Lions vs. Giants props: 'Monday Night Football' same-game parlay picks, best bets from SportsLine AI",
+    "link": "https://www.cbssports.com/betting/news/lions-giants-player-props-monday-night-football-week-16-same-game-parlay-picks-best-bets/",
+    "source": "CBS Sports",
+    "topic": "Sports",
+    "summary": "SportsLine's machine-learning AI reveals its 'Monday Night Football' player props for New York vs. Detroit in Week 16",
+    "published": "2026-12-29T00:19:19+00:00",
+    "outlets": 1,
+    "score": 0.375
    }
   ],
   "Entertainment": [
    {
-    "id": "sony-takes-down-demon-slayer-ai-generated-fan-movie-due-to-c",
-    "title": "Sony Takes Down ‘Demon Slayer’ AI-Generated Fan Movie Due to Copyright Infringement",
-    "link": "https://variety.com/2026/film/news/sony-takes-down-demon-slayer-ai-fan-movie-1236985222/",
+    "id": "david-ellison-praises-record-breaking-harry-potter-hbo-premi",
+    "title": "David Ellison Praises Record-Breaking ‘Harry Potter’ HBO Premiere: It’s a ‘Testament’ to ‘the Enduring Magic’ of J.K. Rowling’s World",
+    "link": "https://variety.com/2026/tv/news/david-ellison-harry-potter-record-breaking-hbo-premiere-1236985405/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Sony Music Entertainment Japan pulled down a viral 103-minute AI “Demon Slayer” movie, which the creator said took five days and roughly $2,000 worth of credits to make. The film, which…",
-    "published": "2026-12-28T19:34:01+00:00",
+    "summary": "Skydance Chairman and CEO David Ellison is applauding the record-breaking viewership HBO’s “Harry Potter” series amassed after its first two episodes premiered on Christmas Day.…",
+    "published": "2026-12-29T01:33:36+00:00",
     "outlets": 1,
-    "score": 0.982
+    "score": 0.936
    },
    {
-    "id": "mariah-carey-s-all-i-want-for-christmas-leads-a-record-49-ho",
-    "title": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
-    "link": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211/",
+    "id": "neon-s-jeff-deutchman-to-exit-studio-after-nearly-a-decade",
+    "title": "Neon’s Jeff Deutchman to Exit Studio After Nearly a Decade",
+    "link": "https://variety.com/2026/film/news/neons-jeff-deutchman-exit-president-acquisition-development-1236985393/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the Billboard Hot 100 are holiday-themed, led, of course, by…",
-    "published": "2026-12-28T18:50:12+00:00",
+    "summary": "Jeff Deutchman, president of acquisition, production and development at Neon, is set to step down from his role at the end of the year after almost a decade at the studio, Variety has…",
+    "published": "2026-12-29T01:18:31+00:00",
     "outlets": 1,
-    "score": 0.653
+    "score": 0.638
    },
    {
-    "id": "amy-poehler-s-peacock-comedy-dig-renewed-for-season-2",
-    "title": "Amy Poehler’s Peacock Comedy ‘Dig’ Renewed for Season 2",
-    "link": "https://variety.com/2026/tv/news/amy-poehler-dig-renewed-season-2-peacock-comedy-1236984914/",
+    "id": "portuguese-glam-rock-comedy-hell-s-ravine-boarded-by-cappu-f",
+    "title": "Portuguese Glam-Rock Comedy ‘Hell’s Ravine’ Boarded by Cappu Films for International Sales (EXCLUSIVE)",
+    "link": "https://variety.com/2026/film/news/portuguese-glam-rock-comedy-hells-ravine-cappu-films-1236984922/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Peacock is set to unearth a second season of the Amy Poehler comedy “Dig.” The streamer announced Monday that it had ordered another 10-episode season of the show, which Poehler co-created…",
-    "published": "2026-12-28T18:00:00+00:00",
+    "summary": "“Hell’s Ravine,” a Portuguese comedy about a glam-rock band betting everything on one big music video, has been boarded for international sales by Hong Kong-based Cappu Films. The film…",
+    "published": "2026-12-29T01:00:00+00:00",
     "outlets": 1,
-    "score": 0.478
+    "score": 0.479
    },
    {
     "id": "more-than-20-killed-in-crush-at-cameroon-stadium-before-tiak",
@@ -529,15 +665,15 @@
     "score": 0.387
    },
    {
-    "id": "avengers-doomsday-directors-added-those-dinosaurs-to-post-c",
-    "title": "‘Avengers: Doomsday’ Directors Added ‘Those Dinosaurs’ to Post-Credits Scene to Make It Clear That ‘Secret Wars’ Will Be ‘Completely Unexpected’",
-    "link": "https://variety.com/2026/film/news/avengers-doomsday-dinosaurs-post-credits-scene-1236985128/",
+    "id": "the-further-mis-adventures-of-cliff-booth-villain-matt-groo",
+    "title": "‘The Further Mis-Adventures of Cliff Booth’ Villain Matt Groove on His ‘Epic’ Brawl With Brad Pitt That Took 3 Weeks to Film: ‘Those Were All Real Reactions’",
+    "link": "https://variety.com/2026/film/news/cliff-booth-matt-groove-brad-pitt-bar-brawl-1236985317/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "SPOILER ALERT: This article contains spoilers for “Avengers: Doomsday,” now playing in theaters. “Avengers: Doomsday” co-director Joe Russo is explaining that shocking post-credits scene…",
-    "published": "2026-12-28T16:34:33+00:00",
+    "summary": "SPOILER ALERT: This article contains major spoilers for “The Further Mis-Adventures of Cliff Booth” now streaming on Netflix. If anyone knows how to create a great movie villain, it’s…",
+    "published": "2026-12-29T00:09:01+00:00",
     "outlets": 1,
-    "score": 0.36
+    "score": 0.371
    },
    {
     "id": "ruth-jones-rules-out-return-of-gavin-and-stacey-to-screens",
@@ -551,140 +687,140 @@
     "score": 0.35
    }
   ],
-  "Sports": [
+  "Health": [
    {
-    "id": "college-football-transfer-portal-window-extended-in-2027-to",
-    "title": "College football transfer portal window extended in 2027 to comply with Protect College Sports Act",
-    "link": "https://www.cbssports.com/college-football/news/college-football-transfer-portal-window-extended-2027-protect-college-sports-act/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Prepare for the wild, wild west in college football's form of no-holds-barred free agency this cycle, with the window now extended by two weeks",
-    "published": "2026-12-28T19:25:45+00:00",
+    "id": "new-blood-test-can-detect-changes-associated-with-alzheimer",
+    "title": "New blood test can detect changes associated with Alzheimer's disease",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6019546-e1/new-blood-test-can-detect-changes-associated-with-alzheimers-disease",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "Brain changes associated with Alzheimer's disease can be detected by a new type of blood test -- and a growing number of patients are asking their doctors about it.",
+    "published": "2026-12-28T22:04:32+00:00",
     "outlets": 1,
-    "score": 0.975
+    "score": 0.787
    },
    {
-    "id": "stokesian-sonny-shows-he-can-handle-the-heat",
-    "title": "Stokesian Sonny shows he can handle the heat",
-    "link": "https://www.bbc.co.uk/sport/cricket/articles/c61kkmd94lmmo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "As England toiled on day three of the second Test against South Africa, Sonny Baker showed he can handle the heat, writes Stephan Shemilt.",
-    "published": "2026-12-28T19:06:37+00:00",
+    "id": "doctors-describe-their-own-distress-trying-to-treat-immigran",
+    "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and…",
+    "published": "2026-12-28T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.959
+    "score": 0.297
    },
    {
-    "id": "lions-vs-giants-prediction-can-new-york-s-banged-up-defense",
-    "title": "Lions vs. Giants prediction: Can New York's banged-up defense slow down high-powered Detroit",
-    "link": "https://www.cbssports.com/nfl/news/lions-vs-giants-prediction-odds-how-to-watch-mnf/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Detroit fights to stay in the NFC North hunt despite a rash of injuries, while New York puts its NFC East lead on the line at Ford Field",
-    "published": "2026-12-28T19:21:53+00:00",
+    "id": "lost-your-mojo-take-inspiration-from-these-resolute-humans-w",
+    "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
+    "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps…",
+    "published": "2026-12-28T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.67
+    "score": 0.226
    },
    {
-    "id": "horner-in-the-running-to-be-ferrari-team-boss",
-    "title": "Horner in the running to be Ferrari team boss",
-    "link": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Ferrari approach Red Bull Racing's former team principal Christian Horner about their vacant role.",
-    "published": "2026-12-28T16:25:32+00:00",
+    "id": "could-glp-1s-be-a-longevity-drug-or-is-the-hype-ahead-of-the",
+    "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
+    "link": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic…",
+    "published": "2026-12-28T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.579
+    "score": 0.183
    },
    {
-    "id": "tiger-woods-noncommittal-about-pga-tour-s-future-at-riviera",
-    "title": "Tiger Woods noncommittal about PGA Tour's future at Riviera amid reports of Genesis Invitational move",
-    "link": "https://www.cbssports.com/golf/news/tiger-woods-pga-tour-riviera-genesis-invitational/",
-    "source": "CBS Sports",
-    "topic": "Sports",
-    "summary": "Riviera's place on the PGA Tour schedule beyond 2027 is unclear, and even Woods sounds unsure of what the future holds",
-    "published": "2026-12-28T19:06:49+00:00",
+    "id": "the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-gov",
+    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+    "published": "2026-12-27T19:07:38+00:00",
     "outlets": 1,
-    "score": 0.505
+    "score": 0.125
    },
    {
-    "id": "anderson-through-but-self-s-dream-run-ends",
-    "title": "Anderson through but Self's dream run ends",
-    "link": "https://www.bbc.co.uk/sport/darts/articles/crwyywd0p0d7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Teenager Archie Self's dream run at the PDC World Championship is over after a 4-2 defeat by Andrew Gilding, but Gary Anderson is through.",
-    "published": "2026-12-28T16:22:33+00:00",
+    "id": "dementia-symptoms-can-cause-a-psychiatric-crisis-healthcare",
+    "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
+    "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
+    "source": "NPR Health",
+    "topic": "Health",
+    "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
+    "published": "2026-12-27T12:00:00+00:00",
     "outlets": 1,
-    "score": 0.44
+    "score": 0.108
    }
   ],
-  "Local": [
+  "Tech": [
    {
-    "id": "new-law-aims-to-protect-californians-from-an-ai-doom-loop-he",
-    "title": "New Law Aims to Protect Californians from an AI Doom Loop. Here’s How",
-    "link": "https://ww2.kqed.org/news/2026/12/28/new-law-aims-to-protect-californians-from-an-ai-doom-loop-heres-how/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "State regulators have been discussing special electrical rates and rules for data centers since April. A new law forces them to wrap it up.",
-    "published": "2026-12-28T19:00:00+00:00",
+    "id": "trump-s-attempts-to-prop-up-coal-aren-t-working",
+    "title": "Trump's attempts to prop up coal aren't working",
+    "link": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+    "published": "2026-12-28T21:06:04+00:00",
     "outlets": 1,
-    "score": 0.954
+    "score": 0.749
    },
    {
-    "id": "shooting-at-northern-california-sikh-temple-leaves-6-hospita",
-    "title": "Shooting at Northern California Sikh Temple Leaves 6 Hospitalized",
-    "link": "https://ww2.kqed.org/news/2026/12/28/shooting-at-northern-california-sikh-temple-leaves-6-hospitalized/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Authorities detained one person after the shooting near Stockton. The severity of the victims’ injuries was not immediately clear.",
-    "published": "2026-12-28T17:25:06+00:00",
+    "id": "scientists-turned-fish-cells-into-lasers",
+    "title": "Scientists turned fish cells into lasers",
+    "link": "https://arstechnica.com/science/2026/12/scientists-turned-fish-cells-into-lasers/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "No word on whether the fish were ill-tempered, before or after the lasers.",
+    "published": "2026-12-28T19:35:02+00:00",
     "outlets": 1,
-    "score": 0.608
+    "score": 0.623
    },
    {
-    "id": "us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomati",
-    "title": "US Strikes Cuba in a Major Escalation Leading to a Diplomatic Rupture",
-    "link": "https://ww2.kqed.org/news/2026/12/28/us-strikes-cuba-in-a-major-escalation-leading-to-a-diplomatic-rupture/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The airstrikes launched Monday morning have caused the most dramatic rupture in relations between the two countries in decades.",
-    "published": "2026-12-28T16:53:43+00:00",
+    "id": "the-apple-watch-series-12-is-back-to-its-best-price-ahead-of",
+    "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+    "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and…",
+    "published": "2026-12-28T17:16:06+00:00",
     "outlets": 1,
-    "score": 0.452
+    "score": 0.619
    },
    {
-    "id": "us-launches-airstrikes-on-cuba-after-warnings-from-federal-l",
-    "title": "US Launches Airstrikes on Cuba After Warnings From Federal Lawmakers in California, Beyond",
-    "link": "https://ww2.kqed.org/news/2026/12/28/us-launches-airstrikes-on-cuba-after-warnings-from-federal-lawmakers-in-california-beyond/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "President Donald Trump wrote on social media that the airstrikes were to \"eliminate\" Cuba's offensive drone and missile program.",
-    "published": "2026-12-28T14:49:24+00:00",
+    "id": "springer-nature-s-websites-have-been-offline-for-days-after",
+    "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+    "link": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports.…",
+    "published": "2026-12-28T16:19:35+00:00",
     "outlets": 1,
-    "score": 0.329
+    "score": 0.407
    },
    {
-    "id": "the-photos-that-captured-the-bay-area-in-2026",
-    "title": "The Photos That Captured the Bay Area in 2026",
-    "link": "https://ww2.kqed.org/news/2026/12/28/kqeds-2026-in-photos/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "From king tides to championship celebrations, see the Bay Area's defining moments of 2026 in photos.",
-    "published": "2026-12-28T12:00:00+00:00",
+    "id": "why-zombie-ant-corpses-linger-longer",
+    "title": "Why zombie-ant corpses linger longer",
+    "link": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+    "source": "Ars Technica",
+    "topic": "Tech",
+    "summary": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+    "published": "2026-12-28T17:05:07+00:00",
     "outlets": 1,
-    "score": 0.24
+    "score": 0.323
    },
    {
-    "id": "kid-friendly-noon-year-s-eve-events-happening-throughout-the",
-    "title": "Kid-Friendly “Noon Year’s Eve” Events Happening Throughout the Bay Area (Including Free Options)",
-    "link": "https://ww2.kqed.org/news/2026/12/28/new-years-eve-events-for-kids-san-francisco-bay-area-daytime-nye-dec-31-ball-drop-2026-noonyearseve/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Little ones too little for NYE revelry? Ring in 2027 with these daytime events featuring balloon drops, Snoopy and exploding ping pong balls instead.",
-    "published": "2026-12-28T12:00:00+00:00",
+    "id": "trump-refuses-to-sign-tougher-ai-export-control-bill-but-wil",
+    "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+    "link": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "President Donald Trump says he won't sign an export control bill limiting China's access to advanced AI chips, but will allow it to become law, as reported earlier by CNBC. In a Truth…",
+    "published": "2026-12-28T15:13:10+00:00",
     "outlets": 1,
-    "score": 0.207
+    "score": 0.294
    }
   ],
   "Finance": [
@@ -697,18 +833,7 @@
     "summary": "A record-breaking stock rally, tumultuous AI trade, oil disruptions and a reversal in monetary policy shaped a year that tested investor risk appetite in 2026.",
     "published": "2026-12-28T17:31:11+00:00",
     "outlets": 1,
-    "score": 0.886
-   },
-   {
-    "id": "stock-market-sinks-after-u-s-airstrikes-against-cuba",
-    "title": "Stock market sinks after U.S. airstrikes against Cuba",
-    "link": "https://www.cbsnews.com/news/stock-market-today-cuba-strikes-chip-stocks/",
-    "source": "CBS News",
-    "topic": "Finance",
-    "summary": "Market reaction is muted compared with the start of the Iran war, with one analyst citing the \"absence of energy supply risk.\"",
-    "published": "2026-12-28T19:31:14+00:00",
-    "outlets": 1,
-    "score": 0.81
+    "score": 0.626
    },
    {
     "id": "the-federal-reserve-is-the-most-dangerous-enemy-of-the-u-s-t",
@@ -719,143 +844,7 @@
     "summary": "\"The Federal Reserve, not China, Russia, or anyone else, is our Country's biggest and most dangerous enemy\": Trump",
     "published": "2026-12-28T14:33:25+00:00",
     "outlets": 1,
-    "score": 0.527
-   }
-  ],
-  "World": [
-   {
-    "id": "it-never-ended-former-imperial-powers-accused-of-perpetuati",
-    "title": "‘It never ended’: former imperial powers accused of perpetuating colonialism",
-    "link": "https://www.theguardian.com/news/2026/dec/28/former-imperial-powers-accused-perpetuating-colonialism",
-    "source": "The Guardian",
-    "topic": "World",
-    "summary": "Ex-colonisers continue to benefit from international debt system that subjugates poorer counties, new book argues Colonialism did not end with independence but has been perpetuated through…",
-    "published": "2026-12-28T13:00:20+00:00",
-    "outlets": 1,
-    "score": 0.778
-   },
-   {
-    "id": "it-s-bombs-not-thunder-cubans-at-home-and-abroad-react",
-    "title": "'It's bombs, not thunder': Cubans at home and abroad react",
-    "link": "https://www.bbc.co.uk/news/articles/ckn88ye6e4v5o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "The Cuban government told its citizens to prepare for a possible US attack for years, but when it came, official reaction was slow.",
-    "published": "2026-12-28T16:53:59+00:00",
-    "outlets": 1,
-    "score": 0.77
-   },
-   {
-    "id": "ousted-pm-sheikh-hasina-vows-to-try-again-after-failed-attem",
-    "title": "Ousted PM Sheikh Hasina vows to try again after failed attempt to return to Bangladesh",
-    "link": "https://www.bbc.co.uk/news/articles/cm755z9y31plo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Despite facing a death sentence, the 79-year-old leader has said she wants to return from exile.",
-    "published": "2026-12-28T10:58:53+00:00",
-    "outlets": 1,
-    "score": 0.639
-   },
-   {
-    "id": "photos-see-the-aftermath-and-reaction-to-u-s-strikes-on-cuba",
-    "title": "Photos: See the aftermath and reaction to U.S. strikes on Cuba",
-    "link": "https://www.npr.org/2026/12/28/g-s1-161324/photos-see-aftermath-reaction-us-strikes-cuba",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "President Trump said the U.S. military attacked and destroyed a Cuban drone facility and naval shipyard at the port of Havana.",
-    "published": "2026-12-28T16:42:44+00:00",
-    "outlets": 1,
-    "score": 0.587
-   },
-   {
-    "id": "macron-and-un-say-us-strikes-on-cuba-violated-international",
-    "title": "Macron and UN say US strikes on Cuba violated international law",
-    "link": "https://www.bbc.co.uk/news/articles/ckeddn7gq3d1o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Countries including Germany, the UK and Canada have also raised concerns after the US attacked a military base in Havana.",
-    "published": "2026-12-28T19:39:18+00:00",
-    "outlets": 1,
-    "score": 0.545
-   },
-   {
-    "id": "trump-says-he-will-not-sign-bill-that-puts-tight-limits-on-a",
-    "title": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "link": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Donald Trump said the bill would damage the US relationship with China, but that he would still allow it to move forward without his signature.",
-    "published": "2026-12-28T08:29:23+00:00",
-    "outlets": 1,
-    "score": 0.506
-   }
-  ],
-  "Health": [
-   {
-    "id": "doctors-describe-their-own-distress-trying-to-treat-immigran",
-    "title": "Doctors describe their own distress trying to treat immigrant patients fearful of ICE",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6084175/ice-immigration-raids-denver-primary-care-doctors-moral-injury",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "ICE raids on immigrant communities have disrupted healthcare. A new study shows the secondary impact on their doctors, who feel distressed when they think they can't keep patients safe and…",
-    "published": "2026-12-28T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.608
-   },
-   {
-    "id": "lost-your-mojo-take-inspiration-from-these-resolute-humans-w",
-    "title": "Lost your mojo? Take inspiration from these resolute humans we profiled in 2026",
-    "link": "https://www.npr.org/2026/12/28/g-s1-156764/inspiration-profiles-global-health",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "This year we profiled people who are helping to make the world a better place — from a teenage boy who became a menstrual educator to a health worker who lost his salary but still keeps…",
-    "published": "2026-12-28T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.42
-   },
-   {
-    "id": "could-glp-1s-be-a-longevity-drug-or-is-the-hype-ahead-of-the",
-    "title": "Could GLP-1s be a longevity drug — or is the hype ahead of the science?",
-    "link": "https://www.npr.org/2026/12/28/nx-s1-6072199/glp1-longevity-drug-aging-disease",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "GLP-1s have been shown to combat obesity, diabetes, sleep apnea and heart disease. Some experts think they may also be the next anti-aging drug, even in people without these chronic…",
-    "published": "2026-12-28T10:00:00+00:00",
-    "outlets": 1,
-    "score": 0.32
-   },
-   {
-    "id": "alcohol-related-liver-disease-surges-in-over-60s-in-england",
-    "title": "Alcohol-related liver disease surges in over-60s in England, requiring more hospital care",
-    "link": "https://www.bbc.co.uk/news/articles/ckgee7gjp3j9o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Health",
-    "summary": "Treatment for the age group is up by more than a third since before the pandemic, according to new NHS analysis.",
-    "published": "2026-12-28T09:09:15+00:00",
-    "outlets": 1,
-    "score": 0.303
-   },
-   {
-    "id": "the-number-of-confirmed-ebola-cases-in-congo-tops-14-000-gov",
-    "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
-    "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
-    "published": "2026-12-27T19:07:38+00:00",
-    "outlets": 1,
-    "score": 0.149
-   },
-   {
-    "id": "dementia-symptoms-can-cause-a-psychiatric-crisis-healthcare",
-    "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
-    "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana",
-    "source": "NPR Health",
-    "topic": "Health",
-    "summary": "Dementia causes memory problems, but can also include psychiatric symptoms that endanger the patient or others. Healthcare systems aren't prepared to treat these complex, aging patients.",
-    "published": "2026-12-27T12:00:00+00:00",
-    "outlets": 1,
-    "score": 0.125
+    "score": 0.373
    }
   ],
   "Economy": [
@@ -868,7 +857,7 @@
     "summary": "NPR's A Martinez speaks with David Wessel of the Brookings Institution about his predictions for the health of the economy in 2027.",
     "published": "2026-12-28T09:50:07+00:00",
     "outlets": 1,
-    "score": 0.603
+    "score": 0.427
    },
    {
     "id": "i-m-not-a-size-10-your-rights-to-return-christmas-presents",
@@ -879,7 +868,7 @@
     "summary": "Consumers have various rights for returns, exchanges or refunds - but shops often go the extra mile at this time of year.",
     "published": "2026-12-28T09:25:52+00:00",
     "outlets": 1,
-    "score": 0.591
+    "score": 0.418
    },
    {
     "id": "a-look-at-the-u-s-economy-in-2026",
@@ -890,7 +879,7 @@
     "summary": "2026 was a year of low unemployment and high inflation. How did the U.S. economy stack up?",
     "published": "2026-12-28T09:49:46+00:00",
     "outlets": 1,
-    "score": 0.416
+    "score": 0.294
    },
    {
     "id": "the-price-of-oil-and-gas-saw-wild-fluctuations-in-2026",
@@ -924,30 +913,6 @@
     "published": "2026-12-27T19:16:26+00:00",
     "outlets": 1,
     "score": 0.149
-   }
-  ],
-  "Science": [
-   {
-    "id": "moon-rocket-moved-to-launch-pad-for-fueling-test",
-    "title": "Moon rocket moved to launch pad for fueling test",
-    "link": "https://www.cbsnews.com/news/nasa-moon-rocket-fueling-test/",
-    "source": "CBS News",
-    "topic": "Science",
-    "summary": "NASA will test redesigned seals in propellant feed lines that leaked during two earlier Artemis launches.",
-    "published": "2026-12-28T18:43:04+00:00",
-    "outlets": 1,
-    "score": 0.347
-   },
-   {
-    "id": "public-sector-workers-can-t-afford-pay-cuts-tuc-leader-warns",
-    "title": "Public sector workers can't afford pay cuts, TUC leader warns",
-    "link": "https://www.bbc.co.uk/news/articles/c9n77mk86jr7o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "Science",
-    "summary": "Paul Nowak told the BBC that the PM would fail to give employees promised \"breathing space\", unless he \"put more money on the pockets of working people\".",
-    "published": "2026-12-28T04:29:56+00:00",
-    "outlets": 1,
-    "score": 0.145
    }
   ]
  }
