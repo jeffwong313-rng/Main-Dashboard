@@ -1,7 +1,29 @@
 {
- "generated": "2026-12-31T22:48:17+00:00",
- "generatedLocal": "2026-12-31 14:48",
+ "generated": "2027-01-01T03:42:28+00:00",
+ "generatedLocal": "2026-12-31 19:42",
  "top": [
+  {
+   "id": "trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalati",
+   "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+   "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC Business",
+   "topic": "Economy",
+   "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+   "published": "2027-01-01T02:35:31+00:00",
+   "outlets": 4,
+   "score": 2.855
+  },
+  {
+   "id": "watch-fireworks-drones-and-bell-tolling-at-new-year-celebrat",
+   "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+   "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+   "published": "2026-12-31T22:01:34+00:00",
+   "outlets": 1,
+   "score": 1.272
+  },
   {
    "id": "trump-says-us-working-to-get-stranded-americans-out-of-cuba",
    "title": "Trump says US working to get stranded Americans out of Cuba",
@@ -11,40 +33,95 @@
    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
    "published": "2026-12-31T21:46:27+00:00",
    "outlets": 2,
-   "score": 1.251
+   "score": 1.206
   },
   {
-   "id": "watch-fireworks-drones-and-bell-tolling-at-new-year-celebrat",
-   "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-   "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
-   "published": "2026-12-31T22:01:34+00:00",
-   "outlets": 1,
-   "score": 1.25
-  },
-  {
-   "id": "trump-raises-u-s-tariffs-on-canadian-cars-and-auto-parts-to",
-   "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-   "link": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+   "id": "california-high-court-rejects-newsom-s-request-on-death-row",
+   "title": "California high court rejects Newsom's request on death row commutations",
+   "link": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
    "source": "CBS News",
-   "topic": "Economy",
-   "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
-   "published": "2026-12-31T22:46:12+00:00",
+   "topic": "U.S.",
+   "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
+   "published": "2027-01-01T03:29:00+00:00",
    "outlets": 1,
-   "score": 1.198
+   "score": 1.187
   },
   {
-   "id": "2026-was-the-year-that-ai-became-impossible-to-ignore",
-   "title": "2026 was the year that AI became impossible to ignore",
-   "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-   "source": "NPR Politics",
-   "topic": "Politics",
-   "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-   "published": "2026-12-31T17:31:03+00:00",
+   "id": "follow-live-ravens-bengals-locked-in-tight-contest",
+   "title": "Follow live: Ravens, Bengals locked in tight contest",
+   "link": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "null",
+   "published": "2027-01-01T03:32:28+00:00",
    "outlets": 1,
-   "score": 0.998
+   "score": 0.992
+  },
+  {
+   "id": "federal-planning-panel-approves-trump-s-d-c-golf-course-plan",
+   "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+   "source": "NPR National",
+   "topic": "U.S.",
+   "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+   "published": "2026-12-31T23:16:36+00:00",
+   "outlets": 1,
+   "score": 1.042
+  },
+  {
+   "id": "sri-ramakrishna-two-part-biopic-in-the-works-from-avijatrik",
+   "title": "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
+   "link": "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "The life of Sri Ramakrishna Paramahamsa, the 19th-century Bengali mystic whose followers carried his teachings well beyond India, is headed to the big screen in a two-part feature from…",
+   "published": "2027-01-01T02:30:00+00:00",
+   "outlets": 1,
+   "score": 0.941
+  },
+  {
+   "id": "with-anthony-davis-trade-to-warriors-official-wizards-will-c",
+   "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
+   "link": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
+   "source": "CBS Sports",
+   "topic": "Sports",
+   "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
+   "published": "2027-01-01T02:25:52+00:00",
+   "outlets": 1,
+   "score": 0.938
+  },
+  {
+   "id": "at-least-60-dead-after-avalanche-buries-kashmir-village",
+   "title": "At least 60 dead after avalanche buries Kashmir village",
+   "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World",
+   "topic": "World",
+   "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+   "published": "2027-01-01T01:43:18+00:00",
+   "outlets": 1,
+   "score": 0.905
+  },
+  {
+   "id": "have-tech-billionaires-waged-a-war-on-democracy",
+   "title": "Have Tech Billionaires Waged a ‘War on Democracy’?",
+   "link": "https://ww2.kqed.org/news/2026/12/31/have-tech-billionaires-waged-a-war-on-democracy/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Journalist Gil Durán warns that tech billionaires are attempting to overthrow American democracy. But will they succeed?",
+   "published": "2027-01-01T00:00:00+00:00",
+   "outlets": 1,
+   "score": 0.831
+  },
+  {
+   "id": "new-year-s-celebrations-ring-in-2027-around-the-world-see-th",
+   "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+   "link": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+   "source": "CBS News",
+   "topic": "U.S.",
+   "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
+   "published": "2027-01-01T03:15:00+00:00",
+   "outlets": 1,
+   "score": 0.809
   },
   {
    "id": "in-greece-efforts-grow-to-revive-the-craft-of-traditional-wo",
@@ -55,40 +132,7 @@
    "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive…",
    "published": "2026-12-31T17:24:51+00:00",
    "outlets": 1,
-   "score": 0.993
-  },
-  {
-   "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
-   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
-   "source": "CBS Sports",
-   "topic": "Sports",
-   "summary": "The full schedule for the 2026-27 college football bowl season",
-   "published": "2026-12-31T22:30:07+00:00",
-   "outlets": 1,
-   "score": 0.985
-  },
-  {
-   "id": "lawsuit-seeks-100-million-in-damages-for-mass-graves-at-no-k",
-   "title": "Lawsuit Seeks $100 Million in Damages for Mass Graves at ‘No-Kill’ Animal Rescue",
-   "link": "https://ww2.kqed.org/news/2026/12/31/lawsuit-seeks-100-million-in-damages-for-mass-graves-at-no-kill-animal-rescue/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "The class action lawsuit alleges Miranda’s Rescue in Humboldt County defrauded customers when it shot and killed dogs on its property.",
-   "published": "2026-12-31T22:28:48+00:00",
-   "outlets": 1,
-   "score": 0.984
-  },
-  {
-   "id": "suspect-arrested-after-argument-about-talking-in-movie-theat",
-   "title": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
-   "link": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "A man was arrested for attempted second-degree murder after an argument over talking loudly during a. Christmas Eve movie at the Alamo Drafthouse in Westminster, Colorado. According to the…",
-   "published": "2026-12-31T22:25:51+00:00",
-   "outlets": 1,
-   "score": 0.981
+   "score": 0.777
   },
   {
    "id": "stocks-had-a-volatile-ride-in-2026-will-things-change-in-the",
@@ -99,40 +143,29 @@
    "summary": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store…",
    "published": "2026-12-31T22:17:39+00:00",
    "outlets": 1,
-   "score": 0.975
+   "score": 0.763
   },
   {
-   "id": "the-toughest-year-for-cubans-bbc-reports-from-havana",
-   "title": "'The toughest year for Cubans' - BBC reports from Havana",
-   "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
+   "id": "energy-bills-rise-for-millions-as-new-price-cap-kicks-in",
+   "title": "Energy bills rise for millions as new price cap kicks in",
+   "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
    "topic": "World",
-   "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-   "published": "2026-12-31T21:09:02+00:00",
+   "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+   "published": "2027-01-01T00:03:35+00:00",
    "outlets": 1,
-   "score": 0.921
+   "score": 0.747
   },
   {
-   "id": "russia-and-ukraine-exchange-more-prisoners-as-new-year-cease",
-   "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-   "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-   "published": "2026-12-31T20:15:31+00:00",
-   "outlets": 3,
-   "score": 0.918
-  },
-  {
-   "id": "at-least-31-dead-and-dozens-missing-after-avalanche-buries-k",
-   "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-   "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC World",
-   "topic": "World",
-   "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-   "published": "2026-12-31T17:53:40+00:00",
+   "id": "a-federal-planning-panel-holds-a-new-year-s-eve-vote-on-trum",
+   "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+   "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+   "source": "NPR Politics",
+   "topic": "Politics",
+   "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+   "published": "2026-12-31T22:52:55+00:00",
    "outlets": 1,
-   "score": 0.912
+   "score": 0.704
   },
   {
    "id": "what-made-california-storms-bad-enough-to-postpone-the-rose",
@@ -143,7 +176,7 @@
    "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall…",
    "published": "2026-12-31T19:24:54+00:00",
    "outlets": 1,
-   "score": 0.844
+   "score": 0.661
   },
   {
    "id": "the-men-s-footballers-who-could-be-on-the-move-in-january",
@@ -154,18 +187,29 @@
    "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
    "published": "2026-12-31T19:07:30+00:00",
    "outlets": 1,
-   "score": 0.832
+   "score": 0.651
   },
   {
-   "id": "new-year-s-celebrations-ring-in-2027-around-the-world-see-th",
-   "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
-   "link": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-   "source": "CBS News",
-   "topic": "U.S.",
-   "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
-   "published": "2026-12-31T22:36:46+00:00",
+   "id": "sources-porzingis-to-forgo-nearly-20m-in-buyout-green-in-lim",
+   "title": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
+   "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
+   "published": "2027-01-01T02:30:35+00:00",
    "outlets": 1,
-   "score": 0.82
+   "score": 0.65
+  },
+  {
+   "id": "kiefer-sutherland-charged-with-battery-and-assault-by-l-a-ci",
+   "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+   "link": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/",
+   "source": "Variety",
+   "topic": "Entertainment",
+   "summary": "Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The…",
+   "published": "2027-01-01T01:17:36+00:00",
+   "outlets": 1,
+   "score": 0.611
   },
   {
    "id": "actor-sues-over-grand-theft-auto-6-character-s-resemblance-t",
@@ -176,40 +220,40 @@
    "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
    "published": "2026-12-31T17:09:13+00:00",
    "outlets": 1,
-   "score": 0.754
+   "score": 0.59
   },
   {
-   "id": "why-has-the-us-banned-chinese-cars",
-   "title": "Why has the US banned Chinese cars?",
-   "link": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Business",
-   "topic": "Economy",
-   "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-   "published": "2026-12-31T15:16:36+00:00",
-   "outlets": 1,
-   "score": 0.686
-  },
-  {
-   "id": "where-to-watch-texas-vs-wake-forest-tv-channel-kickoff-time",
-   "title": "Where to watch Texas vs. Wake Forest: TV channel, kickoff time, odds, prediction for Rose Bowl",
-   "link": "https://www.cbssports.com/college-football/news/texas-wake-forest-where-to-watch-tv-channel-stream-kickoff-time-rose-bowl-2027/",
+   "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
+   "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+   "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
    "source": "CBS Sports",
    "topic": "Sports",
-   "summary": "The Longhorns and Demon Deacons will meet in soggy Pasadena on Friday night in the last CFP quarterfinal",
-   "published": "2026-12-31T22:23:50+00:00",
+   "summary": "The full schedule for the 2026-27 college football bowl season",
+   "published": "2027-01-01T00:27:34+00:00",
    "outlets": 1,
-   "score": 0.676
+   "score": 0.586
   },
   {
-   "id": "how-to-watch-new-year-s-eve-times-square-ball-drop-live-onli",
-   "title": "How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free",
-   "link": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/",
-   "source": "Variety",
-   "topic": "Entertainment",
-   "summary": "Here’s how to watch the livestream of the Times Square New Year’s Eve celebration in New York City for free online, including the iconic ball drop from One Times Square. The Times Square…",
-   "published": "2026-12-31T21:30:00+00:00",
+   "id": "the-bay-area-s-been-battered-by-storms-here-s-what-s-ahead",
+   "title": "The Bay Area’s Been Battered By Storms: Here’s What’s Ahead",
+   "link": "https://ww2.kqed.org/news/2026/12/31/the-bay-areas-been-battered-by-storms-heres-whats-ahead/",
+   "source": "KQED",
+   "topic": "Local",
+   "summary": "Another storm will sweep into the region on Sunday, bringing with it more rain and gusty winds.",
+   "published": "2027-01-01T00:00:00+00:00",
    "outlets": 1,
-   "score": 0.646
+   "score": 0.573
+  },
+  {
+   "id": "they-only-want-change-one-cuban-s-hope-for-the-future-of-th",
+   "title": "'They only want change' - One Cuban's hope for the future of the island",
+   "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC News",
+   "topic": "World",
+   "summary": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
+   "published": "2027-01-01T02:05:31+00:00",
+   "outlets": 1,
+   "score": 0.51
   },
   {
    "id": "cubans-tell-bbc-in-havana-they-want-lives-to-improve-but-que",
@@ -220,212 +264,32 @@
    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
    "published": "2026-12-31T21:12:28+00:00",
    "outlets": 1,
-   "score": 0.637
+   "score": 0.498
   },
   {
-   "id": "where-to-travel-in-2027-and-how-to-make-it-more-affordable",
-   "title": "Where to travel in 2027 and how to make it more affordable",
-   "link": "https://www.cbsnews.com/video/where-travel-2027-how-to-make-it-more-affordable/",
-   "source": "CBS News",
-   "topic": "Economy",
-   "summary": "Many Americans say they wanted to travel in 2026, but higher airfares, gas prices and inflation led to fewer or shorter trips, according to the U.S. Travel Association. Clint Henderson…",
-   "published": "2026-12-31T22:16:22+00:00",
+   "id": "sources-49ers-expected-to-be-without-mccaffrey-vs-eagles-due",
+   "title": "Sources: 49ers expected to be without McCaffrey vs. Eagles due to kidney issue",
+   "link": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
+   "source": "ESPN",
+   "topic": "Sports",
+   "summary": "Sources told NFL Network's Ian Rapoport that Christian McCaffrey is expected to sit out Sunday's game against the Eagles.",
+   "published": "2027-01-01T02:30:35+00:00",
    "outlets": 1,
-   "score": 0.615
-  },
-  {
-   "id": "amazon-s-indigenous-breads-thought-to-be-a-fungus-were-actua",
-   "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
-   "link": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
-   "source": "Ars Technica",
-   "topic": "Tech",
-   "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
-   "published": "2026-12-31T13:00:55+00:00",
-   "outlets": 1,
-   "score": 0.613
-  },
-  {
-   "id": "catch-up-quick-on-these-new-california-laws-taking-effect-in",
-   "title": "Catch Up Quick on These New California Laws Taking Effect in 2027",
-   "link": "https://ww2.kqed.org/news/2026/12/31/catch-up-quick-on-these-new-california-laws-taking-effect-in-2027/",
-   "source": "KQED",
-   "topic": "Local",
-   "summary": "Heading into the 2027, here are some new California laws that will be in effect and how they impact you.",
-   "published": "2026-12-31T20:00:00+00:00",
-   "outlets": 1,
-   "score": 0.599
-  },
-  {
-   "id": "nick-park-shirley-ballas-and-lando-norris-lead-new-year-hono",
-   "title": "Nick Park, Shirley Ballas and Lando Norris lead New Year Honours list",
-   "link": "https://www.bbc.co.uk/news/articles/cqx22g7npx1go?at_medium=RSS&at_campaign=rss",
-   "source": "BBC Entertainment",
-   "topic": "Entertainment",
-   "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
-   "published": "2026-12-31T18:12:13+00:00",
-   "outlets": 1,
-   "score": 0.548
-  },
-  {
-   "id": "this-is-no-way-to-live-cubans-call-for-change-after-us-stri",
-   "title": "'This is no way to live': Cubans call for change after US strikes",
-   "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-   "source": "BBC News",
-   "topic": "World",
-   "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-   "published": "2026-12-31T17:51:20+00:00",
-   "outlets": 1,
-   "score": 0.534
+   "score": 0.496
   }
  ],
  "topics": {
-  "U.S.": [
-   {
-    "id": "trump-says-us-working-to-get-stranded-americans-out-of-cuba",
-    "title": "Trump says US working to get stranded Americans out of Cuba",
-    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-    "published": "2026-12-31T21:46:27+00:00",
-    "outlets": 2,
-    "score": 1.251
-   },
-   {
-    "id": "new-year-s-celebrations-ring-in-2027-around-the-world-see-th",
-    "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
-    "link": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
-    "published": "2026-12-31T22:36:46+00:00",
-    "outlets": 1,
-    "score": 0.82
-   },
-   {
-    "id": "cubans-tell-bbc-in-havana-they-want-lives-to-improve-but-que",
-    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
-    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
-    "published": "2026-12-31T21:12:28+00:00",
-    "outlets": 1,
-    "score": 0.637
-   },
-   {
-    "id": "georgia-s-ocmulgee-mounds-is-the-country-s-newest-national-p",
-    "title": "Georgia's Ocmulgee Mounds is the country's newest national park",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6076860/georgias-ocmulgee-mounds-is-the-countrys-newest-national-park",
-    "source": "NPR National",
-    "topic": "U.S.",
-    "summary": "The Ocmulgee Mounds in central Georgia is the state's first National Park.",
-    "published": "2026-12-31T09:47:26+00:00",
-    "outlets": 1,
-    "score": 0.522
-   },
-   {
-    "id": "trump-s-latest-plans-to-reshape-washington-face-dramatic-new",
-    "title": "Trump's latest plans to reshape Washington face dramatic New Year's Eve vote",
-    "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC US & Canada",
-    "topic": "U.S.",
-    "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
-    "published": "2026-12-31T21:13:59+00:00",
-    "outlets": 1,
-    "score": 0.487
-   },
-   {
-    "id": "doj-investigates-lawyer-who-allegedly-targeted-u-s-diplomats",
-    "title": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
-    "link": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/",
-    "source": "CBS News",
-    "topic": "U.S.",
-    "summary": "The attorney was quietly fired from WilmerHale after federal authorities alerted the law firm of her suspected ties to Chinese intelligence.",
-    "published": "2026-12-31T21:41:38+00:00",
-    "outlets": 1,
-    "score": 0.483
-   }
-  ],
-  "World": [
-   {
-    "id": "watch-fireworks-drones-and-bell-tolling-at-new-year-celebrat",
-    "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
-    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Large parts of Asia and the Middle East, including the United Arab Emirates, have welcomed 2027.",
-    "published": "2026-12-31T22:01:34+00:00",
-    "outlets": 1,
-    "score": 1.25
-   },
-   {
-    "id": "in-greece-efforts-grow-to-revive-the-craft-of-traditional-wo",
-    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-    "source": "NPR World",
-    "topic": "World",
-    "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive…",
-    "published": "2026-12-31T17:24:51+00:00",
-    "outlets": 1,
-    "score": 0.993
-   },
-   {
-    "id": "the-toughest-year-for-cubans-bbc-reports-from-havana",
-    "title": "'The toughest year for Cubans' - BBC reports from Havana",
-    "link": "https://www.bbc.co.uk/news/videos/crx22yjz8q5eo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The BBC's Will Grant reports from the streets of Havana, Cuba, where tensions remain high following US strikes.",
-    "published": "2026-12-31T21:09:02+00:00",
-    "outlets": 1,
-    "score": 0.921
-   },
-   {
-    "id": "russia-and-ukraine-exchange-more-prisoners-as-new-year-cease",
-    "title": "Russia and Ukraine exchange more prisoners as new year ceasefire holds despite claims of violations",
-    "link": "https://www.bbc.co.uk/news/articles/ckz66dxqwvqyo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "The 48-hour truce appears to be largely holding despite claims of violations from both sides, as Ukraine says three people were killed in the first day.",
-    "published": "2026-12-31T20:15:31+00:00",
-    "outlets": 3,
-    "score": 0.918
-   },
-   {
-    "id": "at-least-31-dead-and-dozens-missing-after-avalanche-buries-k",
-    "title": "At least 31 dead and dozens missing after avalanche buries Kashmir village",
-    "link": "https://www.bbc.co.uk/news/articles/cwlyy8dexke3o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC World",
-    "topic": "World",
-    "summary": "Search and rescue operations are continuing after a massive avalanche struck a remote Kashmir valley.",
-    "published": "2026-12-31T17:53:40+00:00",
-    "outlets": 1,
-    "score": 0.912
-   },
-   {
-    "id": "this-is-no-way-to-live-cubans-call-for-change-after-us-stri",
-    "title": "'This is no way to live': Cubans call for change after US strikes",
-    "link": "https://www.bbc.co.uk/news/videos/cqe882jrwwweo?at_medium=RSS&at_campaign=rss",
-    "source": "BBC News",
-    "topic": "World",
-    "summary": "Cubans in Havana tell the BBC about what change they wish to see in their country.",
-    "published": "2026-12-31T17:51:20+00:00",
-    "outlets": 1,
-    "score": 0.534
-   }
-  ],
   "Economy": [
    {
-    "id": "trump-raises-u-s-tariffs-on-canadian-cars-and-auto-parts-to",
-    "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-    "link": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-    "source": "CBS News",
+    "id": "trump-raises-us-auto-tariffs-on-canada-in-trade-war-escalati",
+    "title": "Trump raises US auto tariffs on Canada in trade war escalation",
+    "link": "https://www.bbc.co.uk/news/articles/cxr556j571y1o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC Business",
     "topic": "Economy",
-    "summary": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
-    "published": "2026-12-31T22:46:12+00:00",
-    "outlets": 1,
-    "score": 1.198
+    "summary": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
+    "published": "2027-01-01T02:35:31+00:00",
+    "outlets": 4,
+    "score": 2.855
    },
    {
     "id": "stocks-had-a-volatile-ride-in-2026-will-things-change-in-the",
@@ -436,7 +300,7 @@
     "summary": "Stocks eked out modest gains for 2026, but it was a volatile -- and difficult -- year amid fears about AI, the Iran war with Iran and the Federal Reserve's rate hikes. So what's in store…",
     "published": "2026-12-31T22:17:39+00:00",
     "outlets": 1,
-    "score": 0.975
+    "score": 0.763
    },
    {
     "id": "why-has-the-us-banned-chinese-cars",
@@ -447,18 +311,18 @@
     "summary": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
     "published": "2026-12-31T15:16:36+00:00",
     "outlets": 1,
-    "score": 0.686
+    "score": 0.37
    },
    {
-    "id": "where-to-travel-in-2027-and-how-to-make-it-more-affordable",
-    "title": "Where to travel in 2027 and how to make it more affordable",
-    "link": "https://www.cbsnews.com/video/where-travel-2027-how-to-make-it-more-affordable/",
-    "source": "CBS News",
+    "id": "2026-was-a-roller-coaster-year-for-fuel-prices-what-s-next-f",
+    "title": "2026 was a roller-coaster year for fuel prices. What's next for 2027?",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6088960/2026-oil-diesel-gasoline-prices",
+    "source": "NPR Economy",
     "topic": "Economy",
-    "summary": "Many Americans say they wanted to travel in 2026, but higher airfares, gas prices and inflation led to fewer or shorter trips, according to the U.S. Travel Association. Clint Henderson…",
-    "published": "2026-12-31T22:16:22+00:00",
+    "summary": "2026 was a bumpy ride for drivers, as they navigated high and fast-changing fuel prices. They made their displeasure known in the midterm elections.",
+    "published": "2026-12-30T10:00:00+00:00",
     "outlets": 1,
-    "score": 0.615
+    "score": 0.241
    },
    {
     "id": "from-gucci-to-lululemon-how-a-boss-s-blunder-can-hurt-a-busi",
@@ -469,7 +333,7 @@
     "summary": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
     "published": "2026-12-31T12:06:55+00:00",
     "outlets": 1,
-    "score": 0.404
+    "score": 0.241
    },
    {
     "id": "household-energy-bills-forecast-to-fall-in-spring-but-by-jus",
@@ -480,88 +344,167 @@
     "summary": "Costs will remain high following a sharp rise in January, energy consultancy Cornwall Insight predicts.",
     "published": "2026-12-31T09:21:59+00:00",
     "outlets": 1,
-    "score": 0.269
+    "score": 0.17
    }
   ],
-  "Politics": [
+  "World": [
    {
-    "id": "2026-was-the-year-that-ai-became-impossible-to-ignore",
-    "title": "2026 was the year that AI became impossible to ignore",
-    "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-    "published": "2026-12-31T17:31:03+00:00",
+    "id": "watch-fireworks-drones-and-bell-tolling-at-new-year-celebrat",
+    "title": "Watch: Fireworks, drones and bell tolling at new year celebrations across the world",
+    "link": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Asia, Middle East, Africa and large parts of Europe have welcomed 2027.",
+    "published": "2026-12-31T22:01:34+00:00",
     "outlets": 1,
-    "score": 0.998
+    "score": 1.272
    },
    {
-    "id": "how-raising-the-federal-minimum-wage-could-work-and-what-it",
-    "title": "How raising the federal minimum wage could work and what it could change",
-    "link": "https://www.cbsnews.com/video/how-raising-federal-minimum-wage-could-work-what-it-could-change/",
+    "id": "at-least-60-dead-after-avalanche-buries-kashmir-village",
+    "title": "At least 60 dead after avalanche buries Kashmir village",
+    "link": "https://www.bbc.co.uk/news/articles/cw0778394981o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC World",
+    "topic": "World",
+    "summary": "The recovery of bodies \"is proving difficult\" because of extreme weather conditions, a minister has said.",
+    "published": "2027-01-01T01:43:18+00:00",
+    "outlets": 1,
+    "score": 0.905
+   },
+   {
+    "id": "in-greece-efforts-grow-to-revive-the-craft-of-traditional-wo",
+    "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+    "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
+    "source": "NPR World",
+    "topic": "World",
+    "summary": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive…",
+    "published": "2026-12-31T17:24:51+00:00",
+    "outlets": 1,
+    "score": 0.777
+   },
+   {
+    "id": "energy-bills-rise-for-millions-as-new-price-cap-kicks-in",
+    "title": "Energy bills rise for millions as new price cap kicks in",
+    "link": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
+    "published": "2027-01-01T00:03:35+00:00",
+    "outlets": 1,
+    "score": 0.747
+   },
+   {
+    "id": "they-only-want-change-one-cuban-s-hope-for-the-future-of-th",
+    "title": "'They only want change' - One Cuban's hope for the future of the island",
+    "link": "https://www.bbc.co.uk/news/videos/c6j99epwepd4o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "The BBC spoke to a Cuban man, born the year of the revolution, about life on the island nation, and what he hopes comes next after US strikes targeted the country in December.",
+    "published": "2027-01-01T02:05:31+00:00",
+    "outlets": 1,
+    "score": 0.51
+   },
+   {
+    "id": "lifelong-smoking-ban-for-under-18s-starts-in-uk",
+    "title": "Lifelong smoking ban for under-18s starts in UK",
+    "link": "https://www.bbc.co.uk/news/articles/cvy0ee88rwpxo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC News",
+    "topic": "World",
+    "summary": "Anyone who turns 18 from Friday onwards will never be sold cigarettes or tobacco legally as the government aims to create a generation of non-smokers.",
+    "published": "2027-01-01T00:03:29+00:00",
+    "outlets": 1,
+    "score": 0.387
+   }
+  ],
+  "U.S.": [
+   {
+    "id": "trump-says-us-working-to-get-stranded-americans-out-of-cuba",
+    "title": "Trump says US working to get stranded Americans out of Cuba",
+    "link": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
+    "published": "2026-12-31T21:46:27+00:00",
+    "outlets": 2,
+    "score": 1.206
+   },
+   {
+    "id": "california-high-court-rejects-newsom-s-request-on-death-row",
+    "title": "California high court rejects Newsom's request on death row commutations",
+    "link": "https://www.cbsnews.com/news/california-supreme-court-newsom-death-row-commutations/",
     "source": "CBS News",
-    "topic": "Politics",
-    "summary": "Some Democrats heading into the new Congress want to raise the federal minimum wage, which has been stuck at $7.25 for 17 years. How would a raise work, and what impact could it have, if…",
-    "published": "2026-12-31T21:22:50+00:00",
+    "topic": "U.S.",
+    "summary": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
+    "published": "2027-01-01T03:29:00+00:00",
     "outlets": 1,
-    "score": 0.344
+    "score": 1.187
    },
    {
-    "id": "trump-promises-a-free-cuba-at-meeting-of-latin-american-alli",
-    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
-    "published": "2026-12-30T12:19:32+00:00",
+    "id": "federal-planning-panel-approves-trump-s-d-c-golf-course-plan",
+    "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
+    "source": "NPR National",
+    "topic": "U.S.",
+    "summary": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+    "published": "2026-12-31T23:16:36+00:00",
     "outlets": 1,
-    "score": 0.149
+    "score": 1.042
    },
    {
-    "id": "trump-cannot-replicate-venezuela-strategy-in-cuba-says-flori",
-    "title": "Trump cannot replicate Venezuela strategy in Cuba, says Florida Republican",
-    "link": "https://www.theguardian.com/world/2026/dec/31/cuban-american-congressman-cuba-government-trump",
-    "source": "The Guardian",
-    "topic": "Politics",
-    "summary": "Cuban American congressman Mario Díaz-Balart says country has no Delcy Rodríguez equivalent but predicts government will fall before Trump leaves office A senior Republican congressman…",
-    "published": "2026-12-31T11:00:49+00:00",
+    "id": "new-year-s-celebrations-ring-in-2027-around-the-world-see-th",
+    "title": "New Year's celebrations ring in 2027 around the world. See the photos.",
+    "link": "https://www.cbsnews.com/news/new-years-eve-2027-world-celebrations-photos/",
+    "source": "CBS News",
+    "topic": "U.S.",
+    "summary": "Auckland's fireworks showcased its iconic Sky Tower, while Sydney celebrated with its biggest-ever harbor fireworks display.",
+    "published": "2027-01-01T03:15:00+00:00",
     "outlets": 1,
-    "score": 0.147
+    "score": 0.809
    },
    {
-    "id": "sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
-    "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
-    "link": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba.",
-    "published": "2026-12-30T12:02:54+00:00",
+    "id": "cubans-tell-bbc-in-havana-they-want-lives-to-improve-but-que",
+    "title": "Cubans tell BBC in Havana they want lives to improve but question whether US strikes will help",
+    "link": "https://www.bbc.co.uk/news/articles/crvgg8qxqn5wo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Following the US airstrikes on Cuba, people on the island worry about what may lie in store.",
+    "published": "2026-12-31T21:12:28+00:00",
     "outlets": 1,
-    "score": 0.125
+    "score": 0.498
    },
    {
-    "id": "five-moments-that-defined-the-u-s-cuba-relationship",
-    "title": "Five moments that defined the U.S.-Cuba relationship",
-    "link": "https://www.npr.org/2026/12/30/g-s1-161498/five-moments-that-defined-the-u-s-cuba-relationship",
-    "source": "NPR Politics",
-    "topic": "Politics",
-    "summary": "Trump's strikes in Havana takes the U.S. and Cuba relationship \"back to the early 60s\" era of military conflict, historian says",
-    "published": "2026-12-30T10:45:00+00:00",
+    "id": "board-approves-trump-s-plan-to-remake-dc-park-into-pro-level",
+    "title": "Board approves Trump's plan to remake DC park into pro-level golf course",
+    "link": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+    "source": "BBC US & Canada",
+    "topic": "U.S.",
+    "summary": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
+    "published": "2027-01-01T01:46:16+00:00",
     "outlets": 1,
-    "score": 0.108
+    "score": 0.478
    }
   ],
   "Sports": [
    {
-    "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
-    "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
-    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
+    "id": "follow-live-ravens-bengals-locked-in-tight-contest",
+    "title": "Follow live: Ravens, Bengals locked in tight contest",
+    "link": "https://www.espn.com/nfl/story/_/id/50931762/nfl-thursday-night-football-ravens-bengals-week-17",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "null",
+    "published": "2027-01-01T03:32:28+00:00",
+    "outlets": 1,
+    "score": 0.992
+   },
+   {
+    "id": "with-anthony-davis-trade-to-warriors-official-wizards-will-c",
+    "title": "With Anthony Davis trade to Warriors official, Wizards will continue weighing next steps for Draymond Green",
+    "link": "https://www.cbssports.com/nba/news/anthony-davis-trade-draymond-green-next-steps-landing-spots-warriors-wizards/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "The full schedule for the 2026-27 college football bowl season",
-    "published": "2026-12-31T22:30:07+00:00",
+    "summary": "The Wizards have reportedly given Green permission to stay away from the team as they continue to explore their options",
+    "published": "2027-01-01T02:25:52+00:00",
     "outlets": 1,
-    "score": 0.985
+    "score": 0.938
    },
    {
     "id": "the-men-s-footballers-who-could-be-on-the-move-in-january",
@@ -572,132 +515,64 @@
     "summary": "BBC Sport looks at some of the star men's footballers who could be on the move in the winter transfer window.",
     "published": "2026-12-31T19:07:30+00:00",
     "outlets": 1,
-    "score": 0.832
+    "score": 0.651
    },
    {
-    "id": "where-to-watch-texas-vs-wake-forest-tv-channel-kickoff-time",
-    "title": "Where to watch Texas vs. Wake Forest: TV channel, kickoff time, odds, prediction for Rose Bowl",
-    "link": "https://www.cbssports.com/college-football/news/texas-wake-forest-where-to-watch-tv-channel-stream-kickoff-time-rose-bowl-2027/",
+    "id": "sources-porzingis-to-forgo-nearly-20m-in-buyout-green-in-lim",
+    "title": "Sources: Porzingis to forgo nearly $20M in buyout; Green in limbo with Wizards",
+    "link": "https://www.espn.com/nba/story/_/id/50933215/kristaps-porzingis-forgo-nearly-20m-buyout-wizards",
+    "source": "ESPN",
+    "topic": "Sports",
+    "summary": "Kristaps Porzingis is expected to forgo nearly $20 million in a Wizards buyout, sources told ESPN, while several contenders are monitoring Draymond Green's availability.",
+    "published": "2027-01-01T02:30:35+00:00",
+    "outlets": 1,
+    "score": 0.65
+   },
+   {
+    "id": "2026-27-college-football-bowl-scores-schedule-games-dates-lo",
+    "title": "2026-27 college football bowl scores, schedule, games, dates, locations, kickoff times, TV channels",
+    "link": "https://www.cbssports.com/college-football/news/college-football-bowl-schedule-scores-games-dates-location-kickoff-times-tv-channels-2026/",
     "source": "CBS Sports",
     "topic": "Sports",
-    "summary": "The Longhorns and Demon Deacons will meet in soggy Pasadena on Friday night in the last CFP quarterfinal",
-    "published": "2026-12-31T22:23:50+00:00",
+    "summary": "The full schedule for the 2026-27 college football bowl season",
+    "published": "2027-01-01T00:27:34+00:00",
     "outlets": 1,
-    "score": 0.676
+    "score": 0.586
    },
    {
-    "id": "week-17-rankings",
-    "title": "Week 17 rankings",
-    "link": "https://www.cbssports.com/",
-    "source": "CBS Sports",
+    "id": "sources-49ers-expected-to-be-without-mccaffrey-vs-eagles-due",
+    "title": "Sources: 49ers expected to be without McCaffrey vs. Eagles due to kidney issue",
+    "link": "https://www.espn.com/nfl/story/_/id/50933338/sources-49ers-christian-mccaffrey-likely-vs-eagles",
+    "source": "ESPN",
     "topic": "Sports",
-    "summary": "Early look at Week 17 rankings",
-    "published": "2026-12-31T22:14:44+00:00",
+    "summary": "Sources told NFL Network's Ian Rapoport that Christian McCaffrey is expected to sit out Sunday's game against the Eagles.",
+    "published": "2027-01-01T02:30:35+00:00",
     "outlets": 1,
-    "score": 0.512
-   },
-   {
-    "id": "real-madrid-agree-to-sign-gabriel-16-on-three-year-deal",
-    "title": "Real Madrid agree to sign Gabriel, 16, on three-year deal",
-    "link": "https://www.bbc.co.uk/sport/football/articles/cjy566g6ggvro?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Real Madrid agree to sign Manchester United's highly rated forward JJ Gabriel on a three-year contract.",
-    "published": "2026-12-31T16:28:02+00:00",
-    "outlets": 1,
-    "score": 0.502
-   },
-   {
-    "id": "everton-to-open-talks-with-espanyol-striker-fernandez",
-    "title": "Everton to open talks with Espanyol striker Fernandez",
-    "link": "https://www.bbc.co.uk/sport/football/articles/ckm225d7mn31o?at_medium=RSS&at_campaign=rss",
-    "source": "BBC Sport",
-    "topic": "Sports",
-    "summary": "Espanyol have granted Everton permission to speak with striker Roberto Fernandez about a transfer in January.",
-    "published": "2026-12-31T20:03:49+00:00",
-    "outlets": 1,
-    "score": 0.459
-   }
-  ],
-  "Local": [
-   {
-    "id": "lawsuit-seeks-100-million-in-damages-for-mass-graves-at-no-k",
-    "title": "Lawsuit Seeks $100 Million in Damages for Mass Graves at ‘No-Kill’ Animal Rescue",
-    "link": "https://ww2.kqed.org/news/2026/12/31/lawsuit-seeks-100-million-in-damages-for-mass-graves-at-no-kill-animal-rescue/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "The class action lawsuit alleges Miranda’s Rescue in Humboldt County defrauded customers when it shot and killed dogs on its property.",
-    "published": "2026-12-31T22:28:48+00:00",
-    "outlets": 1,
-    "score": 0.984
-   },
-   {
-    "id": "catch-up-quick-on-these-new-california-laws-taking-effect-in",
-    "title": "Catch Up Quick on These New California Laws Taking Effect in 2027",
-    "link": "https://ww2.kqed.org/news/2026/12/31/catch-up-quick-on-these-new-california-laws-taking-effect-in-2027/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Heading into the 2027, here are some new California laws that will be in effect and how they impact you.",
-    "published": "2026-12-31T20:00:00+00:00",
-    "outlets": 1,
-    "score": 0.599
-   },
-   {
-    "id": "new-year-s-eve-plans-what-to-know-about-late-night-transit-a",
-    "title": "New Year’s Eve Plans? What to Know About Late-Night Transit and Getting Home Safe",
-    "link": "https://ww2.kqed.org/news/2026/12/31/new-years-eve-2026-san-francisco-bay-area-bart-muni-vta-caltrain-samtrans-schedule-free-rides-nye-dec-31/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Check when your last train or bus home will be after New Year's Eve events in the Bay Area. (Your ticket might be free, too.)",
-    "published": "2026-12-31T18:13:03+00:00",
-    "outlets": 1,
-    "score": 0.418
-   },
-   {
-    "id": "when-will-national-parks-be-free-in-2027-here-s-the-list",
-    "title": "When Will National Parks Be Free in 2027? Here’s the List",
-    "link": "https://ww2.kqed.org/news/2026/12/31/when-will-national-parks-be-free-in-2027-heres-the-list/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "Get into state and national parks for free next year on these key dates.",
-    "published": "2026-12-31T15:00:00+00:00",
-    "outlets": 1,
-    "score": 0.288
-   },
-   {
-    "id": "some-are-trying-to-make-hiking-outdoor-activities-more-acces",
-    "title": "Some Are Trying to Make Hiking, Outdoor Activities More Accessible",
-    "link": "https://ww2.kqed.org/news/2026/12/31/some-are-trying-to-make-hiking-outdoor-activities-more-accessible/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "A lack-of-information about trail details can be a barrier for those with mobility issues to get into nature, but some are working to improve accessibility.",
-    "published": "2026-12-31T14:00:00+00:00",
-    "outlets": 1,
-    "score": 0.23
-   },
-   {
-    "id": "we-made-itineraries-for-your-first-weekend-of-2027-including",
-    "title": "We Made Itineraries for Your First Weekend of 2027 (Including Many Free Ideas)",
-    "link": "https://ww2.kqed.org/news/2026/12/31/free-things-to-do-rain-bay-area-january-2027-new-year/",
-    "source": "KQED",
-    "topic": "Local",
-    "summary": "From free museum days to outdoor activities, here are a few ideas for making your first weekend of the new year memorable — without breaking the bank.",
-    "published": "2026-12-31T12:00:00+00:00",
-    "outlets": 1,
-    "score": 0.179
+    "score": 0.496
    }
   ],
   "Entertainment": [
    {
-    "id": "suspect-arrested-after-argument-about-talking-in-movie-theat",
-    "title": "Suspect Arrested After Argument About Talking in Movie Theater Escalates Into Stabbing",
-    "link": "https://variety.com/2026/film/news/suspect-arrested-stabbing-argument-talking-alamo-drafthouse-1236987214/",
+    "id": "sri-ramakrishna-two-part-biopic-in-the-works-from-avijatrik",
+    "title": "Sri Ramakrishna Two-Part Biopic in the Works From ‘Avijatrik’ Director Subhrajit Mitra (EXCLUSIVE)",
+    "link": "https://variety.com/2026/film/news/sri-ramakrishna-biopic-subhrajit-mitra-1236985996/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "A man was arrested for attempted second-degree murder after an argument over talking loudly during a. Christmas Eve movie at the Alamo Drafthouse in Westminster, Colorado. According to the…",
-    "published": "2026-12-31T22:25:51+00:00",
+    "summary": "The life of Sri Ramakrishna Paramahamsa, the 19th-century Bengali mystic whose followers carried his teachings well beyond India, is headed to the big screen in a two-part feature from…",
+    "published": "2027-01-01T02:30:00+00:00",
     "outlets": 1,
-    "score": 0.981
+    "score": 0.941
+   },
+   {
+    "id": "kiefer-sutherland-charged-with-battery-and-assault-by-l-a-ci",
+    "title": "Kiefer Sutherland Charged With Battery and Assault by L.A. City Attorney",
+    "link": "https://variety.com/2026/tv/news/kiefer-sutherland-charged-battery-assault-misdemeanors-1236987268/",
+    "source": "Variety",
+    "topic": "Entertainment",
+    "summary": "Kiefer Sutherland has been charged by the Los Angeles City Attorney with three misdemeanor counts of criminal threats, battery and assault likely to produce great bodily injury. The…",
+    "published": "2027-01-01T01:17:36+00:00",
+    "outlets": 1,
+    "score": 0.611
    },
    {
     "id": "actor-sues-over-grand-theft-auto-6-character-s-resemblance-t",
@@ -708,18 +583,18 @@
     "summary": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
     "published": "2026-12-31T17:09:13+00:00",
     "outlets": 1,
-    "score": 0.754
+    "score": 0.59
    },
    {
-    "id": "how-to-watch-new-year-s-eve-times-square-ball-drop-live-onli",
-    "title": "How to Watch New Year’s Eve Times Square Ball Drop Live Online for Free",
-    "link": "https://variety.com/2026/tv/news/watch-new-years-eve-ball-drop-live-online-1236985519/",
+    "id": "los-lobos-co-founder-louis-p-rez-dies-at-73",
+    "title": "Los Lobos Co-Founder Louis Pérez Dies at 73",
+    "link": "https://variety.com/2026/music/obituaries-people-news/los-lobos-louis-perez-dead-1236987295/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Here’s how to watch the livestream of the Times Square New Year’s Eve celebration in New York City for free online, including the iconic ball drop from One Times Square. The Times Square…",
-    "published": "2026-12-31T21:30:00+00:00",
+    "summary": "Louie Pérez, the songwriter, guitarist, acoustic multi-instrumentalist and original drummer who led the East Los Angeles band Los Lobos to international prominence over the course of 53…",
+    "published": "2027-01-01T00:45:33+00:00",
     "outlets": 1,
-    "score": 0.646
+    "score": 0.454
    },
    {
     "id": "nick-park-shirley-ballas-and-lando-norris-lead-new-year-hono",
@@ -730,29 +605,154 @@
     "summary": "Also being recognised are Winter Olympians, comedian Sarah Millican, and campaigners for social media restrictions for under-16s.",
     "published": "2026-12-31T18:12:13+00:00",
     "outlets": 1,
-    "score": 0.548
+    "score": 0.429
    },
    {
-    "id": "anderson-cooper-and-andy-cohen-s-new-year-s-eve-special-how",
-    "title": "Anderson Cooper and Andy Cohen’s New Year’s Eve Special: How to Watch the CNN Countdown Live Online",
-    "link": "https://variety.com/2026/shopping/news/andy-cohen-anderson-cooper-new-years-special-stream-live-1236987191/",
+    "id": "chappell-roan-says-she-got-past-hell-of-writer-s-block-and-h",
+    "title": "Chappell Roan Says She Got Past ‘Hell’ of Writer’s Block and Her Second Album Is ‘80% Written’: ‘I’m Happy Again, Therefore It’s So Much Easier to Make Fun Songs’",
+    "link": "https://variety.com/2026/music/news/chappell-roan-newsletter-end-year-second-album-1236987275/",
     "source": "Variety",
     "topic": "Entertainment",
-    "summary": "Anderson Cooper and Andy Cohen will ring in 2027 together from Times Square on Thursday night, marking their 10th consecutive year co-hosting CNN’s annual New Year’s Eve broadcast. “New…",
-    "published": "2026-12-31T21:00:00+00:00",
+    "summary": "Chappell Roan writes a newsletter to her fans at the end of each year. As 2025 came to a close, she didn’t sound in the best of spirits. “Life is very hard and very dark, especially right…",
+    "published": "2027-01-01T00:06:04+00:00",
     "outlets": 1,
-    "score": 0.481
+    "score": 0.355
+   }
+  ],
+  "Local": [
+   {
+    "id": "have-tech-billionaires-waged-a-war-on-democracy",
+    "title": "Have Tech Billionaires Waged a ‘War on Democracy’?",
+    "link": "https://ww2.kqed.org/news/2026/12/31/have-tech-billionaires-waged-a-war-on-democracy/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Journalist Gil Durán warns that tech billionaires are attempting to overthrow American democracy. But will they succeed?",
+    "published": "2027-01-01T00:00:00+00:00",
+    "outlets": 1,
+    "score": 0.831
    },
    {
-    "id": "what-to-watch-on-disney-in-january-2027",
-    "title": "What to Watch on Disney+ in January 2027",
-    "link": "https://variety.com/feature/whats-on-disney-plus-new-shows-movies-1203517920/",
-    "source": "Variety",
-    "topic": "Entertainment",
-    "summary": "New year, new titles. What better way to ring in 2027 than to hunker down with a new television show, podcast or movie? Disney+ has a slew of new choices to celebrate. One anticipated…",
-    "published": "2026-12-31T20:20:00+00:00",
+    "id": "the-bay-area-s-been-battered-by-storms-here-s-what-s-ahead",
+    "title": "The Bay Area’s Been Battered By Storms: Here’s What’s Ahead",
+    "link": "https://ww2.kqed.org/news/2026/12/31/the-bay-areas-been-battered-by-storms-heres-whats-ahead/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Another storm will sweep into the region on Sunday, bringing with it more rain and gusty winds.",
+    "published": "2027-01-01T00:00:00+00:00",
     "outlets": 1,
-    "score": 0.316
+    "score": 0.573
+   },
+   {
+    "id": "lawsuit-seeks-100-million-in-damages-for-mass-graves-at-no-k",
+    "title": "Lawsuit Seeks $100 Million in Damages for Mass Graves at ‘No-Kill’ Animal Rescue",
+    "link": "https://ww2.kqed.org/news/2026/12/31/lawsuit-seeks-100-million-in-damages-for-mass-graves-at-no-kill-animal-rescue/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "The class action lawsuit alleges Miranda’s Rescue in Humboldt County defrauded customers when it shot and killed dogs on its property.",
+    "published": "2026-12-31T22:28:48+00:00",
+    "outlets": 1,
+    "score": 0.405
+   },
+   {
+    "id": "catch-up-quick-on-these-new-california-laws-taking-effect-in",
+    "title": "Catch Up Quick on These New California Laws Taking Effect in 2027",
+    "link": "https://ww2.kqed.org/news/2026/12/31/catch-up-quick-on-these-new-california-laws-taking-effect-in-2027/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Heading into the 2027, here are some new California laws that will be in effect and how they impact you.",
+    "published": "2026-12-31T20:00:00+00:00",
+    "outlets": 1,
+    "score": 0.289
+   },
+   {
+    "id": "new-year-s-eve-plans-what-to-know-about-late-night-transit-a",
+    "title": "New Year’s Eve Plans? What to Know About Late-Night Transit and Getting Home Safe",
+    "link": "https://ww2.kqed.org/news/2026/12/31/new-years-eve-2026-san-francisco-bay-area-bart-muni-vta-caltrain-samtrans-schedule-free-rides-nye-dec-31/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Check when your last train or bus home will be after New Year's Eve events in the Bay Area. (Your ticket might be free, too.)",
+    "published": "2026-12-31T18:13:03+00:00",
+    "outlets": 1,
+    "score": 0.222
+   },
+   {
+    "id": "when-will-national-parks-be-free-in-2027-here-s-the-list",
+    "title": "When Will National Parks Be Free in 2027? Here’s the List",
+    "link": "https://ww2.kqed.org/news/2026/12/31/when-will-national-parks-be-free-in-2027-heres-the-list/",
+    "source": "KQED",
+    "topic": "Local",
+    "summary": "Get into state and national parks for free next year on these key dates.",
+    "published": "2026-12-31T15:00:00+00:00",
+    "outlets": 1,
+    "score": 0.163
+   }
+  ],
+  "Politics": [
+   {
+    "id": "a-federal-planning-panel-holds-a-new-year-s-eve-vote-on-trum",
+    "title": "A federal planning panel holds a New Year's Eve vote on Trump's D.C. projects",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6097409/a-federal-planning-panel-holds-a-new-years-eve-vote-on-trumps-d-c-projects",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "The National Capital Planning Commission is holding an unusual gathering on the last day of the year to vote on some of President Trump's D.C. construction projects.",
+    "published": "2026-12-31T22:52:55+00:00",
+    "outlets": 1,
+    "score": 0.704
+   },
+   {
+    "id": "2026-was-the-year-that-ai-became-impossible-to-ignore",
+    "title": "2026 was the year that AI became impossible to ignore",
+    "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
+    "published": "2026-12-31T17:31:03+00:00",
+    "outlets": 1,
+    "score": 0.432
+   },
+   {
+    "id": "trump-seeks-use-of-1950s-anti-communist-law-to-target-suppor",
+    "title": "Trump seeks use of 1950s anti-communist law to target supporters of Cuban government",
+    "link": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-communist-law",
+    "source": "The Guardian",
+    "topic": "Politics",
+    "summary": "Critics say application of Communist Control Act to pursue pro-Cuba groups or individuals ‘unconstitutional on its face’ Donald Trump has directed his administration to identify people or…",
+    "published": "2027-01-01T01:02:27+00:00",
+    "outlets": 1,
+    "score": 0.296
+   },
+   {
+    "id": "between-ukraine-iran-and-cuba-trump-ends-2026-in-multiple-fo",
+    "title": "Between Ukraine, Iran and Cuba, Trump ends 2026 in multiple foreign policy challenges",
+    "link": "https://www.cbsnews.com/video/between-ukraine-iran-cuba-trump-ends-2026-multiple-foreign-policy-challenges/",
+    "source": "CBS News",
+    "topic": "Politics",
+    "summary": "As the year ends, President Trump is focused on multiple foreign policy challenges. The war in Ukraine rages on, Iran warns it is ready for fresh attacks and Cuba put on a notable display…",
+    "published": "2027-01-01T00:32:42+00:00",
+    "outlets": 1,
+    "score": 0.186
+   },
+   {
+    "id": "trump-promises-a-free-cuba-at-meeting-of-latin-american-alli",
+    "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "President Trump vowed to \"drive Communism out of our hemisphere,\" at a meeting of Latin American allies on Tuesday evening, a day after the U.S. launched strikes on Cuba.",
+    "published": "2026-12-30T12:19:32+00:00",
+    "outlets": 1,
+    "score": 0.108
+   },
+   {
+    "id": "sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+    "title": "Sen. Mark Warner, D-Va., discusses U.S. attack on Cuba",
+    "link": "https://www.npr.org/2026/12/30/nx-s1-6095353/sen-mark-warner-d-va-discusses-u-s-attack-on-cuba",
+    "source": "NPR Politics",
+    "topic": "Politics",
+    "summary": "NPR's Leila Fadel asks Democratic Sen. Mark Warner of Virginia, incoming chair of the Senate Intelligence Committee, about the Trump administration's justification for striking Cuba.",
+    "published": "2026-12-30T12:02:54+00:00",
+    "outlets": 1,
+    "score": 0.095
    }
   ],
   "Tech": [
@@ -765,7 +765,7 @@
     "summary": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall…",
     "published": "2026-12-31T19:24:54+00:00",
     "outlets": 1,
-    "score": 0.844
+    "score": 0.661
    },
    {
     "id": "amazon-s-indigenous-breads-thought-to-be-a-fungus-were-actua",
@@ -776,7 +776,18 @@
     "summary": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
     "published": "2026-12-31T13:00:55+00:00",
     "outlets": 1,
-    "score": 0.613
+    "score": 0.48
+   },
+   {
+    "id": "2026-s-biggest-power-play",
+    "title": "2026’s biggest power play",
+    "link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+    "source": "The Verge",
+    "topic": "Tech",
+    "summary": "At the start of the year, Meta's new AI data center in rural Louisiana was expected to consume triple the amount of electricity annually that the City of New Orleans uses. Local utility…",
+    "published": "2026-12-31T22:50:12+00:00",
+    "outlets": 1,
+    "score": 0.413
    },
    {
     "id": "the-best-cars-ars-technica-drove-in-2026",
@@ -787,18 +798,7 @@
     "summary": "Here are the vehicles that pushed our buttons this year—in a good way.",
     "published": "2026-12-31T12:00:03+00:00",
     "outlets": 1,
-    "score": 0.402
-   },
-   {
-    "id": "ai-fueled-cyberattacks-are-overwhelming-the-experts-who-stop",
-    "title": "AI-fueled cyberattacks are overwhelming the experts who stop them",
-    "link": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
-    "source": "CBS News",
-    "topic": "Tech",
-    "summary": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
-    "published": "2026-12-31T20:37:35+00:00",
-    "outlets": 1,
-    "score": 0.259
+    "score": 0.314
    },
    {
     "id": "2026-a-year-in-art-on-the-verge",
